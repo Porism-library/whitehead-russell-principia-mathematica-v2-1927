@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: Alfred North Whitehead, Bertrand Russell, Principia Mathematica, Volume II, Cambridge, Cambridge University Press, 1927. -->
+<!-- Catalog record: books/whitehead-russell-principia-mathematica-v2-1927.yml.  Scan: internet-archive in.ernet.dli.2015.221192. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-whitehead-russell-principia-mathematica-v2-1927">
+        <title>Principia Mathematica, Volume II</title>
+
+        <frontmatter>
+            <bibinfo>
+                <author><personname>Alfred North Whitehead</personname></author>
+                <author><personname>Bertrand Russell</personname></author>
+            </bibinfo>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <!-- Original: Prefatory statement of symbolic conventions, printed pages vii-xxxi -->
+            <xi:include href="entries/prefatory-statement.ptx"/>
+        </frontmatter>
+
+        <!-- Original: III. Cardinal arithmetic -->
+        <part xml:id="part3">
+            <title>Cardinal arithmetic</title>
+        </part>
+        <!-- Original: A. Definition and logical properties of cardinal numbers -->
+        <part xml:id="part3-section-a">
+            <title>Definition and logical properties of cardinal numbers</title>
+            <!-- Original: *100. Definition and elementary properties of cardinal numbers, printed pages 13-17 -->
+            <xi:include href="entries/star-100.ptx"/>
+            <!-- Original: *101. On 0 and 1 and 2, printed pages 18-22 -->
+            <xi:include href="entries/star-101.ptx"/>
+            <!-- Original: *102. On cardinal numbers of assigned types, printed pages 23-34 -->
+            <xi:include href="entries/star-102.ptx"/>
+            <!-- Original: *103. Homogeneous cardinals, printed pages 35-40 -->
+            <xi:include href="entries/star-103.ptx"/>
+            <!-- Original: *104. Ascending cardinals, printed pages 41-49 -->
+            <xi:include href="entries/star-104.ptx"/>
+            <!-- Original: *105. Descending cardinals, printed pages 50-56 -->
+            <xi:include href="entries/star-105.ptx"/>
+            <!-- Original: *106. Cardinals of relational types, printed pages 57-62 -->
+            <xi:include href="entries/star-106.ptx"/>
+        </part>
+        <!-- Original: B. Addition, multiplication and exponentiation -->
+        <part xml:id="part3-section-b">
+            <title>Addition, multiplication and exponentiation</title>
+            <!-- Original: *110. The arithmetical sum of two classes and of two cardinals, printed pages 72-83 -->
+            <xi:include href="entries/star-110.ptx"/>
+            <!-- Original: *111. Double similarity, printed pages 84-92 -->
+            <xi:include href="entries/star-111.ptx"/>
+            <!-- Original: *112. The arithmetical sum of a class of classes, printed pages 93-100 -->
+            <xi:include href="entries/star-112.ptx"/>
+            <!-- Original: *113. On the arithmetical product of two classes or of two cardinals, printed pages 101-118 -->
+            <xi:include href="entries/star-113.ptx"/>
+            <!-- Original: *114. The arithmetical product of a class of classes, printed pages 119-129 -->
+            <xi:include href="entries/star-114.ptx"/>
+            <!-- Original: *115. Multiplicative classes and arithmetical classes, printed pages 130-137 -->
+            <xi:include href="entries/star-115.ptx"/>
+            <!-- Original: *116. Exponentiation, printed pages 138-164 -->
+            <xi:include href="entries/star-116.ptx"/>
+            <!-- Original: *117. Greater and less, printed pages 165-178 -->
+            <xi:include href="entries/star-117.ptx"/>
+        </part>
+        <!-- Original: C. Finite and infinite -->
+        <part xml:id="part3-section-c">
+            <title>Finite and infinite</title>
+            <!-- Original: *118. Arithmetical substitution and uniform formal numbers, printed pages 187-193 -->
+            <xi:include href="entries/star-118.ptx"/>
+            <!-- Original: *119. Subtraction, printed pages 194-199 -->
+            <xi:include href="entries/star-119.ptx"/>
+            <!-- Original: *120. Inductive cardinals, printed pages 200-225 -->
+            <xi:include href="entries/star-120.ptx"/>
+            <!-- Original: *121. Intervals, printed pages 226-244 -->
+            <xi:include href="entries/star-121.ptx"/>
+            <!-- Original: *122. Progressions, printed pages 245-259 -->
+            <xi:include href="entries/star-122.ptx"/>
+            <!-- Original: *123. ℵ₀, printed pages 260-269 -->
+            <xi:include href="entries/star-123.ptx"/>
+            <!-- Original: *124. Reflexive classes and cardinals, printed pages 270-280 -->
+            <xi:include href="entries/star-124.ptx"/>
+            <!-- Original: *125. The axiom of infinity, printed pages 281-284 -->
+            <xi:include href="entries/star-125.ptx"/>
+            <!-- Original: *126. On typically indefinite inductive cardinals, printed pages 285-290 -->
+            <xi:include href="entries/star-126.ptx"/>
+        </part>
+        <!-- Original: IV. Relation-arithmetic -->
+        <part xml:id="part4">
+            <title>Relation-arithmetic</title>
+        </part>
+        <!-- Original: A. Ordinal similarity and relation-numbers -->
+        <part xml:id="part4-section-a">
+            <title>Ordinal similarity and relation-numbers</title>
+            <!-- Original: *150. Internal transformation of a relation, printed pages 298-309 -->
+            <xi:include href="entries/star-150.ptx"/>
+            <!-- Original: *151. Ordinal similarity, printed pages 310-319 -->
+            <xi:include href="entries/star-151.ptx"/>
+            <!-- Original: *152. Definition and elementary properties of relation-numbers, printed pages 320-323 -->
+            <xi:include href="entries/star-152.ptx"/>
+            <!-- Original: *153. The relation-numbers 0r, 2r, and 1s, printed pages 324-328 -->
+            <xi:include href="entries/star-153.ptx"/>
+            <!-- Original: *154. Relation-numbers of assigned types, printed pages 329-333 -->
+            <xi:include href="entries/star-154.ptx"/>
+            <!-- Original: *155. Homogeneous relation-numbers, printed pages 334-336 -->
+            <xi:include href="entries/star-155.ptx"/>
+        </part>
+        <!-- Original: B. Addition of relations, and the product of two relations -->
+        <part xml:id="part4-section-b">
+            <title>Addition of relations, and the product of two relations</title>
+            <!-- Original: *160. The sum of two relations, printed pages 341-346 -->
+            <xi:include href="entries/star-160.ptx"/>
+            <!-- Original: *161. Addition of a term to a relation, printed pages 347-351 -->
+            <xi:include href="entries/star-161.ptx"/>
+            <!-- Original: *162. The sum of the relations of a field, printed pages 352-357 -->
+            <xi:include href="entries/star-162.ptx"/>
+            <!-- Original: *163. Relations of mutually exclusive relations, printed pages 358-364 -->
+            <xi:include href="entries/star-163.ptx"/>
+            <!-- Original: *164. Double likeness, printed pages 365-374 -->
+            <xi:include href="entries/star-164.ptx"/>
+            <!-- Original: *165. Relations of relations of couples, printed pages 375-383 -->
+            <xi:include href="entries/star-165.ptx"/>
+            <!-- Original: *166. The product of two relations, printed pages 384-390 -->
+            <xi:include href="entries/star-166.ptx"/>
+        </part>
+        <!-- Original: C. The principle of first differences, and the multiplication and exponentiation of relations -->
+        <part xml:id="part4-section-c">
+            <title>The principle of first differences, and the multiplication and exponentiation of relations</title>
+            <!-- Original: *170. On the relation of first differences among the sub-classes of a given class, printed pages 399-410 -->
+            <xi:include href="entries/star-170.ptx"/>
+            <!-- Original: *171. The principle of first differences (continued), printed pages 411-415 -->
+            <xi:include href="entries/star-171.ptx"/>
+            <!-- Original: *172. The product of the relations of a field, printed pages 416-429 -->
+            <xi:include href="entries/star-172.ptx"/>
+            <!-- Original: *173. The product of the relations of a field (continued), printed pages 430-433 -->
+            <xi:include href="entries/star-173.ptx"/>
+            <!-- Original: *174. The associative law of relational multiplication, printed pages 434-443 -->
+            <xi:include href="entries/star-174.ptx"/>
+            <!-- Original: *176. Exponentiation, printed pages 444-455 -->
+            <xi:include href="entries/star-176.ptx"/>
+            <!-- Original: *177. Propositions connecting Pdf with products and powers, printed pages 456-457 -->
+            <xi:include href="entries/star-177.ptx"/>
+        </part>
+        <!-- Original: D. Arithmetic of relation-numbers -->
+        <part xml:id="part4-section-d">
+            <title>Arithmetic of relation-numbers</title>
+            <!-- Original: *180. The sum of two relation-numbers, printed pages 462-466 -->
+            <xi:include href="entries/star-180.ptx"/>
+            <!-- Original: *181. On the addition of unity to a relation-number, printed pages 467-471 -->
+            <xi:include href="entries/star-181.ptx"/>
+            <!-- Original: *182. On separated relations, printed pages 472-480 -->
+            <xi:include href="entries/star-182.ptx"/>
+            <!-- Original: *183. The sum of the relation-numbers of a field, printed pages 481-485 -->
+            <xi:include href="entries/star-183.ptx"/>
+            <!-- Original: *184. The product of two relation-numbers, printed pages 486-489 -->
+            <xi:include href="entries/star-184.ptx"/>
+            <!-- Original: *185. The product of the relation-numbers of a field, printed pages 490-491 -->
+            <xi:include href="entries/star-185.ptx"/>
+            <!-- Original: *186. Powers of relation-numbers, printed pages 492-494 -->
+            <xi:include href="entries/star-186.ptx"/>
+        </part>
+        <!-- Original: V. Series -->
+        <part xml:id="part5">
+            <title>Series</title>
+        </part>
+        <!-- Original: A. General theory of series -->
+        <part xml:id="part5-section-a">
+            <title>General theory of series</title>
+            <!-- Original: *200. Relations contained in diversity, printed pages 502-507 -->
+            <xi:include href="entries/star-200.ptx"/>
+            <!-- Original: *201. Transitive relations, printed pages 508-515 -->
+            <xi:include href="entries/star-201.ptx"/>
+            <!-- Original: *202. Connected relations, printed pages 516-528 -->
+            <xi:include href="entries/star-202.ptx"/>
+            <!-- Original: *204. Elementary properties of series, printed pages 529-540 -->
+            <xi:include href="entries/star-204.ptx"/>
+            <!-- Original: *205. Maximum and minimum points, printed pages 541-558 -->
+            <xi:include href="entries/star-205.ptx"/>
+            <!-- Original: *206. Sequent points, printed pages 559-574 -->
+            <xi:include href="entries/star-206.ptx"/>
+            <!-- Original: *207. Limits, printed pages 575-584 -->
+            <xi:include href="entries/star-207.ptx"/>
+            <!-- Original: *208. The correlation of series, printed pages 585-590 -->
+            <xi:include href="entries/star-208.ptx"/>
+        </part>
+        <!-- Original: B. On sections, segments, stretches, and derivatives -->
+        <part xml:id="part5-section-b">
+            <title>On sections, segments, stretches, and derivatives</title>
+            <!-- Original: *210. On series of classes generated by the relation of inclusion, printed pages 594-602 -->
+            <xi:include href="entries/star-210.ptx"/>
+            <!-- Original: *211. On sections and segments, printed pages 603-627 -->
+            <xi:include href="entries/star-211.ptx"/>
+            <!-- Original: *212. The series of segments, printed pages 628-643 -->
+            <xi:include href="entries/star-212.ptx"/>
+            <!-- Original: *213. Sectional relations, printed pages 644-658 -->
+            <xi:include href="entries/star-213.ptx"/>
+            <!-- Original: *214. Dedekindian relations, printed pages 659-664 -->
+            <xi:include href="entries/star-214.ptx"/>
+            <!-- Original: *215. Stretches, printed pages 665-673 -->
+            <xi:include href="entries/star-215.ptx"/>
+            <!-- Original: *216. Derivatives, printed pages 674-682 -->
+            <xi:include href="entries/star-216.ptx"/>
+            <!-- Original: *217. On segments of sums and converses, printed pages 683-686 -->
+            <xi:include href="entries/star-217.ptx"/>
+        </part>
+        <!-- Original: C. On convergence, and the limits of functions -->
+        <part xml:id="part5-section-c">
+            <title>On convergence, and the limits of functions</title>
+            <!-- Original: *230. On convergents, printed pages 692-698 -->
+            <xi:include href="entries/star-230.ptx"/>
+            <!-- Original: *231. Limiting sections and ultimate oscillation of a function, printed pages 699-707 -->
+            <xi:include href="entries/star-231.ptx"/>
+            <!-- Original: *232. On the oscillation of a function as the argument approaches a given limit, printed pages 708-715 -->
+            <xi:include href="entries/star-232.ptx"/>
+            <!-- Original: *233. On the limits of functions, printed pages 716-723 -->
+            <xi:include href="entries/star-233.ptx"/>
+            <!-- Original: *234. Continuity of functions, printed pages 724-742 -->
+            <xi:include href="entries/star-234.ptx"/>
+        </part>
+
+        <backmatter>
+            <!-- Original: General note on cardinal correlators, printed pages 179-180 -->
+            <xi:include href="entries/note-cardinal-correlators.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
