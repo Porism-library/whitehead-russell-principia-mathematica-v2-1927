@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: whitehead-russell-principia-mathematica-v2-1927
+scan: {provider: internet-archive, provider_id: "in.ernet.dli.2015.221192", sha256: 353b6798f8290420f8e035f4826ba56d8d4af6f016eae092e76533abb9cb896f}
