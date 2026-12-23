@@ -1,0 +1,10 @@
+entry: part3-summary
+decisions:
+  - pdf_page: 39
+    where: "first paragraph, references to Section A and Section B"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "new rule: the printed words (Section A), (Section B) are transcribed exactly. The xrefs point to the chapter ids part3-section-a and part3-section-b, which already exist and will keep those ids, so they resolve now and will still be right after transcription. The placeholder rule applies to targets inside an untranscribed entry (star numbers), and those keep the XREF comment. Added to conventions.md under References (PDF 39)."
+summary: "Checked against the scan of PDF 39: the transcription matches word for word. The one finding (live xrefs to the Section A/B chapters, which are still placeholders) is rejected: those chapter ids exist and resolve. conventions.md now has a rule that references to whole entries are xrefs."

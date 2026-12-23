@@ -1,7 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part3-summary" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Summary of Part III</title>
-    <p>
-        Not yet transcribed (printed pages 3).
+    <!-- page 3 (PDF 39) -->
+    <!-- The opening "In" is set in small capitals: typography. -->
+    <p xml:id="part3-summary-p1">
+        In this Part, we shall be concerned, first, with the definition and general
+        logical properties of cardinal numbers (<xref ref="part3-section-a" text="custom">Section A</xref>);
+        then with the operations
+        of addition, multiplication and exponentiation, of which the definitions and
+        formal laws do not require any restriction to finite numbers
+        (<xref ref="part3-section-b" text="custom">Section B</xref>); then
+        with the theory of finite and infinite, which is rendered somewhat complicated
+        by the fact that there are two different senses of <q>finite,</q> which cannot (so far
+        as is known) be identified without assuming the multiplicative axiom. The
+        theory of finite and infinite will be resumed, in connection with series, in
+        Part V, Section E<!-- XREF: Part V, Section E (Volume III of the work, not in this book) -->.
+    </p>
+    <p xml:id="part3-summary-p2">
+        It is in this Part that the theory of types first becomes practically relevant.
+        It will be found that contradictions concerning the maximum cardinal are
+        solved by this theory. We have therefore devoted our first section in this
+        Part (with the exception of two numbers giving the most elementary properties
+        of cardinals in general, and of 0 and 1 and 2, respectively) to the application
+        of types to cardinals. Every cardinal is typically ambiguous, and we confer
+        typical definiteness by the notations of
+        <m>{\ast}63</m><!-- XREF: *63 (Volume I, not in this book) -->,
+        <m>{\ast}64</m><!-- XREF: *64 (Volume I, not in this book) -->,
+        and <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->.
+        It is especially where
+        existence-theorems are concerned that the theory of types is essential. The
+        chief importance of the propositions of the present part lies, not only, as
+        throughout the book, in the hypotheses necessary to secure the conclusions,
+        but also in the typical ambiguity which can be allowed to the symbols
+        consistently with the truth of the propositions in all the cases thereby included.
     </p>
 </chapter>
