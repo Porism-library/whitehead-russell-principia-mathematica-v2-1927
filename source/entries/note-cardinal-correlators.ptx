@@ -1,7 +1,215 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="note-cardinal-correlators" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>General note on cardinal correlators</title>
-    <p>
-        Not yet transcribed (printed pages 179-180).
+    <!-- page 179 (PDF 215) -->
+    <!-- No byline is printed; the note is by the authors of the book. -->
+    <p xml:id="note-cardinal-correlators-p1">
+        The correlators established at various stages throughout
+        <xref ref="part3-section-b" text="custom">Section B</xref> present
+        certain analogies to each other, and they or others closely resembling them
+        will be found to be the correlators required in relation-arithmetic
+        (<xref ref="part4" text="custom">Part IV</xref>)<!-- As printed: no full stop after "(Part IV)" at the line end. -->
+        We shall therefore here collect together the most important propositions
+        hitherto proved on correlators.
+    </p>
+    <p xml:id="note-cardinal-correlators-p2">
+        When we have to deal with correlators of two different functions of a
+        single class, as <em>e.g.</em> <m>\epsilon_{\Delta}\descf\kappa</m> and
+        <m>\mathrm{Prod}\descf\kappa</m>, the correlator is usually <m>\mathrm{D}</m>
+        or <m>\dot{s}</m> or <m>\dot{s} \mid \mathrm{D}</m>,
+        with a suitable limitation on the converse domain. Sometimes it is
+        <m>\breve{\iota} \mid \mathrm{D}</m> or
+        <m>\epsilon \mid \mathrm{D}</m>. Thus for example the class
+        <m>\epsilon \downharpoonleft \pldescf\kappa</m>, by means of which
+        <m>\Sigma\descf\kappa</m> is defined
+        (<xref ref="star-112" text="custom"><m>{\ast}112</m></xref>), has double similarity with
+        <m>\kappa</m> if <m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>
+        (<m>{\ast}112{\cdot}14</m><!-- XREF: *112·14, in star-112 --><!-- The point of "*112·14" is faint on the page. -->);
+        in this case, the
+        double correlator is <m>\breve{\iota} \mid \mathrm{D}</m> with its converse domain limited,
+        <em>i.e.</em><!-- The first point of "i.e." is faint on the page. -->
+        <md>
+            \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \breve{\iota} \mid \mathrm{D} \upharpoonright \Sigma\descf\kappa \in \kappa
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\epsilon \downharpoonleft \pldescf\kappa) .
+        </md>
+        In the case of <m>\mathrm{Prod}\descf\kappa</m> and
+        <m>\epsilon_{\Delta}\descf\kappa</m>, the correlator is <m>\mathrm{D}</m>, <em>i.e.</em>
+        <md>
+            \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \mathrm{D} \upharpoonright \epsilon_{\Delta}\descf\kappa \in (\mathrm{Prod}\descf\kappa)
+            \mathrel{\overline{\mathrm{sm}}} (\epsilon_{\Delta}\descf\kappa) .
+        </md>
+        In the case of <m>\epsilon_{\Delta}\descf s\descf\kappa</m> and
+        <m>\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa</m>, the correlator is
+        <m>\dot{s} \mid \mathrm{D}</m>, <em>i.e.</em>
+        <md>
+            \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \dot{s} \mid \mathrm{D} \upharpoonright \epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa
+            \in (\epsilon_{\Delta}\descf s\descf\kappa)
+            \mathrel{\overline{\mathrm{sm}}} (\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa) .
+        </md>
+        <m>\dot{s} \mid \mathrm{D}</m> also correlates <m>\epsilon_{\Delta}\descf\kappa</m> with
+        <m>\epsilon_{\Delta}\descf\epsilon \downharpoonleft \pldescf\kappa</m>
+        (<m>{\ast}85{\cdot}61</m><!-- XREF: *85·61 (Volume I, not in this book) -->) and
+        <m>P_{\Delta}\descf\alpha</m> with
+        <m>\epsilon_{\Delta}\descf P \downharpoonleft \pldescf\alpha</m>
+        (<m>{\ast}85{\cdot}53</m><!-- XREF: *85·53 (Volume I, not in this book) -->), and
+        <m>P_{\Delta}\descf s\descf\kappa</m> with
+        <m>\epsilon_{\Delta}\descf P_{\Delta}\pldescf\kappa</m>
+        (<m>{\ast}85{\cdot}27{\cdot}42</m><!-- XREF: *85·27·42 (Volume I, not in this book) -->)
+        if <m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>.
+    </p>
+    <p xml:id="note-cardinal-correlators-p3">
+        The correlator of <m>(\alpha \uparrow \beta)_{\Delta}\descf\beta</m> with
+        <m>(\alpha \mathbin{\mathrm{exp}} \beta)</m> is <m>\dot{s}</m>
+        (<m>{\ast}116{\cdot}131</m><!-- XREF: *116·131, in star-116 --><!-- The point of "*116·131" is faint on the page. -->).
+    </p>
+    <p xml:id="note-cardinal-correlators-p4">
+        Another kind of correlator arises where we are given a correlator of
+        <m>\kappa</m> and <m>\lambda</m>, and we wish to construct a correlator for some
+        associated classes <m>W\descf\kappa</m> and <m>W\descf\lambda</m>, or where we are
+        given correlators of <m>\alpha</m> with <m>\gamma</m> and of <m>\beta</m> with
+        <m>\delta</m>, and we wish to construct a correlator of
+        <m>\alpha \fsign \beta</m> with <m>\gamma \fsign \delta</m>, where
+        <m>\fsign</m> is some double descriptive function in the sense of
+        <m>{\ast}38</m><!-- XREF: *38 (Volume I, not in this book) -->. In this case,
+        the correlator will usually be of the form <m>R \parallel \breve{S}</m> (with a
+        limited converse domain). Sometimes <m>R</m> and <m>S</m> will be identical;
+        sometimes <m>S</m> will be <m>R_{\epsilon}</m>. Such correlators always
+        depend upon
+        <!-- Original: *55·61 (quoted from Volume I) -->
+        <md>
+            {\ast}\mathbf{55{\cdot}61}.\quad
+            \vdash : \mathrm{E}!\, R\descf x \mathrel{.} \mathrm{E}!\, S\descf y \mathrel{.}
+            \supset \mathrel{.} (R \parallel \breve{S})\descf(x \downarrow y)
+            = (R\descf x) \downarrow (S\descf y)
+        </md>
+        <!-- XREF: *55·61 (Volume I, not in this book) -->
+        together with the propositions
+        <m>{\ast}74{\cdot}77</m><!-- XREF: *74·77 (Volume I, not in this book) -->
+        <em>seq.</em> giving cases in which
+        <m>(R \parallel \breve{S}) \upharpoonright \lambda</m> is a one-one relation. It
+        follows from <m>{\ast}55{\cdot}61</m><!-- XREF: *55·61 (Volume I, not in this book) -->
+        that if <m>R</m> and <m>S</m> are correlators whose converse domains include the
+        domain and converse domain respectively of a relation <m>P</m>, then
+        <m>(R \parallel \breve{S})\descf P</m> will be a relation holding between
+        <m>R\descf x</m> and <m>S\descf y</m> whenever <m>P</m> holds between <m>x</m> and
+        <m>y</m>. Examples of such correlators as <m>R \parallel \breve{S}</m> are
+        <!-- Original: *112·153 (quoted from *112) -->
+        <md>
+            {\ast}\mathbf{112{\cdot}153}.\quad
+            \vdash : T \in \kappa \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda
+            \mathrel{.} \supset \mathrel{.} (T \parallel \breve{T}_{\epsilon}) \upharpoonright
+            s\descf\epsilon \downharpoonleft \pldescf\lambda \in
+            (\epsilon \downharpoonleft \pldescf\kappa)
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}}
+            (\epsilon \downharpoonleft \pldescf\lambda)
+        </md>
+        <!-- XREF: *112·153, in star-112 -->
+        <!-- page 180 (PDF 216) -->
+        <!-- Original: *113·127 (quoted from *113) -->
+        <md>
+            <mrow>
+                {\ast}\mathbf{113{\cdot}127}.\quad
+                \vdash : R \upharpoonright \gamma \in \alpha \mathrel{\overline{\mathrm{sm}}} \gamma
+                \mathrel{.} S \upharpoonright \delta \in \beta \mathrel{\overline{\mathrm{sm}}} \delta
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                (R \parallel \breve{S}) \upharpoonright (\delta \times \gamma) \in
+                (\alpha \underset{,,}{\downarrow} \pldescf\beta)
+                \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}}
+                (\gamma \underset{,,}{\downarrow} \pldescf\delta)
+            </mrow>
+        </md>
+        <!-- XREF: *113·127, in star-113 -->
+        <!-- Original: *113·65 (quoted from *113) -->
+        <md>
+            {\ast}\mathbf{113{\cdot}65}.\quad
+            \vdash \mathrel{.} {\downarrow}\, z\pldescf\alpha \times {\downarrow}\, z\pldescf\beta
+            = ({\downarrow}\, z \parallel \mathrm{Cnv}\descf {\downarrow}\, z)\pldescf(\alpha \times \beta)
+        </md>
+        <!-- XREF: *113·65, in star-113 -->
+        <!-- Original: *114·51 (quoted from *114); the point of the number is faint on the page. -->
+        <md>
+            {\ast}\mathbf{114{\cdot}51}.\quad
+            \vdash : T \upharpoonright s\descf\lambda \in \kappa
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda \mathrel{.} \supset \mathrel{.}
+            (T \parallel \breve{T}_{\epsilon}) \upharpoonright \epsilon_{\Delta}\descf\lambda \in
+            (\epsilon_{\Delta}\descf\kappa) \mathrel{\overline{\mathrm{sm}}} (\epsilon_{\Delta}\descf\lambda)
+        </md>
+        <!-- XREF: *114·51, in star-114 -->
+        <!-- Original: *116·192 (quoted from *116) -->
+        <md>
+            <mrow>
+                {\ast}\mathbf{116{\cdot}192}.\quad
+                \vdash : R \upharpoonright \gamma \in \alpha \mathrel{\overline{\mathrm{sm}}} \gamma
+                \mathrel{.} S \upharpoonright \delta \in \beta \mathrel{\overline{\mathrm{sm}}} \delta
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                (R \parallel \breve{S}) \upharpoonright (\delta \times \gamma) \in
+                (\alpha \mathbin{\mathrm{exp}} \beta)
+                \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}}
+                (\gamma \mathbin{\mathrm{exp}} \delta) \mathrel{.}
+            </mrow>
+            <mrow>
+                (R \parallel \breve{S})_{\epsilon} \upharpoonright (\gamma \mathbin{\mathrm{exp}} \delta)
+                \in (\alpha \mathbin{\mathrm{exp}} \beta) \mathrel{\overline{\mathrm{sm}}}
+                (\gamma \mathbin{\mathrm{exp}} \delta)
+            </mrow>
+        </md>
+        <!-- XREF: *116·192, in star-116 -->
+    </p>
+    <p xml:id="note-cardinal-correlators-p5">
+        An exceptionally simple correlator is given by
+        <!-- Original: *115·502 (quoted from *115) -->
+        <md>
+            {\ast}\mathbf{115{\cdot}502}.\quad
+            \vdash : T \upharpoonright s\descf\lambda \in \kappa
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda \mathrel{.} \supset \mathrel{.}
+            T \upharpoonright s\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}\descf\kappa)
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\mathrm{Prod}\descf\lambda)
+        </md>
+        <!-- XREF: *115·502, in star-115 -->
+    </p>
+    <p xml:id="note-cardinal-correlators-p6">
+        Another exceptionally simple case is
+        <!-- Original: *73·63 (quoted from Volume I) -->
+        <md>
+            <mrow>
+                {\ast}\mathbf{73{\cdot}63}.\quad
+                \vdash : S \in \alpha \mathrel{\overline{\mathrm{sm}}} \beta \mathrel{.}
+                T \upharpoonright \alpha, T \upharpoonright \beta \in 1 \to 1 \mathrel{.}
+                \alpha \cup \beta \subset \convdom\descf T \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                T \mid S \mid \breve{T} \in (T\pldescf\alpha) \mathrel{\overline{\mathrm{sm}}}
+                (T\pldescf\beta)
+            </mrow>
+        </md>
+        <!-- XREF: *73·63 (Volume I, not in this book) -->
+    </p>
+    <p xml:id="note-cardinal-correlators-p7">
+        By means of the above correlators, most correlators that are required can
+        be calculated. Thus it will be seen that
+        <m>{\ast}116{\cdot}192</m><!-- XREF: *116·192, in star-116 --> in the above list
+        is an immediate consequence of
+        <m>{\ast}113{\cdot}127</m><!-- XREF: *113·127, in star-113 --> and
+        <m>{\ast}115{\cdot}502</m><!-- XREF: *115·502, in star-115 -->, since
+        <md>
+            \alpha \mathbin{\mathrm{exp}} \beta
+            = \mathrm{Prod}\descf\alpha \underset{,,}{\downarrow} \pldescf\beta
+            \text{ and }
+            s\descf\mathrm{Prod}\descf\gamma \underset{,,}{\downarrow} \pldescf\delta
+            = \delta \times \gamma .
+        </md>
+    </p>
+    <p xml:id="note-cardinal-correlators-p8">
+        In order to develop the subject, it is almost always necessary, not merely
+        to prove that two classes are similar, but actually to construct a correlator
+        of the two classes. This applies equally to relation-arithmetic, in which
+        analogous correlators are used to prove ordinal similarity.
     </p>
 </chapter>
