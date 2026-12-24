@@ -30,13 +30,14 @@
         <title>Principia Mathematica, Volume II</title>
 
         <frontmatter>
-            <bibinfo>
-                <author><personname>Alfred North Whitehead</personname></author>
-                <author><personname>Bertrand Russell</personname></author>
-            </bibinfo>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
             <titlepage>
                 <titlepage-items/>
             </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
             <!-- Original: Prefatory statement of symbolic conventions, printed pages vii-xxxi -->
             <xi:include href="entries/prefatory-statement.ptx"/>
         </frontmatter>
