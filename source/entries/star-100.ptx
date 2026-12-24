@@ -2,7 +2,873 @@
 <!-- Original: *100. Definition and elementary properties of cardinal numbers -->
 <chapter xml:id="star-100" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Definition and elementary properties of cardinal numbers</title>
+    <!-- page 13 (PDF 49) -->
+    <!-- The heading is printed "*100. DEFINITION AND ELEMENTARY PROPERTIES OF CARDINAL NUMBERS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-100-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- (3) are hand tags.  References inside the mathematics cannot be links; each display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+
+    <paragraphs xml:id="star-100-summary">
+        <title>Summary of <m>{\ast}100</m></title>
+        <p>
+            In this number we shall be concerned only with such immediate consequences
+            of the definition of cardinal numbers as do not require typical definiteness,
+            beyond what the inherent conditions of significance may bestow. We introduce
+            here the fundamental definitions:
+            <md>
+                {\ast}\mathbf{100{\cdot}01}.\quad \mathrm{Nc} = \overrightarrow{\mathrm{sm}} \qquad \mathrm{Df}
+            </md>
+            <md>
+                {\ast}\mathbf{100{\cdot}02}.\quad \mathrm{NC} = \mathrm{D}\descf\mathrm{Nc} \qquad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            The definition <q>Nc</q> is required chiefly for the sake of the descriptive
+            function <m>\mathrm{Nc}\descf\alpha</m>. We have
+            <md>
+                {\ast}\mathbf{100{\cdot}1}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+                = \hat{\beta}\,(\beta \mathrel{\mathrm{sm}} \alpha) = \hat{\beta}\,(\alpha \mathrel{\mathrm{sm}} \beta)
+            </md>
+        </p>
+        <p>
+            This may be stated in various equivalent forms, which are given at the
+            beginning of this number
+            (<xref ref="star-100-1" text="custom"><m>{\ast}100{\cdot}1</m></xref><mdash/><xref ref="star-100-16" text="custom"><m>{\cdot}16</m></xref>).
+            After a few propositions on Nc as a relation, we proceed to the elementary
+            properties of <m>\mathrm{Nc}\descf\alpha</m>. We have
+            <md>
+                {\ast}\mathbf{100{\cdot}3}.\quad \vdash \mathrel{.} \alpha \in \mathrm{Nc}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{100{\cdot}31}.\quad \vdash : \alpha \in \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.}
+                \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+            </md>
+            <md>
+                {\ast}\mathbf{100{\cdot}321}.\quad \vdash : \alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+            </md>
+            <md>
+                {\ast}\mathbf{100{\cdot}33}.\quad \vdash : \exists !\, \mathrm{Nc}\descf\alpha \cap \mathrm{Nc}\descf\beta
+                \mathrel{.} \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+            </md>
+        </p>
+        <p>
+            We proceed next to the elementary properties of NC. We have
+            <md>
+                {\ast}\mathbf{100{\cdot}4}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \equiv \mathrel{.}
+                (\exists \alpha) \mathrel{.} \mu = \mathrm{Nc}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{100{\cdot}42}.\quad \vdash : \mu, \nu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \cap \nu
+                \mathrel{.} \supset \mathrel{.} \mu = \nu
+            </md>
+            <md>
+                {\ast}\mathbf{100{\cdot}45}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \alpha \in \mu \mathrel{.}
+                \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mu
+            </md>
+            <md>
+                {\ast}\mathbf{100{\cdot}51}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \alpha \in \mu \mathrel{.}
+                \supset \mathrel{.} \mathrm{sm}\pldescf\mu = \mathrm{Nc}\descf\alpha
+            </md>
+        </p>
+        <p>
+            Observe that when we have such a hypothesis as <q><m>\mu \in \mathrm{NC}</m>,</q>
+            the <m>\mu</m>, though it may be of any type, must be of <em>some</em> type; hence
+            the <m>\mu</m> cannot have the typical ambiguity which belongs to
+            <m>\mathrm{Nc}\descf\alpha</m>. If we put <m>\mu = \mathrm{Nc}\descf\alpha</m>, this
+            will hold only in the type of <m>\mu</m>; but <q><m>\mathrm{sm}\pldescf\mu</m></q> is a
+            typically ambiguous symbol, which will represent in any type the <q>same</q>
+            number as <m>\mu</m>. Thus <q><m>\mathrm{sm}\pldescf\mu = \mathrm{Nc}\descf\alpha</m></q>
+            is an equation which is applicable to all possible typical determinations of
+            <q>sm</q> and <q>Nc.</q>
+            <md>
+                {\ast}\mathbf{100{\cdot}52}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \mathrel{.}
+                \supset \mathrel{.} \mathrm{sm}\pldescf\mu \in \mathrm{NC}
+            </md>
+        </p>
+        <p>
+            The hypothesis <m>\exists !\, \mu</m> is unnecessary, but we cannot prove this
+            till later (<xref ref="star-102" text="custom"><m>{\ast}102</m></xref>).
+        </p>
+        <p>
+            We end the number with some propositions
+            (<xref ref="star-100-6" text="custom"><m>{\ast}100{\cdot}6</m></xref><mdash/><xref ref="star-100-64" text="custom"><m>{\cdot}64</m></xref>)
+            stating that various classes (such as <m>\iota\pldescf\alpha</m>), which have
+            already been proved to be similar to <m>\alpha</m>, have
+            <m>\mathrm{Nc}\descf\alpha</m> members.
+        </p>
+    </paragraphs>
+
+    <!-- page 14 (PDF 50) -->
+    <!-- Original: *100·01 -->
     <p>
-        Not yet transcribed (printed pages 13-17).
+        <md xml:id="star-100-01">
+            {\ast}\mathbf{100{\cdot}01}.\quad \mathrm{Nc} = \overrightarrow{\mathrm{sm}} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *100·02 -->
+    <p>
+        <md xml:id="star-100-02">
+            {\ast}\mathbf{100{\cdot}02}.\quad \mathrm{NC} = \mathrm{D}\descf\mathrm{Nc} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *100·1 -->
+    <p>
+        <md xml:id="star-100-1">
+            {\ast}\mathbf{100{\cdot}1}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+            = \hat{\beta}\,(\beta \mathrel{\mathrm{sm}} \alpha) = \hat{\beta}\,(\alpha \mathrel{\mathrm{sm}} \beta)
+            \qquad [{\ast}32{\cdot}13 \mathrel{.} {\ast}73{\cdot}31 \mathrel{.} ({\ast}100{\cdot}01)]
+        </md>
+        <!-- XREF: *32·13, *73·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·11 -->
+    <p>
+        <md xml:id="star-100-11">
+            {\ast}\mathbf{100{\cdot}11}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+            = \hat{\beta}\,\{(\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = \alpha
+            \mathrel{.} \convdom\descf R = \beta\}
+            \qquad [{\ast}100{\cdot}1 \mathrel{.} {\ast}73{\cdot}1]
+        </md>
+        <!-- XREF: *73·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-100-12">
+                &amp; {\ast}\mathbf{100{\cdot}12}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+                = \hat{\beta}\,\{(\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \alpha \subset \mathrm{D}\descf R
+                \mathrel{.} \beta = \breve{R}\pldescf\alpha\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}100{\cdot}1 \mathrel{.} {\ast}73{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: *73·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·13 -->
+    <p>
+        <md xml:id="star-100-13">
+            {\ast}\mathbf{100{\cdot}13}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+            = \convdom\pldescf(1 \to 1 \cap \overleftarrow{\mathrm{D}}\descf\alpha)
+            = \mathrm{D}\pldescf(1 \to 1 \cap \overleftarrow{\convdom}\descf\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}11 \mathrel{.} {\ast}33{\cdot}6 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Nc}\descf\alpha = \hat{\beta}\,\{(\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.}
+                R \in \overleftarrow{\mathrm{D}}\descf\alpha \mathrel{.} \convdom\descf R = \beta\}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}33 \mathrel{.} {\ast}37{\cdot}6] &amp; \qquad\qquad
+                = \convdom\pldescf(1 \to 1 \cap \overleftarrow{\mathrm{D}}\descf\alpha) \tag{1}
+            </mrow>
+            <mrow>
+                <!-- The points of "*73·1" and "*33·61" are faint on the page. -->
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}1 \mathrel{.} {\ast}73{\cdot}1 \mathrel{.} {\ast}33{\cdot}61
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Nc}\descf\alpha = \hat{\beta}\,\{(\exists R) \mathrel{.}
+                R \in 1 \to 1 \mathrel{.} R \in \overleftarrow{\convdom}\descf\alpha \mathrel{.} \mathrm{D}\descf R = \beta\}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}33 \mathrel{.} {\ast}37{\cdot}6] &amp; \qquad\qquad
+                = \mathrm{D}\pldescf(1 \to 1 \cap \overleftarrow{\convdom}\descf\alpha) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·6, *22·33, *37·6, *73·1, *33·61 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-100-14">
+                &amp; {\ast}\mathbf{100{\cdot}14}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+                = \hat{\beta}\,\{(\exists R) \mathrel{.} \alpha \subset \convdom\descf R \mathrel{.}
+                R \upharpoonright \alpha \in 1 \to 1 \mathrel{.} \beta = R\pldescf\alpha\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}73{\cdot}15 \mathrel{.} {\ast}100{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *73·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·15 (the point of the number is faint on the page) -->
+    <p>
+        <md>
+            <mrow xml:id="star-100-15">
+                &amp; {\ast}\mathbf{100{\cdot}15}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+                = \hat{\beta}\,\{(\exists R) : \mathrm{E}!!\, R\pldescf\alpha :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad x, y \in \alpha \mathrel{.} R\descf x = R\descf y \mathrel{.}
+                \supset_{x,y} \mathrel{.} x = y : \beta = R\pldescf\alpha\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}74{\cdot}1{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{E}!!\, R\pldescf\alpha : x, y \in \alpha \mathrel{.}
+                R\descf x = R\descf y \mathrel{.} \supset_{x,y} \mathrel{.} x = y : \beta = R\pldescf\alpha
+                : \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R \upharpoonright \alpha \in 1 \to \mathrm{Cls} \mathrel{.}
+                \alpha \subset \convdom\descf R \mathrel{.} R \upharpoonright \alpha \in 1 \to 1 \mathrel{.}
+                \beta = R\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}4{\cdot}71 \mathrel{.} {\ast}100{\cdot}14 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *74·1·11, *4·71 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·16 -->
+    <p>
+        <md xml:id="star-100-16">
+            {\ast}\mathbf{100{\cdot}16}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha
+            = \hat{\beta}\,\{(\exists R) :\mathrel{.} x, y \in \alpha \mathrel{.} \supset_{x,y} :
+            R\descf x = R\descf y \mathrel{.} \equiv \mathrel{.} x = y :\mathrel{.} \beta = R\pldescf\alpha\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}59 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: x, y \in \alpha \mathrel{.} \supset_{x,y} : R\descf x = R\descf y \mathrel{.}
+                \equiv \mathrel{.} x = y :\mathrel{.} \equiv \mathrel{.} R \upharpoonright \alpha \in 1 \to 1
+                \mathrel{.} \alpha \subset \convdom\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}100{\cdot}14 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·59 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·2 -->
+    <p>
+        <md xml:id="star-100-2">
+            {\ast}\mathbf{100{\cdot}2}.\quad \vdash \mathrel{.} \mathrm{E}!\, \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}32{\cdot}12 \mathrel{.} ({\ast}100{\cdot}01)]
+        </md>
+        <!-- XREF: *32·12 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·21 -->
+    <p>
+        <md xml:id="star-100-21">
+            {\ast}\mathbf{100{\cdot}21}.\quad \vdash \mathrel{.} \convdom\descf\mathrm{Nc} = \mathrm{Cls}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}76 \mathrel{.} ({\ast}100{\cdot}01) \mathrel{.} \supset \vdash
+                \mathrel{.} \convdom\descf\mathrm{Nc} \subset \mathrm{Cls} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}431 \mathrel{.} {\ast}100{\cdot}2 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Cls} \subset \convdom\descf\mathrm{Nc} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·76, *33·431 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·22 -->
+    <p>
+        <md xml:id="star-100-22">
+            <!-- The point of "*72·12" is not visible on the page. -->
+            {\ast}\mathbf{100{\cdot}22}.\quad \vdash \mathrel{.} \mathrm{Nc} \in 1 \to \mathrm{Cls}
+            \qquad [{\ast}72{\cdot}12 \mathrel{.} ({\ast}100{\cdot}01)]
+        </md>
+        <!-- XREF: *72·12 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·3 -->
+    <p>
+        <md xml:id="star-100-3">
+            {\ast}\mathbf{100{\cdot}3}.\quad \vdash \mathrel{.} \alpha \in \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}73{\cdot}3 \mathrel{.} {\ast}100{\cdot}1]
+        </md>
+        <!-- XREF: *73·3 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Note that it is fallacious to infer <m>\exists !\, \mathrm{Nc}\descf\alpha</m>, for
+        reasons explained in the introduction to
+        <xref ref="part3-section-a" text="custom">the present section</xref>.
+    </p>
+
+    <!-- page 15 (PDF 51) -->
+    <!-- Original: *100·31 (the point of the number is faint on the page) -->
+    <p>
+        <md xml:id="star-100-31">
+            {\ast}\mathbf{100{\cdot}31}.\quad \vdash : \alpha \in \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.}
+            \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+            \qquad [{\ast}32{\cdot}18 \mathrel{.} {\ast}73{\cdot}31 \mathrel{.} ({\ast}100{\cdot}01)]
+        </md>
+        <!-- XREF: *32·18, *73·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·32 -->
+    <p>
+        <md xml:id="star-100-32">
+            {\ast}\mathbf{100{\cdot}32}.\quad \vdash : \alpha \in \mathrm{Nc}\descf\beta \mathrel{.}
+            \beta \in \mathrm{Nc}\descf\gamma \mathrel{.} \supset \mathrel{.} \alpha \in \mathrm{Nc}\descf\gamma
+            \qquad [{\ast}100{\cdot}31 \mathrel{.} {\ast}73{\cdot}32]
+        </md>
+        <!-- XREF: *73·32 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·321 -->
+    <p>
+        <md xml:id="star-100-321">
+            {\ast}\mathbf{100{\cdot}321}.\quad \vdash : \alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}37 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.} \equiv_{\gamma} \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \beta :
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}1] &amp; \qquad\qquad \supset : \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+                :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·37 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Note that <m>\mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.}
+        \alpha \mathrel{\mathrm{sm}} \beta</m> is not always true. We might be tempted to prove
+        it as follows:
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} \equiv : \gamma \mathrel{\mathrm{sm}} \alpha
+                \mathrel{.} \equiv_{\gamma} \mathrel{.} \gamma \mathrel{\mathrm{sm}} \beta :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}1] &amp; \qquad\qquad \supset : \alpha \mathrel{\mathrm{sm}} \alpha \mathrel{.} \equiv
+                \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta :
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}3] &amp; \qquad\qquad \supset : \alpha \mathrel{\mathrm{sm}} \beta
+            </mrow>
+        </md>
+        <!-- XREF: *10·1, *73·3 (Volume I, not in this book) -->
+    </p>
+    <p>
+        But the use of <m>{\ast}10{\cdot}1</m><!-- XREF: *10·1 (Volume I, not in this book) -->
+        here is only legitimate when the <q>sm</q> concerned is a homogeneous relation.
+        If <m>\mathrm{Nc}\descf\alpha</m>, <m>\mathrm{Nc}\descf\beta</m> are descending
+        cardinals, we may have <m>\mathrm{Nc}\descf\alpha = \Lambda = \mathrm{Nc}\descf\beta</m>
+        without having <m>\alpha \mathrel{\mathrm{sm}} \beta</m>.
+    </p>
+    <!-- Original: *100·33 -->
+    <p>
+        <md xml:id="star-100-33">
+            {\ast}\mathbf{100{\cdot}33}.\quad \vdash : \exists !\, \mathrm{Nc}\descf\alpha \cap \mathrm{Nc}\descf\beta
+            \mathrel{.} \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}31] &amp; \qquad\qquad \supset \mathrel{.} (\exists \gamma) \mathrel{.}
+                \alpha \mathrel{\mathrm{sm}} \gamma \mathrel{.} \gamma \mathrel{\mathrm{sm}} \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}32] &amp; \qquad\qquad \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+                : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·31, *73·32 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Note that we do not always have
+        <md>
+            \alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \supset \mathrel{.}
+            \exists !\, \mathrm{Nc}\descf\alpha \cap \mathrm{Nc}\descf\beta .
+        </md>
+    </p>
+    <p>
+        For if the Nc concerned is a descending Nc, and <m>\alpha</m> and <m>\beta</m> are
+        sufficiently great, <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m>
+        may both be <m>\Lambda</m>. For example, we have
+        <md>
+            \mathrm{Cl}\descf(\alpha \cup -\alpha) \mathrel{\mathrm{sm}} \mathrm{Cl}\descf(\alpha \cup -\alpha) .
+        </md>
+    </p>
+    <p>
+        But <m>\mathrm{Nc}\,(\alpha)\descf\mathrm{Cl}\descf(\alpha \cup -\alpha) = \Lambda</m>, so that
+        <md>
+            {\sim}\exists !\, \mathrm{Nc}\,(\alpha)\descf\mathrm{Cl}\descf(\alpha \cup -\alpha) \cap
+            \mathrm{Nc}\,(\alpha)\descf\mathrm{Cl}\descf(\alpha \cup -\alpha) .
+        </md>
+    </p>
+    <p>
+        Thus <q><m>\alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \supset \mathrel{.}
+        \exists !\, \mathrm{Nc}\descf\alpha \cap \mathrm{Nc}\descf\beta</m></q> is not always true
+        when it is significant.
+    </p>
+    <!-- Original: *100·34 -->
+    <p>
+        <md xml:id="star-100-34">
+            {\ast}\mathbf{100{\cdot}34}.\quad \vdash : \exists !\, \mathrm{Nc}\descf\alpha \cap \mathrm{Nc}\descf\beta
+            \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+            \qquad [{\ast}100{\cdot}33{\cdot}321]
+        </md>
+    </p>
+    <!-- Original: *100·35 -->
+    <p>
+        <md>
+            <mrow xml:id="star-100-35">
+                &amp; {\ast}\mathbf{100{\cdot}35}.\quad \vdash :\mathrel{.} \exists !\, \mathrm{Nc}\descf\alpha
+                \mathrel{.} \vee \mathrel{.} \exists !\, \mathrm{Nc}\descf\beta : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.}
+                \alpha \in \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha
+                \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}5 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.}
+                \exists !\, \mathrm{Nc}\descf\alpha \cap \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}33] &amp; \qquad\qquad \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}100{\cdot}321 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.}
+                \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}100{\cdot}31 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *22·5 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Thus the only case in which the implications in
+        <xref ref="star-100-321" text="custom"><m>{\ast}100{\cdot}321</m></xref><xref ref="star-100-33" text="custom"><m>{\cdot}33</m></xref><xref ref="star-100-34" text="custom"><m>{\cdot}34</m></xref>
+        cannot be turned into equivalences is the case in which
+        <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> are both <m>\Lambda</m>.
+    </p>
+    <!-- Original: *100·36 -->
+    <p>
+        <md xml:id="star-100-36">
+            {\ast}\mathbf{100{\cdot}36}.\quad \vdash :\mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \supset :
+            \exists !\, \alpha \mathrel{.} \equiv \mathrel{.} \exists !\, \beta
+            \qquad [{\ast}100{\cdot}31 \mathrel{.} {\ast}73{\cdot}36]
+        </md>
+        <!-- XREF: *73·36 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·4 -->
+    <p>
+        <md xml:id="star-100-4">
+            {\ast}\mathbf{100{\cdot}4}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \equiv \mathrel{.}
+            (\exists \alpha) \mathrel{.} \mu = \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}37{\cdot}78{\cdot}79 \mathrel{.} ({\ast}100{\cdot}02{\cdot}01)]
+        </md>
+        <!-- XREF: *37·78·79 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 16 (PDF 52) -->
+    <!-- Original: *100·41 -->
+    <p>
+        <md xml:id="star-100-41">
+            {\ast}\mathbf{100{\cdot}41}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha \in \mathrm{NC}
+            \qquad [{\ast}100{\cdot}4{\cdot}2 \mathrel{.} {\ast}14{\cdot}204]
+        </md>
+        <!-- XREF: *14·204 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·42 -->
+    <p>
+        <md xml:id="star-100-42">
+            {\ast}\mathbf{100{\cdot}42}.\quad \vdash : \mu, \nu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \cap \nu
+            \mathrel{.} \supset \mathrel{.} \mu = \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{Nc}\descf\alpha \mathrel{.}
+                \nu = \mathrm{Nc}\descf\beta \mathrel{.} \exists !\, \mathrm{Nc}\descf\alpha \cap \mathrm{Nc}\descf\beta
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}34] &amp; \qquad\qquad \supset \mathrel{.} (\exists \alpha, \beta) \mathrel{.}
+                \mu = \mathrm{Nc}\descf\alpha \mathrel{.} \nu = \mathrm{Nc}\descf\beta \mathrel{.}
+                \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}14{\cdot}15] &amp; \qquad\qquad \supset \mathrel{.} \mu = \nu : \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *14·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·43 -->
+    <p>
+        <md xml:id="star-100-43">
+            {\ast}\mathbf{100{\cdot}43}.\quad \vdash \mathrel{.} \mathrm{NC} \in \mathrm{Cls}^2\,\mathrm{excl}
+            \qquad [{\ast}100{\cdot}42 \mathrel{.} {\ast}84{\cdot}11]
+        </md>
+        <!-- XREF: *84·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·44 -->
+    <p>
+        <md xml:id="star-100-44">
+            {\ast}\mathbf{100{\cdot}44}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC} \mathrel{.}
+            \exists !\, \mathrm{Nc}\descf\alpha \mathrel{.} \supset : \alpha \in \mu \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Nc}\descf\alpha = \mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}3 \mathrel{.} \supset \vdash : \mathrm{Nc}\descf\alpha = \mu
+                \mathrel{.} \supset \mathrel{.} \alpha \in \mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}10{\cdot}24 \mathrel{.} \supset \vdash : \mu \in \mathrm{NC} \mathrel{.}
+                \exists !\, \mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \mathrel{.}
+                \exists !\, \mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}4] &amp; \qquad \supset \mathrel{.} (\exists \beta) \mathrel{.}
+                \mu = \mathrm{Nc}\descf\beta \mathrel{.} \exists !\, \mathrm{Nc}\descf\beta \mathrel{.}
+                \exists !\, \mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}35] &amp; \qquad \supset \mathrel{.} (\exists \beta) \mathrel{.}
+                \mu = \mathrm{Nc}\descf\beta \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}14{\cdot}15] &amp; \qquad \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·24, *14·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·45 -->
+    <p>
+        <md xml:id="star-100-45">
+            {\ast}\mathbf{100{\cdot}45}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \alpha \in \mu \mathrel{.}
+            \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mu
+            \qquad [{\ast}100{\cdot}4{\cdot}31{\cdot}321]
+        </md>
+    </p>
+    <!-- Original: *100·5 -->
+    <p>
+        <md xml:id="star-100-5">
+            {\ast}\mathbf{100{\cdot}5}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \alpha, \beta \in \mu \mathrel{.}
+            \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\exists \gamma) \mathrel{.} \mu = \mathrm{Nc}\descf\gamma \mathrel{.}
+                \alpha, \beta \in \mathrm{Nc}\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}31] &amp; \qquad\qquad \supset \mathrel{.} (\exists \gamma) \mathrel{.}
+                \alpha \mathrel{\mathrm{sm}} \gamma \mathrel{.} \beta \mathrel{\mathrm{sm}} \gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}31{\cdot}32] &amp; \qquad\qquad \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+                : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·31·32 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·51 -->
+    <p>
+        <md xml:id="star-100-51">
+            <!-- The page shows a small speck before the point after "NC" ("NC·."); read as the single point. -->
+            {\ast}\mathbf{100{\cdot}51}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \alpha \in \mu \mathrel{.}
+            \supset \mathrel{.} \mathrm{sm}\pldescf\mu = \mathrm{Nc}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}5 \mathrel{.} \mathrm{Fact} \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \beta \in \mu \mathrel{.} \gamma \mathrel{\mathrm{sm}} \beta \mathrel{.}
+                \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \gamma \mathrel{\mathrm{sm}} \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}31{\cdot}32] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \alpha \mathrel{\mathrm{sm}} \gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}31] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \gamma \in \mathrm{Nc}\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                <!-- The point after the first assertion sign prints like a comma (a worn point). -->
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}10{\cdot}11{\cdot}21{\cdot}23 \mathrel{.} {\ast}37{\cdot}1
+                \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{sm}\pldescf\mu
+                \subset \mathrm{Nc}\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}31 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \gamma \in \mathrm{Nc}\descf\alpha \mathrel{.} \supset \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.} \alpha \in \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \gamma \in \mathrm{sm}\pldescf\mu \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·31·32, *10·11·21·23, *37·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·511 -->
+    <p>
+        <md xml:id="star-100-511">
+            {\ast}\mathbf{100{\cdot}511}.\quad \vdash : \exists !\, \mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}\pldescf\mathrm{Nc}\descf\beta = \mathrm{Nc}\descf\beta
+        </md>
+    </p>
+    <p>
+        Here the last <q><m>\mathrm{Nc}\descf\beta</m></q> may be of a different type from the
+        others: the proposition holds however its type is determined.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}51{\cdot}41 \mathrel{.} \supset \vdash :
+                \alpha \in \mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}\pldescf\mathrm{Nc}\descf\beta = \mathrm{Nc}\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}31{\cdot}321] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = \mathrm{Nc}\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}10{\cdot}11{\cdot}23 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·11·23 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 17 (PDF 53) -->
+    <!-- Original: *100·52 -->
+    <p>
+        <md xml:id="star-100-52">
+            {\ast}\mathbf{100{\cdot}52}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \mathrel{.}
+            \supset \mathrel{.} \mathrm{sm}\pldescf\mu \in \mathrm{NC}
+            \qquad [{\ast}100{\cdot}51{\cdot}4]
+        </md>
+    </p>
+    <p>
+        This proposition still holds when <m>\mu = \Lambda</m>, but the proof is more
+        difficult, since it depends upon the proof that every null-class of classes is an
+        NC, which in turn depends upon the proof that <m>\mathrm{Cl}\descf\alpha</m> is not
+        similar to <m>\alpha</m> or to any class contained in <m>\alpha</m>.
+    </p>
+    <!-- Original: *100·521 (the point of the number is faint; a speck stands in the margin before it) -->
+    <p>
+        <md xml:id="star-100-521">
+            {\ast}\mathbf{100{\cdot}521}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists !\, \mathrm{sm}\pldescf\mu
+            \mathrel{.} \supset \mathrel{.} \mathrm{sm}\pldescf\mathrm{sm}\pldescf\mu = \mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \exists !\, \mu :
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}52] &amp; \qquad\qquad\qquad \supset : \mathrm{sm}\pldescf\mu \in \mathrm{NC} :
+            </mrow>
+            <mrow>
+                <!-- UNREADABLE: PDF page 53, *100·521 Dem., line (1): the page prints "⊃   n‘‘sm‘‘μ = Nc‘γ", -->
+                <!-- the point after "⊃" and the "s" of the first "sm" not printed (broken type).  Supplied as -->
+                <!-- ". sm‘‘sm‘‘μ", which the line (3) and the proposition require. -->
+                [{\ast}100{\cdot}51 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad \supset :
+                \gamma \in \mathrm{sm}\pldescf\mu \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}\pldescf\mathrm{sm}\pldescf\mu = \mathrm{Nc}\descf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \mathrm{Fact} \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \gamma \in \mathrm{sm}\pldescf\mu \mathrel{.} \supset \mathrel{.}
+                (\exists \alpha) \mathrel{.} \alpha \in \mu \mathrel{.} \mu \in \mathrm{NC} \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}45{\cdot}321] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                (\exists \alpha) \mathrel{.} \mathrm{Nc}\descf\alpha = \mu \mathrel{.}
+                \mathrm{Nc}\descf\gamma = \mathrm{Nc}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}17] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\descf\gamma = \mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \gamma \in \mathrm{sm}\pldescf\mu \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}\pldescf\mathrm{sm}\pldescf\mu = \mu \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}10{\cdot}11{\cdot}23{\cdot}35 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·29, *37·1, *13·17, *10·11·23·35 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·53 -->
+    <p>
+        <md xml:id="star-100-53">
+            {\ast}\mathbf{100{\cdot}53}.\quad \vdash :\mathrel{.} \exists !\, \mu \mathrel{.} \exists !\, \nu \mathrel{.}
+            \supset : \mu \in \mathrm{NC} \mathrel{.} \nu = \mathrm{sm}\pldescf\mu \mathrel{.} \equiv \mathrel{.}
+            \nu \in \mathrm{NC} \mathrel{.} \mu = \mathrm{sm}\pldescf\nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}52 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \mu \in \mathrm{NC} \mathrel{.} \nu = \mathrm{sm}\pldescf\mu \mathrel{.} \supset \mathrel{.}
+                \nu \in \mathrm{NC} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}521 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \mu \in \mathrm{NC} \mathrel{.} \nu = \mathrm{sm}\pldescf\mu \mathrel{.} \supset \mathrel{.}
+                \mu = \mathrm{sm}\pldescf\nu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \mu \in \mathrm{NC} \mathrel{.} \nu = \mathrm{sm}\pldescf\mu \mathrel{.} \supset \mathrel{.}
+                \nu \in \mathrm{NC} \mathrel{.} \mu = \mathrm{sm}\pldescf\nu \tag{3}
+            </mrow>
+            <mrow>
+                <!-- The bar of the substitution sign is faint and broken on the page. -->
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (3)\frac{\nu, \mu}{\mu, \nu} \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *100·6 (the point of the number is faint on the page) -->
+    <p>
+        <md xml:id="star-100-6">
+            {\ast}\mathbf{100{\cdot}6}.\quad \vdash \mathrel{.} \iota\pldescf\alpha \in \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}73{\cdot}41 \mathrel{.} {\ast}100{\cdot}31]
+        </md>
+        <!-- XREF: *73·41 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·61 -->
+    <p>
+        <md xml:id="star-100-61">
+            {\ast}\mathbf{100{\cdot}61}.\quad \vdash \mathrel{.} \hat{\beta}\,\{(\exists y) \mathrel{.} y \in \alpha \mathrel{.}
+            \beta = \iota\descf x \cup \iota\descf y\} \in \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}73{\cdot}27 \mathrel{.} {\ast}54{\cdot}21 \mathrel{.} {\ast}100{\cdot}31]
+        </md>
+        <!-- XREF: *73·27, *54·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·62 -->
+    <p>
+        <md xml:id="star-100-62">
+            {\ast}\mathbf{100{\cdot}62}.\quad \vdash \mathrel{.} x {\downarrow} \pldescf\alpha \in \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}73{\cdot}61 \mathrel{.} {\ast}100{\cdot}31]
+        </md>
+        <!-- XREF: *73·61 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·621 (the point of the number is faint on the page) -->
+    <p>
+        <md xml:id="star-100-621">
+            {\ast}\mathbf{100{\cdot}621}.\quad \vdash \mathrel{.} {\downarrow}\, x\pldescf\alpha \in \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}73{\cdot}611 \mathrel{.} {\ast}100{\cdot}31]
+        </md>
+        <!-- XREF: *73·611 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·63 (the point of the number is faint on the page) -->
+    <p>
+        <md xml:id="star-100-63">
+            {\ast}\mathbf{100{\cdot}63}.\quad \vdash \mathrel{.} \epsilon_{\Delta}\descf\iota\descf\alpha \in \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}83{\cdot}41 \mathrel{.} {\ast}100{\cdot}31]
+        </md>
+        <!-- XREF: *83·41 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·631 -->
+    <p>
+        <md xml:id="star-100-631">
+            {\ast}\mathbf{100{\cdot}631}.\quad \vdash \mathrel{.} \mathrm{D}\pldescf\epsilon_{\Delta}\descf\iota\descf\alpha
+            \in \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}83{\cdot}7 \mathrel{.} {\ast}100{\cdot}6]
+        </md>
+        <!-- XREF: *83·7 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *100·64 -->
+    <p>
+        <md xml:id="star-100-64">
+            {\ast}\mathbf{100{\cdot}64}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa \subset \mathrm{Nc}\descf\kappa
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}84{\cdot}3 \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} R \in \epsilon_{\Delta}\descf\kappa \mathrel{.} \supset \mathrel{.}
+                R \in 1 \to 1 \mathrel{.} \kappa = \convdom\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}2 \mathrel{.} {\ast}100{\cdot}31] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \mathrm{D}\descf R \in \mathrm{Nc}\descf\kappa : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *84·3, *80·14, *73·2 (Volume I, not in this book) -->
     </p>
 </chapter>
