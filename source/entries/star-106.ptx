@@ -2,7 +2,1089 @@
 <!-- Original: *106. Cardinals of relational types -->
 <chapter xml:id="star-106" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Cardinals of relational types</title>
+    <!-- page 57 (PDF 93) -->
+    <!-- The heading is printed "*106. CARDINALS OF RELATIONAL TYPES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-106-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; each display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- The dotted inclusion sign of relations (a C with a dot inside the curve) is written \dot{\subset}. -->
+
+    <paragraphs xml:id="star-106-summary">
+        <title>Summary of <m>{\ast}106</m></title>
+        <p>
+            In this number we have to consider the cardinals whose members are classes of
+            relations which have a given relation of type to some given class. For example,
+            we have <m>\downarrow x\pldescf\alpha \mathrel{\mathrm{sm}} \alpha</m>, and
+            <m>\downarrow x\pldescf\alpha</m> has a given relation of type to <m>\alpha</m>
+            when <m>x</m> is given. Thus we want a notation for
+            <md>
+                \mathrm{Nc}\descf\alpha \cap t\descf\downarrow x\pldescf\alpha
+            </md>
+            and all the associated ideas. In this number, we shall deal only with relations in
+            which the referent and relatum have a relation, as to type, which can be expressed
+            by the notations of <m>{\ast}63</m>, <em>i.e.</em> roughly speaking, when, for
+            suitable values of <m>\alpha</m>, <m>m</m>, <m>n</m>, our relations are contained in
+            <!-- XREF: *63 (Volume I, not in this book) -->
+            <md>
+                t^m\descf\alpha \uparrow t^n\descf\alpha \text{ or } t_m\descf\alpha \uparrow t_n\descf\alpha
+                \text{ or } t^m\descf\alpha \uparrow t_n\descf\alpha \text{ or } t_m\descf\alpha \uparrow t^n\descf\alpha .
+            </md>
+        </p>
+        <p>
+            Thus if <m>t_{\mu\nu}\descf\alpha</m> has been defined, we shall put
+            <md>
+                <mrow>
+                    \mathrm{N}_{\mu\nu}\mathrm{c}\descf\alpha &amp;= \mathrm{Nc}\descf\alpha \cap t\descf t_{\mu\nu}\descf\alpha
+                    \qquad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    \mathrm{N}_{\mu\nu}\mathrm{C} &amp;= \mathrm{D}\descf\mathrm{N}_{\mu\nu}\mathrm{c}
+                    \qquad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    \xi_{(\mu\nu)} &amp;= \mathrm{sm}\pldescf\xi \cap t\descf t_{\mu\nu}\descf t_1\descf\xi
+                    \qquad \mathrm{Df},
+                </mrow>
+            </md>
+            with analogous definitions for <m>t^{\mu\nu}\descf\alpha</m>, <m>t^{\mu}_{\nu}\descf\alpha</m>
+            and <m>{}^{\mu}t_{\nu}\descf\alpha</m>.
+        </p>
+        <p>
+            Much the most important case is that of <m>t_{00}\descf\alpha</m>. For this case we have
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{106{\cdot}1}.\quad \vdash : \beta \in \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
+                    \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t_{00}\descf\alpha
+                    \mathrel{.} \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in
+                    t\descf t\descf(t_0\descf\alpha \uparrow t_0\descf\alpha) \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                    \beta \subset t\descf(\alpha \uparrow \alpha)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Thus <m>\mathrm{N}_{00}\mathrm{c}\descf\alpha</m> will be the number of a class of
+            relations whose fields are of the same type as <m>\alpha</m>, provided this class of
+            relations is similar to <m>\alpha</m>. <em>E.g.</em> the number of terms such as
+            <m>x \downarrow x</m>. where <m>x \in \alpha</m>, will be
+            <m>\mathrm{N}_{00}\mathrm{c}\descf\alpha</m>.
+            <!-- The page prints a full point after "x ↓ x" (zoomed at 600 dpi), where a comma is expected. -->
+        </p>
+        <p>
+            We have
+            <md>
+                {\ast}\mathbf{106{\cdot}21}.\quad \vdash \mathrel{.} \exists !\, \mathrm{N}_{00}\mathrm{c}\descf\alpha
+                \mathrel{.} \mathrm{N}_{00}\mathrm{c}\descf\alpha \in \mathrm{N}_0\mathrm{C}
+            </md>
+            <md>
+                {\ast}\mathbf{106{\cdot}22}.\quad \vdash : \lambda \in \mathrm{N}_0^1\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \mathrm{Cnv}\pldescf\lambda \in {}^{1}\mathrm{N}_0\mathrm{c}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{106{\cdot}23}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+                \supset \mathrel{.} \mathrm{N}^{11}\mathrm{c}\descf\alpha = \mathrm{N}_{00}\mathrm{c}\descf\beta
+            </md>
+            <md>
+                {\ast}\mathbf{106{\cdot}32}.\quad \vdash : t_0\descf\alpha = t_0\descf\beta \mathrel{.} \supset
+                \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in \mathrm{N}_{00}\mathrm{c}\descf\alpha
+                \mathrel{.} \delta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda
+            </md>
+            <md>
+                {\ast}\mathbf{106{\cdot}4{\cdot}41{\cdot}411}.\quad \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} \mu_{(00)} = \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
+                \mu^{(11)} = \mathrm{N}^{11}\mathrm{c}\descf\alpha \mathrel{.} \mu_{(11)} = \mathrm{N}_{11}\mathrm{c}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{106{\cdot}53}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha)\descf t_{00}\descf\alpha = \Lambda
+            </md>
+            whence it follows that
+            <md>
+                {\ast}\mathbf{106{\cdot}54}.\quad \vdash \mathrel{.} \mathrm{N}_0\mathrm{c}\descf t_{00}\descf\alpha
+                \mathrel{\sim\in} \mathrm{N}_{00}\mathrm{C}
+            </md>
+        </p>
+        <!-- page 58 (PDF 94) -->
+        <p>
+            The propositions of this number, except
+            <xref ref="star-106-21" text="custom"><m>{\ast}106{\cdot}21</m></xref>, are never
+            referred to again (except in <m>{\ast}154{\cdot}25{\cdot}251{\cdot}262</m>, which are
+            themselves never used again), but they have a somewhat greater importance than the
+            propositions of <xref ref="star-105" text="custom"><m>{\ast}105</m></xref>, owing to
+            the fact that the arithmetical operations are defined by means of classes of
+            relations, <em>i.e.</em> the sum of two cardinals (for instance) is defined as the
+            cardinal number of a certain class of relations (cf.
+            <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>).
+            <!-- XREF: *154·25, *154·251, *154·262 (star-154, not yet transcribed) -->
+        </p>
+    </paragraphs>
+    <!-- A short horizontal rule is printed here, between the summary and *106·01. -->
+
+    <!-- Original: *106·01 -->
     <p>
-        Not yet transcribed (printed pages 57-62).
+        <md xml:id="star-106-01">
+            {\ast}\mathbf{106{\cdot}01}.\quad \mathrm{N}_{00}\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+            \cap t\descf t_{00}\descf\alpha \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *106·011 -->
+    <p>
+        <md xml:id="star-106-011">
+            {\ast}\mathbf{106{\cdot}011}.\quad \mathrm{N}^{11}\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+            \cap t\descf t^{11}\descf\alpha \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *106·012 -->
+    <p>
+        <md xml:id="star-106-012">
+            {\ast}\mathbf{106{\cdot}012}.\quad \mathrm{N}_{01}\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+            \cap t\descf t_{01}\descf\alpha \qquad \mathrm{Df\ etc.}
+        </md>
+    </p>
+    <!-- Original: *106·02 -->
+    <!-- The page shows no point between "106" and "02" (zoomed at 600 dpi); the number is *106·02. -->
+    <p>
+        <md xml:id="star-106-02">
+            {\ast}\mathbf{106{\cdot}02}.\quad \mathrm{N}_0^1\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+            \cap t\descf t_0^1\descf\alpha \qquad \mathrm{Df\ etc.}
+        </md>
+    </p>
+    <!-- Original: *106·021 -->
+    <p>
+        <md xml:id="star-106-021">
+            {\ast}\mathbf{106{\cdot}021}.\quad {}^{1}\mathrm{N}_0\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+            \cap t\descf {}^{1}t_0\descf\alpha \qquad \mathrm{Df\ etc.}
+        </md>
+    </p>
+    <!-- Original: *106·03 -->
+    <!-- The page shows no point between "106" and "03"; the number is *106·03. -->
+    <p>
+        <md xml:id="star-106-03">
+            {\ast}\mathbf{106{\cdot}03}.\quad \mathrm{N}_{00}\mathrm{C} = \mathrm{D}\descf\mathrm{N}_{00}\mathrm{c}
+            \qquad \mathrm{Df\ etc.}
+        </md>
+    </p>
+    <!-- Original: *106·04 -->
+    <p>
+        <md xml:id="star-106-04">
+            {\ast}\mathbf{106{\cdot}04}.\quad \mu_{(00)} = \mathrm{sm}\pldescf\mu \cap t\descf t_{00}\descf t_1\descf\mu
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *106·041 -->
+    <p>
+        <md xml:id="star-106-041">
+            {\ast}\mathbf{106{\cdot}041}.\quad \mu^{(11)} = \mathrm{sm}\pldescf\mu \cap t\descf t^{11}\descf t_1\descf\mu
+            \qquad \mathrm{Df\ etc.}
+        </md>
+    </p>
+    <!-- Original: *106·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-1">
+                &amp; {\ast}\mathbf{106{\cdot}1}.\quad \vdash : \beta \in \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t_{00}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in
+                t\descf t\descf(t_0\descf\alpha \uparrow t_0\descf\alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \beta \subset t\descf(\alpha \uparrow \alpha)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}100{\cdot}1 \mathrel{.} ({\ast}106{\cdot}01 \mathrel{.} {\ast}64{\cdot}01)
+                \mathrel{.} {\ast}64{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: *64·01, *64·11 (Volume I, not in this book); *100·1 (star-100-1) -->
+    </p>
+    <!-- Original: *106·101 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-101">
+                &amp; {\ast}\mathbf{106{\cdot}101}.\quad \vdash : \beta \in \mathrm{N}^{11}\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t^{11}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in
+                t\descf t\descf(t\descf\alpha \uparrow t\descf\alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \beta \subset t\descf(t\descf\alpha \uparrow t\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Similar propositions hold for any other double index <m>mn</m> for which
+        <m>t^{mn}\descf\alpha</m> has been defined.
+    </p>
+    <!-- Original: *106·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-11">
+                &amp; {\ast}\mathbf{106{\cdot}11}.\quad \vdash : \beta \in \mathrm{N}_{01}\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t_{01}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in
+                t\descf t\descf(t_0\descf\alpha \uparrow t_1\descf\alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \beta \subset t\descf(t_0\descf\alpha \uparrow t_1\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Similar propositions hold for any other double suffix <m>mn</m> for which
+        <m>t_{mn}\descf\alpha</m> has been defined.
+    </p>
+    <!-- Original: *106·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-12">
+                &amp; {\ast}\mathbf{106{\cdot}12}.\quad \vdash : \beta \in \mathrm{N}_0^1\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t_0^1\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in
+                t\descf t\descf(t_0\descf\alpha \uparrow t\descf\alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \beta \subset t\descf(t_0\descf\alpha \uparrow t\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *106·121 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-121">
+                &amp; {\ast}\mathbf{106{\cdot}121}.\quad \vdash : \beta \in {}^{1}\mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf {}^{1}t_0\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in
+                t\descf t\descf(t\descf\alpha \uparrow t_0\descf\alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \beta \subset t\descf(t\descf\alpha \uparrow t_0\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Similar propositions hold for any other index and suffix for which
+        <m>t_m^n\descf\alpha</m> or <m>{}^{n}t_m\descf\alpha</m> has been defined.
+    </p>
+    <!-- Original: *106·13 -->
+    <p>
+        <md xml:id="star-106-13">
+            {\ast}\mathbf{106{\cdot}13}.\quad \vdash : \mu \in \mathrm{N}_{00}\mathrm{C} \mathrel{.} \equiv \mathrel{.}
+            (\exists \alpha) \mathrel{.} \mu = \mathrm{N}_{00}\mathrm{c}\descf\alpha
+            \qquad [{\ast}100{\cdot}22 \mathrel{.} {\ast}71{\cdot}41]
+        </md>
+        <!-- XREF: *71·41 (Volume I, not in this book); *100·22 (star-100-22) -->
+    </p>
+    <p>
+        Similar propositions hold for <m>\mathrm{N}^{11}\mathrm{C}\descf\alpha</m> etc.
+    </p>
+
+    <!-- page 59 (PDF 95) -->
+    <!-- Original: *106·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-14">
+                &amp; {\ast}\mathbf{106{\cdot}14}.\quad \vdash : \beta \in \mu_{(00)} \mathrel{.} \equiv \mathrel{.}
+                (\exists \alpha) \mathrel{.} \alpha \in \mu \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \beta \in t\descf t\descf(t_1\descf\mu \uparrow t_1\descf\mu) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in \mu \mathrel{.}
+                \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in t\descf t_{00}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in \mu \mathrel{.}
+                \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \subset t\descf(\alpha \uparrow \alpha)
+                \qquad [{\ast}64{\cdot}33{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: *64·33, *64·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *106·141 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-141">
+                &amp; {\ast}\mathbf{106{\cdot}141}.\quad \vdash : \beta \in \mu_0^1 \mathrel{.} \equiv \mathrel{.}
+                (\exists \alpha) \mathrel{.} \alpha \in \mu \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \beta \in t\descf t\descf(t_1\descf\mu \uparrow t_0\descf\mu) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in \mu \mathrel{.}
+                \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in t\descf t_0^1\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in \mu \mathrel{.}
+                \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \subset t\descf(\alpha \uparrow t\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Similar propositions hold for <m>{}^{1}\mu_0</m>, <m>\mu^{11}</m>, <m>\mu_{11}</m> etc.
+    </p>
+    <!-- Original: *106·2 -->
+    <p>
+        <md xml:id="star-106-2">
+            {\ast}\mathbf{106{\cdot}2}.\quad \vdash : x \in t_0\descf\alpha \mathrel{.} \supset \mathrel{.}
+            \downarrow x\pldescf\alpha \in \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
+            \downarrow x\pldescf\alpha \in \mathrm{N}_0\mathrm{c}\descf\downarrow x\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash : R \in \downarrow x\pldescf\alpha
+                \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R \subset \alpha \mathrel{.} \convdom\descf R = \iota\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}105] &amp; \quad \supset \vdash :\mathrel{.} x \in t_0\descf\alpha \mathrel{.} \supset :
+                R \in \downarrow x\pldescf\alpha \mathrel{.} \supset_R \mathrel{.} \mathrm{D}\descf R \subset t_0\descf\alpha
+                \mathrel{.} \convdom\descf R \subset t_0\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}83] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset_R \mathrel{.} R \mathrel{\dot{\subset}}
+                t_0\descf\alpha \uparrow t_0\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}16{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset_R \mathrel{.} R \in
+                t\descf(\alpha \uparrow \alpha) :
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}1] &amp; \qquad\qquad\qquad\qquad \supset : \downarrow x\pldescf\alpha \subset
+                t\descf(\alpha \uparrow \alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}73{\cdot}611 \mathrel{.} {\ast}106{\cdot}1 \mathrel{.}
+                {\ast}103{\cdot}12 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·15, *63·105, *35·83, *64·16, *64·13, *22·1, *73·611 (Volume I, not in this book); *103·12 (star-103-12) -->
+    </p>
+    <!-- Original: *106·201 -->
+    <p>
+        <md xml:id="star-106-201">
+            {\ast}\mathbf{106{\cdot}201}.\quad \vdash : \beta \in t\descf\alpha \mathrel{.} \supset \mathrel{.}
+            \downarrow \beta\pldescf\alpha \in \mathrm{N}_0^1\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <!-- Original: *106·202 -->
+    <p>
+        <md xml:id="star-106-202">
+            {\ast}\mathbf{106{\cdot}202}.\quad \vdash : \beta \in t^2\descf\alpha \mathrel{.} \supset \mathrel{.}
+            \downarrow \beta\pldescf\alpha \in \mathrm{N}_0^2\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <!-- Original: *106·203 -->
+    <p>
+        <md xml:id="star-106-203">
+            {\ast}\mathbf{106{\cdot}203}.\quad \vdash \mathrel{.} \downarrow \alpha\pldescf\alpha \in
+            \mathrm{N}_0^1\mathrm{c}\descf\alpha \qquad [{\ast}106{\cdot}201]
+        </md>
+    </p>
+    <!-- Original: *106·204 -->
+    <p>
+        <md xml:id="star-106-204">
+            {\ast}\mathbf{106{\cdot}204}.\quad \vdash \mathrel{.} \downarrow (\iota\pldescf\alpha)\pldescf\alpha \in
+            \mathrm{N}_0^2\mathrm{c}\descf\alpha \qquad [{\ast}106{\cdot}202]
+        </md>
+    </p>
+    <!-- Original: *106·21 -->
+    <p>
+        <md xml:id="star-106-21">
+            {\ast}\mathbf{106{\cdot}21}.\quad \vdash \mathrel{.} \exists !\, \mathrm{N}_{00}\mathrm{c}\descf\alpha
+            \mathrel{.} \mathrm{N}_{00}\mathrm{c}\descf\alpha \in \mathrm{N}_0\mathrm{C}
+            \qquad [{\ast}106{\cdot}2 \mathrel{.} {\ast}63{\cdot}18]
+        </md>
+        <!-- XREF: *63·18 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *106·211 -->
+    <p>
+        <md xml:id="star-106-211">
+            {\ast}\mathbf{106{\cdot}211}.\quad \vdash \mathrel{.} \Lambda \mathrel{\sim\in} \mathrm{N}_{00}\mathrm{C}
+            \mathrel{.} \mathrm{N}_{00}\mathrm{C} \subset \mathrm{N}_0\mathrm{C} \mathrel{.}
+            \mathrm{N}_{00}\mathrm{C} \in \mathrm{Cls\,ex}^2\,\mathrm{excl}
+            \qquad [{\ast}106{\cdot}21 \mathrel{.} {\ast}103{\cdot}24]
+        </md>
+        <!-- XREF: *103·24 (star-103-24) -->
+    </p>
+    <!-- Original: *106·212 -->
+    <p>
+        <md xml:id="star-106-212">
+            {\ast}\mathbf{106{\cdot}212}.\quad \vdash \mathrel{.} \Lambda \mathrel{\sim\in} \mathrm{N}_0^1\mathrm{C}
+            \mathrel{.} \mathrm{N}_0^1\mathrm{C} \subset \mathrm{N}_0\mathrm{C} \mathrel{.}
+            \mathrm{N}_0^1\mathrm{C} \in \mathrm{Cls\,ex}^2\,\mathrm{excl}
+            \qquad [{\ast}106{\cdot}203]
+        </md>
+    </p>
+    <!-- Original: *106·213 -->
+    <p>
+        <md xml:id="star-106-213">
+            {\ast}\mathbf{106{\cdot}213}.\quad \vdash \mathrel{.} \Lambda \mathrel{\sim\in} \mathrm{N}_0^2\mathrm{C}
+            \mathrel{.} \mathrm{N}_0^2\mathrm{C} \subset \mathrm{N}_0\mathrm{C} \mathrel{.}
+            \mathrm{N}_0^2\mathrm{C} \in \mathrm{Cls\,ex}^2\,\mathrm{excl}
+            \qquad [{\ast}106{\cdot}204]
+        </md>
+    </p>
+    <!-- Original: *106·22 -->
+    <p>
+        <md xml:id="star-106-22">
+            {\ast}\mathbf{106{\cdot}22}.\quad \vdash : \lambda \in \mathrm{N}_0^1\mathrm{c}\descf\alpha \mathrel{.}
+            \equiv \mathrel{.} \mathrm{Cnv}\pldescf\lambda \in {}^{1}\mathrm{N}_0\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}4 \mathrel{.} \supset \vdash : \lambda \mathrel{\mathrm{sm}} \alpha
+                \mathrel{.} \equiv \mathrel{.} \mathrm{Cnv}\pldescf\lambda \mathrel{\mathrm{sm}} \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}64{\cdot}16 \mathrel{.} \supset \vdash :\mathrel{.} \lambda \subset
+                t\descf(t_0\descf\alpha \uparrow t\descf\alpha) \mathrel{.} \equiv : R \in \lambda \mathrel{.} \supset_R
+                \mathrel{.} R \mathrel{\dot{\subset}} t_0\descf\alpha \uparrow t\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}84] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : R \in \lambda \mathrel{.} \supset_R
+                \mathrel{.} \breve{R} \mathrel{\dot{\subset}} t\descf\alpha \uparrow t_0\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}63] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : S \in \mathrm{Cnv}\pldescf\lambda
+                \mathrel{.} \supset_S \mathrel{.} S \mathrel{\dot{\subset}} t\descf\alpha \uparrow t_0\descf\alpha :
+            </mrow>
+            <!-- The page prints a mark like a semicolon after this ≡ (zoomed at 600 dpi): read as a colon, like the lines above. -->
+            <mrow>
+                [{\ast}64{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : \mathrm{Cnv}\pldescf\lambda \subset
+                t\descf(t\descf\alpha \uparrow t_0\descf\alpha) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}106{\cdot}12 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·4, *64·16, *35·84, *37·63 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The proof requires, in addition to
+        <xref ref="star-106-12" text="custom"><m>{\ast}106{\cdot}12</m></xref>, its analogue for
+        <m>{}^{1}\mathrm{N}_0\mathrm{c}\descf\alpha</m>. Such analogues will be assumed as required.
+    </p>
+    <!-- Original: *106·221 -->
+    <p>
+        <md xml:id="star-106-221">
+            {\ast}\mathbf{106{\cdot}221}.\quad \vdash : \lambda \in \mathrm{N}_0^2\mathrm{c}\descf\alpha \mathrel{.}
+            \equiv \mathrel{.} \mathrm{Cnv}\pldescf\lambda \in {}^{2}\mathrm{N}_0\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <!-- Original: *106·222 -->
+    <p>
+        <md xml:id="star-106-222">
+            {\ast}\mathbf{106{\cdot}222}.\quad \vdash \mathrel{.} \Lambda \mathrel{\sim\in} {}^{1}\mathrm{N}_0\mathrm{C}
+            \mathrel{.} {}^{1}\mathrm{N}_0\mathrm{C} \subset \mathrm{N}_0\mathrm{C} \mathrel{.}
+            {}^{1}\mathrm{N}_0\mathrm{C} \in \mathrm{Cls\,ex}^2\,\mathrm{excl}
+            \qquad [{\ast}106{\cdot}22{\cdot}212]
+        </md>
+    </p>
+
+    <!-- page 60 (PDF 96) -->
+    <!-- Original: *106·223 -->
+    <p>
+        <md xml:id="star-106-223">
+            {\ast}\mathbf{106{\cdot}223}.\quad \vdash \mathrel{.} \Lambda \mathrel{\sim\in} {}^{2}\mathrm{N}_0\mathrm{C}
+            \mathrel{.} {}^{2}\mathrm{N}_0\mathrm{C} \subset \mathrm{N}_0\mathrm{C} \mathrel{.}
+            {}^{2}\mathrm{N}_0\mathrm{C} \in \mathrm{Cls\,ex}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        Other propositions of the same kind as the above may be proved by observing that, if
+        <m>m</m> and <m>n</m> are indices for which <m>t^m\descf\alpha</m> and
+        <m>t^n\descf\alpha</m> have been defined, we have
+        <md>
+            \gamma \subset t^n\descf\alpha \mathrel{.} \beta \in \mathrm{N}^m\mathrm{c}\descf\alpha \mathrel{.}
+            \supset \mathrel{.} \downarrow \beta\pldescf\gamma \in \mathrm{N}^{mn}\mathrm{c}\descf\alpha,
+        </md>
+        of which the proof is direct and simple. Hence, since we always have
+        <m>\exists !\, \mathrm{N}^m\mathrm{c}\descf\alpha</m>, we also always have
+        <md>
+            \exists !\, \mathrm{N}^{mn}\mathrm{c}\descf\alpha,
+        </md>
+        whence
+        <md>
+            \mathrm{N}^{mn}\mathrm{C} \subset \mathrm{N}_0\mathrm{C} \mathrel{.} \mathrm{N}^{mn}\mathrm{C} \in
+            \mathrm{Cls\,ex}^2\,\mathrm{excl}.
+        </md>
+        We have in like manner
+        <md>
+            \exists !\, \mathrm{N}_0^m\mathrm{c}\descf\alpha \mathrel{.} \exists !\, {}^{m}\mathrm{N}_0\mathrm{c}\descf\alpha.
+        </md>
+        But we do not always have
+        <md>
+            \exists !\, \mathrm{N}_{mn}\mathrm{c}\descf\alpha \text{ or } \exists !\, \mathrm{N}_n^m\mathrm{c}\descf\alpha
+            \text{ or } \exists !\, {}^{m}\mathrm{N}_n\mathrm{c}\descf\alpha.
+        </md>
+    </p>
+    <!-- Original: *106·23 -->
+    <p>
+        <md xml:id="star-106-23">
+            {\ast}\mathbf{106{\cdot}23}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            \supset \mathrel{.} \mathrm{N}^{11}\mathrm{c}\descf\alpha = \mathrm{N}_{00}\mathrm{c}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The first line carries no label, though the second cites (1) (as printed). -->
+        <!-- The page prints "*100 321" with no point (zoomed); it is *100·321. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}64{\cdot}33 \mathrel{.} {\ast}104{\cdot}1 \mathrel{.} {\ast}63{\cdot}5
+                \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} t^{11}\descf\alpha = t_{00}\descf\beta
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} ({\ast}106{\cdot}01{\cdot}011) \mathrel{.} {\ast}100{\cdot}321
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *64·33, *63·5 (Volume I, not in this book); *104·1 (star-104-1); *100·321 (star-100-321) -->
+    </p>
+    <!-- Original: *106·231 -->
+    <p>
+        <md xml:id="star-106-231">
+            {\ast}\mathbf{106{\cdot}231}.\quad \vdash : \beta \in \mathrm{N}_1\mathrm{c}\descf\alpha \mathrel{.}
+            \supset \mathrel{.} \mathrm{N}_{11}\mathrm{c}\descf\alpha = \mathrm{N}_{00}\mathrm{c}\descf\beta
+            \qquad [\text{Proof as in } {\ast}106{\cdot}23]
+        </md>
+    </p>
+    <!-- Original: *106·24 -->
+    <p>
+        <md xml:id="star-106-24">
+            {\ast}\mathbf{106{\cdot}24}.\quad \vdash : \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}_0\mathrm{c}\descf\beta
+            \mathrel{.} \supset \mathrel{.} \mathrm{N}^{11}\mathrm{c}\descf\alpha = \mathrm{N}_{00}\mathrm{c}\descf\beta
+            \qquad [{\ast}106{\cdot}23]
+        </md>
+    </p>
+    <!-- Original: *106·241 -->
+    <p>
+        <md xml:id="star-106-241">
+            {\ast}\mathbf{106{\cdot}241}.\quad \vdash : \mathrm{N}_1\mathrm{c}\descf\alpha = \mathrm{N}_0\mathrm{c}\descf\beta
+            \mathrel{.} \supset \mathrel{.} \mathrm{N}_{11}\mathrm{c}\descf\alpha = \mathrm{N}_{00}\mathrm{c}\descf\beta
+        </md>
+    </p>
+    <p>
+        The analogues of the above propositions for other indices or suffixes are similarly
+        proved.
+    </p>
+    <!-- Original: *106·25 -->
+    <p>
+        <md xml:id="star-106-25">
+            {\ast}\mathbf{106{\cdot}25}.\quad \vdash \mathrel{.} \mathrm{N}^{11}\mathrm{c}\descf\alpha =
+            \mathrm{N}_{00}\mathrm{c}\descf\iota\pldescf\alpha \qquad [{\ast}106{\cdot}23 \mathrel{.} {\ast}104{\cdot}2]
+        </md>
+        <!-- XREF: *104·2 (star-104-2) -->
+    </p>
+    <!-- Original: *106·251 -->
+    <p>
+        <md xml:id="star-106-251">
+            {\ast}\mathbf{106{\cdot}251}.\quad \vdash \mathrel{.} \mathrm{N}_{00}\mathrm{c}\descf\alpha =
+            \mathrm{N}_{11}\mathrm{c}\descf\iota\pldescf\alpha
+        </md>
+    </p>
+    <!-- Original: *106·31 -->
+    <!-- The last clause reads "↓x“α ∩ ↓x“β = Λ" on the page (zoomed at 600 dpi), with x, not y, in the second term: kept as printed. -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-31">
+                &amp; {\ast}\mathbf{106{\cdot}31}.\quad \vdash : x, y \in t_0\descf\alpha \mathrel{.} t_0\descf\alpha =
+                t_0\descf\beta \mathrel{.} x \neq y \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \downarrow x\pldescf\alpha \in \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
+                \downarrow y\pldescf\beta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.}
+                \downarrow x\pldescf\alpha \cap \downarrow x\pldescf\beta = \Lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}106{\cdot}2 \mathrel{.} {\ast}55{\cdot}233]
+            </mrow>
+        </md>
+        <!-- XREF: *55·233 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *106·311 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-311">
+                &amp; {\ast}\mathbf{106{\cdot}311}.\quad \vdash :\mathrel{.} x \in t_0\descf\alpha \mathrel{.} t_0\descf\alpha =
+                t_0\descf\beta : \alpha = \Lambda \mathrel{.} \vee \mathrel{.} \beta = \Lambda : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \downarrow x\pldescf\alpha \in \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
+                \downarrow x\pldescf\beta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.}
+                \downarrow x\pldescf\alpha \cap \downarrow x\pldescf\beta = \Lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}106{\cdot}2 \mathrel{.} {\ast}55{\cdot}232 \mathrel{.} \mathrm{Transp}]
+            </mrow>
+        </md>
+        <!-- XREF: *55·232 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *106·312 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-312">
+                &amp; {\ast}\mathbf{106{\cdot}312}.\quad \vdash : t_0\descf\alpha = \iota\descf x \mathrel{.} \alpha = \beta =
+                \iota\descf x \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \quad \iota\descf(\iota\descf x \uparrow \iota\descf x) \in \mathrm{N}_{00}\mathrm{c}\descf\alpha
+                \mathrel{.} \iota\descf(\Lambda \uparrow \iota\descf x) \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.}
+                \iota\descf(\iota\descf x \uparrow \iota\descf x) \cap \iota\descf(\Lambda \uparrow \iota\descf x) = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}43 \mathrel{.} \supset \vdash \mathrel{.}
+                \iota\descf(\iota\descf x \uparrow \iota\descf x) \mathrel{\mathrm{sm}} \iota\descf x \mathrel{.}
+                \iota\descf(\Lambda \uparrow \iota\descf x) \mathrel{\mathrm{sm}} \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12] &amp; \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \iota\descf(\iota\descf x \uparrow \iota\descf x) \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \iota\descf(\Lambda \uparrow \iota\descf x) \mathrel{\mathrm{sm}} \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}64{\cdot}16 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \iota\descf x \uparrow \iota\descf x \in t_{00}\descf\alpha \mathrel{.}
+                \Lambda \uparrow \iota\descf x \in t_{00}\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}106{\cdot}1 \mathrel{.} {\ast}51{\cdot}161
+                \mathrel{.} {\ast}24{\cdot}54 \mathrel{.} {\ast}55{\cdot}202 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·43, *13·12, *64·16, *51·161, *24·54, *55·202 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 61 (PDF 97) -->
+    <!-- Original: *106·32 -->
+    <p>
+        <md xml:id="star-106-32">
+            {\ast}\mathbf{106{\cdot}32}.\quad \vdash : t_0\descf\alpha = t_0\descf\beta \mathrel{.} \supset
+            \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in \mathrm{N}_{00}\mathrm{c}\descf\alpha
+            \mathrel{.} \delta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}106{\cdot}31 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} :
+                (\exists x, y) \mathrel{.} x, y \in t_0\descf\alpha \mathrel{.} x \neq y : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists \gamma, \delta) \mathrel{.} \gamma \in \mathrm{N}_{00}\mathrm{c}\descf\alpha
+                \mathrel{.} \delta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}52{\cdot}4 \mathrel{.} \supset \vdash : \sim(\exists x, y) \mathrel{.}
+                x, y \in t_0\descf\alpha \mathrel{.} x \neq y \mathrel{.} \supset \mathrel{.} t_0\descf\alpha \in
+                1 \cup \iota\descf\Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}18] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} t_0\descf\alpha \in 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}60{\cdot}38 \mathrel{.} {\ast}63{\cdot}105 \mathrel{.}
+                {\ast}52{\cdot}46 \mathrel{.} \supset \vdash : \sim(\exists x, y) \mathrel{.} x, y \in t_0\descf\alpha
+                \mathrel{.} x \neq y \mathrel{.} \exists !\, \alpha \mathrel{.} \exists !\, \beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \alpha = \beta = t_0\descf\alpha \mathrel{.} t_0\descf\alpha \in 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}106{\cdot}312] &amp; \qquad\qquad \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in
+                \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.} \delta \in \mathrm{N}_{00}\mathrm{c}\descf\beta
+                \mathrel{.} \gamma \cap \delta = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}106{\cdot}311 \mathrel{.} {\ast}63{\cdot}18 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} : \sim(\exists !\, \alpha \mathrel{.} \exists !\, \beta) : \supset \mathrel{.}
+                (\exists \gamma, \delta) \mathrel{.} \gamma \in \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
+                \delta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *52·4, *63·18, *60·38, *63·105, *52·46 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *106·4 -->
+    <p>
+        <md xml:id="star-106-4">
+            {\ast}\mathbf{106{\cdot}4}.\quad \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \supset
+            \mathrel{.} \mu_{(00)} = \mathrm{N}_{00}\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The first line prints "μ₀₀" without brackets (zoomed at 600 dpi), as kept. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}106{\cdot}14 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset
+                :\mathrel{.} \beta \in \mu_{00} \mathrel{.} \equiv : (\exists \gamma) \mathrel{.} \gamma \in
+                \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \beta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \beta \in
+                t\descf t_{00}\descf\gamma :
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}3] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : (\exists \gamma) \mathrel{.} \gamma \in
+                \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \beta \mathrel{\mathrm{sm}} \gamma : \beta \in
+                t\descf t_{00}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}84] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : \beta \mathrel{\mathrm{sm}} \alpha
+                \mathrel{.} \beta \in t\descf t_{00}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}106{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : \beta \in
+                \mathrm{N}_{00}\mathrm{c}\descf\alpha :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *64·3 (Volume I, not in this book); *102·84 (star-102-84) -->
+    </p>
+    <!-- Original: *106·401 -->
+    <p>
+        <md xml:id="star-106-401">
+            {\ast}\mathbf{106{\cdot}401}.\quad \vdash : \mu = \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \supset
+            \mathrel{.} \mu_{(00)} = \mathrm{N}^{11}\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}24 \mathrel{.} {\ast}106{\cdot}4 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mu_{(00)} = \mathrm{N}_{00}\mathrm{c}\descf\iota\pldescf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}106{\cdot}25] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \mathrm{N}^{11}\mathrm{c}\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *104·24 (star-104-24) -->
+    </p>
+    <!-- Original: *106·402 -->
+    <p>
+        <md xml:id="star-106-402">
+            {\ast}\mathbf{106{\cdot}402}.\quad \vdash : \mu = \mathrm{N}_1\mathrm{c}\descf\alpha \mathrel{.}
+            \exists !\, \mu \mathrel{.} \supset \mathrel{.} \mu_{(00)} = \mathrm{N}_{11}\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The page prints "*10 11·23·35", with a space for the first point (zoomed); it is *10·11·23·35. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}106{\cdot}231 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \beta \in \mu \mathrel{.} \supset \mathrel{.} \mathrm{N}_{11}\mathrm{c}\descf\alpha =
+                \mathrm{N}_{00}\mathrm{c}\descf\beta
+            </mrow>
+            <mrow>
+                [{\ast}106{\cdot}4 \mathrel{.} {\ast}103{\cdot}26] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \mu_{(00)} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}10{\cdot}11{\cdot}23{\cdot}35 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.} \mu_{(00)} =
+                \mathrm{N}_{11}\mathrm{c}\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·11, *10·23, *10·35 (Volume I, not in this book); *103·26 (star-103-26) -->
+    </p>
+    <!-- Original: *106·41 -->
+    <p>
+        <md xml:id="star-106-41">
+            {\ast}\mathbf{106{\cdot}41}.\quad \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \supset
+            \mathrel{.} \mu^{(11)} = \mathrm{N}^{11}\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}54 \mathrel{.} ({\ast}106{\cdot}041) \mathrel{.} {\ast}103{\cdot}27
+                \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} \beta \in \mu^{(11)} \mathrel{.} \equiv :
+                (\exists \gamma) \mathrel{.} \gamma \in \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \beta \mathrel{\mathrm{sm}} \gamma : \beta \in t\descf t^{11}\descf t_0\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}84 \mathrel{.} {\ast}64{\cdot}32] &amp; \qquad\qquad\qquad \equiv : \beta
+                \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \in t\descf t^{11}\descf\alpha :
+            </mrow>
+            <mrow>
+                [({\ast}106{\cdot}011)] &amp; \qquad\qquad\qquad \equiv : \beta \in \mathrm{N}^{11}\mathrm{c}\descf\alpha
+                :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·54, *64·32 (Volume I, not in this book); *103·27 (star-103-27); *102·84 (star-102-84) -->
+    </p>
+    <!-- Original: *106·411 -->
+    <p>
+        <md xml:id="star-106-411">
+            {\ast}\mathbf{106{\cdot}411}.\quad \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \supset
+            \mathrel{.} \mu_{(11)} = \mathrm{N}_{11}\mathrm{c}\descf\alpha \qquad [\text{Proof as in } {\ast}106{\cdot}41]
+        </md>
+    </p>
+    <!-- Original: *106·43 -->
+    <!-- The page shows no point between "106" and "43"; the number is *106·43. -->
+    <p>
+        <md xml:id="star-106-43">
+            {\ast}\mathbf{106{\cdot}43}.\quad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} t\descf\mu =
+            t\descf\nu \mathrel{.} \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in \mu_{(00)}
+            \mathrel{.} \delta \in \nu_{(00)} \mathrel{.} \gamma \cap \delta = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}103{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}106{\cdot}4] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists \alpha, \beta) \mathrel{.}
+                \mu_{(00)} = \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.} \nu_{(00)} =
+                \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}106{\cdot}32] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.}
+                \gamma \in \mu_{(00)} \mathrel{.} \delta \in \nu_{(00)} \mathrel{.} \gamma \cap \delta = \Lambda :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *103·2 (star-103-2) -->
+    </p>
+    <!-- Original: *106·44 -->
+    <p>
+        <md xml:id="star-106-44">
+            {\ast}\mathbf{106{\cdot}44}.\quad \vdash : \mu, \nu \in \mathrm{N}_{00}\mathrm{C} \mathrel{.} t\descf\mu =
+            t\descf\nu \mathrel{.} \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in \mu
+            \mathrel{.} \delta \in \nu \mathrel{.} \gamma \cap \delta = \Lambda \qquad [{\ast}106{\cdot}32]
+        </md>
+    </p>
+
+    <!-- page 62 (PDF 98) -->
+    <p>
+        The following propositions are analogous to <m>{\ast}102{\cdot}71</m> ff., and similar
+        remarks apply to them.
+        <!-- XREF: *102·71 (star-102-71) -->
+    </p>
+    <!-- Original: *106·5 -->
+    <p>
+        <md>
+            <mrow xml:id="star-106-5">
+                &amp; {\ast}\mathbf{106{\cdot}5}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} \mathrm{D}\descf R
+                \subset \alpha \mathrel{.} \convdom\descf R \subset \mathrm{Rl}\descf(\alpha \uparrow \alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad W = \hat{x}\hat{y}\, \{x, y \in \alpha \mathrel{.} \sim x\,(\breve{R}\descf x)\,y\}
+                \mathrel{.} \supset \mathrel{.} W \mathrel{\sim\in} \convdom\descf R \mathrel{.} W \mathrel{\dot{\subset}}
+                \alpha \uparrow \alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}4{\cdot}73 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset
+                :\mathrel{.} x, y \in \alpha \mathrel{.} \supset_{x, y} : x W y \mathrel{.} \equiv \mathrel{.}
+                \sim x\,(\breve{R}\descf x)\,y :
+            </mrow>
+            <mrow>
+                [{\ast}5{\cdot}18] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset_{x, y} : \sim\{x W y \mathrel{.}
+                \equiv \mathrel{.} x\,(\breve{R}\descf x)\,y\} :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}1] &amp; \qquad\qquad \supset :\mathrel{.} x \in \alpha \mathrel{.} \supset_x \mathrel{.}
+                \sim\{x W x \mathrel{.} \equiv \mathrel{.} x\,(\breve{R}\descf x)\,x\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}21{\cdot}43 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad \supset_x \mathrel{.}
+                W \neq \breve{R}\descf x :\mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad \supset :\mathrel{.} x \in \mathrm{D}\descf R \mathrel{.} \supset_x
+                \mathrel{.} W \neq \breve{R}\descf x :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}411 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad \supset :\mathrel{.} W \mathrel{\sim\in}
+                \convdom\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} ({\ast}35{\cdot}04) \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} W \mathrel{\dot{\subset}} \alpha \uparrow \alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *4·73, *5·18, *10·1, *21·43, *71·411, *21·33, *35·04 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *106·51 -->
+    <p>
+        <md xml:id="star-106-51">
+            {\ast}\mathbf{106{\cdot}51}.\quad \vdash : \beta \subset \alpha \mathrel{.} \supset \mathrel{.}
+            \sim\{\beta \mathrel{\mathrm{sm}} \mathrm{Rl}\descf(\alpha \uparrow \alpha)\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}106{\cdot}5 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = \beta \mathrel{.} \convdom\descf R \subset
+                \mathrm{Rl}\descf(\alpha \uparrow \alpha) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\exists W) \mathrel{.} W \in \mathrm{Rl}\descf(\alpha \uparrow \alpha)
+                \mathrel{.} W \mathrel{\sim\in} \convdom\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \convdom\descf R \neq
+                \mathrm{Rl}\descf(\alpha \uparrow \alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}22{\cdot}41 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \supset : R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = \beta \mathrel{.} \supset_R \mathrel{.}
+                \convdom\descf R \neq \mathrm{Rl}\descf(\alpha \uparrow \alpha) :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}51 \mathrel{.} {\ast}73{\cdot}1] &amp; \qquad\qquad\qquad \supset : \sim\{\beta
+                \mathrel{\mathrm{sm}} \mathrm{Rl}\descf(\alpha \uparrow \alpha)\} :\mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·14, *22·41, *10·51, *73·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *106·52 -->
+    <p>
+        <md xml:id="star-106-52">
+            {\ast}\mathbf{106{\cdot}52}.\quad \vdash : \beta \subset t_0\descf\alpha \mathrel{.} \supset \mathrel{.}
+            \beta \mathrel{\sim\in} \mathrm{Nc}\descf t_{00}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}106{\cdot}51 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \sim\{\beta \mathrel{\mathrm{sm}} \mathrm{Rl}\descf(t_0\descf\alpha \uparrow t_0\descf\alpha)\}
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}54] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \sim\{\beta \mathrel{\mathrm{sm}}
+                t_{00}\descf\alpha\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}1] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \beta \mathrel{\sim\in}
+                \mathrm{Nc}\descf t_{00}\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *64·54 (Volume I, not in this book); *100·1 (star-100-1) -->
+    </p>
+    <!-- Original: *106·53 -->
+    <p>
+        <md xml:id="star-106-53">
+            {\ast}\mathbf{106{\cdot}53}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha)\descf t_{00}\descf\alpha = \Lambda
+            \qquad [{\ast}106{\cdot}52 \mathrel{.} {\ast}102{\cdot}6 \mathrel{.} {\ast}63{\cdot}371]
+        </md>
+        <!-- XREF: *63·371 (Volume I, not in this book); *102·6 (star-102-6) -->
+    </p>
+    <!-- Original: *106·54 -->
+    <p>
+        <md xml:id="star-106-54">
+            {\ast}\mathbf{106{\cdot}54}.\quad \vdash \mathrel{.} \mathrm{N}_0\mathrm{c}\descf t_{00}\descf\alpha
+            \mathrel{\sim\in} \mathrm{N}_{00}\mathrm{C}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}33 \mathrel{.} {\ast}103{\cdot}15 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{N}_{00}\mathrm{c}\descf\beta = \mathrm{N}_0\mathrm{c}\descf t_{00}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} \beta \mathrel{\mathrm{sm}} t_{00}\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}103{\cdot}12 \mathrel{.} ({\ast}106{\cdot}01) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{N}_{00}\mathrm{c}\descf\beta = \mathrm{N}_0\mathrm{c}\descf t_{00}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} t_{00}\descf\alpha \in t\descf t_{00}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}16 \mathrel{.} ({\ast}64{\cdot}01)] &amp; \qquad \supset \mathrel{.}
+                t\descf t\descf(t_0\descf\alpha \uparrow t_0\descf\alpha) = t\descf t\descf(t_0\descf\beta \uparrow
+                t_0\descf\beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}391] &amp; \qquad \supset \mathrel{.} t\descf(t_0\descf\alpha \uparrow t_0\descf\alpha) =
+                t\descf(t_0\descf\beta \uparrow t_0\descf\beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}3 \mathrel{.} ({\ast}64{\cdot}01)] &amp; \qquad \supset \mathrel{.} t_0\descf\alpha =
+                t_0\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}105] &amp; \qquad \supset \mathrel{.} \beta \subset t_0\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{N}_{00}\mathrm{c}\descf\beta =
+                \mathrm{N}_0\mathrm{c}\descf t_{00}\descf\alpha \mathrel{.} \supset \mathrel{.} \beta \in
+                \mathrm{Nc}\descf t_{00}\descf\alpha \mathrel{.} \beta \subset t_0\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}106{\cdot}52 \mathrel{.} \supset
+                \vdash \mathrel{.} (\beta) \mathrel{.} \mathrm{N}_{00}\mathrm{c}\descf\beta \neq
+                \mathrm{N}_0\mathrm{c}\descf t_{00}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}106{\cdot}13 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad \supset \vdash \mathrel{.}
+                \mathrm{N}_0\mathrm{c}\descf t_{00}\descf\alpha \mathrel{\sim\in} \mathrm{N}_{00}\mathrm{C} \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·16, *64·01, *63·391, *64·3, *63·105 (Volume I, not in this book); *100·33 (star-100-33); *103·15, *103·12 (star-103-15, star-103-12) -->
+    </p>
+    <!-- Original: *106·55 -->
+    <p>
+        <md xml:id="star-106-55">
+            {\ast}\mathbf{106{\cdot}55}.\quad \vdash \mathrel{.} \exists !\, \mathrm{N}_0\mathrm{C} - \mathrm{N}_{00}\mathrm{C}
+            \qquad [{\ast}106{\cdot}54]
+        </md>
     </p>
 </chapter>
