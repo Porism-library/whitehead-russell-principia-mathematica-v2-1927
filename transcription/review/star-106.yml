@@ -1,0 +1,26 @@
+entry: star-106
+decisions:
+  - pdf_page: 93
+    pdf_pages: [93, 95, 96, 97, 98]
+    where: "every \\sim in the entry (Λ ∼ε N₀₀C, ∼(∃x, y), ∼{...})"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde ∼ (e.g. *106·211 on PDF 95, 'Λ ∼ε N₀₀C'); \\sim is its plain reading. It is not a sign the conventions write another way, and it needs no new rule."
+  - pdf_page: 94
+    pdf_pages: [94, 96, 97]
+    where: "*106·02, *106·03 (PDF 94), *100·321 in *106·23 Dem. (PDF 96), *10·11·23·35 in *106·402 Dem. and *106·43 (PDF 97)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The point is missing from the type (worn or dropped), and the number is certain. The conventions keep star numbers in the form *106·02, with the raised point. Each place already has a comment saying what the page shows."
+  - pdf_page: 95
+    where: "*106·22, Dem., line [*64·16] labelled (2)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "Zoomed, the page clearly shows a semicolon after ≡, not a faint mark. The transcription had silently changed it to a colon. It is now kept as printed (≡ ;), with a comment calling it a misprint."
+summary: "The single real finding was a printed semicolon in *106·22 Dem. that had been mended into a colon; it is now kept as printed, with a misprint comment. The \\sim check and the supplied points in star numbers were rejected: the first is already right, and the conventions settle the second."
