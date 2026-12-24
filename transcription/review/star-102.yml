@@ -1,0 +1,16 @@
+entry: star-102
+decisions:
+  - pdf_page: 59
+    where: "every \\sim in the entry (e.g. PDF 59 'Similarly' line, PDF 66-67 *102·71, *102·72)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary Principia negation sign, a plain tilde ∼ (also in x ∼∈ β); \\sim is the right reading and no other sign could be confused with it, so no new book-wide rule is needed."
+  - pdf_page: 66
+    where: "Paragraph after *102·64, first line (\"part of Cantor's proof\")"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    note: "At 300 dpi the mark after 'of' is a tiny baseline speck, much smaller than the book's commas, and a comma makes no grammatical sense there. Kept the text without a comma and added an XML comment saying what the page shows."
+summary: "Two findings. The \\sim check is rejected because the page prints the plain tilde negation sign. The speck after 'of' on PDF 66 is read as ink, not a comma, and now has a comment saying so; the text did not change."
