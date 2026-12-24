@@ -24,6 +24,8 @@
             \usepackage{newunicodechar}
             \newunicodechar{ꓷ}{\reflectbox{\textup{D}}}
             \newunicodechar{♀}{\female}
+            \newunicodechar{ℵ}{\texorpdfstring{\ensuremath{\aleph}}{\stringℵ}}
+            \newunicodechar{₀}{\texorpdfstring{\ensuremath{{}_0}}{\string₀}}
             \newunicodechar{⥏}{\ensuremath{{\ooalign{$\upharpoonright$\cr$\downharpoonright$\cr}}}}
         </latex-image-preamble>
     </docinfo>
