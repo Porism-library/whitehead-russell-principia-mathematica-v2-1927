@@ -1,0 +1,10 @@
+entry: star-103
+decisions:
+  - pdf_page: 73
+    where: "*103·23 (and every other \\sim in the entry: *103·35, its proof text, the closing prose)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation sign, a tilde ~, before the membership ε ('Λ ~ε N₀C' in *103·23). \\sim inside \\mathrel{\\sim\\in} is the faithful rendering of 'not a member of'; no other glyph could be meant. conventions.md has no line for it yet, but there is nothing ambiguous here to rule on; a maintainer may add '~ (negation): \\sim' to conventions.md for completeness."
+summary: "The only finding (from the worker's checks: \\sim not named in the conventions) was rejected: the scan shows the negation tilde of 'Λ ~ε N₀C', correctly given as \\sim. The Claude reviewer reported no findings; the transcription is unchanged."
