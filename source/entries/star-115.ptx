@@ -2,7 +2,1389 @@
 <!-- Original: *115. Multiplicative classes and arithmetical classes -->
 <chapter xml:id="star-115" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Multiplicative classes and arithmetical classes</title>
+    <!-- page 130 (PDF 166) -->
+    <!-- The heading is printed "*115. MULTIPLICATIVE CLASSES AND ARITHMETICAL CLASSES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-115-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: ε_Δ is \epsilon_{\Delta}; membership ε is \in, but ε standing as a relation (R ⊂̇ ε, ε↾κ, -->
+    <!-- ε⇃“κ) is \epsilon; the triple inverted comma (D‘‘‘λ) is \tpldescf; the sign of *35 in (R“γ)↿R is -->
+    <!-- \upharpoonleft, ↾ is \upharpoonright; the barred down arrow of P⇃“α, ε⇃“κ is \downharpoonleft, as in -->
+    <!-- note-cardinal-correlators; the dotted inclusion of relations is \dot{\subset}; "≠" (printed ‡) is \neq. -->
+
+    <paragraphs xml:id="star-115-summary">
+        <title>Summary of <m>{\ast}115</m></title>
+        <p>
+            Whenever <m>\kappa</m> is a class of mutually exclusive classes,
+            <m>\epsilon_{\Delta}\descf\kappa</m> is similar to
+            <m>\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa</m>; hence
+            <md>
+                \Pi\mathrm{Nc}\descf\kappa = \mathrm{Nc}\descf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa .
+            </md>
+        </p>
+        <p>
+            Now <m>\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa</m> is of the same type as
+            <m>\kappa</m>; and when <m>\kappa</m> is a class of mutually exclusive classes,
+            <m>\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa</m> consists of all classes formed by
+            selecting one representative from each member of <m>\kappa</m>. It often happens that
+            <m>\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa</m> is easier to deal with than
+            <m>\epsilon_{\Delta}\descf\kappa</m>, hence when possible (<em>i.e.</em> when
+            <m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>), it is convenient to use
+            <m>\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa</m>, rather than
+            <m>\epsilon_{\Delta}\descf\kappa</m>, as the standard member of
+            <m>\Pi\mathrm{Nc}\descf\kappa</m>. We therefore put
+            <md>
+                \mathrm{Prod}\descf\kappa = \mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            We shall call <m>\mathrm{Prod}\descf\kappa</m> the <q>multiplicative class</q> of
+            <m>\kappa</m>.
+        </p>
+        <p>
+            The associative law,
+            <md>
+                \mathrm{Prod}\descf s\descf\kappa \mathrel{\mathrm{sm}} \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa ,
+            </md>
+            requires not merely <m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>, but also
+            <m>s\descf\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>. The combination of these two
+            hypotheses gives a completely disjointed class of classes of classes, <em>i.e.</em> a class
+            of classes of classes <m>\kappa</m> which can be obtained by dividing a given class
+            (<m>s\descf s\descf\kappa</m>) into mutually exclusive portions, and then dividing each of
+            those portions into mutually exclusive portions. For example, take a square (a class of
+            points) and divide it by horizontal lines, and then divide each of the resulting rectangles
+            by vertical lines; then the resulting rows of little rectangles form such a class, each row
+            of rectangles being one member of the class. Such a class we call an <q>arithmetical</q>
+            class, and denote by <q><m>\mathrm{Cls}^3\,\mathrm{arithm}</m>.</q>
+        </p>
+        <p>
+            The present number is concerned with the properties of multiplicative classes and
+            arithmetical classes. Some of these properties will be useful in dealing with
+            exponentiation.
+        </p>
+        <p>
+            The present number begins with various propositions concerning
+            <m>\mathrm{Prod}\descf\kappa</m> which are merely repetitions of previous propositions of
+            <m>{\ast}83</m><!-- XREF: *83, Volume I, not in this book -->,
+            <m>{\ast}84</m><!-- XREF: *84, Volume I, not in this book -->,
+            <m>{\ast}85</m><!-- XREF: *85, Volume I, not in this book --> or
+            <xref ref="star-113" text="custom"><m>{\ast}113</m></xref>. Thus we have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{115{\cdot}141}.\quad \vdash : \exists !\, \mathrm{Prod}\descf\kappa \mathrel{.}
+                    \supset \mathrel{.} s\descf\mathrm{Prod}\descf\kappa = s\descf\kappa
+                    &amp; \text{by } {\ast}83{\cdot}66,
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{115{\cdot}142}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\iota\descf\alpha
+                    = \iota\pldescf\alpha
+                    &amp; \text{by } {\ast}83{\cdot}7,
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{115{\cdot}143}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\iota\pldescf\alpha
+                    = \iota\descf\alpha
+                    &amp; \text{by } {\ast}83{\cdot}71,
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{115{\cdot}16}.\quad \vdash \mathrel{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl}
+                    \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\kappa \subset \mathrm{Nc}\descf\kappa
+                    &amp; \text{by } {\ast}100{\cdot}64,
+                </mrow>
+            </md>
+            <!-- XREF: *83·66, *83·7, *83·71 (Volume I, not in this book); star-100, *100·64 -->
+            and various other properties.
+        </p>
+        <!-- page 131 (PDF 167) -->
+        <p>
+            We then proceed to consider <m>\mathrm{Cls}^3\,\mathrm{arithm}</m>. We prove
+            <md>
+                {\ast}\mathbf{115{\cdot}22}.\quad \vdash :\mathrel{.} \kappa \in \mathrm{Cls}^3\,\mathrm{arithm}
+                \mathrel{.} \supset : s\pldescf\kappa \in \mathrm{Cls}^2\,\mathrm{excl} : \alpha, \beta \in \kappa
+                \mathrel{.} \exists !\, s\descf\alpha \cap s\descf\beta \mathrel{.} \supset_{\alpha, \beta}
+                \mathrel{.} \alpha = \beta
+            </md>
+            and <xref ref="star-115-23" text="custom"><m>{\ast}115{\cdot}23</m></xref> gives a similar
+            proposition substituting <q>Prod</q> for <m>s</m>.
+        </p>
+        <p>
+            After a few more propositions on <m>\mathrm{Cls}^3\,\mathrm{arithm}</m>, we proceed to the
+            associative law for Prod
+            (<xref ref="star-115-34" text="custom"><m>{\ast}115{\cdot}34</m></xref>), <em>i.e.</em>
+            <md>
+                \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa \mathrel{\mathrm{sm}} \mathrm{Prod}\descf s\descf\kappa .
+            </md>
+        </p>
+        <p>
+            (This proposition, <xref ref="star-115-34" text="custom"><m>{\ast}115{\cdot}34</m></xref>, also
+            states that, with the same hypothesis,
+            <m>\mathrm{Prod}\descf s\descf\kappa \mathrel{\mathrm{sm}} \epsilon_{\Delta}\descf s\descf\kappa</m>.)
+            Hence we have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{115{\cdot}35}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+                    \supset \mathrel{.} \mathrm{Nc}\descf\mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+                    &amp; = \mathrm{Nc}\descf\mathrm{Prod}\descf s\descf\kappa = \Pi\mathrm{Nc}\descf\mathrm{Prod}\pldescf\kappa
+                </mrow>
+                <mrow>
+                    &amp; = \Pi\mathrm{Nc}\descf\epsilon_{\Delta}\pldescf\kappa = \Pi\mathrm{Nc}\descf s\descf\kappa
+                </mrow>
+            </md>
+        </p>
+        <p>
+            We have also
+            <md>
+                {\ast}\mathbf{115{\cdot}42}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+                = \mathrm{D}\tpldescf\mathrm{Prod}\descf\epsilon_{\Delta}\pldescf\kappa
+                = \mathrm{D}\tpldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa
+            </md>
+            <md>
+                {\ast}\mathbf{115{\cdot}44}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Prod}\descf s\descf\kappa = s\pldescf\mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+            </md>
+        </p>
+        <p>
+            We have next to prove that if two classes of classes have double similarity, so have their
+            multiplicative classes. The proof is simple, since the double correlator is the same as for
+            the original classes, <em>i.e.</em>
+            <md>
+                {\ast}\mathbf{115{\cdot}502}.\quad \vdash : T \upharpoonright s\descf\lambda \in \kappa
+                \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda \mathrel{.} \supset \mathrel{.}
+                T \upharpoonright s\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}\descf\kappa)
+                \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\mathrm{Prod}\descf\lambda)
+            </md>
+            whence
+            <md>
+                {\ast}\mathbf{115{\cdot}51}.\quad \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda
+                \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}}
+                \mathrm{Prod}\descf\lambda
+            </md>
+            <!-- The page shows "*115 51", the point not visible; it is supplied. -->
+        </p>
+        <p>
+            The number ends with some propositions which result from
+            <m>{\ast}114{\cdot}64{\cdot}65</m><!-- XREF: star-114, *114·64·65 -->
+            and are analogous to them. One of these is used in the following number in proving
+            <m>\mu^{\varpi} \times_{\mathrm{c}} \nu^{\varpi} = (\mu \times_{\mathrm{c}} \nu)^{\varpi}</m>,
+            namely,
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{115{\cdot}6}.\quad \vdash : (R\pldescf\gamma) \upharpoonleft R, S \upharpoonright
+                    \gamma \in 1 \to 1 \mathrel{.} \gamma \subset \convdom\descf R \mathrel{.} \gamma \subset
+                    \convdom\descf S \mathrel{.} R\pldescf\gamma, S\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl}
+                    \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad \mathrm{Prod}\descf R\pldescf\gamma \times \mathrm{Prod}\descf S\pldescf\gamma
+                    \mathrel{\mathrm{sm}} \epsilon_{\Delta}\descf\hat{\mu}\,\{(\exists z) \mathrel{.} z \in \gamma
+                    \mathrel{.} \mu = R\descf z \times S\descf z\}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The subject of this number will be useful in dealing with exponentiation, since we shall
+            define <m>\mu^{\nu}</m> by means of
+            <m>\mathrm{Prod}\descf\alpha \underset{,,}{\downarrow} \pldescf\beta</m>, where
+            <m>\mu = \mathrm{N}_0\mathrm{c}\descf\alpha</m> and <m>\nu = \mathrm{N}_0\mathrm{c}\descf\beta</m>.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *115·01 -->
     <p>
-        Not yet transcribed (printed pages 130-137).
+        <md xml:id="star-115-01">
+            {\ast}\mathbf{115{\cdot}01}.\quad \mathrm{Prod}\descf\kappa = \mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa
+            \qquad \mathrm{Df}
+        </md>
+        <!-- The page shows "*115 01", the point not visible; it is supplied. -->
+    </p>
+    <!-- Original: *115·02 -->
+    <p>
+        <md xml:id="star-115-02">
+            {\ast}\mathbf{115{\cdot}02}.\quad \mathrm{Cls}^3\,\mathrm{arithm} = \hat{\kappa}\,(\kappa, s\descf\kappa
+            \in \mathrm{Cls}^2\,\mathrm{excl}) \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *115·1 -->
+    <p>
+        <md xml:id="star-115-1">
+            {\ast}\mathbf{115{\cdot}1}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\kappa
+            = \mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa \qquad [({\ast}115{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *115·101 -->
+    <p>
+        <md xml:id="star-115-101">
+            {\ast}\mathbf{115{\cdot}101}.\quad \vdash :\mathrel{.} \alpha \in \kappa \mathrel{.} \supset_{\alpha}
+            \mathrel{.} \varpi \cap \alpha \in 1 : \varpi \subset s\descf\kappa : \supset \mathrel{.}
+            \varpi \in \mathrm{Prod}\descf\kappa \qquad [{\ast}84{\cdot}411]
+        </md>
+        <!-- XREF: *84·411 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-11">
+                &amp; {\ast}\mathbf{115{\cdot}11}.\quad \vdash :: \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+                \supset :\mathrel{.} \varpi \in \mathrm{Prod}\descf\kappa \mathrel{.} \equiv : \alpha \in \kappa
+                \mathrel{.} \supset_{\alpha} \mathrel{.} \varpi \cap \alpha \in 1 : \varpi \subset s\descf\kappa
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}84{\cdot}412]
+            </mrow>
+        </md>
+        <!-- XREF: *84·412 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Owing to this proposition, <m>\mathrm{Prod}\descf\kappa</m> can be treated without any reference
+        to <m>\epsilon_{\Delta}\descf\kappa</m> whenever <m>\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>.
+    </p>
+    <!-- page 132 (PDF 168) -->
+    <!-- Original: *115·12 -->
+    <p>
+        <md xml:id="star-115-12">
+            {\ast}\mathbf{115{\cdot}12}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset
+            \mathrel{.} \mathrm{Prod}\descf\kappa \in \Pi\mathrm{Nc}\descf\kappa \mathrel{.} \mathrm{Prod}\descf\kappa
+            \mathrel{\mathrm{sm}} \epsilon_{\Delta}\descf\kappa \qquad [{\ast}84{\cdot}41]
+        </md>
+        <!-- XREF: *84·41 (Volume I, not in this book) -->
+    </p>
+    <p>
+        It is this proposition that makes the notation <m>\mathrm{Prod}\descf\kappa</m> appropriate for
+        the multiplicative class.
+    </p>
+    <!-- Original: *115·13 -->
+    <p>
+        <md xml:id="star-115-13">
+            {\ast}\mathbf{115{\cdot}13}.\quad \vdash : \alpha \cap \beta = \Lambda \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf(\iota\descf\alpha \cup \iota\descf\beta) \mathrel{\mathrm{sm}} (\alpha \times \beta)
+            \qquad [{\ast}113{\cdot}152]
+        </md>
+        <!-- XREF: star-113, *113·152 -->
+    </p>
+    <!-- Original: *115·131 -->
+    <p>
+        <md xml:id="star-115-131">
+            {\ast}\mathbf{115{\cdot}131}.\quad \vdash : \alpha \neq \beta \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf(\iota\descf\alpha \cup \iota\descf\beta) = C\pldescf(\alpha \times \beta)
+            \qquad [{\ast}113{\cdot}151]
+        </md>
+        <!-- The page shows "*115 131", the point not visible; it is supplied. -->
+        <!-- XREF: star-113, *113·151 -->
+    </p>
+    <!-- Original: *115·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-14">
+                &amp; {\ast}\mathbf{115{\cdot}14}.\quad \vdash :\mathrel{.} \kappa \cap \lambda = \Lambda \mathrel{.}
+                \vee \mathrel{.} s\descf\kappa \cap s\descf\lambda = \Lambda : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \varpi \in \mathrm{Prod}\descf(\kappa \cup \lambda) \mathrel{.} \equiv \mathrel{.}
+                (\exists \rho, \sigma) \mathrel{.} \rho \in \mathrm{Prod}\descf\kappa \mathrel{.} \sigma \in
+                \mathrm{Prod}\descf\lambda \mathrel{.} \varpi = \rho \cup \sigma
+            </mrow>
+            <mrow>
+                &amp; \qquad [{\ast}83{\cdot}64{\cdot}641]
+            </mrow>
+        </md>
+        <!-- XREF: *83·64, *83·641 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·141 -->
+    <p>
+        <md xml:id="star-115-141">
+            {\ast}\mathbf{115{\cdot}141}.\quad \vdash : \exists !\, \mathrm{Prod}\descf\kappa \mathrel{.} \supset
+            \mathrel{.} s\descf\mathrm{Prod}\descf\kappa = s\descf\kappa \qquad [{\ast}83{\cdot}66]
+        </md>
+        <!-- XREF: *83·66 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·142 -->
+    <p>
+        <md xml:id="star-115-142">
+            {\ast}\mathbf{115{\cdot}142}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\iota\descf\alpha
+            = \iota\pldescf\alpha \qquad [{\ast}83{\cdot}7]
+        </md>
+        <!-- XREF: *83·7 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·143 -->
+    <p>
+        <md xml:id="star-115-143">
+            {\ast}\mathbf{115{\cdot}143}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\iota\pldescf\alpha
+            = \iota\descf\alpha \qquad [{\ast}83{\cdot}71]
+        </md>
+        <!-- XREF: *83·71 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·144 -->
+    <p>
+        <md xml:id="star-115-144">
+            {\ast}\mathbf{115{\cdot}144}.\quad \vdash : \kappa \subset 1 \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf\kappa = \iota\descf s\descf\kappa \qquad [{\ast}83{\cdot}72]
+        </md>
+        <!-- XREF: *83·72 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·145 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-145">
+                &amp; {\ast}\mathbf{115{\cdot}145}.\quad \vdash :\mathrel{.} \kappa \in \mathrm{Cls}^2\,\mathrm{excl}
+                \mathrel{.} \alpha \in \kappa \mathrel{.} \mu \cap \alpha \in 1 \mathrel{.} \supset : \mu - \alpha
+                \in \mathrm{Prod}\descf(\kappa - \iota\descf\alpha) \mathrel{.} \equiv \mathrel{.} \mu \in
+                \mathrm{Prod}\descf\kappa
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}84{\cdot}422]
+            </mrow>
+        </md>
+        <!-- XREF: *84·422 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-15">
+                &amp; {\ast}\mathbf{115{\cdot}15}.\quad \vdash :\mathrel{.} \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl}
+                \mathrel{.} s\descf\kappa = s\descf\lambda \mathrel{.} \supset : \kappa \subset \mathrm{Prod}\descf\lambda
+                \mathrel{.} \equiv \mathrel{.} \lambda \subset \mathrm{Prod}\descf\kappa
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}84{\cdot}43]
+            </mrow>
+        </md>
+        <!-- XREF: *84·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·151 -->
+    <p>
+        <md xml:id="star-115-151">
+            {\ast}\mathbf{115{\cdot}151}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset
+            \mathrel{.} \epsilon_{\Delta}\descf s\descf\kappa = \dot{s}\pldescf\mathrm{Prod}\descf\epsilon_{\Delta}\pldescf\kappa
+            \qquad [{\ast}85{\cdot}28]
+        </md>
+        <!-- XREF: *85·28 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·152 -->
+    <p>
+        <md xml:id="star-115-152">
+            {\ast}\mathbf{115{\cdot}152}.\quad \vdash \mathrel{.} P_{\Delta}\descf\alpha \mathrel{\mathrm{sm}}
+            \mathrm{Prod}\descf P \downharpoonleft \pldescf\alpha \qquad [{\ast}85{\cdot}55]
+        </md>
+        <!-- XREF: *85·55 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·153 -->
+    <p>
+        <md xml:id="star-115-153">
+            {\ast}\mathbf{115{\cdot}153}.\quad \vdash \mathrel{.} \epsilon_{\Delta}\descf\kappa \mathrel{\mathrm{sm}}
+            \mathrm{Prod}\descf\epsilon \downharpoonleft \pldescf\kappa \qquad [{\ast}115{\cdot}152]
+        </md>
+    </p>
+    <!-- Original: *115·154 -->
+    <p>
+        <md xml:id="star-115-154">
+            {\ast}\mathbf{115{\cdot}154}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\epsilon \downharpoonleft
+            \pldescf\kappa \in \Pi\mathrm{Nc}\descf\kappa \qquad [{\ast}115{\cdot}153]
+        </md>
+    </p>
+    <!-- Original: *115·16 -->
+    <p>
+        <md xml:id="star-115-16">
+            {\ast}\mathbf{115{\cdot}16}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset
+            \mathrel{.} \mathrm{Prod}\descf\kappa \subset \mathrm{Nc}\descf\kappa \qquad [{\ast}100{\cdot}64]
+        </md>
+        <!-- XREF: star-100, *100·64 -->
+    </p>
+    <p>
+        The following proposition is used in the theory of well-ordered series
+        (<m>{\ast}250{\cdot}5</m><!-- XREF: Volume III, *250·5, not in this book -->).
+    </p>
+    <!-- Original: *115·17 -->
+    <p>
+        <md xml:id="star-115-17">
+            {\ast}\mathbf{115{\cdot}17}.\quad \vdash : \exists !\, \epsilon_{\Delta}\descf\mathrm{Cl\,ex}\descf\alpha
+            \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Cl\,ex}\descf\alpha = \iota\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} {\ast}115{\cdot}1 \mathrel{.} {\ast}37{\cdot}45
+                \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \exists !\,
+                \mathrm{Prod}\descf\mathrm{Cl\,ex}\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}60{\cdot}61 \mathrel{.} \mathrm{Fact} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} R \in 1 \to \mathrm{Cls} \mathrel{.} R \mathrel{\dot{\subset}} \epsilon
+                \mathrel{.} \convdom\descf R = \mathrm{Cl\,ex}\descf\alpha \mathrel{.} \supset : R \in 1 \to
+                \mathrm{Cls} \mathrel{.} R \mathrel{\dot{\subset}} \epsilon \mathrel{.} \iota\pldescf\alpha \subset
+                \convdom\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}15] &amp; \qquad\qquad\qquad\qquad \supset : x \in \alpha \mathrel{.} \supset_x
+                \mathrel{.} xR\,(\iota\descf x) :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}14] &amp; \qquad\qquad\qquad\qquad \supset : \alpha \subset \mathrm{D}\descf R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.}
+                \supset \mathrel{.} \mathrm{D}\descf R \subset s\descf\mathrm{Cl\,ex}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}60{\cdot}501] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{D}\descf R \subset \alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : R \in 1 \to \mathrm{Cls}
+                \mathrel{.} R \mathrel{\dot{\subset}} \epsilon \mathrel{.} \convdom\descf R = \mathrm{Cl\,ex}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R = \alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}115{\cdot}1 \mathrel{.} {\ast}80{\cdot}14 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prod}\descf\mathrm{Cl\,ex}\descf\alpha \subset \iota\descf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} {\ast}51{\cdot}4 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *80·14, *37·45, *60·61, *51·15, *33·14, *83·21, *60·501, *51·4 (Volume I, not in this book) -->
+    </p>
+    <!-- page 133 (PDF 169) -->
+    <!-- Original: *115·18 -->
+    <p>
+        <md xml:id="star-115-18">
+            {\ast}\mathbf{115{\cdot}18}.\quad \vdash \mathrel{.} t\descf\mathrm{Prod}\descf\kappa = t\descf\kappa
+            \qquad [{\ast}83{\cdot}81]
+        </md>
+        <!-- XREF: *83·81 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·2 -->
+    <p>
+        <md xml:id="star-115-2">
+            {\ast}\mathbf{115{\cdot}2}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \equiv
+            \mathrel{.} \kappa, s\descf\kappa \in \mathrm{Cls}^2\,\mathrm{excl} \qquad [({\ast}115{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *115·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-21">
+                &amp; {\ast}\mathbf{115{\cdot}21}.\quad \vdash :\mathrel{.} \kappa \in \mathrm{Cls}^3\,\mathrm{arithm}
+                \mathrel{.} \equiv : \alpha, \beta \in \kappa \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.}
+                \supset_{\alpha, \beta} \mathrel{.} \alpha = \beta :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \alpha, \beta \in \kappa \mathrel{.} \rho \in \alpha \mathrel{.} \sigma
+                \in \beta \mathrel{.} \exists !\, \rho \cap \sigma \mathrel{.} \supset_{\alpha, \beta, \rho, \sigma}
+                \mathrel{.} \rho = \sigma
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}115{\cdot}2 \mathrel{.} {\ast}84{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: *84·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·211 -->
+    <p>
+        <md xml:id="star-115-211">
+            {\ast}\mathbf{115{\cdot}211}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \alpha,
+            \beta \in \kappa \mathrel{.} \rho \in \alpha \mathrel{.} \sigma \in \beta \mathrel{.} \exists !\, \rho
+            \cap \sigma \mathrel{.} \supset \mathrel{.} \alpha = \beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \rho = \sigma \mathrel{.} \rho \in \alpha \mathrel{.} \sigma \in \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}13] &amp; \qquad\qquad \supset \mathrel{.} \rho \in \alpha \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}115{\cdot}21] &amp; \qquad\qquad \supset \mathrel{.} \alpha = \beta : \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·22 -->
+    <p>
+        <md xml:id="star-115-22">
+            {\ast}\mathbf{115{\cdot}22}.\quad \vdash :\mathrel{.} \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+            \supset : s\pldescf\kappa \in \mathrm{Cls}^2\,\mathrm{excl} : \alpha, \beta \in \kappa \mathrel{.}
+            \exists !\, s\descf\alpha \cap s\descf\beta \mathrel{.} \supset_{\alpha, \beta} \mathrel{.} \alpha = \beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}11 \mathrel{.} \supset \vdash : \exists !\, s\descf\alpha \cap
+                s\descf\beta \mathrel{.} \equiv \mathrel{.} (\exists x, \rho, \sigma) \mathrel{.} \rho \in \alpha
+                \mathrel{.} \sigma \in \beta \mathrel{.} x \in \rho \mathrel{.} x \in \sigma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}35] &amp; \qquad\qquad\qquad \equiv \mathrel{.} (\exists \rho, \sigma) \mathrel{.} \rho
+                \in \alpha \mathrel{.} \sigma \in \beta \mathrel{.} \exists !\, \rho \cap \sigma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}115{\cdot}211 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \alpha, \beta \in \kappa \mathrel{.} \exists !\,
+                s\descf\alpha \cap s\descf\beta \mathrel{.} \supset \mathrel{.} \alpha = \beta \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad \supset \mathrel{.} s\descf\alpha = s\descf\beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}84{\cdot}11 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·11, *10·35, *30·37, *84·11 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Observe that, although
+        <q><m>s\pldescf\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m></q> follows from
+        <md>
+            \text{“}\alpha, \beta \in \kappa \mathrel{.} \exists !\, s\descf\alpha \cap s\descf\beta \mathrel{.}
+            \supset_{\alpha, \beta} \mathrel{.} \alpha = \beta , \text{”}
+        </md>
+        <!-- The display is printed inside quotation marks; they are kept as characters in \text, since a display cannot stand in a q element. -->
+        the converse implication does not hold. If there were two different classes <m>\alpha</m> and
+        <m>\beta</m> having the same sum, we might have
+        <m>\exists !\, s\descf\alpha \cap s\descf\beta</m>, <em>i.e.</em> <m>\exists !\, s\descf\alpha</m>,
+        without having <m>\alpha = \beta</m>, in spite of
+        <q><m>s\pldescf\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m>.</q> In proofs, less use can be made
+        of <q><m>s\pldescf\kappa \in \mathrm{Cls}^2\,\mathrm{excl}</m></q> than of
+        <q><m>\alpha, \beta \in \kappa \mathrel{.} \exists !\, s\descf\alpha \cap s\descf\beta \mathrel{.}
+        \supset_{\alpha, \beta} \mathrel{.} \alpha = \beta</m>.</q> If
+        <m>\Lambda \mathrel{\sim\in} \kappa</m> or <m>\iota\descf\Lambda \mathrel{\sim\in} \kappa</m>, the
+        latter implies <m>s \upharpoonright \kappa \in 1 \to 1</m>.
+    </p>
+    <!-- Original: *115·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-23">
+                &amp; {\ast}\mathbf{115{\cdot}23}.\quad \vdash :\mathrel{.} \kappa \in \mathrm{Cls}^3\,\mathrm{arithm}
+                \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{Prod}\pldescf\kappa \in \mathrm{Cls}^2\,\mathrm{excl} : \alpha, \beta \in
+                \kappa \mathrel{.} \exists !\, \mathrm{Prod}\descf\alpha \cap \mathrm{Prod}\descf\beta \mathrel{.}
+                \supset_{\alpha, \beta} \mathrel{.} \alpha = \beta
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}62 \mathrel{.} \qquad \supset \vdash : \varpi \in
+                \mathrm{Prod}\descf\alpha \cap \mathrm{Prod}\descf\beta \mathrel{.} \supset \mathrel{.} \varpi \subset
+                s\descf\alpha \cap s\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}24{\cdot}58 \mathrel{.} \quad \supset \vdash : \varpi \in
+                \mathrm{Prod}\descf\alpha \cap \mathrm{Prod}\descf\beta \mathrel{.} \exists !\, \varpi \mathrel{.}
+                \supset \mathrel{.} \exists !\, s\descf\alpha \cap s\descf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}115{\cdot}22 \mathrel{.} \quad \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \alpha, \beta \in \kappa \mathrel{.} \varpi \in \mathrm{Prod}\descf\alpha \cap
+                \mathrm{Prod}\descf\beta \mathrel{.} \exists !\, \varpi \mathrel{.} \supset \mathrel{.} \alpha = \beta
+                \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}16 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :
+                \Lambda \in \mathrm{Prod}\descf\alpha \cap \mathrm{Prod}\descf\beta \mathrel{.} \supset \mathrel{.}
+                \alpha = \Lambda \mathrel{.} \beta = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \alpha, \beta \in \kappa \mathrel{.} \exists !\, \mathrm{Prod}\descf\alpha \cap
+                \mathrm{Prod}\descf\beta \mathrel{.} \supset \mathrel{.} \alpha = \beta \mathrel{.} \tag{5}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \mathrm{Prod}\descf\alpha = \mathrm{Prod}\descf\beta \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} {\ast}84{\cdot}11 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *83·62, *24·58, *83·16, *30·37, *84·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·24 -->
+    <p>
+        <md xml:id="star-115-24">
+            {\ast}\mathbf{115{\cdot}24}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \equiv
+            \mathrel{.} \epsilon \upharpoonright \kappa, \epsilon \upharpoonright s\descf\kappa \in \mathrm{Cls} \to 1
+            \qquad [{\ast}115{\cdot}2 \mathrel{.} {\ast}84{\cdot}14]
+        </md>
+        <!-- XREF: *84·14 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·25 -->
+    <p>
+        <md xml:id="star-115-25">
+            {\ast}\mathbf{115{\cdot}25}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset
+            \mathrel{.} \epsilon_{\Delta}\descf\kappa \subset 1 \to 1 \mathrel{.} \epsilon_{\Delta}\descf s\descf\kappa
+            \subset 1 \to 1 \qquad [{\ast}84{\cdot}3 \mathrel{.} {\ast}115{\cdot}2]
+        </md>
+        <!-- XREF: *84·3 (Volume I, not in this book) -->
+    </p>
+    <!-- page 134 (PDF 170) -->
+    <!-- Original: *115·26 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-26">
+                &amp; {\ast}\mathbf{115{\cdot}26}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \epsilon_{\Delta}\descf s\pldescf\kappa \subset 1 \to 1 \mathrel{.}
+                \epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa \subset 1 \to 1 \mathrel{.}
+                \epsilon_{\Delta}\descf\mathrm{Prod}\pldescf\kappa \subset 1 \to 1
+            </mrow>
+            <mrow>
+                &amp; \qquad [{\ast}84{\cdot}3 \mathrel{.} {\ast}115{\cdot}22 \mathrel{.} {\ast}84{\cdot}55 \mathrel{.}
+                {\ast}115{\cdot}23]
+            </mrow>
+        </md>
+        <!-- XREF: *84·3, *84·55 (Volume I, not in this book) -->
+    </p>
+    <p>
+        In the above proposition,
+        <m>\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa \subset 1 \to 1</m> does not require the
+        hypothesis <m>\kappa \in \mathrm{Cls}^3\,\mathrm{arithm}</m>, being true always. It is merely
+        included here for convenience of reference.
+    </p>
+    <!-- Original: *115·27 -->
+    <p>
+        <md xml:id="star-115-27">
+            {\ast}\mathbf{115{\cdot}27}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset
+            \mathrel{.} \kappa \subset \mathrm{Cls}^2\,\mathrm{excl} \qquad [{\ast}115{\cdot}2 \mathrel{.}
+            {\ast}84{\cdot}25 \mathrel{.} {\ast}40{\cdot}13]
+        </md>
+        <!-- XREF: *84·25, *40·13 (Volume I, not in this book) -->
+    </p>
+    <p>
+        We have now to prove the associative law for <q>Prod,</q> <em>i.e.</em>
+        <md>
+            \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf s\descf\kappa
+            \mathrel{\mathrm{sm}} \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa .
+        </md>
+    </p>
+    <p>
+        In virtue of <xref ref="star-115-12" text="custom"><m>{\ast}115{\cdot}12</m></xref>, we have only to
+        prove (under the hypothesis)
+        <md>
+            \epsilon_{\Delta}\descf s\descf\kappa \mathrel{\mathrm{sm}} \epsilon_{\Delta}\descf\mathrm{Prod}\pldescf\kappa
+        </md>
+        which, by <m>{\ast}85{\cdot}44</m><!-- XREF: *85·44, Volume I, not in this book -->, will follow from
+        <md>
+            \epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa \mathrel{\mathrm{sm}}
+            \epsilon_{\Delta}\descf\mathrm{Prod}\pldescf\kappa
+        </md>
+        which, by <m>{\ast}114{\cdot}52</m><!-- XREF: star-114, *114·52 -->, will follow from
+        <md>
+            \epsilon_{\Delta}\pldescf\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \mathrm{Prod}\pldescf\kappa .
+        </md>
+    </p>
+    <p>
+        Now
+        <md>
+            \mathrm{Prod}\pldescf\kappa = \mathrm{D}_{\epsilon}\pldescf\epsilon_{\Delta}\pldescf\kappa .
+        </md>
+    </p>
+    <p>
+        Thus the correlator which will give our proposition will be
+        <m>\mathrm{D} \upharpoonright s\descf\epsilon_{\Delta}\pldescf\kappa</m>. We have only to prove that
+        this is a <m>1 \to 1</m>, and the rest follows.
+    </p>
+    <!-- Original: *115·3 -->
+    <p>
+        <md xml:id="star-115-3">
+            {\ast}\mathbf{115{\cdot}3}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} R, S \in
+            s\descf\epsilon_{\Delta}\pldescf\kappa \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf S \mathrel{.}
+            \supset \mathrel{.} R = S
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}23 \mathrel{.} \supset \vdash : \kappa \in
+                \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \alpha, \beta \in \kappa \mathrel{.} R \in
+                \epsilon_{\Delta}\descf\alpha \mathrel{.} S \in \epsilon_{\Delta}\descf\beta \mathrel{.}
+                \mathrm{D}\descf R = \mathrm{D}\descf S \mathrel{.} \supset \mathrel{.} \alpha = \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}27 \mathrel{.} {\ast}84{\cdot}4 \mathrel{.} \supset \vdash :
+                \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \alpha \in \kappa \mathrel{.} R, S \in
+                \epsilon_{\Delta}\descf\alpha \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf S \mathrel{.}
+                \supset \mathrel{.} R = S \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \kappa \in
+                \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \alpha, \beta \in \kappa \mathrel{.} R \in
+                \epsilon_{\Delta}\descf\alpha \mathrel{.} S \in \epsilon_{\Delta}\descf\beta \mathrel{.}
+                \mathrm{D}\descf R = \mathrm{D}\descf S \mathrel{.} \supset \mathrel{.} R = S \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}10{\cdot}11{\cdot}23{\cdot}35 \mathrel{.}
+                {\ast}40{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *84·4, *10·11, *10·23, *10·35, *40·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·31 -->
+    <p>
+        <md xml:id="star-115-31">
+            {\ast}\mathbf{115{\cdot}31}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset
+            \mathrel{.} \mathrm{Prod}\pldescf\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \epsilon_{\Delta}\pldescf\kappa
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}3 \mathrel{.} {\ast}71{\cdot}55 \mathrel{.} {\ast}72{\cdot}13
+                \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D} \upharpoonright
+                s\descf\epsilon_{\Delta}\pldescf\kappa \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}431 \mathrel{.} \qquad\qquad\qquad \supset \vdash \mathrel{.}
+                s\descf\epsilon_{\Delta}\pldescf\kappa \subset \convdom\descf\mathrm{D} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}11 \mathrel{.} {\ast}115{\cdot}1 \mathrel{.} \qquad\quad
+                \supset \vdash \mathrel{.} \mathrm{Prod}\pldescf\kappa
+                = \mathrm{D}_{\epsilon}\pldescf\epsilon_{\Delta}\pldescf\kappa \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}111{\cdot}402 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·55, *72·13, *33·431, *37·11 (Volume I, not in this book); star-111, *111·402 -->
+    </p>
+    <!-- Original: *115·32 -->
+    <p>
+        <md xml:id="star-115-32">
+            {\ast}\mathbf{115{\cdot}32}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset
+            \mathrel{.} \epsilon_{\Delta}\descf\mathrm{Prod}\pldescf\kappa \mathrel{\mathrm{sm}}
+            \epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa \qquad [{\ast}115{\cdot}31 \mathrel{.}
+            {\ast}114{\cdot}52]
+        </md>
+        <!-- XREF: star-114, *114·52 -->
+    </p>
+    <!-- Original: *115·33 -->
+    <p>
+        <md xml:id="star-115-33">
+            {\ast}\mathbf{115{\cdot}33}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset
+            \mathrel{.} \epsilon_{\Delta}\descf\mathrm{Prod}\pldescf\kappa \mathrel{\mathrm{sm}}
+            \epsilon_{\Delta}\descf s\descf\kappa \qquad [{\ast}115{\cdot}32 \mathrel{.} {\ast}85{\cdot}44]
+        </md>
+        <!-- XREF: *85·44 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·34 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-34">
+                &amp; {\ast}\mathbf{115{\cdot}34}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa \mathrel{\mathrm{sm}}
+                \mathrm{Prod}\descf s\descf\kappa \mathrel{.} \mathrm{Prod}\descf s\descf\kappa \mathrel{\mathrm{sm}}
+                \epsilon_{\Delta}\descf s\descf\kappa
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}115{\cdot}33{\cdot}12{\cdot}23]
+            </mrow>
+        </md>
+        <!-- The page has a small stray mark after "Cls³" ("Cls³'arithm"); not transcribed. -->
+    </p>
+    <p>
+        This proposition gives the associative law for <q>Prod.</q>
+    </p>
+    <p>
+        The following proposition embodies the last three propositions.
+    </p>
+    <!-- page 135 (PDF 171) -->
+    <!-- Original: *115·35 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-35">
+                &amp; {\ast}\mathbf{115{\cdot}35}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad \mathrm{Nc}\descf\mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+                = \mathrm{Nc}\descf\mathrm{Prod}\descf s\descf\kappa = \Pi\mathrm{Nc}\descf\mathrm{Prod}\pldescf\kappa
+                = \Pi\mathrm{Nc}\descf\epsilon_{\Delta}\pldescf\kappa = \Pi\mathrm{Nc}\descf s\descf\kappa
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}115{\cdot}34{\cdot}33{\cdot}32]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        In connection with <m>\mathrm{Prod}\descf s\descf\kappa</m> and
+        <m>\mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa</m>, there remain two propositions of
+        sufficient interest to deserve proof, namely
+        <md>
+            <mrow>
+                &amp; \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Prod}\descf s\descf\kappa = s\pldescf\mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+            </mrow>
+            <mrow>
+                \text{and} \quad &amp; \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+                = \mathrm{D}\tpldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa .
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Of these, the first is deduced from the second, while the second is proved by means of
+        <m>{\ast}114{\cdot}51</m><!-- XREF: star-114, *114·51 -->, putting <m>\mathrm{D}</m> for the
+        <m>T</m> which appears in that proposition, and <m>\epsilon_{\Delta}\pldescf\kappa</m> for the
+        <m>\lambda</m> of that proposition.
+    </p>
+    <!-- Original: *115·4 -->
+    <p>
+        <md xml:id="star-115-4">
+            {\ast}\mathbf{115{\cdot}4}.\quad \vdash : T \upharpoonright s\descf\lambda \in 1 \to 1 \mathrel{.}
+            s\descf\lambda \subset \convdom\descf T \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf T\tpldescf\lambda
+            = T\tpldescf\mathrm{Prod}\descf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}111{\cdot}14 \mathrel{.} {\ast}37{\cdot}103 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \kappa = T\tpldescf\lambda \mathrel{.} \supset \mathrel{.} T \upharpoonright
+                s\descf\lambda \in \kappa \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}114{\cdot}51 \mathrel{.} {\ast}73{\cdot}142] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                \epsilon_{\Delta}\descf\kappa = (T \parallel \breve{T}_{\epsilon})\pldescf\epsilon_{\Delta}\descf\lambda
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}115{\cdot}1 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf T\tpldescf\lambda
+                = \mathrm{D}\pldescf(T \parallel \breve{T}_{\epsilon})\pldescf\epsilon_{\Delta}\descf\lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}321{\cdot}231 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                \mathrm{D}\descf(T \mid R \mid \breve{T}_{\epsilon}) = \mathrm{D}\descf(T \mid R)
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}32] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = T\pldescf\mathrm{D}\descf R \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}43{\cdot}112 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                \mathrm{D}\pldescf(T \parallel \breve{T}_{\epsilon})\pldescf\epsilon_{\Delta}\descf\lambda
+                = T\tpldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}115{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = T\tpldescf\mathrm{Prod}\descf\lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page shows "*37 321·231", the first point not visible; it is supplied. -->
+        <!-- XREF: *37·103, *73·142, *37·321, *37·231, *37·32, *43·112 (Volume I, not in this book); star-111, *111·14; star-114, *114·51 -->
+    </p>
+    <!-- Original: *115·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-41">
+                &amp; {\ast}\mathbf{115{\cdot}41}.\quad \vdash :\mathrel{.} R, S \in s\descf\lambda \mathrel{.}
+                \mathrm{D}\descf R = \mathrm{D}\descf S \mathrel{.} \supset_{R, S} \mathrel{.} R = S : \supset \mathrel{.}
+                \mathrm{Prod}\descf\mathrm{D}\tpldescf\lambda = \mathrm{D}\tpldescf\mathrm{Prod}\descf\lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \left[{\ast}115{\cdot}4\,\frac{\mathrm{D}}{T} \mathrel{.} {\ast}71{\cdot}55
+                \mathrel{.} {\ast}72{\cdot}13\right]
+            </mrow>
+        </md>
+        <!-- XREF: *71·55, *72·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-42">
+                &amp; {\ast}\mathbf{115{\cdot}42}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+                = \mathrm{D}\tpldescf\mathrm{Prod}\descf\epsilon_{\Delta}\pldescf\kappa
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \mathrm{D}\tpldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}1 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+                = \mathrm{Prod}\descf\mathrm{D}\tpldescf\epsilon_{\Delta}\pldescf\kappa \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}3{\cdot}41 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{D}\tpldescf\epsilon_{\Delta}\pldescf\kappa
+                = \mathrm{D}\tpldescf\mathrm{Prod}\descf\epsilon_{\Delta}\pldescf\kappa \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}115{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \mathrm{D}\tpldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *115·43 -->
+    <p>
+        <md xml:id="star-115-43">
+            {\ast}\mathbf{115{\cdot}43}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset
+            \mathrel{.} \mathrm{Prod}\descf s\descf\kappa
+            = s\pldescf\mathrm{D}\tpldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}1 \mathrel{.} {\ast}85{\cdot}28 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf s\descf\kappa
+                = \mathrm{D}\pldescf\dot{s}\pldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}43] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = s\pldescf\mathrm{D}\tpldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\epsilon_{\Delta}\pldescf\kappa
+                : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *85·28, *41·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·44 -->
+    <p>
+        <md xml:id="star-115-44">
+            {\ast}\mathbf{115{\cdot}44}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset
+            \mathrel{.} \mathrm{Prod}\descf s\descf\kappa = s\pldescf\mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa
+            \qquad [{\ast}115{\cdot}43{\cdot}42]
+        </md>
+    </p>
+    <p>
+        The following proposition is a lemma for
+        <xref ref="star-115-46" text="custom"><m>{\ast}115{\cdot}46</m></xref>.
+    </p>
+    <!-- page 136 (PDF 172) -->
+    <!-- Original: *115·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-45">
+                &amp; {\ast}\mathbf{115{\cdot}45}.\quad \vdash :\mathrel{.} \alpha, \beta \in \kappa \mathrel{.} \exists !\,
+                s\descf\alpha \cap s\descf\beta \mathrel{.} \supset_{\alpha, \beta} \mathrel{.} \alpha = \beta : \supset
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (s \mid \mathrm{D}) \upharpoonright \epsilon_{\Delta}\descf\kappa \in 1 \to 1
+                \mathrel{.} s \upharpoonright \mathrm{Prod}\descf\kappa \in 1 \to 1
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}2 \mathrel{.} {\ast}40{\cdot}13 \mathrel{.} \supset \vdash : R \in
+                \epsilon_{\Delta}\descf\kappa \mathrel{.} \alpha \in \kappa \mathrel{.} \supset \mathrel{.}
+                R\descf\alpha \subset s\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}2 \mathrel{.} {\ast}33{\cdot}43 \mathrel{.} \supset \vdash : R \in
+                \epsilon_{\Delta}\descf\kappa \mathrel{.} \alpha \in \kappa \mathrel{.} \supset \mathrel{.}
+                R\descf\alpha \subset s\descf\mathrm{D}\descf R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : R \in \epsilon_{\Delta}\descf\kappa \mathrel{.} \alpha \in \kappa \mathrel{.} x \in
+                (s\descf\mathrm{D}\descf R \cap s\descf\alpha) \mathrel{.} \supset \mathrel{.} (\exists \beta)
+                \mathrel{.} \beta \in \kappa \mathrel{.} x \in R\descf\beta \mathrel{.} x \in s\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \beta) \mathrel{.} \beta
+                \in \kappa \mathrel{.} x \in R\descf\beta \mathrel{.} x \in s\descf\beta \mathrel{.} x \in
+                s\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} R \in
+                \epsilon_{\Delta}\descf\kappa \mathrel{.} \alpha \in \kappa \mathrel{.} \supset : x \in
+                (s\descf\mathrm{D}\descf R \cap s\descf\alpha) \mathrel{.} \supset \mathrel{.} (\exists \beta)
+                \mathrel{.} x \in R\descf\beta \mathrel{.} \beta = \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \in
+                R\descf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : R \in \epsilon_{\Delta}\descf\kappa \mathrel{.} \alpha \in \kappa
+                \mathrel{.} \supset \mathrel{.} R\descf\alpha = s\descf\mathrm{D}\descf R \cap s\descf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} R, S
+                \in \epsilon_{\Delta}\descf\kappa \mathrel{.} s\descf\mathrm{D}\descf R = s\descf\mathrm{D}\descf S
+                \mathrel{.} \supset : \alpha \in \kappa \mathrel{.} \supset_{\alpha} \mathrel{.} R\descf\alpha
+                = S\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}45 \mathrel{.} {\ast}80{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :
+                R = S :\mathrel{.} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; [{\ast}71{\cdot}55 \mathrel{.} {\ast}72{\cdot}13{\cdot}161] \supset :\mathrel{.} (s \mid \mathrm{D})
+                \upharpoonright \epsilon_{\Delta}\descf\kappa \in 1 \to 1 \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} {\ast}37{\cdot}63 \mathrel{.} {\ast}115{\cdot}1 \mathrel{.}
+                {\ast}30{\cdot}37 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mu, \nu \in
+                \mathrm{Prod}\descf\kappa \mathrel{.} s\descf\mu = s\descf\nu \mathrel{.} \supset \mathrel{.} \mu = \nu :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}55 \mathrel{.} {\ast}72{\cdot}161] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :
+                s \upharpoonright \mathrm{Prod}\descf\kappa \in 1 \to 1 \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (7) \mathrel{.} (8) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *83·2, *40·13, *33·43, *83·23, *13·195, *33·45, *80·14, *71·55, *72·13, *72·161, *37·63, *30·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·46 -->
+    <p>
+        <md xml:id="star-115-46">
+            {\ast}\mathbf{115{\cdot}46}.\quad \vdash : \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset
+            \mathrel{.} s \upharpoonright \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}141 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \alpha, \beta \in \kappa \mathrel{.} \exists !\, s\descf\mathrm{Prod}\descf\alpha \cap
+                s\descf\mathrm{Prod}\descf\beta \mathrel{.} \supset \mathrel{.} \exists !\, s\descf\alpha \cap
+                s\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}115{\cdot}22 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \kappa \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} \supset : \alpha, \beta
+                \in \kappa \mathrel{.} \exists !\, s\descf\mathrm{Prod}\descf\alpha \cap s\descf\mathrm{Prod}\descf\beta
+                \mathrel{.} \supset \mathrel{.} \alpha = \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset
+                \mathrel{.} \mathrm{Prod}\descf\alpha = \mathrm{Prod}\descf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}63] &amp; \qquad\qquad \supset : \mu, \nu \in \mathrm{Prod}\pldescf\kappa \mathrel{.}
+                \exists !\, s\descf\mu \cap s\descf\nu \mathrel{.} \supset \mathrel{.} \mu = \nu :
+            </mrow>
+            <mrow>
+                [{\ast}115{\cdot}45] &amp; \qquad\qquad \supset : s \upharpoonright
+                \mathrm{Prod}\descf\mathrm{Prod}\pldescf\kappa \in 1 \to 1 :\mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *30·37, *37·63 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition is used in dealing with products in relation-arithmetic
+        (<m>{\ast}174{\cdot}42</m><!-- XREF: star-174, *174·42 -->).
+    </p>
+    <!-- Original: *115·5 -->
+    <p>
+        <md xml:id="star-115-5">
+            {\ast}\mathbf{115{\cdot}5}.\quad \vdash : T \upharpoonright s\descf\lambda \in \kappa
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf\kappa = T_{\epsilon}\pldescf\mathrm{Prod}\descf\lambda \qquad [{\ast}115{\cdot}4
+            \mathrel{.} {\ast}111{\cdot}14]
+        </md>
+        <!-- XREF: star-111, *111·14 -->
+    </p>
+    <!-- Original: *115·501 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-501">
+                &amp; {\ast}\mathbf{115{\cdot}501}.\quad \vdash : T \upharpoonright s\descf\lambda \in \kappa
+                \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda \mathrel{.} \exists !\,
+                \mathrm{Prod}\descf\lambda \mathrel{.} \supset \mathrel{.} T \upharpoonright s\descf\lambda \in
+                (\mathrm{Prod}\descf\kappa) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}}
+                (\mathrm{Prod}\descf\lambda)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}115{\cdot}5{\cdot}141 \mathrel{.} {\ast}111{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: star-111, *111·14 -->
+    </p>
+    <!-- Original: *115·502 -->
+    <p>
+        <md xml:id="star-115-502">
+            {\ast}\mathbf{115{\cdot}502}.\quad \vdash : T \upharpoonright s\descf\lambda \in \kappa
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda \mathrel{.} \supset \mathrel{.}
+            T \upharpoonright s\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}\descf\kappa)
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\mathrm{Prod}\descf\lambda)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}75 \mathrel{.} \supset \vdash : {\sim}\exists !\,
+                \mathrm{Prod}\descf\lambda \mathrel{.} \supset \mathrel{.} T \upharpoonright s\descf\mathrm{Prod}\descf\lambda
+                = \dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}5 \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \mathrm{Prod}\descf\lambda \mathrel{.} \supset \mathrel{.}
+                \mathrm{Prod}\descf\kappa = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}29 \mathrel{.} {\ast}40{\cdot}21] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                s\descf\mathrm{Prod}\descf\kappa = (T \upharpoonright s\descf\mathrm{Prod}\descf\lambda)\pldescf
+                s\descf\mathrm{Prod}\descf\lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}72{\cdot}1 \mathrel{.} (2) \mathrel{.} {\ast}115{\cdot}5
+                \mathrel{.} {\ast}111{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \mathrm{Prod}\descf\lambda \mathrel{.} \supset
+                \mathrel{.} T \upharpoonright \dot{s}\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}\descf\kappa)
+                \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\mathrm{Prod}\descf\lambda) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}115{\cdot}501{\cdot}141 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed: line (3) has a dotted ṡ ("T ↾ ṡ‘Prod‘λ") where the proposition has s; the dot is clear on the page. -->
+        <!-- XREF: *35·75, *37·29, *40·21, *72·1 (Volume I, not in this book); star-111, *111·1 -->
+    </p>
+    <!-- page 137 (PDF 173) -->
+    <!-- Original: *115·51 -->
+    <p>
+        <md xml:id="star-115-51">
+            {\ast}\mathbf{115{\cdot}51}.\quad \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.} \supset
+            \mathrel{.} \mathrm{Prod}\descf\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \mathrm{Prod}\descf\lambda
+            \qquad [{\ast}115{\cdot}502]
+        </md>
+    </p>
+    <p>
+        The above propositions show how, in certain respects, <m>\mathrm{Prod}\descf\kappa</m> is more
+        convenient than <m>\epsilon_{\Delta}\descf\kappa</m>. We cannot have
+        <m>\epsilon_{\Delta}\descf\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \epsilon_{\Delta}\descf\lambda</m>,
+        because <m>\epsilon_{\Delta}\descf\kappa</m> is a class of <em>relations</em>, not a class of
+        classes; and the correlator of <m>\epsilon_{\Delta}\descf\kappa</m> and
+        <m>\epsilon_{\Delta}\descf\lambda</m> is by no means so simple a function of the correlator of
+        <m>\kappa</m> and <m>\lambda</m> as
+        <m>T_{\epsilon} \upharpoonright \mathrm{Prod}\descf\lambda</m>, which correlates
+        <m>\mathrm{Prod}\descf\kappa</m> and <m>\mathrm{Prod}\descf\lambda</m>, in virtue of
+        <xref ref="star-115-502" text="custom"><m>{\ast}115{\cdot}502</m></xref>.
+    </p>
+    <p>
+        The following propositions are a continuation of those given in
+        <m>{\ast}114{\cdot}601</m><!-- XREF: star-114, *114·601 --> ff.
+    </p>
+    <!-- Original: *115·6 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-6">
+                &amp; {\ast}\mathbf{115{\cdot}6}.\quad \vdash : (R\pldescf\gamma) \upharpoonleft R, S \upharpoonright
+                \gamma \in 1 \to 1 \mathrel{.} \gamma \subset \convdom\descf R \mathrel{.} \gamma \subset
+                \convdom\descf S \mathrel{.} R\pldescf\gamma, S\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl}
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{Prod}\descf R\pldescf\gamma \times \mathrm{Prod}\descf S\pldescf\gamma
+                \mathrel{\mathrm{sm}} \epsilon_{\Delta}\descf\hat{\mu}\,\{(\exists z) \mathrel{.} z \in \gamma
+                \mathrel{.} \mu = R\descf z \times S\descf z\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}12 \mathrel{.} {\ast}113{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf R\pldescf\gamma \times
+                \mathrm{Prod}\descf S\pldescf\gamma \mathrel{\mathrm{sm}} \epsilon_{\Delta}\descf R\pldescf\gamma
+                \times \epsilon_{\Delta}\descf S\pldescf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}114{\cdot}64 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·13; star-114, *114·64 -->
+    </p>
+    <!-- Original: *115·601 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-601">
+                &amp; {\ast}\mathbf{115{\cdot}601}.\quad \vdash : (R\pldescf\gamma) \upharpoonleft R, S \upharpoonright
+                \gamma \in 1 \to 1 \mathrel{.} \gamma \subset \convdom\descf R \mathrel{.} \gamma \subset
+                \convdom\descf S \mathrel{.} R\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \hat{\mu}\,\{(\exists z) \mathrel{.} z \in \gamma \mathrel{.} \mu = R\descf z
+                \times S\descf z\} \in \mathrm{Cls}^2\,\mathrm{excl}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}19 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset :
+            </mrow>
+            <mrow>
+                &amp; z, w \in \gamma \mathrel{.} \exists !\, (R\descf z \times S\descf z) \cap (R\descf w \times
+                S\descf w) \mathrel{.} \supset \mathrel{.} \exists !\, R\descf z \cap R\descf w \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}84{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.}
+                R\descf z = R\descf w \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}74{\cdot}53 \mathrel{.} {\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                \supset \mathrel{.} z = w \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.}
+                R\descf z \times S\descf z = R\descf w \times S\descf w \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}84{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page shows "[*30 37]" in the last bracket, the point not visible; it is supplied. -->
+        <!-- XREF: *84·11, *74·53, *30·37 (Volume I, not in this book); star-113, *113·19 -->
+    </p>
+    <!-- Original: *115·602 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-602">
+                &amp; {\ast}\mathbf{115{\cdot}602}.\quad \vdash : (R\pldescf\gamma) \upharpoonleft R, S \upharpoonright
+                \gamma \in 1 \to 1 \mathrel{.} \gamma \subset \convdom\descf R \mathrel{.} \gamma \subset
+                \convdom\descf S \mathrel{.} S\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \hat{\mu}\,\{(\exists z) \mathrel{.} z \in \gamma \mathrel{.} \mu = R\descf z
+                \times S\descf z\} \in \mathrm{Cls}^2\,\mathrm{excl}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}115{\cdot}601]
+            </mrow>
+        </md>
+        <!-- The page shows "*115 601", the point not visible; it is supplied. -->
+    </p>
+    <!-- Original: *115·61 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-61">
+                &amp; {\ast}\mathbf{115{\cdot}61}.\quad \vdash :\mathrel{.} (R\pldescf\gamma) \upharpoonleft R, S
+                \upharpoonright \gamma \in 1 \to 1 \mathrel{.} \gamma \subset \convdom\descf R \mathrel{.} \gamma
+                \subset \convdom\descf S \mathrel{.} R\pldescf\gamma \cap S\pldescf\gamma = \Lambda :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R\pldescf\gamma \in \mathrm{Cls}^3\,\mathrm{excl} \mathrel{.} \vee \mathrel{.}
+                S\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl} : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \epsilon_{\Delta}\descf(R\pldescf\gamma \cup S\pldescf\gamma) \mathrel{\mathrm{sm}}
+                \mathrm{Prod}\descf\hat{\mu}\,\{(\exists z) \mathrel{.} z \in \gamma \mathrel{.} \mu = R\descf z
+                \times S\descf z\}
+            </mrow>
+            <mrow>
+                &amp; \qquad [{\ast}115{\cdot}601{\cdot}602{\cdot}12 \mathrel{.} {\ast}114{\cdot}65]
+            </mrow>
+        </md>
+        <!-- As printed: "R“γ ∈ Cls³ excl", with a clear superscript 3, where the neighbouring propositions have Cls². -->
+        <!-- The page shows "[*115 601·602·12", the first point not visible; it is supplied.  The "sm" is worn ("sın"). -->
+        <!-- XREF: star-114, *114·65 -->
+    </p>
+    <!-- Original: *115·62 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-62">
+                &amp; {\ast}\mathbf{115{\cdot}62}.\quad \vdash : (R\pldescf\gamma) \upharpoonleft R, S \upharpoonright
+                \gamma \in 1 \to 1 \mathrel{.} \gamma \subset \convdom\descf R \mathrel{.} \gamma \subset
+                \convdom\descf S \mathrel{.} R\pldescf\gamma \cap S\pldescf\gamma = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (R\pldescf\gamma \cup S\pldescf\gamma) \in \mathrm{Cls}^2\,\mathrm{excl}
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{Prod}\descf(R\pldescf\gamma \cup S\pldescf\gamma) \mathrel{\mathrm{sm}}
+                \mathrm{Prod}\descf\hat{\mu}\,\{(\exists z) \mathrel{.} z \in \gamma \mathrel{.} \mu = R\descf z
+                \times S\descf z\}
+            </mrow>
+            <mrow>
+                &amp; \qquad [{\ast}115{\cdot}61{\cdot}12 \mathrel{.} {\ast}84{\cdot}25]
+            </mrow>
+        </md>
+        <!-- The page shows "*84 25", the point not visible; it is supplied. -->
+        <!-- XREF: *84·25 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *115·63 -->
+    <p>
+        <md>
+            <mrow xml:id="star-115-63">
+                &amp; {\ast}\mathbf{115{\cdot}63}.\quad \vdash : (R\pldescf\gamma) \upharpoonleft R, S \upharpoonright
+                \gamma \in 1 \to 1 \mathrel{.} \gamma \subset \convdom\descf R \mathrel{.} \gamma \subset
+                \convdom\descf S \mathrel{.} R\pldescf\gamma, S\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl}
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad \mathrm{Prod}\descf R\pldescf\gamma \times \mathrm{Prod}\descf S\pldescf\gamma
+                \mathrel{\mathrm{sm}} \mathrm{Prod}\descf\hat{\mu}\,\{(\exists z) \mathrel{.} z \in \gamma
+                \mathrel{.} \mu = R\descf z \times S\descf z\}
+            </mrow>
+            <mrow>
+                &amp; \qquad [{\ast}115{\cdot}6{\cdot}601{\cdot}12]
+            </mrow>
+        </md>
+        <!-- The page shows "*115 63", the point not visible; it is supplied. -->
     </p>
 </chapter>
