@@ -468,9 +468,9 @@
                 [{\ast}37{\cdot}63] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : S \in \mathrm{Cnv}\pldescf\lambda
                 \mathrel{.} \supset_S \mathrel{.} S \mathrel{\dot{\subset}} t\descf\alpha \uparrow t_0\descf\alpha :
             </mrow>
-            <!-- The page prints a mark like a semicolon after this ≡ (zoomed at 600 dpi): read as a colon, like the lines above. -->
+            <!-- Misprint kept as printed: the page clearly prints a semicolon after this ≡, where the lines above have a colon. -->
             <mrow>
-                [{\ast}64{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad \equiv : \mathrm{Cnv}\pldescf\lambda \subset
+                [{\ast}64{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad \equiv ; \mathrm{Cnv}\pldescf\lambda \subset
                 t\descf(t\descf\alpha \uparrow t_0\descf\alpha) \tag{2}
             </mrow>
             <mrow>
