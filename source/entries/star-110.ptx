@@ -158,11 +158,12 @@
         <p>
             This proposition requires no hypothesis, because, if <m>\mu</m> and <m>\nu</m> are not both
             cardinals, <m>\mu +_{\mathrm{c}} \nu = \Lambda</m>, and <m>\Lambda</m> is a cardinal, by
-            <m>{\ast}102{\cdot}74</m><!-- XREF: *102·74 (star-102-74) -->.
+            <xref ref="star-102-74" text="custom"><m>{\ast}102{\cdot}74</m></xref>.
         </p>
         <p>
             Our next set of propositions
             (<xref ref="star-110-5" text="custom"><m>{\ast}110{\cdot}5</m></xref><mdash/><xref ref="star-110-57" text="custom"><m>{\cdot}57</m></xref>)
+            <!-- The page shows "*110·5— 57", a space and no visible point before 57; the point is supplied as in the other ranges. -->
             are concerned with the permutative and associative laws, which are
             <xref ref="star-110-51" text="custom"><m>{\ast}110{\cdot}51</m></xref> and
             <xref ref="star-110-56" text="custom"><m>{\ast}110{\cdot}56</m></xref> respectively.
@@ -1064,7 +1065,7 @@
             \mathrm{N}_{00}\mathrm{c}\descf\beta = \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta
             \qquad [{\ast}106{\cdot}21 \mathrel{.} {\ast}110{\cdot}34]
         </md>
-        <!-- XREF: *106·21 (star-106, not yet transcribed) -->
+        <!-- XREF: *106·21 (star-106-21) -->
     </p>
     <p>
         Similar propositions will hold generally for <em>ascending</em> cardinals.
@@ -1229,12 +1230,12 @@
         It will be observed that the following proposition
         (<xref ref="star-110-42" text="custom"><m>{\ast}110{\cdot}42</m></xref>) requires no
         hypothesis. This is owing to <xref ref="star-110-4" text="custom"><m>{\ast}110{\cdot}4</m></xref>
-        and <m>{\ast}102{\cdot}74</m><!-- XREF: *102·74 (star-102-74) -->.
+        and <xref ref="star-102-74" text="custom"><m>{\ast}102{\cdot}74</m></xref>.
     </p>
-    <!-- Original: *110·42 (printed "110·42." without the asterisk; written with it, as everywhere else) -->
+    <!-- Original: 110·42 (misprint kept as printed: the number lacks its asterisk on the page) -->
     <p>
         <md xml:id="star-110-42">
-            {\ast}\mathbf{110{\cdot}42}.\quad \vdash \mathrel{.} \mu +_{\mathrm{c}} \nu \in \mathrm{NC}
+            \mathbf{110{\cdot}42}.\quad \vdash \mathrel{.} \mu +_{\mathrm{c}} \nu \in \mathrm{NC}
         </md>
     </p>
     <p>
@@ -1983,7 +1984,7 @@
         when they are asserted to be equal, this must hold in <em>any</em> type, and therefore, in
         particular, in that type for which we have <m>\alpha \in \mathrm{Nc}\descf\alpha</m>,
         <em>i.e.</em> for <m>\mathrm{N}_0\mathrm{c}\descf\alpha</m>. This is why the use of
-        <m>{\ast}100{\cdot}3</m><!-- XREF: *100·3 (star-100-3) --> is legitimate.
+        <xref ref="star-100-3" text="custom"><m>{\ast}100{\cdot}3</m></xref> is legitimate.
     </p>
     <!-- Original: *110·72 -->
     <p>

@@ -1,0 +1,39 @@
+entry: star-110
+decisions:
+  - pdf_page: 109
+    where: "Summary, 'Our next set of propositions (*110·5—57)' (printed page 73)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints '*110·5— 57' with a space and no visible point before 57. The point is kept, as in the other ranges, and a comment now says what the page shows."
+  - pdf_page: 109
+    where: "Summary, 'Λ is a cardinal, by *102·74'; PDF 115 'owing to *110·4 and *102·74'; PDF 119 'the use of *100·3 is legitimate'"
+    pdf_pages: [109, 115, 119]
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-102 and star-100 are transcribed and contain the targets star-102-74 and star-100-3. Under conventions.md these prose references are now xrefs with the printed words as custom text, and their XREF comments are removed."
+  - pdf_page: 113
+    where: "every \\sim in the entry (e.g. *110·251, Dem. (2))"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation tilde ∼ of Principia, as in ∼(∃ ! μ⁽¹⁾ . ∃ ! ν⁽¹⁾). \\sim is its natural form and no other glyph is confused with it, so no new rule is needed."
+  - pdf_page: 114
+    where: "*110·351, XREF comment after the display (printed page 78)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "star-106 is now transcribed with xml:id star-106-21. The citation sits inside mathematics, so it stays a comment, but the comment no longer says 'not yet transcribed'."
+  - pdf_page: 115
+    where: "heading of *110·42 (printed page 79)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints '110·42.' with no asterisk. The asterisk had been added. The number is now kept as printed, with a comment marking the misprint (conventions: printed numbers kept as printed)."
+summary: "Four of the five findings were fixed, all minor: three cross-entry prose references became xrefs (and one stale XREF comment was updated), the asterisk added to '110·42' was removed so the misprint stays as printed, and the point supplied in '·57' now has a comment. The worker check's \\sim finding was rejected: the sign is the negation tilde."
