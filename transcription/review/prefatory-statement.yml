@@ -1,0 +1,32 @@
+entry: prefatory-statement
+decisions:
+  - pdf_page: 13
+    pdf_pages: [13, 15]
+    where: "every \\sim in the entry (list of constants on PDF 13; '~∃ ! Nc (Kl)‘Kl²' on PDF 15)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde ~, Principia's negation sign, and \\sim is its standard transcription. The conventions do not name it, but it is not confused with any other glyph, so no rule is needed."
+  - pdf_page: 15
+    where: "I. General Observations on Types, after the display 'Nc‘Cl‘t₀‘α ∩ t‘α = Λ,'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "On the page, 'and this holds whatever the type of α may be' starts flush left after the display, so it continues the paragraph. I joined the two paragraphs and moved the footnote's target id (prefatory-statement-exact-principle) from the split-off p to the display itself, so the 'next page' xref still resolves on PDF 15."
+  - pdf_page: 22
+    where: "II. Formal Numbers, last paragraph, '*104·21 . *106 21·211·212·213'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the page has a plain space, no point, between 106 and 21. The transcription had supplied the point. It is now kept as printed ({\\ast}106\\ 21), with a comment marking it as a misprint for *106·21."
+  - pdf_page: 32
+    where: "V. Some Important Principles, 'Thus this is a particular case of *100 42.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The zoom shows '*100 42' with a space and no point. The transcription had supplied the point. It is now kept as printed ({\\ast}100\\ 42), with a comment marking it as a misprint for *100·42."
+summary: "All three reviewer findings were real and are fixed. Two missing points in star numbers (PDF 22, 32) are now kept as printed with misprint comments, and a paragraph split after a display on PDF 15 is joined, with the footnote target moved to the display. The checks' \\sim finding is rejected because ~ is the book's negation sign."

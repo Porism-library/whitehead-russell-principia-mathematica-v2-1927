@@ -237,11 +237,9 @@
             Thus <m>\mathrm{Nc}\descf\mathrm{Kl} = \Lambda</m> can be proved in the lowest type in which it is significant,
             and disproved in any other. The difficulty, however, is avoided if Indiv is
             replaced by a variable <m>\alpha</m>, and Kl by <m>\mathrm{Cl}\descf t_0\descf\alpha</m>. Then we have
-            <md>
+            <md xml:id="prefatory-statement-exact-principle">
                 \mathrm{Nc}\descf\mathrm{Cl}\descf t_0\descf\alpha \cap t\descf\alpha = \Lambda,
             </md>
-        </p>
-        <p xml:id="prefatory-statement-exact-principle">
             and this holds whatever the type of <m>\alpha</m> may be. Thus in order that our
             principle about lower and higher types may be true, it is necessary that any
             relation there may be between two types occurring in a proposition should be
@@ -660,7 +658,7 @@
             in Nc or in some other symbol, to be homogeneous. Proofs which apply to any
             arithmetical adjustment of types start by dealing with this standard type,
             and then by the use of
-            <m>{\ast}104{\cdot}21 \mathrel{.} {\ast}106{\cdot}21{\cdot}211{\cdot}212{\cdot}213</m><!-- PDF 22: the point between "106" and "21" does not show on the page (a space); supplied. --><!-- XREF: *104·21 in star-104; *106·21·211·212·213 in star-106 -->
+            <m>{\ast}104{\cdot}21 \mathrel{.} {\ast}106\ 21{\cdot}211{\cdot}212{\cdot}213</m><!-- As printed: a space, no point, between "106" and "21" (misprint for *106·21). --><!-- XREF: *104·21 in star-104; *106·21·211·212·213 in star-106 -->
             the extension is made
             to the adjacent higher classical and relational types. We then <q>see</q> that by
             the analogy of symbolism this extension can always be formally proved at each
@@ -1370,9 +1368,9 @@
                 </md>
             </p>
             <p>
-                Thus this is a particular case of <m>{\ast}100{\cdot}42</m>. Such deductions can be made
+                Thus this is a particular case of <m>{\ast}100\ 42</m>. Such deductions can be made
                 in general without any explicit formal statement.
-                <!-- PDF 32: the point of "*100·42" here does not show on the page (a space); supplied. -->
+                <!-- As printed: "*100 42", a space and no point (misprint for *100·42). -->
             </p>
             <!-- Run-in italic head: Ambiguity of NC (with NC upright). -->
             <p xml:id="prefatory-statement-ambiguity-nc">
