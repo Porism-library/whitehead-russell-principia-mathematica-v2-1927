@@ -1,0 +1,10 @@
+entry: star-104
+decisions:
+  - pdf_page: 80
+    where: "every \\sim in the entry (e.g. *104·251, Λ ∼∈ N¹C)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's tilde negation sign (∼∈, 'is not a member of'); \\sim inside \\mathrel{\\sim\\in} is the right rendering of that glyph, used the same way in the book's other entries. It is not a new sign and needs no change."
+summary: "The reviewer found no errors. The one automated check (an unnamed \\sim) is the book's ordinary negation sign ∼, correctly transcribed, so it is rejected and the entry is unchanged."
