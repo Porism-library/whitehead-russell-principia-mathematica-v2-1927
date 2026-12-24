@@ -2,7 +2,1559 @@
 <!-- Original: *104. Ascending cardinals -->
 <chapter xml:id="star-104" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Ascending cardinals</title>
+    <!-- page 41 (PDF 77) -->
+    <!-- The heading is printed "*104. ASCENDING CARDINALS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-104-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; each display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+
+    <paragraphs xml:id="star-104-summary">
+        <title>Summary of <m>{\ast}104</m></title>
+        <p>
+            In this number we have to consider cardinals derived from a relation of
+            similarity which goes from the type of <m>\alpha</m> to that of <m>t\descf\alpha</m>,
+            or to that of <m>t^2\descf\alpha</m>. The propositions to be proved can be extended,
+            by a mere repetition of the proofs, to <m>t^3\descf\alpha</m>, <m>t^4\descf\alpha</m>,
+            etc. This extension must, however, be made afresh in each instance; we cannot prove
+            that it can be made generally, because mathematical induction cannot be applied to
+            the series
+            <md>
+                t_0\descf\alpha,\ t\descf\alpha,\ t^2\descf\alpha,\ t^3\descf\alpha,\ \ldots .
+            </md>
+        </p>
+        <p>
+            Ascending cardinals, though less important than homogeneous cardinals, yet have
+            considerable importance in arithmetic, because
+            <m>\mathrm{Nc}\descf\alpha \times \mathrm{Nc}\descf\beta</m> and
+            <m>(\mathrm{Nc}\descf\alpha)^{\mathrm{Nc}\descf\beta}</m> are defined as the
+            cardinals of classes of higher types than those of <m>\alpha</m> and <m>\beta</m>,
+            and the same applies to the product of the cardinals of members of a class of
+            classes. In these cases, however, we also need cardinals of relational types, which
+            will be dealt with in <xref ref="star-106" text="custom"><m>{\ast}106</m></xref>.
+        </p>
+        <p>
+            We have to deal, in this number, with three different sets of notions, namely
+            <md>
+                {\ast}\mathbf{104{\cdot}01}.\quad \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+                \cap t\descf t\descf\alpha \qquad \mathrm{Df}
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}02}.\quad \mathrm{N}^1\mathrm{C} = \mathrm{D}\descf\mathrm{N}^1\mathrm{c}
+                \qquad \mathrm{Df}
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}03}.\quad \mu^{(1)} = \mathrm{sm}\pldescf\mu \cap t\descf\mu
+                \qquad \mathrm{Df}
+            </md>
+            with similar definitions of <m>\mathrm{N}^2\mathrm{c}\descf\alpha</m>, etc. Thus
+            <m>\mathrm{N}^1\mathrm{c}\descf\alpha</m> consists of all classes similar to
+            <m>\alpha</m> but of the next higher type, <em>i.e.</em> it is the cardinal number of
+            <m>\alpha</m> in the type next above that of <m>\mathrm{N}_0\mathrm{c}\descf\alpha</m>;
+            <m>\mathrm{N}^1\mathrm{C}</m> is the class of all such cardinals as
+            <m>\mathrm{N}^1\mathrm{c}\descf\alpha</m>, and is a typically ambiguous symbol, though
+            <m>\mathrm{N}^1\mathrm{c}\descf\alpha</m> is typically definite when <m>\alpha</m> is
+            given; <m>\mu^{(1)}</m> (if <m>\mu</m> is a cardinal which is not null) is the
+            <q>same</q> cardinal in the next higher type, so that, <em>e.g.</em>, if <m>\mu</m> is
+            1 determined as consisting of unit classes of <em>individuals</em>, <m>\mu^{(1)}</m>
+            will be 1 determined as consisting of unit classes of classes of individuals. (When
+            <m>\mu</m> is not an existent cardinal, <m>\mu^{(1)}</m> is unimportant.)
+        </p>
+        <p>
+            The following are the most useful propositions in the present number:
+            <md>
+                {\ast}\mathbf{104{\cdot}12}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+                \gamma \in \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \supset \mathrel{.}
+                \gamma \in \mathrm{N}^2\mathrm{c}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}2}.\quad \vdash \mathrel{.} \iota\pldescf\alpha \in \mathrm{N}^1\mathrm{c}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}21}.\quad \vdash \mathrel{.} \exists !\, \mathrm{N}^1\mathrm{c}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}24}.\quad \vdash : \mu = \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \supset
+                \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\alpha = \mathrm{N}_0\mathrm{c}\descf\hat{\beta}
+                \{(\exists y) \mathrel{.} y \in \alpha \mathrel{.} \beta = \iota\descf x \cup \iota\descf y\}
+            </md>
+            <!-- The page prints "*104.25" with a low point, where the other numbers have a raised one. -->
+            <md>
+                {\ast}\mathbf{104{\cdot}25}.\quad \vdash \mathrel{.} \mathrm{N}^1\mathrm{C} \subset \mathrm{N}_0\mathrm{C}
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}26}.\quad \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \supset
+                \mathrel{.} \mu^{(1)} = \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\alpha = \mathrm{N}^1\mathrm{c}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}265}.\quad \vdash \mathrel{.} \mu^{(1)} = \mathrm{sm}_{\mu}\pldescf\mu
+            </md>
+            <!-- page 42 (PDF 78) -->
+            <md>
+                {\ast}\mathbf{104{\cdot}27}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC} \mathrel{.} \supset :
+                \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \equiv \mathrel{.} \mu^{(1)} = \mathrm{N}^1\mathrm{c}\descf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}35}.\quad \vdash \mathrel{.} \mathrm{N}^2\mathrm{C} \subset \mathrm{N}^1\mathrm{C}
+                \mathrel{.} \mathrm{N}^2\mathrm{C} \subset \mathrm{N}_0\mathrm{C}
+            </md>
+            <md>
+                {\ast}\mathbf{104{\cdot}43}.\quad \vdash : t\descf\alpha = t\descf\beta \mathrel{.} \supset \mathrel{.}
+                (\exists \gamma, \delta) \mathrel{.} \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+                \delta \in \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short horizontal rule is printed here, between the summary and *104·01. -->
+
+    <!-- Original: *104·01 -->
     <p>
-        Not yet transcribed (printed pages 41-49).
+        <md xml:id="star-104-01">
+            {\ast}\mathbf{104{\cdot}01}.\quad \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+            \cap t\descf t\descf\alpha \qquad \mathrm{Df}
+        </md>
     </p>
+    <p>
+        This defines the cardinal number of <m>\alpha</m> in the next type above that of
+        <m>\mathrm{N}_0\mathrm{c}\descf\alpha</m>; thus <m>\mathrm{N}^1\mathrm{c}\descf\alpha</m>
+        consists of all classes similar to <m>\alpha</m> and of the next type above that of
+        <m>\alpha</m>.
+    </p>
+    <!-- Original: *104·011 -->
+    <p>
+        <md xml:id="star-104-011">
+            {\ast}\mathbf{104{\cdot}011}.\quad \mathrm{N}^2\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha
+            \cap t\descf t^2\descf\alpha \qquad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        Similar definitions are to be assumed for <m>\mathrm{N}^3\mathrm{c}\descf\alpha</m>, etc.
+    </p>
+    <!-- Original: *104·02 -->
+    <p>
+        <md xml:id="star-104-02">
+            {\ast}\mathbf{104{\cdot}02}.\quad \mathrm{N}^1\mathrm{C} = \mathrm{D}\descf\mathrm{N}^1\mathrm{c}
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        <m>\mathrm{N}^1\mathrm{C}</m>, like <m>\mathrm{N}_0\mathrm{C}</m>, is typically ambiguous;
+        but <m>\mathrm{N}^1\mathrm{C}\,(\alpha)</m> is typically definite.
+    </p>
+    <!-- Original: *104·021 -->
+    <p>
+        <md xml:id="star-104-021">
+            {\ast}\mathbf{104{\cdot}021}.\quad \mathrm{N}^2\mathrm{C} = \mathrm{D}\descf\mathrm{N}^2\mathrm{c}
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        Similar definitions are to be assumed for <m>\mathrm{N}^3\mathrm{C}</m>, etc.
+    </p>
+    <!-- Original: *104·03 -->
+    <p>
+        <md xml:id="star-104-03">
+            {\ast}\mathbf{104{\cdot}03}.\quad \mu^{(1)} = \mathrm{sm}\pldescf\mu \cap t\descf\mu
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        Here, if <m>\mu</m> is a cardinal, <m>\mu^{(1)}</m> is the same cardinal in the next
+        higher type. For example, if <m>\mu</m> is couples of individuals, <m>\mu^{(1)}</m> is
+        couples of classes of individuals.
+    </p>
+    <!-- Original: *104·031 -->
+    <p>
+        <md xml:id="star-104-031">
+            {\ast}\mathbf{104{\cdot}031}.\quad \mu^{(2)} = \mathrm{sm}\pldescf\mu \cap t^2\descf\mu
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        Similar definitions are to be assumed for <m>\mu^{(3)}</m>, etc.
+    </p>
+    <!-- Original: *104·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-1">
+                &amp; {\ast}\mathbf{104{\cdot}1}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t\descf\alpha
+                \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \subset t\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}63{\cdot}5 \mathrel{.} ({\ast}104{\cdot}01)]
+            </mrow>
+        </md>
+        <!-- XREF: *63·5 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·101 -->
+    <p>
+        <md xml:id="star-104-101">
+            {\ast}\mathbf{104{\cdot}101}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \subset t\descf\alpha
+            \qquad [{\ast}100{\cdot}31 \mathrel{.} {\ast}104{\cdot}1]
+        </md>
+        <!-- XREF: *100·31 (star-100-31) -->
+    </p>
+    <!-- Original: *104·102 -->
+    <p>
+        <md xml:id="star-104-102">
+            {\ast}\mathbf{104{\cdot}102}.\quad \vdash \mathrel{.} \mathrm{N}^1\mathrm{c}\descf\alpha =
+            \mathrm{Nc}\,(t\descf\alpha)\descf\alpha = \mathrm{Nc}\,\{(t\descf\alpha)_{\alpha}\}\descf\alpha
+            \qquad [{\ast}102{\cdot}6 \mathrel{.} ({\ast}104{\cdot}01)]
+        </md>
+        <!-- XREF: *102·6 (star-102, not yet transcribed) -->
+    </p>
+    <!-- Original: *104·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-11">
+                &amp; {\ast}\mathbf{104{\cdot}11}.\quad \vdash : \beta \in \mathrm{N}^2\mathrm{c}\descf\alpha \mathrel{.}
+                \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t^2\descf\alpha
+                \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \subset t^2\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}63{\cdot}5 \mathrel{.} ({\ast}104{\cdot}011)]
+            </mrow>
+        </md>
+        <!-- XREF: *63·5 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·111 -->
+    <p>
+        <md xml:id="star-104-111">
+            {\ast}\mathbf{104{\cdot}111}.\quad \vdash : \beta \in \mathrm{N}^2\mathrm{c}\descf\alpha \mathrel{.}
+            \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \beta \subset t^2\descf\alpha
+            \qquad [{\ast}100{\cdot}31 \mathrel{.} {\ast}104{\cdot}11]
+        </md>
+        <!-- XREF: *100·31 (star-100-31) -->
+    </p>
+    <!-- Original: *104·112 -->
+    <p>
+        <md xml:id="star-104-112">
+            {\ast}\mathbf{104{\cdot}112}.\quad \vdash \mathrel{.} \mathrm{N}^2\mathrm{c}\descf\alpha =
+            \mathrm{Nc}\,(t^2\descf\alpha)\descf\alpha = \mathrm{Nc}\,\{(t^2\descf\alpha)_{\alpha}\}\descf\alpha
+            \qquad [{\ast}102{\cdot}6 \mathrel{.} ({\ast}104{\cdot}011)]
+        </md>
+        <!-- XREF: *102·6 (star-102, not yet transcribed) -->
+    </p>
+    <!-- Original: *104·12 -->
+    <p>
+        <md xml:id="star-104-12">
+            {\ast}\mathbf{104{\cdot}12}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            \gamma \in \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \supset \mathrel{.}
+            \gamma \in \mathrm{N}^2\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \beta \in t\descf t\descf\alpha \mathrel{.}
+                \gamma \in \mathrm{Nc}\descf\beta \mathrel{.} \gamma \in t\descf t\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}32] &amp; \qquad\qquad\qquad \supset \mathrel{.} \gamma \in \mathrm{Nc}\descf\alpha
+                \mathrel{.} \beta \in t\descf t\descf\alpha \mathrel{.} \gamma \in t\descf t\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}16] &amp; \qquad\qquad\qquad \supset \mathrel{.} \gamma \in \mathrm{Nc}\descf\alpha
+                \mathrel{.} t\descf\beta = t\descf t\descf\alpha \mathrel{.} \gamma \in t\descf t\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12] &amp; \qquad\qquad\qquad \supset \mathrel{.} \gamma \in \mathrm{Nc}\descf\alpha
+                \mathrel{.} \gamma \in t\descf t\descf t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}11] &amp; \qquad\qquad\qquad \supset \mathrel{.} \gamma \in
+                \mathrm{N}^2\mathrm{c}\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·16, *13·12 (Volume I, not in this book); *100·32 (star-100-32) -->
+    </p>
+
+    <!-- page 43 (PDF 79) -->
+    <!-- Original: *104·121 -->
+    <p>
+        <md xml:id="star-104-121">
+            {\ast}\mathbf{104{\cdot}121}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            \gamma \in \mathrm{N}^2\mathrm{c}\descf\alpha \mathrel{.} \supset \mathrel{.}
+            \gamma \in \mathrm{N}^1\mathrm{c}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}102{\cdot}112 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \beta \in \mathrm{Nc}\,\{(t\descf\alpha)_{\alpha}\}\descf\alpha \mathrel{.}
+                \gamma \in \mathrm{Nc}\,\{(t^2\descf\alpha)_{\alpha}\}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}41] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \gamma \in
+                \mathrm{Nc}\,\{(t^2\descf\alpha)_{t\descf\alpha}\}\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}1 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \beta \in t\descf t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}16] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} t\descf\beta = t\descf t\descf\alpha
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [({\ast}65{\cdot}11)] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\,\{(t^2\descf\alpha)_{t\descf\alpha}\} = \mathrm{Nc}\,\{(t\descf\beta)_{\beta}\} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}104{\cdot}102 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·16, *65·11 (Volume I, not in this book); *102·41 (star-102, not yet transcribed) -->
+    </p>
+    <!-- Original: *104·122 -->
+    <p>
+        <md xml:id="star-104-122">
+            {\ast}\mathbf{104{\cdot}122}.\quad \vdash : \beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            \supset \mathrel{.} \mathrm{N}^1\mathrm{c}\descf\beta = \mathrm{N}^2\mathrm{c}\descf\alpha
+            \qquad [{\ast}104{\cdot}12{\cdot}121]
+        </md>
+    </p>
+    <!-- Original: *104·123 -->
+    <p>
+        <md xml:id="star-104-123">
+            {\ast}\mathbf{104{\cdot}123}.\quad \vdash : \mathrm{N}_0\mathrm{c}\descf\beta = \mathrm{N}^1\mathrm{c}\descf\alpha
+            \mathrel{.} \supset \mathrel{.} \mathrm{N}^1\mathrm{c}\descf\beta = \mathrm{N}^2\mathrm{c}\descf\alpha
+            \qquad [{\ast}104{\cdot}122 \mathrel{.} {\ast}103{\cdot}26]
+        </md>
+        <!-- XREF: *103·26 (star-103-26) -->
+    </p>
+    <!-- Original: *104·13 -->
+    <p>
+        <md xml:id="star-104-13">
+            {\ast}\mathbf{104{\cdot}13}.\quad \vdash : \mu \in \mathrm{N}^1\mathrm{C} \mathrel{.} \equiv \mathrel{.}
+            (\exists \alpha) \mathrel{.} \mu = \mathrm{N}^1\mathrm{c}\descf\alpha
+            \qquad [{\ast}100{\cdot}22 \mathrel{.} {\ast}71{\cdot}41 \mathrel{.} ({\ast}104{\cdot}02)]
+        </md>
+        <!-- XREF: *71·41 (Volume I, not in this book); *100·22 (star-100-22) -->
+    </p>
+    <!-- Original: *104·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-14">
+                &amp; {\ast}\mathbf{104{\cdot}14}.\quad \vdash : \delta \in \mu^{(1)} \mathrel{.} \equiv \mathrel{.}
+                (\exists \gamma) \mathrel{.} \gamma \in \mu \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.}
+                \delta \in t\descf\mu \mathrel{.} \equiv \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \in \mu
+                \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \delta \subset t\descf\gamma
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}37{\cdot}1 \mathrel{.} {\ast}63{\cdot}22 \mathrel{.} ({\ast}104{\cdot}03)]
+            </mrow>
+        </md>
+        <!-- XREF: *37·1, *63·22 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·141 -->
+    <p>
+        <md xml:id="star-104-141">
+            {\ast}\mathbf{104{\cdot}141}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \mathrel{.}
+            \supset \mathrel{.} \mu^{(1)} \in \mathrm{NC}
+            \qquad [{\ast}100{\cdot}52]
+        </md>
+        <!-- XREF: *100·52 (star-100-52) -->
+    </p>
+    <p>
+        When the hypothesis <q><m>\exists !\, \mu</m></q> is omitted, this proposition is still
+        true, but with a difference. <em>E.g.</em> let us put
+        <md>
+            \mu = \mathrm{Nc}\,(\alpha)\descf t\descf\alpha .
+        </md>
+        <!-- The not-equal sign is printed as = crossed by a vertical stroke; written \neq. -->
+        Then <m>\mu = \Lambda \mathrel{.} \mu^{(1)} = \Lambda</m>. Thus
+        <m>\mu^{(1)} \neq \mathrm{Nc}\,(t\descf\alpha)\descf t\descf\alpha</m>. But we still have
+        <md>
+            \mu^{(1)} = \mathrm{Nc}\,(t\descf\alpha)\descf t^2\descf\alpha .
+        </md>
+        Thus <m>\mu^{(1)} \in \mathrm{NC}</m>, but <m>\mu^{(1)}</m> is not the same cardinal as
+        <m>\mu</m> in a higher type, <em>i.e.</em> there are classes whose cardinal in one type is
+        <m>\mu</m>, but whose cardinal in the next higher type is not <m>\mu^{(1)}</m>.
+    </p>
+    <!-- Original: *104·142 -->
+    <p>
+        <md xml:id="star-104-142">
+            {\ast}\mathbf{104{\cdot}142}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \mathrel{.}
+            \supset \mathrel{.} \mu^{(2)} \in \mathrm{NC}
+            \qquad [{\ast}100{\cdot}52]
+        </md>
+        <!-- XREF: *100·52 (star-100-52) -->
+    </p>
+    <!-- Original: *104·15 -->
+    <p>
+        <md xml:id="star-104-15">
+            {\ast}\mathbf{104{\cdot}15}.\quad \vdash : \mu \in \mathrm{N}^2\mathrm{C} \mathrel{.} \equiv \mathrel{.}
+            (\exists \alpha) \mathrel{.} \mu = \mathrm{N}^2\mathrm{c}\descf\alpha
+            \qquad [{\ast}100{\cdot}22 \mathrel{.} {\ast}71{\cdot}41 \mathrel{.} ({\ast}104{\cdot}021)]
+        </md>
+        <!-- XREF: *71·41 (Volume I, not in this book); *100·22 (star-100-22) -->
+    </p>
+    <!-- Original: *104·2 -->
+    <p>
+        <md xml:id="star-104-2">
+            {\ast}\mathbf{104{\cdot}2}.\quad \vdash \mathrel{.} \iota\pldescf\alpha \in \mathrm{N}^1\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}621 \mathrel{.} \supset \vdash : x \in \alpha \mathrel{.}
+                \supset_x \mathrel{.} \iota\descf x \in t\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}61] &amp; \quad \supset \vdash \mathrel{.} \iota\pldescf\alpha \subset t\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}100{\cdot}6 \mathrel{.} {\ast}104{\cdot}1 \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·621, *37·61 (Volume I, not in this book); *100·6 (star-100-6) -->
+    </p>
+    <!-- Original: *104·201 -->
+    <p>
+        <md xml:id="star-104-201">
+            {\ast}\mathbf{104{\cdot}201}.\quad \vdash : \beta \in \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+            \supset \mathrel{.} \iota\pldescf\beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}^1\mathrm{c}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}31{\cdot}321 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}103{\cdot}11 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \beta \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}16] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} t\descf\alpha = t\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} t\descf t\descf\alpha =
+                t\descf t\descf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} ({\ast}104{\cdot}01) \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}^1\mathrm{c}\descf\beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·16, *30·37 (Volume I, not in this book); *100·31·321 (star-100-31, star-100-321); *103·11 (star-103-11) -->
+    </p>
+
+    <!-- page 44 (PDF 80) -->
+    <!-- Original: *104·21 -->
+    <p>
+        <md xml:id="star-104-21">
+            {\ast}\mathbf{104{\cdot}21}.\quad \vdash \mathrel{.} \exists !\, \mathrm{N}^1\mathrm{c}\descf\alpha
+            \qquad [{\ast}104{\cdot}2]
+        </md>
+    </p>
+    <p>
+        It follows from this proposition that <em>ascending</em> cardinals are never null. The
+        proof has to be made separately for each kind of ascending cardinal, <em>i.e.</em>
+        <m>\mathrm{N}^1\mathrm{C}</m>, <m>\mathrm{N}^2\mathrm{C}</m>, etc.
+    </p>
+    <!-- Original: *104·211 -->
+    <p>
+        <!-- The point of "*104·211" is not visible on the page. -->
+        <md xml:id="star-104-211">
+            {\ast}\mathbf{104{\cdot}211}.\quad \vdash \mathrel{.} \exists !\, \mathrm{N}^1\mathrm{c}\descf\alpha \cap
+            \mathrm{Cl}\descf 1
+            \qquad [{\ast}104{\cdot}2 \mathrel{.} {\ast}52{\cdot}3]
+        </md>
+        <!-- XREF: *52·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·23 -->
+    <p>
+        <md xml:id="star-104-23">
+            {\ast}\mathbf{104{\cdot}23}.\quad \vdash \mathrel{.} \hat{\beta}\{(\exists y) \mathrel{.} y \in \alpha \mathrel{.}
+            \beta = \iota\descf x \cup \iota\descf y\} \in \mathrm{N}^1\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}16 \mathrel{.} \qquad \supset \vdash : y \in \alpha \mathrel{.}
+                \supset \mathrel{.} y \in \alpha \cap (\iota\descf x \cup \iota\descf y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}16] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \iota\descf x \cup \iota\descf y
+                \in t\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}10{\cdot}11{\cdot}23 \mathrel{.} \supset \vdash \mathrel{.}
+                \hat{\beta}\{(\exists y) \mathrel{.} y \in \alpha \mathrel{.} \beta = \iota\descf x \cup \iota\descf y\}
+                \subset t\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}100{\cdot}61 \mathrel{.} {\ast}104{\cdot}1 \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·16, *63·16, *10·11·23 (Volume I, not in this book); *100·61 (star-100-61) -->
+    </p>
+    <!-- Original: *104·231 -->
+    <p>
+        <md xml:id="star-104-231">
+            {\ast}\mathbf{104{\cdot}231}.\quad \vdash : \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}^1\mathrm{c}\descf\beta
+            \mathrel{.} \supset \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha = \mathrm{N}_0\mathrm{c}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                <!-- As printed: "N" with a subscript 1 ("N₁c‘α") in this line, where *104·2 has N¹c‘α. -->
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \iota\pldescf\beta \in \mathrm{N}_1\mathrm{c}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}101] &amp; \qquad\qquad\qquad \supset \mathrel{.} \iota\pldescf\beta \mathrel{\mathrm{sm}}
+                \alpha \mathrel{.} \iota\pldescf\beta \subset t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}41 \mathrel{.} {\ast}63{\cdot}21{\cdot}64] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                \beta \mathrel{\mathrm{sm}} \alpha \mathrel{.} t\descf\beta = t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}11 \mathrel{.} {\ast}63{\cdot}16] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                \beta \in \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}14] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha =
+                \mathrm{N}_0\mathrm{c}\descf\beta : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·41, *63·21·64, *63·16 (Volume I, not in this book); *103·11, *103·14 (star-103-11, star-103-14) -->
+    </p>
+    <!-- Original: *104·232 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-232">
+                &amp; {\ast}\mathbf{104{\cdot}232}.\quad \vdash : \mathrm{N}^1\mathrm{c}\descf\alpha =
+                \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \equiv \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha =
+                \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{N}_0\mathrm{c}\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}104{\cdot}231{\cdot}201 \mathrel{.} {\ast}103{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: *103·14 (star-103-14) -->
+    </p>
+    <!-- Original: *104·24 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-24">
+                &amp; {\ast}\mathbf{104{\cdot}24}.\quad \vdash : \mu = \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \supset
+                \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\alpha = \mathrm{N}_0\mathrm{c}\descf\hat{\beta}
+                \{(\exists y) \mathrel{.} y \in \alpha \mathrel{.} \beta = \iota\descf x \cup \iota\descf y\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}104{\cdot}2{\cdot}23 \mathrel{.} {\ast}103{\cdot}26]
+            </mrow>
+        </md>
+        <!-- XREF: *103·26 (star-103-26) -->
+    </p>
+    <!-- Original: *104·25 -->
+    <p>
+        <md xml:id="star-104-25">
+            {\ast}\mathbf{104{\cdot}25}.\quad \vdash \mathrel{.} \mathrm{N}^1\mathrm{C} \subset \mathrm{N}_0\mathrm{C}
+            \qquad [{\ast}104{\cdot}24{\cdot}13]
+        </md>
+    </p>
+    <p>
+        This proposition holds for each possible determination of the typical ambiguities,
+        <em>i.e.</em> for every <m>\alpha</m> we have
+        <md>
+            \mathrm{N}^1\mathrm{C}\,(t\descf\alpha) \subset \mathrm{N}_0\mathrm{C}\,(t\descf\alpha) .
+        </md>
+        We do not have
+        <md>
+            \mathrm{N}^1\mathrm{C}\,(t\descf\alpha) = \mathrm{N}_0\mathrm{C}\,(t\descf\alpha) ,
+        </md>
+        because
+        <md>
+            \mathrm{N}_0\mathrm{c}\descf t\descf\alpha \in \mathrm{N}_0\mathrm{C}\,(t\descf\alpha) -
+            \mathrm{N}^1\mathrm{C}\,(t\descf\alpha) .
+        </md>
+    </p>
+    <!-- Original: *104·251 -->
+    <p>
+        <md xml:id="star-104-251">
+            {\ast}\mathbf{104{\cdot}251}.\quad \vdash \mathrel{.} \Lambda \mathrel{\sim\in} \mathrm{N}^1\mathrm{C}
+            \qquad [{\ast}104{\cdot}25 \mathrel{.} {\ast}103{\cdot}23]
+        </md>
+        <!-- XREF: *103·23 (star-103-23) -->
+    </p>
+    <!-- Original: *104·252 -->
+    <p>
+        <md xml:id="star-104-252">
+            {\ast}\mathbf{104{\cdot}252}.\quad \vdash \mathrel{.} \mathrm{N}^1\mathrm{C} \in \mathrm{Cls\,ex}^2\,\mathrm{excl}
+            \qquad [{\ast}104{\cdot}25 \mathrel{.} {\ast}103{\cdot}24 \mathrel{.} {\ast}84{\cdot}26]
+        </md>
+        <!-- XREF: *84·26 (Volume I, not in this book); *103·24 (star-103-24) -->
+    </p>
+    <!-- Original: *104·26 -->
+    <p>
+        <md xml:id="star-104-26">
+            {\ast}\mathbf{104{\cdot}26}.\quad \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \supset
+            \mathrel{.} \mu^{(1)} = \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\alpha = \mathrm{N}^1\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}14 \mathrel{.} {\ast}103{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \delta \in \mu^{(1)} \mathrel{.} \equiv
+                \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.} \gamma \in t\descf\alpha
+                \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \delta \subset t\descf\gamma \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}32 \mathrel{.} {\ast}63{\cdot}16] &amp; \qquad\qquad \supset \mathrel{.} \delta
+                \mathrel{\mathrm{sm}} \alpha \mathrel{.} \delta \subset t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}101] &amp; \qquad\qquad \supset \mathrel{.} \delta \in \mathrm{N}^1\mathrm{c}\descf\alpha
+                \tag{2}
+            </mrow>
+            <!-- page 45 (PDF 81) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}101 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \delta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \qquad \supset \mathrel{.} \delta
+                \mathrel{\mathrm{sm}} \alpha \mathrel{.} \delta \subset t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}3 \mathrel{.} {\ast}63{\cdot}103] &amp; \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \alpha
+                \mathrel{.} \alpha \in t\descf\alpha \mathrel{.} \delta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \delta \subset
+                t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24] &amp; \qquad\qquad \supset \mathrel{.} (\exists \gamma) \mathrel{.} \gamma
+                \mathrel{\mathrm{sm}} \alpha \mathrel{.} \gamma \in t\descf\alpha \mathrel{.} \delta \mathrel{\mathrm{sm}}
+                \gamma \mathrel{.} \delta \subset t\descf\gamma \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (1) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \delta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \supset \mathrel{.} \delta \in \mu^{(1)}
+                \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} {\ast}104{\cdot}24 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·32, *63·16, *73·3, *63·103, *10·24 (Volume I, not in this book); *103·11 (star-103-11) -->
+    </p>
+    <!-- Original: *104·261 -->
+    <p>
+        <md xml:id="star-104-261">
+            {\ast}\mathbf{104{\cdot}261}.\quad \vdash : \mu^{(1)} = \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \supset
+            \mathrel{.} \mu \subset \mathrm{N}_0\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}14{\cdot}101 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (\exists \gamma) \mathrel{.} \gamma \in \mu
+                \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \delta \subset t\descf\gamma \mathrel{.}
+                \equiv_{\delta} \mathrel{.} \delta \mathrel{\mathrm{sm}} \alpha \mathrel{.} \delta \subset t\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}23] &amp; \supset : \gamma \in \mu \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma
+                \mathrel{.} \delta \subset t\descf\gamma \mathrel{.} \supset_{\gamma, \delta} \mathrel{.} \delta
+                \mathrel{\mathrm{sm}} \alpha \mathrel{.} \delta \subset t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}4{\cdot}7] &amp; \qquad\qquad\qquad\qquad \supset_{\gamma, \delta} \mathrel{.} \delta
+                \mathrel{\mathrm{sm}} \alpha \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \delta \subset
+                t\descf\alpha \mathrel{.} \delta \subset t\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}32 \mathrel{.} {\ast}63{\cdot}13] &amp; \qquad\qquad\qquad\qquad \supset_{\gamma, \delta}
+                \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.} \gamma \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}11] &amp; \qquad\qquad\qquad\qquad \supset_{\gamma, \delta} \mathrel{.} \gamma \in
+                \mathrm{N}_0\mathrm{c}\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}10{\cdot}23{\cdot}35 \mathrel{.} {\ast}104{\cdot}101
+                \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \gamma \in \mu \mathrel{.} \exists !\,
+                \mathrm{N}^1\mathrm{c}\descf\gamma \mathrel{.} \supset_{\gamma} \mathrel{.} \gamma \in
+                \mathrm{N}_0\mathrm{c}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}21] &amp; \supset : \gamma \in \mu \mathrel{.} \supset_{\gamma} \mathrel{.} \gamma \in
+                \mathrm{N}_0\mathrm{c}\descf\alpha :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·23, *4·7, *73·32, *63·13, *10·23·35 (Volume I, not in this book); *103·11 (star-103-11) -->
+    </p>
+    <!-- Original: *104·262 -->
+    <p>
+        <md xml:id="star-104-262">
+            {\ast}\mathbf{104{\cdot}262}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \mu^{(1)} =
+            \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \supset \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \exists !\, \mu^{(1)} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}29 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, \mu
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}103{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \gamma \in \mu
+                \mathrel{.} \supset \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\exists \gamma) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}26 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} (\exists \gamma)
+                \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\gamma \mathrel{.} \mathrm{N}^1\mathrm{c}\descf\alpha =
+                \mathrm{N}^1\mathrm{c}\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}231] &amp; \qquad\qquad \supset \mathrel{.} (\exists \gamma) \mathrel{.} \mu =
+                \mathrm{N}_0\mathrm{c}\descf\gamma \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha =
+                \mathrm{N}_0\mathrm{c}\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}172] &amp; \qquad\qquad \supset \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·29, *13·172 (Volume I, not in this book); *103·26 (star-103-26) -->
+    </p>
+    <!-- Original: *104·263 -->
+    <p>
+        <md xml:id="star-104-263">
+            {\ast}\mathbf{104{\cdot}263}.\quad \vdash : \alpha \in \mu \mathrel{.} \supset \mathrel{.}
+            \iota\pldescf\alpha \in \mu^{(1)}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}41 \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \iota\pldescf\alpha \in \mathrm{sm}\pldescf\mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}64 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \iota\pldescf\alpha \in t\descf\mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} ({\ast}104{\cdot}03) \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·41, *37·1, *63·64 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·264 -->
+    <p>
+        <md xml:id="star-104-264">
+            {\ast}\mathbf{104{\cdot}264}.\quad \vdash : \exists !\, \mu \mathrel{.} \equiv \mathrel{.} \exists !\, \mu^{(1)}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                <!-- The point of "*104·263" is not visible on the page. -->
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}263 \mathrel{.} \qquad\qquad\qquad \supset \vdash : \exists !\, \mu
+                \mathrel{.} \supset \mathrel{.} \exists !\, \mu^{(1)} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} \mathrm{Transp} \mathrel{.} ({\ast}104{\cdot}03)
+                \mathrel{.} \supset \vdash : \exists !\, \mu^{(1)} \mathrel{.} \supset \mathrel{.} \exists !\, \mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·29 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·265 -->
+    <p>
+        <md xml:id="star-104-265">
+            {\ast}\mathbf{104{\cdot}265}.\quad \vdash \mathrel{.} \mu^{(1)} = \mathrm{sm}_{\mu}\pldescf\mu
+            \qquad [{\ast}102{\cdot}85 \mathrel{.} ({\ast}104{\cdot}03)]
+        </md>
+        <!-- XREF: *102·85 (star-102, not yet transcribed) -->
+    </p>
+    <!-- Original: *104·27 -->
+    <p>
+        <md xml:id="star-104-27">
+            {\ast}\mathbf{104{\cdot}27}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC} \mathrel{.} \supset :
+            \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \equiv \mathrel{.} \mu^{(1)} = \mathrm{N}^1\mathrm{c}\descf\alpha
+            \qquad [{\ast}104{\cdot}26{\cdot}262]
+        </md>
+    </p>
+    <!-- Original: *104·28 -->
+    <p>
+        <md xml:id="star-104-28">
+            {\ast}\mathbf{104{\cdot}28}.\quad \vdash : \mu \in \mathrm{NC} - \iota\descf\Lambda \mathrel{.} \supset
+            \mathrel{.} \mu^{(1)} \in \mathrm{N}^1\mathrm{C}
+            \qquad [{\ast}104{\cdot}26 \mathrel{.} {\ast}103{\cdot}34]
+        </md>
+        <!-- XREF: *103·34 (star-103-34) -->
+    </p>
+
+    <!-- page 46 (PDF 82) -->
+    <!-- Original: *104·29 -->
+    <p>
+        <md xml:id="star-104-29">
+            {\ast}\mathbf{104{\cdot}29}.\quad \vdash : \nu \in \mathrm{N}^1\mathrm{C} \mathrel{.} \equiv \mathrel{.}
+            (\exists \mu) \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \nu = \mu^{(1)}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}26 \mathrel{.} \qquad \supset \vdash : \mu =
+                \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mu^{(1)} \mathrel{.} \supset \mathrel{.} \nu =
+                \mathrm{N}^1\mathrm{c}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}11{\cdot}28] &amp; \supset \vdash : (\exists \alpha) \mathrel{.} \mu =
+                \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mu^{(1)} \mathrel{.} \supset \mathrel{.}
+                (\exists \alpha) \mathrel{.} \nu = \mathrm{N}^1\mathrm{c}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}2 \mathrel{.} {\ast}104{\cdot}13] &amp; \supset \vdash : \mu \in \mathrm{N}_0\mathrm{C}
+                \mathrel{.} \nu = \mu^{(1)} \mathrel{.} \supset \mathrel{.} \nu \in \mathrm{N}^1\mathrm{C} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}26 \mathrel{.} {\ast}103{\cdot}2 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \nu = \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} \nu = \mu^{(1)} \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}10{\cdot}11{\cdot}28{\cdot}35 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \nu = \mathrm{N}^1\mathrm{c}\descf\alpha : (\exists \mu) \mathrel{.} \mu =
+                \mathrm{N}_0\mathrm{c}\descf\alpha : \supset \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C}
+                \mathrel{.} \nu = \mu^{(1)} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}100{\cdot}2 \mathrel{.} {\ast}14{\cdot}204 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \nu = \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \supset \mathrel{.} (\exists \mu)
+                \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \nu = \mu^{(1)} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}10{\cdot}11{\cdot}23 \mathrel{.} {\ast}104{\cdot}13 \mathrel{.}
+                \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \nu \in \mathrm{N}^1\mathrm{C} \mathrel{.} \supset \mathrel{.} (\exists \mu) \mathrel{.}
+                \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \nu = \mu^{(1)} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·11·28, *10·11·28·35, *14·204, *10·11·23 (Volume I, not in this book); *103·2 (star-103-2); *100·2 (star-100-2) -->
+    </p>
+    <!-- Original: *104·3 -->
+    <p>
+        <md xml:id="star-104-3">
+            {\ast}\mathbf{104{\cdot}3}.\quad \vdash \mathrel{.} \iota\pldescf\iota\pldescf\alpha \in
+            \mathrm{N}^2\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                <!-- The point of "*104·2" is not visible on the page. -->
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} \supset \vdash \mathrel{.} \iota\pldescf\alpha \in
+                \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \iota\pldescf\iota\pldescf\alpha \in
+                \mathrm{N}^1\mathrm{c}\descf\iota\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}12] &amp; \quad \supset \vdash \mathrel{.} \iota\pldescf\iota\pldescf\alpha \in
+                \mathrm{N}^2\mathrm{c}\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *104·31 -->
+    <p>
+        <md xml:id="star-104-31">
+            {\ast}\mathbf{104{\cdot}31}.\quad \vdash \mathrel{.} \exists !\, \mathrm{N}^2\mathrm{c}\descf\alpha
+            \qquad [{\ast}104{\cdot}3]
+        </md>
+    </p>
+    <!-- Original: *104·311 -->
+    <p>
+        <md xml:id="star-104-311">
+            {\ast}\mathbf{104{\cdot}311}.\quad \vdash \mathrel{.} \mathrm{N}^2\mathrm{c}\descf\alpha =
+            \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\iota\pldescf\alpha =
+            \mathrm{N}^1\mathrm{c}\descf\iota\pldescf\alpha
+            \qquad [{\ast}104{\cdot}3{\cdot}2 \mathrel{.} {\ast}103{\cdot}26]
+        </md>
+        <!-- XREF: *103·26 (star-103-26) -->
+    </p>
+    <!-- Original: *104·32 -->
+    <p>
+        <md xml:id="star-104-32">
+            {\ast}\mathbf{104{\cdot}32}.\quad \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \supset
+            \mathrel{.} \mu^{(2)} = \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\iota\pldescf\alpha =
+            \mathrm{N}^1\mathrm{c}\descf\iota\pldescf\alpha = \mathrm{N}^2\mathrm{c}\descf\alpha =
+            \{\mu^{(1)}\}^{(1)}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \{\mu^{(1)}\}^{(1)} = \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\iota\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}311] &amp; \qquad\qquad\qquad\qquad\quad = \mathrm{N}^2\mathrm{c}\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}103{\cdot}11 \mathrel{.} ({\ast}104{\cdot}031) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \delta \in \mu^{(2)} \mathrel{.} \equiv
+                \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.} \gamma \in t\descf\alpha
+                \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \delta \in t\descf t^2\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}84 \mathrel{.} {\ast}63{\cdot}16] &amp; \quad \equiv \mathrel{.} \delta
+                \mathrel{\mathrm{sm}} \alpha \mathrel{.} \delta \in t\descf t^2\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}11] &amp; \quad \equiv \mathrel{.} \delta \in \mathrm{N}^2\mathrm{c}\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}104{\cdot}24 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·16 (Volume I, not in this book); *103·11 (star-103-11); *102·84 (star-102, not yet transcribed) -->
+    </p>
+    <!-- Original: *104·33 -->
+    <p>
+        <md xml:id="star-104-33">
+            {\ast}\mathbf{104{\cdot}33}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC} \mathrel{.} \supset :
+            \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \equiv \mathrel{.} \mu^{(2)} = \mathrm{N}^2\mathrm{c}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}27 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \equiv \mathrel{.} \mu^{(1)} =
+                \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} \mu^{(1)} =
+                \mathrm{N}_0\mathrm{c}\descf\iota\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}27{\cdot}141 \mathrel{.} {\ast}103{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} \{\mu^{(1)}\}^{(1)} = \mathrm{N}^1\mathrm{c}\descf\iota\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}32{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} \mu^{(2)} =
+                \mathrm{N}^2\mathrm{c}\descf\alpha :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *103·13 (star-103-13) -->
+    </p>
+    <!-- Original: *104·34 -->
+    <p>
+        <md xml:id="star-104-34">
+            {\ast}\mathbf{104{\cdot}34}.\quad \vdash : \varpi \in \mathrm{N}^2\mathrm{C} \mathrel{.} \equiv \mathrel{.}
+            (\exists \nu) \mathrel{.} \nu \in \mathrm{N}^1\mathrm{C} \mathrel{.} \varpi = \nu^{(1)} \mathrel{.} \equiv
+            \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \varpi = \mu^{(2)}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \varpi = \mathrm{N}^2\mathrm{c}\descf\alpha \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} \varpi = \mu^{(2)} \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C} \tag{1}
+            </mrow>
+            <!-- page 47 (PDF 83) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}100{\cdot}2 \mathrel{.} {\ast}10{\cdot}11{\cdot}28{\cdot}35
+                \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : (\exists \alpha) \mathrel{.} \varpi = \mathrm{N}^2\mathrm{c}\descf\alpha \mathrel{.} \supset
+                \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \varpi = \mu^{(2)} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}32 \mathrel{.} \qquad \supset \vdash : \mu =
+                \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \varpi = \mu^{(2)} \mathrel{.} \supset \mathrel{.} \varpi =
+                \mathrm{N}^2\mathrm{c}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}15 \mathrel{.} {\ast}103{\cdot}2] &amp; \supset \vdash : \mu \in \mathrm{N}_0\mathrm{C}
+                \mathrel{.} \varpi = \mu^{(2)} \mathrel{.} \supset \mathrel{.} \varpi \in \mathrm{N}^2\mathrm{C} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \qquad \supset \vdash : \varpi \in
+                \mathrm{N}^2\mathrm{C} \mathrel{.} \equiv \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C}
+                \mathrel{.} \varpi = \mu^{(2)} \mathrel{.} \tag{4}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}32] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists \mu) \mathrel{.} \mu \in
+                \mathrm{N}_0\mathrm{C} \mathrel{.} \varpi = \{\mu^{(1)}\}^{(1)} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists \mu, \nu) \mathrel{.} \mu
+                \in \mathrm{N}_0\mathrm{C} \mathrel{.} \nu = \mu^{(1)} \mathrel{.} \varpi = \nu^{(1)} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}29] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists \nu) \mathrel{.} \nu \in
+                \mathrm{N}^1\mathrm{C} \mathrel{.} \varpi = \nu^{(1)} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·11·28·35, *13·195 (Volume I, not in this book); *100·2 (star-100-2); *103·2 (star-103-2) -->
+    </p>
+    <!-- Original: *104·35 -->
+    <p>
+        <md xml:id="star-104-35">
+            {\ast}\mathbf{104{\cdot}35}.\quad \vdash \mathrel{.} \mathrm{N}^2\mathrm{C} \subset \mathrm{N}^1\mathrm{C}
+            \mathrel{.} \mathrm{N}^2\mathrm{C} \subset \mathrm{N}_0\mathrm{C}
+            \qquad [{\ast}104{\cdot}311{\cdot}13{\cdot}15]
+        </md>
+    </p>
+    <!-- Original: *104·36 -->
+    <p>
+        <md xml:id="star-104-36">
+            {\ast}\mathbf{104{\cdot}36}.\quad \vdash : \gamma \in \mathrm{N}^2\mathrm{c}\descf\alpha \mathrel{.}
+            \gamma \in \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \supset \mathrel{.} \beta \in
+            \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}_0\mathrm{c}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                <!-- The page prints "*104·1 11", with a gap between the digits. -->
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}111 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \gamma \in \mathrm{Nc}\descf\alpha \mathrel{.} \gamma \in t\descf t^2\descf\alpha \mathrel{.}
+                \gamma \in \mathrm{Nc}\descf\beta \mathrel{.} \gamma \in t\descf t\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}34 \mathrel{.} {\ast}63{\cdot}16] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} t\descf t^2\descf\alpha = t\descf t\descf\beta
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A speck like a point is printed before the horseshoe in this line; not transcribed. -->
+                [{\ast}63{\cdot}35{\cdot}15] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{Nc}\descf\alpha =
+                \mathrm{Nc}\descf\beta \mathrel{.} t^2\descf\alpha = t\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [({\ast}104{\cdot}01 \mathrel{.} {\ast}103{\cdot}01)] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}_0\mathrm{c}\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}103{\cdot}12 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·16, *63·35·15 (Volume I, not in this book); *100·34 (star-100-34); *103·01, *103·12 (star-103-01, star-103-12) -->
+    </p>
+    <!-- Original: *104·37 -->
+    <p>
+        <!-- The point of "*104·37" is not visible on the page. -->
+        <md xml:id="star-104-37">
+            {\ast}\mathbf{104{\cdot}37}.\quad \vdash : \mathrm{N}^2\mathrm{c}\descf\alpha = \mathrm{N}^1\mathrm{c}\descf\beta
+            \mathrel{.} \equiv \mathrel{.} \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}_0\mathrm{c}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{N}^2\mathrm{c}\descf\alpha
+                = \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \supset \mathrel{.} \exists !\,
+                \mathrm{N}^2\mathrm{c}\descf\alpha \cap \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}36] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \mathrm{N}^1\mathrm{c}\descf\alpha = \mathrm{N}_0\mathrm{c}\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}104{\cdot}123 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following propositions are concerned with the proof that, given any two cardinals
+        <m>\mu</m> and <m>\nu</m>, of the same type, we can find two mutually exclusive classes
+        one of which has <m>\mu</m> terms while the other has <m>\nu</m> terms. The proof
+        requires that we should raise the types of both <m>\mu</m> and <m>\nu</m> one degree
+        above that in which they were originally given, <em>i.e.</em> that we should turn
+        <m>\mu</m> and <m>\nu</m> into <m>\mu^{(1)}</m> and <m>\nu^{(1)}</m>. Thus, for example,
+        suppose the total number of individuals in the universe were finite (a supposition
+        which is consistent with our primitive propositions), and suppose <m>\mu</m> were this
+        number. Then unless <m>\nu = 0</m>, a class of <m>\nu</m> individuals will be an
+        existent sub-class of the only class which consists of <m>\mu</m> individuals, and
+        therefore we shall have
+        <md>
+            \alpha \in \mu \mathrel{.} \beta \in \nu \mathrel{.} \supset_{\alpha, \beta} \mathrel{.} \exists !\,
+            \alpha \cap \beta .
+        </md>
+    </p>
+    <p>
+        But if we consider classes of <m>\mu</m> <em>classes</em> and <m>\nu</m>
+        <em>classes</em>, we shall always be able to find a <m>\gamma</m> and a <m>\delta</m>
+        such that
+        <md>
+            \gamma \in \mu^{(1)} \mathrel{.} \delta \in \nu^{(1)} \mathrel{.} \gamma \cap \delta = \Lambda .
+        </md>
+    </p>
+    <p>
+        The existence of such a <m>\gamma</m> and <m>\delta</m> is important in connection with
+        the arithmetical operations, and is therefore proved here.
+    </p>
+
+    <!-- page 48 (PDF 84) -->
+    <!-- Original: *104·4 -->
+    <p>
+        <!-- The not-equal sign is printed as = crossed by a vertical stroke; written \neq, here and below. -->
+        <md>
+            <mrow xml:id="star-104-4">
+                &amp; {\ast}\mathbf{104{\cdot}4}.\quad \vdash :\mathrel{.} x \in \alpha \mathrel{.} x \neq y \mathrel{.}
+                x \neq z \mathrel{.} y \neq z : (w) \mathrel{.} w_{\iota} = \hat{\alpha}\hat{u}\,(\alpha = \iota\descf w \cup
+                \iota\descf u) : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x_{\iota}\pldescf(\alpha - \iota\descf x) \cup \iota\descf y_{\iota}\descf z
+                \in \mathrm{N}^1\mathrm{c}\descf\alpha \cap \mathrm{Cl}\descf 2
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}61 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} x_{\iota}\pldescf(\alpha - \iota\descf x) \mathrel{\mathrm{sm}} (\alpha - \iota\descf x)
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}43 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \iota\descf y_{\iota}\descf z \mathrel{\mathrm{sm}} \iota\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}232 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} x \mathrel{\sim\in} y_{\iota}\descf z \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}232 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \gamma \in x_{\iota}\pldescf(\alpha - \iota\descf x) \mathrel{.} \supset \mathrel{.} x \in \gamma \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} y_{\iota}\descf z \mathrel{\sim\in} x_{\iota}\pldescf(\alpha - \iota\descf x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}211] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                x_{\iota}\pldescf(\alpha - \iota\descf x) \cap \iota\descf y_{\iota}\descf z = \Lambda \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}21{\cdot}211 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                (\alpha - \iota\descf x) \cap \iota\descf x = \Lambda \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} {\ast}73{\cdot}71
+                \mathrel{.} {\ast}51{\cdot}221 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} x_{\iota}\pldescf(\alpha - \iota\descf x) \cup
+                \iota\descf y_{\iota}\descf z \mathrel{\mathrm{sm}} \alpha \tag{7}
+            </mrow>
+            <mrow>
+                <!-- The second point of "*51·232·16" is not visible on the page. -->
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}101{\cdot}16 \mathrel{.} {\ast}51{\cdot}232{\cdot}16 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \quad \supset \mathrel{.} t\descf x = t\descf y \mathrel{.} x \in \alpha
+                \mathrel{.} y \in y_{\iota}\descf z \mathrel{.} y_{\iota}\descf z \in x_{\iota}\pldescf(\alpha - \iota\descf x)
+                \cup \iota\descf y_{\iota}\descf z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}53{\cdot}2] &amp; \supset \mathrel{.} t^2\descf x = t\descf\alpha \mathrel{.} t^2\descf y =
+                t_0\descf\{x_{\iota}\pldescf(\alpha - \iota\descf x) \cup \iota\descf y_{\iota}\descf z\} \mathrel{.}
+                t^2\descf x = t^2\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- The point of "*13·17" is not visible on the page. -->
+                [{\ast}13{\cdot}17] &amp; \supset \mathrel{.} t\descf\alpha = t_0\descf\{x_{\iota}\pldescf(\alpha -
+                \iota\descf x) \cup \iota\descf y_{\iota}\descf z\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}105] &amp; \supset \mathrel{.} x_{\iota}\pldescf(\alpha - \iota\descf x) \cup
+                \iota\descf y_{\iota}\descf z \subset t\descf\alpha \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}54{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} x_{\iota}\pldescf(\alpha - \iota\descf x) \cup \iota\descf y_{\iota}\descf z \subset 2 \tag{9}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (7) \mathrel{.} (8) \mathrel{.} (9) \mathrel{.} {\ast}104{\cdot}101 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·43, *51·232, *51·211, *51·21·211, *73·71, *51·221, *63·101·16, *51·232·16, *63·53·2, *13·17, *63·105, *54·26 (Volume I, not in this book); *100·61 (star-100-61) -->
+    </p>
+    <!-- Original: *104·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-41">
+                &amp; {\ast}\mathbf{104{\cdot}41}.\quad \vdash :\mathrel{.} t\descf\alpha = t\descf\beta : (\exists x, y, z)
+                \mathrel{.} x \in \alpha \mathrel{.} x \neq y \mathrel{.} x \neq z \mathrel{.} y \neq z : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists \gamma, \delta) \mathrel{.} \gamma \in
+                \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \delta \in \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.}
+                \gamma \cap \delta = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}104{\cdot}4{\cdot}2 \mathrel{.} {\ast}52{\cdot}3 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                <!-- "Hp *104·4" is printed with no point between "Hp" and "*104·4". -->
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,{\ast}104{\cdot}4 \mathrel{.} \supset \mathrel{.}
+                (\exists x, y, z) \mathrel{.} x_{\iota}\pldescf(\alpha - \iota\descf x) \cup \iota\descf y_{\iota}\descf z
+                \in \mathrm{N}^1\mathrm{c}\descf\alpha \cap \mathrm{Cl}\descf 2 \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \iota\pldescf\beta \in \mathrm{N}^1\mathrm{c}\descf\beta
+                \cap \mathrm{Cl}\descf 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp; \qquad \supset \mathrel{.} (\exists x, y, z, \gamma, \delta) \mathrel{.} \gamma =
+                x_{\iota}\pldescf(\alpha - \iota\descf x) \cup \iota\descf y_{\iota}\descf z \mathrel{.} \delta =
+                \iota\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \cap
+                \mathrm{Cl}\descf 2 \mathrel{.} \delta \in \mathrm{N}^1\mathrm{c}\descf\beta \cap \mathrm{Cl}\descf 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}11{\cdot}55] &amp; \qquad \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in
+                \mathrm{N}^1\mathrm{c}\descf\alpha \cap \mathrm{Cl}\descf 2 \mathrel{.} \delta \in
+                \mathrm{N}^1\mathrm{c}\descf\beta \cap \mathrm{Cl}\descf 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}101{\cdot}35 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *52·3, *13·22, *11·55 (Volume I, not in this book); *101·35 (star-101-35) -->
+    </p>
+    <p>
+        This proposition proves the desired conclusions provided <m>\exists !\, \alpha</m>, and
+        <m>t_0\descf\alpha</m> consists of at least three terms. The following propositions deal
+        with the cases in which this hypothesis is not verified.
+    </p>
+    <!-- Original: *104·411 -->
+    <p>
+        <md xml:id="star-104-411">
+            {\ast}\mathbf{104{\cdot}411}.\quad \vdash : t\descf\alpha = t\descf\beta \mathrel{.} \alpha \in 0
+            \mathrel{.} \gamma = \Lambda_{\alpha} \mathrel{.} \delta = \iota\pldescf\beta \mathrel{.} \supset \mathrel{.}
+            \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \delta \in \mathrm{N}^1\mathrm{c}\descf\beta
+            \mathrel{.} \gamma \cap \delta = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}47 \mathrel{.} \qquad\qquad\qquad \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \tag{1}
+            </mrow>
+            <mrow>
+                <!-- As printed: this line has no "⊢ ." before "*22·43". -->
+                &amp; {\ast}22{\cdot}43 \mathrel{.} ({\ast}65{\cdot}01) \mathrel{.} \qquad\qquad \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \gamma \subset t\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}104{\cdot}101 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                <!-- The point of "*104·2" is not visible on the page. -->
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} {\ast}24{\cdot}23 \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·47, *22·43, *65·01, *24·23 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·412 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-412">
+                &amp; {\ast}\mathbf{104{\cdot}412}.\quad \vdash : t\descf\alpha = t\descf\beta \mathrel{.} \alpha =
+                \iota\descf x \mathrel{.} \gamma = \iota\descf\Lambda_x \mathrel{.} \delta = \iota\pldescf\beta \mathrel{.}
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \delta \in
+                \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}43 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}61{\cdot}103 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \alpha \in t^2\descf x \tag{2}
+            </mrow>
+            <!-- page 49 (PDF 85) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}43 \mathrel{.} ({\ast}65{\cdot}01) \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \xi \in \gamma \mathrel{.} \supset_{\xi} \mathrel{.} \xi \subset t\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset_{\xi} \mathrel{.} \xi \in
+                t^2\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [(2) \mathrel{.} {\ast}63{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset_{\xi} \mathrel{.}
+                \xi \in t\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} {\ast}104{\cdot}101 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}101{\cdot}23 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \gamma \cap \delta = \Lambda \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·43, *63·61·103, *22·43, *65·01, *63·5, *63·13 (Volume I, not in this book); *101·23 (star-101-23) -->
+    </p>
+    <!-- Original: *104·413 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-413">
+                &amp; {\ast}\mathbf{104{\cdot}413}.\quad \vdash : t\descf\alpha = t\descf\beta \mathrel{.} \alpha =
+                \iota\descf x \cup \iota\descf y \mathrel{.} x \neq y \mathrel{.} \gamma = \iota\descf\Lambda \cup
+                \iota\descf(\iota\descf x \cup \iota\descf y) \mathrel{.} \delta = \iota\pldescf\beta \mathrel{.} \supset
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \delta \in
+                \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}54{\cdot}26 \mathrel{.} \qquad\qquad\qquad \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \iota\descf x \cup \iota\descf y \in 2 \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}101{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \Lambda \neq
+                \iota\descf x \cup \iota\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}54{\cdot}26] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \iota\descf\Lambda
+                \cup \iota\descf(\iota\descf x \cup \iota\descf y) \in 2 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}101{\cdot}3] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \iota\descf\Lambda
+                \cup \iota\descf(\iota\descf x \cup \iota\descf y) \in \mathrm{Nc}\descf(\iota\descf x \cup \iota\descf y)
+                \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}16 \mathrel{.} \qquad\qquad\qquad \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \alpha \in \gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \gamma \subset
+                t\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}104{\cdot}1 \mathrel{.} \qquad \supset \vdash
+                : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}52{\cdot}21{\cdot}3 \mathrel{.} \qquad\qquad \supset \vdash \mathrel{.}
+                \Lambda \mathrel{\sim\in} \iota\pldescf\beta \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}52{\cdot}3 \mathrel{.} {\ast}54{\cdot}25 \mathrel{.} \supset
+                \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \iota\descf x \cup \iota\descf y \mathrel{\sim\in}
+                \iota\pldescf\beta \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \qquad\qquad\quad \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \gamma \cap \delta = \Lambda \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (7) \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *54·26, *51·16, *63·5, *52·21·3, *52·3, *54·25 (Volume I, not in this book); *101·35, *101·3 (star-101-35, star-101-3) -->
+    </p>
+    <!-- Original: *104·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-42">
+                &amp; {\ast}\mathbf{104{\cdot}42}.\quad \vdash : t\descf\alpha = t\descf\beta \mathrel{.} \alpha \in 0 \cup 1
+                \cup 2 \mathrel{.} \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in
+                \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \delta \in \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.}
+                \gamma \cap \delta = \Lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}104{\cdot}411{\cdot}412{\cdot}413 \mathrel{.} {\ast}52{\cdot}1 \mathrel{.}
+                {\ast}54{\cdot}101]
+            </mrow>
+        </md>
+        <!-- XREF: *52·1, *54·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *104·43 -->
+    <p>
+        <md xml:id="star-104-43">
+            {\ast}\mathbf{104{\cdot}43}.\quad \vdash : t\descf\alpha = t\descf\beta \mathrel{.} \supset \mathrel{.}
+            (\exists \gamma, \delta) \mathrel{.} \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
+            \delta \in \mathrm{N}^1\mathrm{c}\descf\beta \mathrel{.} \gamma \cap \delta = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}54{\cdot}56 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \alpha \mathrel{\sim\in} 0 \cup 1 \cup 2 \mathrel{.} \supset \mathrel{.}
+                (\exists x, y, z) \mathrel{.} x, y, z \in \alpha \mathrel{.} x \neq y \mathrel{.} x \neq z \mathrel{.}
+                y \neq z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}104{\cdot}41] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.}
+                \gamma \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.} \delta \in \mathrm{N}^1\mathrm{c}\descf\beta
+                \mathrel{.} \gamma \cap \delta = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}104{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *54·56 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition gives the desired result. The following propositions re-state
+        this result in other forms.
+    </p>
+    <!-- Original: *104·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-44">
+                &amp; {\ast}\mathbf{104{\cdot}44}.\quad \vdash : \mu, \nu \in \mathrm{N}^1\mathrm{C} \mathrel{.} t\descf\mu =
+                t\descf\nu \mathrel{.} \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in \mu \mathrel{.}
+                \delta \in \nu \mathrel{.} \gamma \cap \delta = \Lambda
+            </mrow>
+            <mrow>
+                <!-- The first point of "*104·13·43" is not visible on the page. -->
+                &amp; \qquad\qquad\quad [{\ast}104{\cdot}13{\cdot}43]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *104·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-45">
+                &amp; {\ast}\mathbf{104{\cdot}45}.\quad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} t\descf\mu =
+                t\descf\nu \mathrel{.} \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in \mu^{(1)}
+                \mathrel{.} \delta \in \nu^{(1)} \mathrel{.} \gamma \cap \delta = \Lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}104{\cdot}29{\cdot}44]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *104·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-104-46">
+                &amp; {\ast}\mathbf{104{\cdot}46}.\quad \vdash : \mu, \nu \in \mathrm{NC} - \iota\descf\Lambda \mathrel{.}
+                t\descf\mu = t\descf\nu \mathrel{.} \supset \mathrel{.} (\exists \gamma, \delta) \mathrel{.} \gamma \in
+                \mu^{(1)} \mathrel{.} \delta \in \nu^{(1)} \mathrel{.} \gamma \cap \delta = \Lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}104{\cdot}28{\cdot}44]
+            </mrow>
+        </md>
+    </p>
+    <!-- The page ends with the signature mark "R &amp; W II" and "4", not transcribed. -->
+
 </chapter>
