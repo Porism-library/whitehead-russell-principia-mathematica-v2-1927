@@ -2,7 +2,1557 @@
 <!-- Original: *102. On cardinal numbers of assigned types -->
 <chapter xml:id="star-102" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On cardinal numbers of assigned types</title>
+    <!-- page 23 (PDF 59) -->
+    <!-- The heading is printed "*102. ON CARDINAL NUMBERS OF ASSIGNED TYPES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-102-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; each display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+
+    <paragraphs xml:id="star-102-summary">
+        <title>Summary of <m>{\ast}102</m></title>
+        <p>
+            In this number, we shall consider a typically definite relation <q>Nc,</q> <em>i.e.</em> we
+            shall consider the relation, to a class <m>\delta</m> which is given as of the same type as
+            <m>\beta</m>, of the class <m>\mu</m> of those classes <m>\gamma</m> which are similar to <m>\delta</m> and of the same type
+            as <m>\alpha</m>. We shall then put
+            <md>
+                <mrow>\mu = \mathrm{Nc}\,(\alpha_\beta)\descf\delta,</mrow>
+                <mrow>\gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta,</mrow>
+                <mrow>\gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta,</mrow>
+            </md>
+            and the class of all such numbers as <m>\mu</m> for a given <m>\alpha</m> and <m>\beta</m> we shall call
+            <m>\mathrm{NC}^{\beta}(\alpha)</m>, so that
+            <md>
+                \mathrm{NC}^{\beta}(\alpha) = \mathrm{D}\descf\mathrm{Nc}\,(\alpha_\beta).
+            </md>
+        </p>
+        <p>
+            The notations here introduced for giving typical definiteness to <q>sm</q> and
+            <q>Nc</q> are those defined in <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) --> for any typically ambiguous relation.
+        </p>
+        <p>
+            By <m>{\ast}63{\cdot}01{\cdot}02</m><!-- XREF: *63·01·02 (Volume I, not in this book) --> we have, if <m>\alpha</m> is a typically ambiguous symbol,
+            <md>
+                <mrow>\vdash \mathrel{.} \alpha_x = \alpha \cap t\descf x,</mrow>
+                <mrow>\vdash \mathrel{.} \alpha\,(x) = \alpha \cap t\descf\iota\descf x.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus <m>\vdash \mathrel{.} \alpha\,(x) = \alpha_{\iota\descf x}</m>. If we apply the definitions to 1, <q><m>1_x</m></q> is meaningless
+            unless <m>x</m> is a class; we therefore write a Greek letter in place of <m>x</m>, and we have
+            <md>
+                \vdash \mathrel{.} 1_\beta = 1 \cap t\descf\beta = 1 \cap (\iota\descf\beta \cup -\iota\descf\beta).
+            </md>
+        </p>
+        <p>
+            If <m>x \in \beta</m>, we shall have <m>\iota\descf x = \beta \mathrel{.} \vee \mathrel{.} \iota\descf x \neq \beta</m>. Hence
+            <md>
+                <mrow>&amp; \vdash : x \in \beta \mathrel{.} \supset \mathrel{.} \iota\descf x \in 1_\beta.</mrow>
+                <mrow>\text{Similarly}\qquad &amp; \vdash : x \mathrel{\sim\in} \beta \mathrel{.} \supset \mathrel{.} \iota\descf x \in 1_\beta.</mrow>
+                <mrow>\text{Thus}\qquad &amp; \vdash : x \in t_0\descf\beta \mathrel{.} \supset \mathrel{.} \iota\descf x \in 1_\beta.</mrow>
+            </md>
+        </p>
+        <p>
+            The converse implication also holds, so that
+            <md>
+                \vdash : x \in t_0\descf\beta \mathrel{.} \equiv \mathrel{.} \iota\descf x \in 1_\beta.
+            </md>
+        </p>
+        <p>
+            Thus <m>1_\beta</m> consists of all unit classes whose sole members <m>x</m> either are or are
+            not members of <m>\beta</m>, <em>i.e.</em> for which <q><m>x \in \beta</m></q> is significant.
+        </p>
+        <p>
+            In <q><m>x \in t_0\descf\beta \mathrel{.} \supset \mathrel{.} \iota\descf x \in 1_\beta</m>,</q> the hypothesis renders explicit the condition of
+            significance; thus <q><m>\iota\descf x \in 1_\beta</m></q> is always true when significant, and always
+            significant when <m>x \in t_0\descf\beta</m>. On the interpretation of negative statements concerning
+            types, see the <xref ref="star-102-note" text="custom">note at the end of this number</xref>.
+        </p>
+        <p>
+            It should be noted that all the constant relations introduced in this work
+            are typically ambiguous. Consider <em>e.g.</em> <m>\dot{\Lambda}</m>, sg, D, <m>s</m>, <m>\dot{s}</m>, <m>I</m>, <m>\iota</m>, <m>\in</m>, Cl, Rl. These
+            all have more or less typical ambiguity, though all of them have what we will
+            call <em>relative</em> typical definiteness, <em>i.e.</em> when the type of the relatum is given,
+            that of the referent is given also. (In regard to D, it is not true that, conversely
+            <!-- page 24 (PDF 60) -->
+            when the type of the referent is given, that of the relatum is also given.) But
+            <q>sm</q> and <q>Nc</q> have not even relative definiteness. When the type of the
+            relatum is given, that of the referent becomes no more definite than before;
+            the only restrictions are that the relatum for <q>sm</q> or <q>Nc</q> must be a class,
+            that the referent for <q>sm</q> must be a class, and that the referent for <q>Nc</q>
+            must be a class of classes. When a relation <m>R</m> has relative definiteness, it is
+            enough to fix the type of the relatum; and if further <m>R \in 1 \to \mathrm{Cls}</m>, so that <m>R</m>
+            leads to a descriptive function, <q><m>R\descf y</m></q> has complete typical definiteness as soon
+            as the type of <m>y</m> is given. Now the constant relations hitherto introduced,
+            with the exception of <q>sm</q> and <q><m>\dot{\mathrm{V}}</m>,</q> have all been one-many relations, and
+            have been used almost exclusively in the form of descriptive functions. Hence
+            no special notation has been required to give typical definiteness, since <q><m>R\descf y</m>,</q>
+            in these circumstances, has typical definiteness as soon as <m>y</m> is assigned. But
+            with the consideration of <q>sm</q> and <q>Nc,</q> which do not have even relative
+            definiteness, an explicit means of giving typical definiteness becomes necessary.
+            It should be observed, however, that <q><m>\mathrm{Nc}\descf\delta</m></q> has typical definiteness, when <m>\delta</m>
+            is known, as soon as the <em>domain</em> of <q>Nc</q> has typical definiteness, since <m>\delta</m> must
+            belong to the converse domain. It is for the sake of this and similar cases that
+            we introduced the two definitions in <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->, which only give typical definiteness
+            to the <em>domain</em>.
+        </p>
+        <p>
+            In virtue of the definitions in <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->, if <m>R</m> is a typically ambiguous relation,
+            and <m>x</m> is a referent, <m>R</m> becomes <m>R_x</m>; if, further, <m>y</m> is a relatum, <m>R</m> becomes
+            <m>R_{(x,y)}</m>. If <m>x</m> is a referent for <m>R</m>, we have <m>(\exists y) \mathrel{.} x \in \overrightarrow{R}\descf y</m>, and <m>\overrightarrow{R}\descf y \in \mathrm{D}\descf\overrightarrow{R}</m>. Thus
+            <m>\mathrm{D}\descf\overrightarrow{R}</m> has a member of the type next above that of <m>x</m>, <em>i.e.</em> of the type of <m>\iota\descf x</m>.
+            <md>
+                <mrow>\text{Thus}\qquad &amp; \vdash \mathrel{.} \mathrm{sg}\descf(R_x) = (\overrightarrow{R})\,(x)</mrow>
+                <mrow>\text{and}\qquad &amp; \vdash \mathrel{.} \mathrm{sg}\descf\{R_{(x,y)}\} = (\overrightarrow{R})\,(x_y)</mrow>
+            </md>
+            as was proved in <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->. Hence in particular
+            <md>
+                \vdash \mathrel{.} \mathrm{sg}\descf\{\mathrm{sm}_{(\alpha,\beta)}\} = \mathrm{Nc}\,(\alpha_\beta).
+            </md>
+        </p>
+        <p>
+            It is chiefly for this reason that it is worth while to introduce the definition
+            of <m>R\,(x_y)</m>.
+        </p>
+        <p>
+            We have, in virtue of the above, as will be proved in <xref ref="star-102-46" text="custom"><m>{\ast}102{\cdot}46</m></xref>,
+            <md>
+                \vdash : \gamma \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta \mathrel{.} \gamma \mathrel{\mathrm{sm}} \delta
+                \mathrel{.} \equiv \mathrel{.} \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta.
+            </md>
+        </p>
+        <p>
+            With regard to <q><m>\mathrm{Nc}\,(\alpha)</m>,</q> which is to be interpreted by <m>{\ast}65{\cdot}04</m><!-- XREF: *65·04 (Volume I, not in this book) -->, some
+            caution is necessary. This will mean <em>some one</em> of those typically different
+            relations called <q>Nc</q> which have their domains composed of terms of the
+            same type as <m>\alpha</m>. But it will not mean the logical sum of all such relations,
+            because these relations are of different types according as their converse
+            domains differ in type, and therefore their logical sum is meaningless. Thus
+            for example if the type of <m>\beta</m> is lower than or equal to that of <m>\alpha</m>, we shall have
+            <md>
+                \vdash \mathrel{.} \exists !\, \mathrm{Nc}\,(\alpha)\descf\beta,
+            </md>
+            <!-- page 25 (PDF 61) -->
+            whence, if <q><m>\mathrm{Nc}\,(\alpha)</m></q> has its converse domain composed of terms of the same
+            type as <m>\beta</m>,
+            <md>
+                \vdash \mathrel{.} \Lambda \mathrel{\sim\in} \mathrm{D}\descf\mathrm{Nc}\,(\alpha).
+            </md>
+            But if <m>\beta</m> is of higher type than <m>\alpha</m>, we shall find
+            <md>
+                \vdash \mathrel{.} \Lambda \in \mathrm{D}\descf\mathrm{Nc}\,(\alpha).
+            </md>
+            Thus <q><m>\mathrm{Nc}\,(\alpha)</m></q> is indeterminate in a way that makes a practical difference.
+        </p>
+        <p>
+            Exactly similar remarks apply to <m>\mathrm{NC}\,(\alpha)</m>. We have
+            <md>
+                \vdash \mathrel{.} \mathrm{NC}\,(\alpha) = \mathrm{D}\descf\mathrm{Nc}\,(\alpha);
+            </md>
+            thus <q><m>\mathrm{NC}\,(\alpha)</m></q> shares the ambiguity of <q><m>\mathrm{Nc}\,(\alpha)</m>.</q> The question whether
+            <m>\Lambda \in \mathrm{NC}\,(\alpha)</m> depends upon the decision of this ambiguity. The difficulty is that
+            <q><m>\mathrm{NC}\,(\alpha)</m></q> stands for the domain of any one determination of <q>Nc</q> which has
+            its domain composed of objects of the type of <m>\iota\descf\alpha</m>; but it is the domain of <em>only
+            one</em> such determination of <q>Nc,</q> because different determinations are of different
+            types, and therefore cannot be taken together, even when their domains
+            are all of the same type. In consequence of this ambiguity, <q><m>\mathrm{NC}\,(\alpha)</m></q> is a symbol
+            which is as a rule better avoided, and <q><m>\mathrm{Nc}\,(\alpha)</m></q> is not often useful except as
+            a descriptive function, in which case the relatum supplies the requisite typical
+            definiteness.
+        </p>
+        <p>
+            The peculiarity of <q><m>\mathrm{NC}\,(\alpha)</m></q> is that it is <em>typically</em> definite, and yet is
+            capable of different meanings: it is not <em>wholly</em> definite, being defined as the
+            domain of a relation whose converse domain is typically ambiguous. It results
+            that we cannot profitably make <q>NC</q> half-definite, as <q><m>\mathrm{NC}\,(\alpha)</m></q> does, but must
+            make it completely definite, as we do by taking <m>\mathrm{D}\descf\mathrm{Nc}\,(\alpha_\beta)</m>. For this we adopt
+            the notation <m>\mathrm{NC}^{\beta}(\alpha)</m>. We cannot adopt the notation <m>\mathrm{NC}\,(\alpha_\beta)</m>, because that
+            would conflict with <m>{\ast}65{\cdot}11</m>, nor <m>\mathrm{NC}\,(\alpha)_\beta</m>, because that would conflict with
+            <m>{\ast}65{\cdot}01</m>, nor <m>\mathrm{NC}_\beta\,(\alpha)</m>, for the same reason.<!-- XREF: *65·11, *65·01 (Volume I, not in this book) --> But <m>\mathrm{NC}^{\beta}(\alpha)</m> has no previously defined
+            meaning. We may if we like regard <q><m>\mathrm{NC}^{\beta}</m></q> as <m>\mathrm{D}\descf(\mathrm{Nc} \upharpoonright t\descf\beta)</m>. Then the required
+            meaning of <q><m>\mathrm{NC}^{\beta}(\alpha)</m></q> would result from <m>{\ast}65{\cdot}04</m><!-- XREF: *65·04 (Volume I, not in this book) -->. But as <q><m>\mathrm{NC}^{\beta}</m></q> so defined is
+            not required, it is simpler to regard <q><m>\mathrm{NC}^{\beta}(\alpha)</m></q> as a single symbol. We therefore
+            put
+            <md>
+                {\ast}\mathbf{102{\cdot}01}.\quad \mathrm{NC}^{\beta}(\alpha) = \mathrm{D}\descf\mathrm{Nc}\,(\alpha_\beta) \qquad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            The present number begins with various propositions
+            (<xref ref="star-102-2" text="custom"><m>{\ast}102{\cdot}2</m></xref><mdash/><xref ref="star-102-27" text="custom"><m>{\cdot}27</m></xref>)
+            on a typically definite relation of similarity, <em>i.e.</em> <m>\mathrm{sm}_{(\alpha,\beta)}</m>. We then have a set of
+            propositions
+            (<xref ref="star-102-3" text="custom"><m>{\ast}102{\cdot}3</m></xref><mdash/><xref ref="star-102-46" text="custom"><m>{\cdot}46</m></xref>)
+            on <q><m>\mathrm{Nc}\,(\alpha_\beta)\descf\delta</m>.</q> This is only significant if <m>\beta</m> and <m>\delta</m>
+            are of the same type; it then denotes the class of those classes which are
+            similar to <m>\delta</m> and of the same type as <m>\alpha</m>. We then have a set of propositions
+            (<xref ref="star-102-5" text="custom"><m>{\ast}102{\cdot}5</m></xref><mdash/><xref ref="star-102-64" text="custom"><m>{\cdot}64</m></xref>)
+            on <m>\mathrm{NC}^{\beta}(\alpha)</m>, <em>i.e.</em> on cardinals consisting of classes of the same
+            type as <m>\alpha</m> which are similar to classes of the same type as <m>\beta</m>. We next prove
+            (<xref ref="star-102-71" text="custom"><m>{\ast}102{\cdot}71</m></xref><mdash/><xref ref="star-102-75" text="custom"><m>{\cdot}75</m></xref>)
+            that no sub-class of <m>\alpha</m> is similar to <m>\mathrm{Cl}\descf\alpha</m>, and therefore
+            (substituting <m>t_0\descf\alpha</m> for <m>\alpha</m>) no class of the same type as <m>\alpha</m> is similar to <m>t\descf\alpha</m>, and
+            therefore
+            <md>
+                {\ast}\mathbf{102{\cdot}74}.\quad \vdash \mathrel{.} \Lambda \in \mathrm{NC}^{t\descf\alpha}(\alpha)
+            </md>
+        </p>
+        <p>
+            <!-- page 26 (PDF 62) -->
+            This proves that <m>\Lambda</m> is a cardinal, which is a proposition constantly required.
+            The remaining propositions of <m>{\ast}102</m> are concerned with <m>\mathrm{sm}\pldescf\mu</m> where <m>\mu</m> is a
+            typically definite cardinal.
+        </p>
+        <p>
+            The most useful propositions in this number (apart from <xref ref="star-102-74" text="custom"><m>{\ast}102{\cdot}74</m></xref>) are
+            <md>
+                {\ast}\mathbf{102{\cdot}3}.\quad \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \equiv \mathrel{.}
+                \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta
+            </md>
+            <md>
+                {\ast}\mathbf{102{\cdot}46}.\quad \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \equiv \mathrel{.}
+                \delta \in \mathrm{Nc}\,(\beta_\alpha)\descf\gamma \mathrel{.} \equiv \mathrel{.} \gamma \mathrel{\mathrm{sm}} \delta \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta
+            </md>
+            <md>
+                {\ast}\mathbf{102{\cdot}5}.\quad \vdash : \mu \in \mathrm{NC}^{\beta}(\alpha) \mathrel{.} \equiv \mathrel{.}
+                (\exists \delta) \mathrel{.} \mu = \mathrm{Nc}\,(\alpha_\beta)\descf\delta
+            </md>
+            <md>
+                {\ast}\mathbf{102{\cdot}6}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha)\descf\beta = \mathrm{Nc}\,(\alpha_\beta)\descf\beta
+                = \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} \beta \mathrel{.} \gamma \in t\descf\alpha) = \mathrm{Nc}\descf\beta \cap t\descf\alpha
+            </md>
+            <!-- A speck follows the point after the number of *102·72; not transcribed. -->
+            <md>
+                {\ast}\mathbf{102{\cdot}72}.\quad \vdash : \beta \subset \alpha \mathrel{.} \supset \mathrel{.} \sim(\beta \mathrel{\mathrm{sm}} \mathrm{Cl}\descf\alpha)
+            </md>
+        </p>
+        <p>
+            This is used in proving <m>\mu \in \mathrm{NC} \mathrel{.} \supset \mathrel{.} 2^{\mu} > \mu</m>, which is the proposition from
+            which Cantor deduced that there is no greatest cardinal. (If <m>\mu = \mathrm{Nc}\descf\alpha</m>,
+            <m>2^{\mu} = \mathrm{Nc}\descf\mathrm{Cl}\descf\alpha</m>, and thus there is a rise of type.)
+            <md>
+                {\ast}\mathbf{102{\cdot}84}.\quad \vdash : (\exists \gamma) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \equiv \mathrel{.} \delta \mathrel{\mathrm{sm}} \alpha
+            </md>
+            <md>
+                {\ast}\mathbf{102{\cdot}85}.\quad \vdash \mathrel{.} \mathrm{sm}\pldescf\mu \cap t\descf\beta = \mathrm{sm}_\beta\pldescf\mu
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *102·01 -->
     <p>
-        Not yet transcribed (printed pages 23-34).
+        <md xml:id="star-102-01">
+            {\ast}\mathbf{102{\cdot}01}.\quad \mathrm{NC}^{\beta}(\alpha) = \mathrm{D}\descf\mathrm{Nc}\,(\alpha_\beta) \qquad \mathrm{Df}
+        </md>
     </p>
+    <!-- Original: *102·11 -->
+    <p>
+        <md xml:id="star-102-11">
+            {\ast}\mathbf{102{\cdot}11}.\quad \vdash : R \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            R_{(x,y)} \in 1\,(x) \to 1\,(y)
+        </md>
+    </p>
+    <p>
+        Here, if <m>R</m> is a real variable, the conditions of significance require <m>R = R_{(x,y)}</m>.
+        But if <m>R</m> is a typically ambiguous constant, such as <m>I</m> or <m>\dot{\Lambda}</m> or sg, <m>R_{(x,y)}</m> is a
+        typically definite constant. It is chiefly for such cases that propositions such
+        as the above are useful.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}402 \mathrel{.} ({\ast}65{\cdot}1) \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{D}\descf R_{(x,y)} \subset t\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}15] &amp; \qquad\qquad\qquad \supset \vdash \mathrel{.} \{\mathrm{sg}\descf R_{(x,y)}\}\descf z \subset t\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}5] &amp; \qquad\qquad\qquad \supset \vdash \mathrel{.} \{\mathrm{sg}\descf R_{(x,y)}\}\descf z \in t\descf t\descf x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}71{\cdot}102 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                z \in \convdom\descf R_{(x,y)} \mathrel{.} \supset \mathrel{.} \{\mathrm{sg}\descf R_{(x,y)}\}\descf z \in 1 \cap t\descf t\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [({\ast}65{\cdot}02)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \{\mathrm{sg}\descf R_{(x,y)}\}\descf z \in 1\,(x) \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash : \mathrm{Hp} \mathrel{.} w \in \mathrm{D}\descf R_{(x,y)} \mathrel{.} \supset \mathrel{.}
+                \{\mathrm{gs}\descf R_{(x,y)}\}\descf w \in 1\,(y) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}70{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·402, *65·1, *33·15, *63·5, *71·102, *65·02, *70·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·13 -->
+    <p>
+        <md xml:id="star-102-13">
+            {\ast}\mathbf{102{\cdot}13}.\quad \vdash : R \in 1 \to 1 \mathrel{.} \supset \mathrel{.} R_x \in 1\,(x) \to 1
+            \qquad [\text{Proof as in } {\ast}102{\cdot}11]
+        </md>
+    </p>
+    <!-- Original: *102·2 -->
+    <p>
+        <md xml:id="star-102-2">
+            {\ast}\mathbf{102{\cdot}2}.\quad \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \equiv \mathrel{.}
+            \gamma \mathrel{\mathrm{sm}} \delta \mathrel{.} \gamma \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta
+            \qquad [{\ast}35{\cdot}102 \mathrel{.} ({\ast}65{\cdot}1)]
+        </md>
+        <!-- XREF: *35·102, *65·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-21">
+                {\ast}\mathbf{102{\cdot}21}.\quad &amp; \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \equiv \mathrel{.}
+                (\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \convdom\descf R \in t\descf\beta \mathrel{.} \mathrm{D}\descf R = \gamma \mathrel{.}
+                \convdom\descf R = \delta \qquad [{\ast}102{\cdot}2 \mathrel{.} {\ast}73{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *73·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·22 -->
+    <p>
+        <!-- Here and in *102·23, *102·24 the "(x, y)" after sm is printed on the line, not as a subscript. -->
+        <md xml:id="star-102-22">
+            {\ast}\mathbf{102{\cdot}22}.\quad \vdash : \gamma \mathrel{\mathrm{sm}\,(x,y)} \delta \mathrel{.} \equiv \mathrel{.}
+            \gamma \mathrel{\mathrm{sm}} \delta \mathrel{.} \gamma \subset t\descf x \mathrel{.} \delta \subset t\descf y
+            \qquad [{\ast}63{\cdot}5 \mathrel{.} ({\ast}65{\cdot}12)]
+        </md>
+        <!-- XREF: *63·5, *65·12 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-23">
+                {\ast}\mathbf{102{\cdot}23}.\quad &amp; \vdash : \gamma \mathrel{\mathrm{sm}\,(x,y)} \delta \mathrel{.} \equiv \mathrel{.}
+                (\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R \subset t\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \convdom\descf R \subset t\descf y \mathrel{.} \mathrm{D}\descf R = \gamma \mathrel{.}
+                \convdom\descf R = \delta \qquad [{\ast}102{\cdot}22 \mathrel{.} {\ast}73{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *73·1 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 27 (PDF 63) -->
+    <!-- Original: *102·24 -->
+    <p>
+        <md xml:id="star-102-24">
+            {\ast}\mathbf{102{\cdot}24}.\quad \vdash : \gamma \mathrel{\mathrm{sm}\,(x,y)} \delta \mathrel{.} \equiv \mathrel{.}
+            (\exists R) \mathrel{.} R \in 1\,(x) \to 1\,(y) \mathrel{.} \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}23 \mathrel{.} {\ast}40{\cdot}5{\cdot}52{\cdot}43 \mathrel{.} {\ast}37{\cdot}25 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \gamma \mathrel{\mathrm{sm}\,(x,y)} \delta \mathrel{.} \equiv : (\exists R) : R \in 1 \to 1 :
+                w \in \convdom\descf R \mathrel{.} \supset_w \mathrel{.} \overrightarrow{R}\descf w \subset t\descf x :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad z \in \mathrm{D}\descf R \mathrel{.} \supset_z \mathrel{.} \overleftarrow{R}\descf z \subset t\descf y :
+                \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta :
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}5] &amp; \qquad\qquad \equiv : (\exists R) : R \in 1 \to 1 \mathrel{.}
+                \overrightarrow{R}\pldescf\convdom\descf R \subset t\descf t\descf x \mathrel{.}
+                \overleftarrow{R}\pldescf\mathrm{D}\descf R \subset t\descf t\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}102 \mathrel{.} ({\ast}65{\cdot}02)] &amp; \equiv : (\exists R) \mathrel{.}
+                \overrightarrow{R}\pldescf\convdom\descf R \subset 1\,(x) \mathrel{.}
+                \overleftarrow{R}\pldescf\mathrm{D}\descf R \subset 1\,(y) \mathrel{.}
+                \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta :
+            </mrow>
+            <mrow>
+                [{\ast}70{\cdot}1] &amp; \qquad\qquad \equiv : (\exists R) \mathrel{.} R \in 1\,(x) \to 1\,(y) \mathrel{.}
+                \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·5·52·43, *37·25, *63·5, *71·102, *65·02, *70·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-25">
+                {\ast}\mathbf{102{\cdot}25}.\quad &amp; \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \equiv \mathrel{.}
+                (\exists R) \mathrel{.} R \in 1_\alpha \to 1_\beta \mathrel{.} \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta
+            </mrow>
+            <mrow>
+                &amp; [\text{Proof as in } {\ast}102{\cdot}24]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *102·26 -->
+    <p>
+        <md xml:id="star-102-26">
+            {\ast}\mathbf{102{\cdot}26}.\quad \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.}
+            \gamma' \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \supset \mathrel{.} \gamma \mathrel{\mathrm{sm}_{(\alpha,\alpha)}} \gamma'
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \delta \mathrel{.} \gamma' \mathrel{\mathrm{sm}} \delta \mathrel{.} \gamma, \gamma' \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}32] &amp; \qquad\qquad\qquad \supset \mathrel{.} \gamma \mathrel{\mathrm{sm}} \gamma' \mathrel{.} \gamma, \gamma' \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}2] &amp; \qquad\qquad\qquad \supset \mathrel{.} \gamma \mathrel{\mathrm{sm}_{(\alpha,\alpha)}} \gamma' : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·32 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·27 -->
+    <p>
+        <md xml:id="star-102-27">
+            {\ast}\mathbf{102{\cdot}27}.\quad \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.}
+            \gamma' \mathrel{\mathrm{sm}_{(\alpha',\beta)}} \delta \mathrel{.} \supset \mathrel{.} \gamma \mathrel{\mathrm{sm}_{(\alpha,\alpha')}} \gamma'
+            \qquad [\text{Proof as in } {\ast}102{\cdot}26]
+        </md>
+    </p>
+    <!-- Original: *102·3 -->
+    <p>
+        <md xml:id="star-102-3">
+            {\ast}\mathbf{102{\cdot}3}.\quad \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \equiv \mathrel{.}
+            \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}32{\cdot}18 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \equiv \mathrel{.}
+                \gamma \in \{\mathrm{sg}\descf\mathrm{sm}_{(\alpha,\beta)}\}\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}65{\cdot}2] &amp; \qquad\qquad \equiv \mathrel{.} \gamma \in \{(\mathrm{sg}\descf\mathrm{sm})\,(\alpha_\beta)\}\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [({\ast}100{\cdot}01)] &amp; \qquad\qquad \equiv \mathrel{.} \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *32·18, *65·2 (Volume I, not in this book); *100·01 (star-100-01) -->
+    </p>
+    <!-- Original: *102·31 -->
+    <p>
+        <md xml:id="star-102-31">
+            {\ast}\mathbf{102{\cdot}31}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha_\beta)\descf\delta = \mathrm{D}\pldescf\{1 \to 1 \cap
+            \hat{R}\,(\mathrm{D}\descf R \in t\descf\alpha \mathrel{.} \convdom\descf R \in t\descf\beta \mathrel{.} \convdom\descf R = \delta)\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}3{\cdot}21 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \equiv \mathrel{.} (\exists R) \mathrel{.}
+                R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R \in t\descf\alpha \mathrel{.} \convdom\descf R \in t\descf\beta \mathrel{.}
+                \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}123 \mathrel{.} {\ast}37{\cdot}1] &amp; \equiv \mathrel{.} \gamma \in \mathrm{D}\pldescf\{1 \to 1 \cap
+                \hat{R}\,(\mathrm{D}\descf R \in t\descf\alpha \mathrel{.} \convdom\descf R \in t\descf\beta \mathrel{.} \convdom\descf R = \delta)\} :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·123, *37·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·32 -->
+    <p>
+        <md xml:id="star-102-32">
+            {\ast}\mathbf{102{\cdot}32}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha_\beta)\descf\delta = \mathrm{D}\pldescf\{(1_\alpha \to 1_\beta)
+            \cap \overleftarrow{\convdom}\descf\delta\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- A speck after the ≡ of the second line; not transcribed. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}3{\cdot}25 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \equiv \mathrel{.} (\exists R) \mathrel{.}
+                R \in 1_\alpha \to 1_\beta \mathrel{.} \mathrm{D}\descf R = \gamma \mathrel{.} \convdom\descf R = \delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}61] &amp; \qquad\qquad \equiv \mathrel{.} (\exists R) \mathrel{.} R \in 1_\alpha \to 1_\beta \mathrel{.}
+                R \in \overleftarrow{\convdom}\descf\delta \mathrel{.} \mathrm{D}\descf R = \gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}123 \mathrel{.} {\ast}37{\cdot}1] &amp; \equiv \mathrel{.} \gamma \in \mathrm{D}\pldescf\{(1_\alpha \to 1_\beta)
+                \cap \overleftarrow{\convdom}\descf\delta\} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·61, *33·123, *37·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·34 -->
+    <p>
+        <!-- As printed: "D‘R ∈ t‘α" but "Ɑ‘R ⊂ t‘β" (confirmed at 600 dpi). -->
+        <md>
+            <mrow xml:id="star-102-34">
+                {\ast}\mathbf{102{\cdot}34}.\quad &amp; \vdash \mathrel{.} \mathrm{Nc}\,(\alpha,\beta)\descf\delta = \mathrm{D}\pldescf\{1 \to 1 \cap
+                \hat{R}\,(\mathrm{D}\descf R \in t\descf\alpha \mathrel{.} \convdom\descf R \subset t\descf\beta \mathrel{.} \convdom\descf R = \delta)\}
+            </mrow>
+            <mrow>
+                &amp; [\text{Proof as in } {\ast}102{\cdot}31]
+            </mrow>
+        </md>
+    </p>
+
+    <!-- page 28 (PDF 64) -->
+    <!-- Original: *102·35 -->
+    <p>
+        <md xml:id="star-102-35">
+            {\ast}\mathbf{102{\cdot}35}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha,\beta)\descf\delta = \mathrm{D}\pldescf[\{1_\alpha \to 1\,(\beta)\}
+            \cap \overleftarrow{\convdom}\descf\delta]
+            \qquad [\text{Proof as in } {\ast}102{\cdot}32]
+        </md>
+    </p>
+    <!-- Original: *102·36 -->
+    <p>
+        <md xml:id="star-102-36">
+            {\ast}\mathbf{102{\cdot}36}.\quad \vdash \mathrel{.} \mathrm{E}!\, \mathrm{Nc}\,(\alpha_\beta)\descf\delta
+            \qquad [{\ast}102{\cdot}31 \mathrel{.} {\ast}14{\cdot}21]
+        </md>
+        <!-- XREF: *14·21 (Volume I, not in this book) -->
+    </p>
+    <p>
+        This proposition is true whenever it is significant, and is significant whenever
+        <m>\delta \in t\descf\beta</m>. When <m>\delta</m> belongs to some other type, the above proposition is not
+        significant.
+    </p>
+    <!-- Original: *102·361 -->
+    <p>
+        <md xml:id="star-102-361">
+            {\ast}\mathbf{102{\cdot}361}.\quad \vdash \mathrel{.} \mathrm{E}!\, \mathrm{Nc}\,(\alpha,\beta)\descf\delta
+            \qquad [{\ast}102{\cdot}34 \mathrel{.} {\ast}14{\cdot}21]
+        </md>
+        <!-- XREF: *14·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·37 (the point of the number is faint) -->
+    <p>
+        <md xml:id="star-102-37">
+            {\ast}\mathbf{102{\cdot}37}.\quad \vdash \mathrel{.} \convdom\descf\mathrm{Nc}\,(\alpha_\beta) = t\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}402 \mathrel{.} ({\ast}65{\cdot}11) \mathrel{.} \supset \vdash \mathrel{.}
+                \convdom\descf\mathrm{Nc}\,(\alpha_\beta) \subset t\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}36 \mathrel{.} {\ast}33{\cdot}43 \mathrel{.} \supset \vdash \mathrel{.}
+                (\delta) \mathrel{.} \delta \in \convdom\descf\mathrm{Nc}\,(\alpha_\beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}14] &amp; \qquad\qquad\qquad\qquad \supset \vdash \mathrel{.} t_0\descf\convdom\descf\mathrm{Nc}\,(\alpha_\beta)
+                = \convdom\descf\mathrm{Nc}\,(\alpha_\beta) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}63{\cdot}21 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                t_0\descf\convdom\descf\mathrm{Nc}\,(\alpha_\beta) = t\descf\beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·402, *65·11, *33·43, *63·14, *63·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·4 -->
+    <p>
+        <md xml:id="star-102-4">
+            {\ast}\mathbf{102{\cdot}4}.\quad \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.}
+            \gamma' \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \supset \mathrel{.} \gamma \in \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma'
+            \qquad [{\ast}102{\cdot}3{\cdot}26]
+        </md>
+    </p>
+    <!-- Original: *102·41 (the point of the number is faint) -->
+    <p>
+        <md xml:id="star-102-41">
+            {\ast}\mathbf{102{\cdot}41}.\quad \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.}
+            \gamma' \in \mathrm{Nc}\,(\alpha'_\beta)\descf\delta \mathrel{.} \supset \mathrel{.} \gamma \in \mathrm{Nc}\,(\alpha_{\alpha'})\descf\gamma'
+            \qquad [{\ast}102{\cdot}3{\cdot}27]
+        </md>
+    </p>
+    <!-- Original: *102·42 -->
+    <p>
+        <!-- The point in "*102·3·2" of the reference is faint. -->
+        <md xml:id="star-102-42">
+            {\ast}\mathbf{102{\cdot}42}.\quad \vdash \mathrel{.} \alpha \in \mathrm{Nc}\,(\alpha_\alpha)\descf\alpha
+            \qquad [{\ast}102{\cdot}3{\cdot}2 \mathrel{.} {\ast}73{\cdot}3 \mathrel{.} {\ast}63{\cdot}103]
+        </md>
+        <!-- XREF: *73·3, *63·103 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·43 -->
+    <p>
+        <md xml:id="star-102-43">
+            {\ast}\mathbf{102{\cdot}43}.\quad \vdash \mathrel{.} \exists !\, \mathrm{Nc}\,(\alpha_\alpha)\descf\alpha
+            \qquad [{\ast}102{\cdot}42]
+        </md>
+    </p>
+    <p>
+        This inference is legitimate because, when <m>\alpha</m> is given, <q><m>\mathrm{Nc}\,(\alpha_\alpha)\descf\alpha</m></q> is typically
+        definite. The inference from <q><m>\alpha \in \mathrm{Nc}\descf\alpha</m></q> (which is true) to <q><m>\exists !\, \mathrm{Nc}\descf\alpha</m></q> is not
+        valid, because <q><m>\exists !\, \mathrm{Nc}\descf\alpha</m></q> may hold only for <em>some</em> of the possible determinations
+        of the ambiguity of <q>Nc.</q>
+    </p>
+    <!-- Original: *102·44 -->
+    <p>
+        <md xml:id="star-102-44">
+            {\ast}\mathbf{102{\cdot}44}.\quad \vdash : \alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \equiv \mathrel{.}
+            \alpha \in \mathrm{Nc}\,(\alpha_\beta)\descf\beta \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\,(\beta_\alpha)\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}102 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta \mathrel{.}
+                \alpha \in t\descf\alpha \mathrel{.} \beta \in t\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}102{\cdot}2{\cdot}3 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·102 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·45 -->
+    <p>
+        <md xml:id="star-102-45">
+            {\ast}\mathbf{102{\cdot}45}.\quad \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \supset \mathrel{.}
+            \gamma \in \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The point of "*73·3" is faint. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}3{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \gamma \in t\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}3 \mathrel{.} \quad \supset \vdash \mathrel{.} \gamma \mathrel{\mathrm{sm}} \gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}102{\cdot}3{\cdot}2 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-46">
+                {\ast}\mathbf{102{\cdot}46}.\quad &amp; \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \equiv \mathrel{.}
+                \delta \in \mathrm{Nc}\,(\beta_\alpha)\descf\gamma \mathrel{.} \equiv \mathrel{.} \gamma \mathrel{\mathrm{sm}} \delta \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta
+            </mrow>
+            <mrow>
+                &amp; [{\ast}102{\cdot}2{\cdot}3 \mathrel{.} {\ast}73{\cdot}31]
+            </mrow>
+        </md>
+        <!-- XREF: *73·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·5 -->
+    <p>
+        <md xml:id="star-102-5">
+            {\ast}\mathbf{102{\cdot}5}.\quad \vdash : \mu \in \mathrm{NC}^{\beta}(\alpha) \mathrel{.} \equiv \mathrel{.}
+            (\exists \delta) \mathrel{.} \mu = \mathrm{Nc}\,(\alpha_\beta)\descf\delta
+            \qquad [{\ast}100{\cdot}22 \mathrel{.} {\ast}71{\cdot}41 \mathrel{.} ({\ast}102{\cdot}01)]
+        </md>
+        <!-- XREF: *100·22 (star-100-22); *71·41 (Volume I, not in this book) -->
+    </p>
+    <p>
+        In using propositions, such as those of <xref ref="star-100" text="custom"><m>{\ast}100</m></xref>, in which we have a typically
+        ambiguous <q>Nc</q> or <q>NC,</q> any significant typical definiteness may be added,
+        since, when a typically ambiguous proposition is asserted, that includes the
+        assertion of every possible proposition resulting from determining the
+        ambiguity.
+    </p>
+
+    <!-- page 29 (PDF 65) -->
+    <!-- Original: *102·501 -->
+    <p>
+        <md xml:id="star-102-501">
+            {\ast}\mathbf{102{\cdot}501}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha_\beta)\descf\delta \in \mathrm{NC}^{\beta}(\alpha)
+            \qquad [{\ast}102{\cdot}5{\cdot}36]
+        </md>
+    </p>
+    <!-- Original: *102·51 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-51">
+                {\ast}\mathbf{102{\cdot}51}.\quad &amp; \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nc}\,(\alpha_\beta)\descf\delta = \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{Nc}\,(\alpha_\beta)\descf\delta \in \mathrm{NC}^{\beta}(\alpha) \mathrel{.}
+                \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \in \mathrm{NC}^{\alpha}(\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The point of "*73·37" in the second bracket is faint. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}3{\cdot}2 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \gamma \mathrel{\mathrm{sm}} \delta \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}37 \mathrel{.} {\ast}4{\cdot}73] &amp; \supset : \xi \mathrel{\mathrm{sm}} \delta \mathrel{.} \equiv \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} \gamma : \xi \mathrel{\mathrm{sm}} \delta \mathrel{.} \equiv \mathrel{.} \xi \mathrel{\mathrm{sm}} \delta \mathrel{.}
+                \delta \in t\descf\beta :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \xi \mathrel{\mathrm{sm}} \gamma \mathrel{.} \equiv \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} \gamma \mathrel{.} \gamma \in t\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}4{\cdot}22] &amp; \supset : \xi \mathrel{\mathrm{sm}} \delta \mathrel{.} \delta \in t\descf\beta \mathrel{.} \equiv \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} \gamma \mathrel{.} \gamma \in t\descf\alpha :
+            </mrow>
+            <mrow>
+                [\mathrm{Fact}] &amp; \supset : \xi \mathrel{\mathrm{sm}} \delta \mathrel{.} \xi \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta
+                \mathrel{.} \equiv \mathrel{.} \xi \mathrel{\mathrm{sm}} \gamma \mathrel{.} \xi \in t\descf\alpha \mathrel{.} \gamma \in t\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}2{\cdot}3] &amp; \supset : \mathrm{Nc}\,(\alpha_\beta)\descf\delta = \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}102{\cdot}501 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·37, *4·73, *4·22 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·52 -->
+    <p>
+        <md xml:id="star-102-52">
+            {\ast}\mathbf{102{\cdot}52}.\quad \vdash : \exists !\, \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nc}\,(\alpha_\beta)\descf\delta \in \mathrm{NC}^{\alpha}(\alpha)
+            \qquad [{\ast}102{\cdot}51]
+        </md>
+    </p>
+    <!-- Original: *102·53 -->
+    <p>
+        <md xml:id="star-102-53">
+            {\ast}\mathbf{102{\cdot}53}.\quad \vdash \mathrel{.} \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda \subset \mathrm{NC}^{\alpha}(\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}52 \mathrel{.} \supset \vdash : \mu = \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.}
+                \exists !\, \mu \mathrel{.} \supset \mathrel{.} \mu \in \mathrm{NC}^{\alpha}(\alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}102{\cdot}5 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *102·54 -->
+    <p>
+        <md xml:id="star-102-54">
+            {\ast}\mathbf{102{\cdot}54}.\quad \vdash : \delta \in \mathrm{Nc}\,(\beta_\alpha)\descf\gamma \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nc}\,(\alpha_\beta)\descf\delta = \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma
+            \qquad [{\ast}102{\cdot}51{\cdot}46]
+        </md>
+    </p>
+    <!-- Original: *102·541 (the point of the number is faint) -->
+    <p>
+        <md xml:id="star-102-541">
+            {\ast}\mathbf{102{\cdot}541}.\quad \vdash : \exists !\, \mathrm{Nc}\,(\beta_\alpha)\descf\gamma \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \in \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The second point of "*102·54·501" is faint. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}54{\cdot}501 \mathrel{.} \supset \vdash : \delta \in \mathrm{Nc}\,(\beta_\alpha)\descf\gamma
+                \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \in \mathrm{NC}^{\beta}(\alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}46{\cdot}45 \mathrel{.} \quad \supset \vdash : \delta \in \mathrm{Nc}\,(\beta_\alpha)\descf\gamma
+                \mathrel{.} \supset \mathrel{.} \gamma \in \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} \exists !\, \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \delta \in \mathrm{Nc}\,(\beta_\alpha)\descf\gamma \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \in \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·55 (the point of the number is faint) -->
+    <p>
+        <md xml:id="star-102-55">
+            {\ast}\mathbf{102{\cdot}55}.\quad \vdash : \Lambda \mathrel{\sim\in} \mathrm{NC}^{\alpha}(\beta) \mathrel{.} \supset \mathrel{.}
+            \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda = \mathrm{NC}^{\alpha}(\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}5 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \quad \supset : \mu = \mathrm{Nc}\,(\beta_\alpha)\descf\gamma \mathrel{.}
+                \supset_{\mu,\gamma} \mathrel{.} \exists !\, \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}541] &amp; \qquad\qquad\qquad\qquad\qquad \supset_{\mu,\gamma} \mathrel{.}
+                \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \in \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}23] &amp; \supset : (\exists \mu) \mathrel{.} \mu = \mathrm{Nc}\,(\beta_\alpha)\descf\gamma \mathrel{.}
+                \supset_{\gamma} \mathrel{.} \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \in \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}36] &amp; \supset : (\gamma) \mathrel{.} \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \in
+                \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}191] &amp; \supset : \nu = \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \mathrel{.} \supset_{\nu,\gamma} \mathrel{.}
+                \nu \in \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}5] &amp; \supset : \nu \in \mathrm{NC}^{\alpha}(\alpha) \mathrel{.} \supset_{\nu} \mathrel{.}
+                \nu \in \mathrm{NC}^{\beta}(\alpha) - \iota\descf\Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}102{\cdot}53 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·23, *13·191 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition shows that, if every class of the same type as <m>\beta</m> is
+        similar to some class of the same type as <m>\alpha</m>, then, given a class <m>\gamma</m> of the same
+        type as <m>\alpha</m>, there is a class <m>\delta</m>, of the same type as <m>\beta</m>, such that the classes similar
+        to <m>\delta</m> and of the same type as <m>\alpha</m> are the same as the classes similar to <m>\gamma</m> and of
+        <!-- page 30 (PDF 66) -->
+        the same type as <m>\alpha</m>; and conversely, given any class <m>\delta</m>, of the same type as <m>\beta</m>,
+        and similar to some class of the same type as <m>\alpha</m>, then there is a class <m>\gamma</m>, of the
+        same type as <m>\alpha</m>, such that the classes similar to <m>\gamma</m> and of the same type as <m>\alpha</m>
+        are the same as the classes similar to <m>\delta</m> and of the same type as <m>\alpha</m>. We may
+        express this by saying that, if the cardinals which go from the type of <m>\alpha</m> to the
+        type of <m>\beta</m> are never null, then those that go from the type of <m>\beta</m> to the type of
+        <m>\alpha</m>, with the exception of <m>\Lambda</m> (if <m>\Lambda</m> is one of them), are the same as those that
+        begin and end within the type of <m>\alpha</m>. The latter are what we call <q>homogeneous</q>
+        cardinals. Thus our proposition is a step towards reducing the general study
+        of cardinals to that of homogeneous cardinals.
+    </p>
+    <!-- Original: *102·6 -->
+    <p>
+        <md xml:id="star-102-6">
+            {\ast}\mathbf{102{\cdot}6}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha)\descf\beta = \mathrm{Nc}\,(\alpha_\beta)\descf\beta
+            = \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} \beta \mathrel{.} \gamma \in t\descf\alpha) = \mathrm{Nc}\descf\beta \cap t\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}1 \mathrel{.} ({\ast}65{\cdot}04) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mu = \mathrm{Nc}\,(\alpha)\descf\beta \mathrel{.} \equiv \mathrel{.} \mu = \mathrm{Nc}\descf\beta \mathrel{.}
+                \mu \in t^2\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}5] &amp; \qquad\qquad \equiv \mathrel{.} \mu = \mathrm{Nc}\descf\beta \mathrel{.} \mu \subset t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}65{\cdot}13] &amp; \qquad\qquad \equiv \mathrel{.} \mu = \mathrm{Nc}\descf\beta \cap t\descf\alpha \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}1] &amp; \qquad\qquad \equiv \mathrel{.} \mu = \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} \beta \mathrel{.}
+                \gamma \in t\descf\alpha) \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}103] &amp; \qquad\qquad \equiv \mathrel{.} \mu = \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} \beta \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \beta \in t\descf\beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}46] &amp; \qquad\qquad \equiv \mathrel{.} \mu = \mathrm{Nc}\,(\alpha_\beta)\descf\beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}20{\cdot}2 \mathrel{.} {\ast}100{\cdot}1 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·1, *65·04, *63·5, *65·13, *63·103, *20·2 (Volume I, not in this book); *100·1 (star-100-1) -->
+    </p>
+    <!-- Original: *102·61 -->
+    <p>
+        <md xml:id="star-102-61">
+            {\ast}\mathbf{102{\cdot}61}.\quad \vdash : \delta \in t\descf\beta \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nc}\,(\alpha)\descf\delta = \mathrm{Nc}\,(\alpha_\beta)\descf\delta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}4{\cdot}73 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} \delta \mathrel{.} \gamma \in t\descf\alpha)
+                = \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} \delta \mathrel{.} \gamma \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta)
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}46] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \mathrm{Nc}\,(\alpha_\beta)\descf\delta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}102{\cdot}6 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *4·73 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·62 -->
+    <p>
+        <md xml:id="star-102-62">
+            {\ast}\mathbf{102{\cdot}62}.\quad \vdash \mathrel{.} \mathrm{NC}^{\beta}(\alpha) = \mathrm{Nc}\,(\alpha)\pldescf t\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}7 \mathrel{.} ({\ast}100{\cdot}01) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} \mathrm{Nc}\,(\alpha)\pldescf t\descf\beta = \hat{\mu}\,\{(\exists \delta) \mathrel{.}
+                \delta \in t\descf\beta \mathrel{.} \mu = \mathrm{Nc}\,(\alpha)\descf\delta\}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}61] &amp; \qquad = \hat{\mu}\,\{(\exists \delta) \mathrel{.}
+                \delta \in t\descf\beta \mathrel{.} \mu = \mathrm{Nc}\,(\alpha_\beta)\descf\delta\}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}37] &amp; \qquad = \mathrm{D}\descf\mathrm{Nc}\,(\alpha_\beta)
+            </mrow>
+            <mrow>
+                [({\ast}102{\cdot}01)] &amp; \qquad = \mathrm{NC}^{\beta}(\alpha) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·7 (Volume I, not in this book); *100·01 (star-100-01) -->
+    </p>
+    <!-- Original: *102·63 -->
+    <p>
+        <md xml:id="star-102-63">
+            {\ast}\mathbf{102{\cdot}63}.\quad \vdash : \mu = \mathrm{Nc}\descf\gamma \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.}
+            \mu = \mathrm{Nc}\,(\alpha)\descf\gamma
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}5 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mu = \mathrm{Nc}\descf\gamma \mathrel{.} \mu \subset t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}65{\cdot}13] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mu = \mathrm{Nc}\descf\gamma \cap t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}6] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mu = \mathrm{Nc}\,(\alpha)\descf\gamma : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·5, *65·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·64 -->
+    <p>
+        <md xml:id="star-102-64">
+            {\ast}\mathbf{102{\cdot}64}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.}
+            (\exists \alpha, \gamma) \mathrel{.} \mu = \mathrm{Nc}\,(\alpha)\descf\gamma
+            \qquad [{\ast}102{\cdot}63 \mathrel{.} {\ast}100{\cdot}4]
+        </md>
+        <!-- XREF: *100·4 (star-100-4) -->
+    </p>
+    <p>
+        The following propositions are part of Cantor's proof that there is no
+        greatest cardinal. They are inserted here in order to enable us to prove that
+        <!-- page 31 (PDF 67) -->
+        <m>\Lambda</m> is a cardinal, namely what we call a <q>descending</q> cardinal, <em>i.e.</em> one whose
+        corresponding <q>sm</q> goes from a higher to a lower type.
+    </p>
+    <!-- Original: *102·71 -->
+    <p>
+        <md xml:id="star-102-71">
+            {\ast}\mathbf{102{\cdot}71}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} \mathrm{D}\descf R \subset \alpha \mathrel{.}
+            \convdom\descf R \subset \mathrm{Cl}\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{Cl}\descf\alpha - \convdom\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}20{\cdot}33 \mathrel{.} {\ast}4{\cdot}73 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \varpi = \hat{x}\,(x \in \mathrm{D}\descf R \mathrel{.} x \mathrel{\sim\in} \breve{R}\descf x)
+                \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x \in \mathrm{D}\descf R \mathrel{.} \supset_x : x \in \varpi \mathrel{.} \equiv \mathrel{.}
+                x \mathrel{\sim\in} \breve{R}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}5{\cdot}18] &amp; \qquad\qquad\qquad\qquad \supset_x : \sim\{x \in \varpi \mathrel{.} \equiv \mathrel{.} x \in \breve{R}\descf x\} :
+            </mrow>
+            <mrow>
+                [{\ast}20{\cdot}43 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}71{\cdot}164] &amp; \supset_x : \varpi \neq \breve{R}\descf x :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}411 \mathrel{.} \mathrm{Transp}] &amp; \supset :\mathrel{.} \varpi \mathrel{\sim\in} \convdom\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}20{\cdot}33 \mathrel{.} {\ast}3{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.}
+                \varpi \subset \mathrm{D}\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \varpi \subset \alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}13{\cdot}191 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \hat{x}\,(x \in \mathrm{D}\descf R \mathrel{.} x \mathrel{\sim\in} \breve{R}\descf x)
+                \in \mathrm{Cl}\descf\alpha - \convdom\descf R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *20·33, *4·73, *5·18, *20·43, *71·164, *71·411, *3·26, *13·191 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·72 -->
+    <p>
+        <md xml:id="star-102-72">
+            {\ast}\mathbf{102{\cdot}72}.\quad \vdash : \beta \subset \alpha \mathrel{.} \supset \mathrel{.} \sim(\beta \mathrel{\mathrm{sm}} \mathrm{Cl}\descf\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- A stray dot is printed in the right margin beside "Dem."; not transcribed. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}71 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : R \in 1 \to 1 \mathrel{.}
+                \mathrm{D}\descf R = \beta \mathrel{.} \convdom\descf R \subset \mathrm{Cl}\descf\alpha \mathrel{.} \supset_R \mathrel{.}
+                \exists !\, \mathrm{Cl}\descf\alpha - \convdom\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}55 \mathrel{.} {\ast}22{\cdot}41] &amp; \qquad \supset : R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = \beta \mathrel{.}
+                \supset_R \mathrel{.} \convdom\descf R \neq \mathrm{Cl}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}51] &amp; \qquad \supset : \sim(\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = \beta \mathrel{.}
+                \convdom\descf R = \mathrm{Cl}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}1] &amp; \qquad \supset : \sim(\beta \mathrel{\mathrm{sm}} \mathrm{Cl}\descf\alpha) :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *24·55, *22·41, *10·51, *73·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·73 -->
+    <p>
+        <md xml:id="star-102-73">
+            {\ast}\mathbf{102{\cdot}73}.\quad \vdash \mathrel{.} \mathrm{Nc}\,(\alpha)\descf t\descf\alpha = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}6 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Nc}\,(\alpha)\descf t\descf\alpha
+                = \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} t\descf\alpha \mathrel{.} \gamma \in t\descf\alpha)
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}65] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = \hat{\gamma}\,(\gamma \mathrel{\mathrm{sm}} \mathrm{Cl}\descf t_0\descf\alpha \mathrel{.} \gamma \subset t_0\descf\alpha)
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}72] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = \Lambda \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·65 (Volume I, not in this book) -->
+    </p>
+    <p>
+        This proposition proves that no class of the same type as <m>\alpha</m> is similar to
+        <m>t\descf\alpha</m>. Now <m>t\descf\alpha</m> is the greatest class of its type; thus there are classes of the
+        type next above that of <m>\alpha</m> which are too great to be similar to any class of the
+        type of <m>\alpha</m>. Thus (as will be explicitly proved later) the maximum cardinal in
+        one type is less than that in the next higher type. Cantor's proposition that
+        there is no maximum cardinal only holds when we are allowed to rise to
+        continually higher types: in each type, there is a maximum for that type, namely
+        the number of members of the type.
+    </p>
+    <!-- Original: *102·74 -->
+    <p>
+        <md xml:id="star-102-74">
+            {\ast}\mathbf{102{\cdot}74}.\quad \vdash \mathrel{.} \Lambda \in \mathrm{NC}^{t\descf\alpha}(\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}6{\cdot}501 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                \mathrm{Nc}\,(\alpha)\descf t\descf\alpha \in \mathrm{NC}^{t\descf\alpha}(\alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}102{\cdot}73 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+
+    <!-- page 32 (PDF 68) -->
+    <!-- Original: *102·75 -->
+    <p>
+        <md xml:id="star-102-75">
+            {\ast}\mathbf{102{\cdot}75}.\quad \vdash \mathrel{.} \mathrm{NC}^{t\descf\alpha}(\alpha) = \mathrm{NC}^{\alpha}(\alpha) \cup \iota\descf\Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- As printed: "ι“α ∈ Nc{(t‘α)_α}‘γ" in the third line, where (1) and (2) speak of ι“γ (confirmed at 600 dpi). -->
+        <!-- The point of "[*10·24]" is faint. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}6 \mathrel{.} \qquad\qquad \supset \vdash : \gamma \in t\descf\alpha \mathrel{.} \supset \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \iota\pldescf\gamma \in \mathrm{Nc}\descf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}64{\cdot}5 \mathrel{.} \qquad\quad \supset \vdash : \gamma \in t\descf\alpha \mathrel{.} \supset \mathrel{.}
+                \iota\pldescf\gamma \in t^2\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}102{\cdot}46 \mathrel{.} \supset \vdash : \gamma \in t\descf\alpha \mathrel{.}
+                \supset \mathrel{.} \iota\pldescf\alpha \in \mathrm{Nc}\,\{(t\descf\alpha)_\alpha\}\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \exists !\, \mathrm{Nc}\,\{(t\descf\alpha)_\alpha\}\descf\gamma \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}102{\cdot}55 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                \mathrm{NC}^{t\descf\alpha}(\alpha) - \iota\descf\Lambda = \mathrm{NC}^{\alpha}(\alpha) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}102{\cdot}74 \mathrel{.} \qquad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *100·6 (star-100-6); *63·64·5, *10·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·8 -->
+    <p>
+        <md xml:id="star-102-8">
+            {\ast}\mathbf{102{\cdot}8}.\quad \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.}
+            \zeta \in t\descf\xi \mathrel{.} \supset \mathrel{.} \zeta \in \mathrm{Nc}\,(\xi_\beta)\descf\delta \mathrel{.}
+            \zeta \in \mathrm{Nc}\,(\xi_\alpha)\descf\gamma
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}46 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \delta \mathrel{.} \gamma \in t\descf\alpha \mathrel{.} \delta \in t\descf\beta \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.} \zeta \in t\descf\xi \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}31{\cdot}32] &amp; \supset \mathrel{.} \zeta \mathrel{\mathrm{sm}} \delta \mathrel{.} \zeta \in t\descf\xi \mathrel{.}
+                \delta \in t\descf\beta \mathrel{.} \zeta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \zeta \in t\descf\xi \mathrel{.} \gamma \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}46] &amp; \supset \mathrel{.} \zeta \in \mathrm{Nc}\,(\xi_\beta)\descf\delta \mathrel{.}
+                \zeta \in \mathrm{Nc}\,(\xi_\alpha)\descf\gamma : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·31·32 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·81 (the point of the number is faint) -->
+    <p>
+        <md xml:id="star-102-81">
+            {\ast}\mathbf{102{\cdot}81}.\quad \vdash : \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}\pldescf\mathrm{Nc}\,(\alpha_\beta)\descf\delta \cap t\descf\xi = \mathrm{Nc}\,(\xi_\beta)\descf\delta
+            = \mathrm{Nc}\,(\xi_\alpha)\descf\gamma
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The second point of "*73·31·32" in the first line is faint; a speck over the point after "(1)" in the third line. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}8 \mathrel{.} {\ast}73{\cdot}31{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \gamma, \gamma' \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \zeta \mathrel{\mathrm{sm}} \gamma' \mathrel{.}
+                \zeta \in t\descf\xi \mathrel{.} \supset \mathrel{.} \zeta \in \mathrm{Nc}\,(\xi_\beta)\descf\delta \mathrel{.}
+                \zeta \in \mathrm{Nc}\,(\xi_\alpha)\descf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}\pldescf\mathrm{Nc}\,(\alpha_\beta)\descf\delta \cap t\descf\xi \subset \mathrm{Nc}\,(\xi_\beta)\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \mathrm{sm}\pldescf\mathrm{Nc}\,(\alpha_\beta)\descf\delta \cap t\descf\xi \subset \mathrm{Nc}\,(\xi_\alpha)\descf\gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}46 \mathrel{.} {\ast}73{\cdot}31{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \zeta \in \mathrm{Nc}\,(\xi_\beta)\descf\delta \mathrel{.} \supset \mathrel{.}
+                \zeta \in t\descf\xi \mathrel{.} \zeta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \gamma \in \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \zeta \in \mathrm{sm}\pldescf\mathrm{Nc}\,(\alpha_\beta)\descf\delta \cap t\descf\xi \tag{3}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \quad \vdash : \mathrm{Hp} \mathrel{.} \zeta \in \mathrm{Nc}\,(\xi_\alpha)\descf\gamma \mathrel{.} \supset \mathrel{.}
+                \zeta \in \mathrm{sm}\pldescf\mathrm{Nc}\,(\alpha_\beta)\descf\delta \cap t\descf\xi \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·31·32, *37·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·82 -->
+    <p>
+        <!-- The point in "[*102·81·5]" between 102 and 81 is faint. -->
+        <md xml:id="star-102-82">
+            {\ast}\mathbf{102{\cdot}82}.\quad \vdash : \mu \in \mathrm{NC}^{\beta}(\alpha) \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}\pldescf\mu \cap t\descf\xi \in \mathrm{NC}^{\beta}(\xi)
+            \qquad [{\ast}102{\cdot}81{\cdot}5]
+        </md>
+    </p>
+    <!-- Original: *102·83 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-83">
+                {\ast}\mathbf{102{\cdot}83}.\quad &amp; \vdash : \mu \in \mathrm{NC}^{\beta}(\alpha) \mathrel{.} \exists !\, \mu \mathrel{.}
+                \nu = \mathrm{sm}\pldescf\mu \cap t\descf\xi \mathrel{.} \exists !\, \nu \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{sm}\pldescf\mu \cap t\descf\zeta = \mathrm{sm}\pldescf\nu \cap t\descf\zeta \mathrel{.}
+                \mu = \mathrm{sm}\pldescf\nu \cap t\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}81 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \gamma \in \mu \mathrel{.}
+                \gamma' \in \nu \mathrel{.} \mu = \mathrm{Nc}\,(\alpha_\beta)\descf\delta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \nu = \mathrm{Nc}\,(\xi_\beta)\descf\delta = \mathrm{Nc}\,(\xi_\alpha)\descf\gamma \mathrel{.}
+                \mathrm{sm}\pldescf\mu \cap t\descf\zeta = \mathrm{Nc}\,(\zeta_\alpha)\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}81] &amp; \supset \mathrel{.} \mathrm{sm}\pldescf\nu \cap t\descf\zeta = \mathrm{Nc}\,(\zeta_\alpha)\descf\gamma
+                = \mathrm{sm}\pldescf\mu \cap t\descf\zeta \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\quad \mathrm{sm}\pldescf\nu \cap t\descf\alpha = \mathrm{Nc}\,(\alpha_\beta)\descf\delta = \mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}102{\cdot}5 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *102·84 -->
+    <p>
+        <md xml:id="star-102-84">
+            {\ast}\mathbf{102{\cdot}84}.\quad \vdash : (\exists \gamma) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+            \gamma \in t\descf\alpha \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \equiv \mathrel{.} \delta \mathrel{\mathrm{sm}} \alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}32 \mathrel{.} \supset \vdash : (\exists \gamma) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \mathrel{.} \supset \mathrel{.} \delta \mathrel{\mathrm{sm}} \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}3 \mathrel{.} {\ast}63{\cdot}103 \mathrel{.} \supset \vdash : \delta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+                \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \alpha \mathrel{.} \alpha \in t\descf\alpha \mathrel{.} \delta \mathrel{\mathrm{sm}} \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \gamma) \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \alpha \mathrel{.} \gamma \in t\descf\alpha \mathrel{.} \delta \mathrel{\mathrm{sm}} \gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·32, *73·3, *63·103, *10·24 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 33 (PDF 69) -->
+    <!-- Original: *102·85 -->
+    <p>
+        <md xml:id="star-102-85">
+            {\ast}\mathbf{102{\cdot}85}.\quad \vdash \mathrel{.} \mathrm{sm}\pldescf\mu \cap t\descf\beta = \mathrm{sm}_\beta\pldescf\mu
+            \qquad [{\ast}65{\cdot}3]
+        </md>
+        <!-- XREF: *65·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·86 -->
+    <p>
+        <md xml:id="star-102-86">
+            {\ast}\mathbf{102{\cdot}86}.\quad \vdash : \mu = \mathrm{Nc}\,(\alpha)\descf\delta \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}_\xi\pldescf\mu = \mathrm{Nc}\,(\xi)\descf\delta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}6{\cdot}81 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \gamma \in \mathrm{Nc}\,(\alpha)\descf\delta \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}\pldescf\mathrm{Nc}\,(\alpha)\descf\delta \cap t\descf\xi = \mathrm{Nc}\,(\xi)\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}85] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{sm}_\xi\pldescf\mathrm{Nc}\,(\alpha)\descf\delta
+                = \mathrm{Nc}\,(\xi)\descf\delta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}13{\cdot}12 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mu = \mathrm{Nc}\,(\alpha)\descf\delta \mathrel{.} \gamma \in \mu \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}_\xi\pldescf\mu = \mathrm{Nc}\,(\xi)\descf\delta : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·12 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·861 -->
+    <p>
+        <md xml:id="star-102-861">
+            {\ast}\mathbf{102{\cdot}861}.\quad \vdash \mathrel{.} \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu \subset \mathrm{sm}_\alpha\pldescf\mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \supset \vdash : \gamma \in \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu
+                \mathrel{.} \supset \mathrel{.} (\exists \zeta, \eta) \mathrel{.} \eta \in \mu \mathrel{.} \zeta \mathrel{\mathrm{sm}} \eta \mathrel{.}
+                \zeta \in t\descf\xi \mathrel{.} \gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.} \gamma \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}32 \mathrel{.} {\ast}10{\cdot}5] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \eta) \mathrel{.}
+                \eta \in \mu \mathrel{.} \gamma \mathrel{\mathrm{sm}} \eta \mathrel{.} \gamma \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \gamma \in \mathrm{sm}_\alpha\pldescf\mu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·1, *73·32, *10·5 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·862 -->
+    <p>
+        <md xml:id="star-102-862">
+            {\ast}\mathbf{102{\cdot}862}.\quad \vdash :\mathrel{.} \eta \in \mu \mathrel{.} \supset_\eta \mathrel{.} \exists !\, \mathrm{Nc}\,(\xi)\descf\eta :
+            \supset \mathrel{.} \mathrm{sm}_\alpha\pldescf\mu = \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- A stray dot is printed beside "Dem."; not transcribed. -->
+        <!-- As printed: "ζ ∈ t‘α" at the end of the [*73·37] line, where the line before has "γ ∈ t‘α" (confirmed at 600 dpi). -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}102{\cdot}6 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \eta \in \mu \mathrel{.}
+                \supset \mathrel{.} (\exists \zeta) \mathrel{.} \zeta \mathrel{\mathrm{sm}} \eta \mathrel{.} \zeta \in t\descf\xi :
+            </mrow>
+            <mrow>
+                [\mathrm{Fact} \mathrel{.} {\ast}10{\cdot}35] &amp; \qquad\qquad \supset : \eta \in \mu \mathrel{.} \gamma \mathrel{\mathrm{sm}} \eta \mathrel{.}
+                \gamma \in t\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists \zeta) \mathrel{.} \zeta \mathrel{\mathrm{sm}} \eta \mathrel{.} \zeta \in t\descf\xi \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \eta \mathrel{.} \gamma \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}37] &amp; \qquad\qquad \supset \mathrel{.} (\exists \zeta) \mathrel{.} \zeta \mathrel{\mathrm{sm}} \eta \mathrel{.}
+                \zeta \in t\descf\xi \mathrel{.} \gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.} \zeta \in t\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} \gamma \in \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}10{\cdot}11{\cdot}23 \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{sm}_\alpha\pldescf\mu \subset \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}102{\cdot}861 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·35, *73·37, *37·1, *10·11·23 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *102·863 (the point of the number is faint) -->
+    <p>
+        <md xml:id="star-102-863">
+            {\ast}\mathbf{102{\cdot}863}.\quad \vdash :\mathrel{.} \mu = \mathrm{Nc}\,(\beta)\descf\delta \mathrel{.} \exists !\, \mathrm{Nc}\,(\xi)\descf\delta
+            \mathrel{.} \supset : \eta \in \mu \mathrel{.} \supset_\eta \mathrel{.} \exists !\, \mathrm{Nc}\,(\xi)\descf\eta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}31{\cdot}321 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \eta \in \mu \mathrel{.}
+                \supset \mathrel{.} \mathrm{Nc}\,(\xi)\descf\eta = \mathrm{Nc}\,(\xi)\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \exists !\, \mathrm{Nc}\,(\xi)\descf\eta : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *100·31·321 (star-100-31, star-100-321) -->
+    </p>
+    <!-- Original: *102·87 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-87">
+                {\ast}\mathbf{102{\cdot}87}.\quad &amp; \vdash : \mu = \mathrm{Nc}\,(\beta)\descf\delta \mathrel{.}
+                \exists !\, \mathrm{Nc}\,(\xi)\descf\delta \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}_\alpha\pldescf\mu = \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu
+            </mrow>
+            <mrow>
+                &amp; [{\ast}102{\cdot}862{\cdot}863]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *102·88 -->
+    <p>
+        <md>
+            <mrow xml:id="star-102-88">
+                {\ast}\mathbf{102{\cdot}88}.\quad &amp; \vdash : \mu = \mathrm{Nc}\,(\beta)\descf\delta \mathrel{.}
+                \exists !\, \mathrm{sm}_\xi\pldescf\mu \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}_\xi\pldescf\mu = \mathrm{Nc}\,(\xi)\descf\delta \mathrel{.}
+                \mathrm{sm}_\alpha\pldescf\mu = \mathrm{Nc}\,(\alpha)\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                \mathrm{sm}_\alpha\pldescf\mu = \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu
+                = \mathrm{sm}_\alpha\pldescf\mathrm{Nc}\,(\xi)\descf\delta
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The points in "[*102·86]" and "[*102·87]" are faint. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \exists !\, \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}86] &amp; \supset \mathrel{.} \mathrm{sm}_\xi\pldescf\mu = \mathrm{Nc}\,(\xi)\descf\delta \mathrel{.}
+                \mathrm{sm}_\alpha\pldescf\mu = \mathrm{Nc}\,(\alpha)\descf\delta \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \supset \mathrel{.} \exists !\, \mathrm{Nc}\,(\xi)\descf\delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}87] &amp; \supset \mathrel{.} \mathrm{sm}_\alpha\pldescf\mu
+                = \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu \tag{2}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad = \mathrm{sm}_\alpha\pldescf\mathrm{Nc}\,(\xi)\descf\delta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·29 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 34 (PDF 70) -->
+    <paragraphs xml:id="star-102-note">
+        <title>Note on negative statements concerning types</title>
+        <p>
+            Statements such as <q><m>x \mathrel{\sim\in} t\descf y</m></q>
+            or <q><m>x \mathrel{\sim\in} t_0\descf\alpha</m></q> are always false when they are significant. Hence when an object
+            belongs to one type, there is no significant way of expressing what we mean
+            when we say that it does not belong to some other type. The reason is that,
+            when, for example, <m>t\descf\alpha</m> and <m>t_0\descf\alpha</m> are said to be different, the statement is only
+            significant if interpreted as applying to the symbols, <em>i.e.</em> as meaning to deny
+            that the two symbols denote the same class. We cannot assert that they
+            denote <em>different</em> classes, since <q><m>t\descf\alpha \neq t_0\descf\alpha</m></q> is not significant, but we can deny
+            that they denote the same class. Owing to this peculiarity, propositions
+            dealing with types acquire their importance largely from the fact that they
+            can be interpreted as dealing with the symbols rather than directly with the
+            objects denoted by the symbols. Another reason for the importance of typically
+            definite propositions is that, when they are implications of which the hypothesis
+            can be asserted, they can be used for <em>inference</em>, <em>i.e.</em> for the assertion of the
+            conclusion. Where typically ambiguous symbols occur in implications, on the
+            contrary, the conditions of significance may be different for the hypothesis and
+            the conclusion, so that fallacies may arise from the use of such implications
+            in inference. <em>E.g.</em> it is fallacy to infer <q><m>\vdash \mathrel{.} \exists !\, \mathrm{Nc}\descf\alpha</m></q> from the (true) propositions
+            <q><m>\vdash : \alpha \in \mathrm{Nc}\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{Nc}\descf\alpha</m></q> and <q><m>\vdash \mathrel{.} \alpha \in \mathrm{Nc}\descf\alpha</m>.</q> (The truth of the first of these
+            two requires that <q><m>\mathrm{Nc}\descf\alpha</m></q> should receive the same typical determination in
+            both its occurrences.) For these two reasons hypotheticals concerning types are
+            often useful, in spite of the fact that their hypotheses are always true when
+            they are significant.
+        </p>
+    </paragraphs>
 </chapter>
