@@ -1,0 +1,11 @@
+entry: star-101
+decisions:
+  - pdf_page: 55
+    pdf_pages: [55, 56, 57, 58]
+    where: "every \\sim in the entry (∼ε in *101·16, ·22, ·23, ·25, ·34, ·41; ∼∃! in *101·36)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde of negation (∼ε 'is not a member', ∼∃! on PDF 55 and 57), the only sign of its shape in the entry. Nothing else could be meant, and \\sim is the faithful transcription, so no change is needed. conventions.md does not list it only because the glyph census did not include it. A maintainer may add a line such as '∼ (negation): \\sim; ∼ε as \\mathrel{\\sim\\in}', but no rule is needed to settle this entry."
+summary: "The only finding was the worker's check on \\sim, and the scan shows the printed negation tilde, so it is rejected as already right. The Claude reviewer found nothing, and a reading of PDF 55 and 57 turned up no new errors. The transcription is unchanged."
