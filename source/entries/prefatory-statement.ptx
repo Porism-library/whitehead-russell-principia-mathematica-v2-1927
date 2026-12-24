@@ -1,7 +1,1633 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <preface xml:id="prefatory-statement" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Prefatory statement of symbolic conventions</title>
-    <p>
-        Not yet transcribed (printed pages vii-xxxi).
-    </p>
+    <!-- Printed in capitals: PREFATORY STATEMENT OF SYMBOLIC CONVENTIONS.  No byline. -->
+
+        <!-- page vii (PDF 11) -->
+        <p>
+            The purpose of the following observations is to bring together in one
+            discussion various explanations which are required in applying the theory
+            of types to cardinal arithmetic. It is convenient to collect these observations,
+            since otherwise their dispersion throughout the several numbers of
+            <xref ref="part3" text="custom">Part III</xref>
+            makes it difficult to see what is their total effect. But although we have
+            placed these observations at the beginning, they are to be read concurrently
+            with the text of <xref ref="part3" text="custom">Part III</xref>, at least with so much of the text as consists of
+            explanations of definitions. The earlier portion of what follows is merely a
+            <em>résumé</em> of previous explanations; it is only in the later portions that the
+            application to cardinal arithmetic is made.
+        </p>
+
+    <!-- Original: I. General Observations on Types -->
+    <!-- A preface admits no sections: each printed section is a titled paragraphs, with its Roman numeral in the title. -->
+    <paragraphs xml:id="prefatory-statement-general-observations">
+        <title>I. General Observations on Types</title>
+        <p>
+            Three different kinds of typical ambiguity are involved in our propositions,
+            concerning:
+            <ol marker="(1)">
+                <li>the functional hierarchy,</li>
+                <li>the propositional hierarchy,</li>
+                <li>the extensional hierarchy.<!-- A stray mark after the full stop on the page. --></li>
+            </ol>
+            The relevance of these must be separately considered.
+        </p>
+        <p>
+            We often speak as though the type represented by small Latin letters
+            were not composed of functions. It is, however, compatible with all we have
+            to say that it should be composed of functions. It is to be observed, further,
+            that, given the number of individuals, there is nothing in our axioms to show
+            how many predicative functions of individuals there are, <em>i.e.</em> their number
+            is not a function of the number of individuals: we only know that their
+            number <m>\geqslant 2^{\mathrm{Nc}\descf\mathrm{Indiv}}</m>, where <q>Indiv</q> stands for the class of individuals.
+        </p>
+        <p>
+            In practice, we proceed along the extensional hierarchy after the early
+            numbers of the book. If we have started from individuals, the result of this
+            is to exclude functions wholly from our hierarchy; if we have started with
+            functions of a given type, all functions of other types are excluded. Thus
+            a fresh extensional hierarchy, wholly excluding every other, starts from each
+            type of function. When we speak simply of <q><em>the</em> extensional hierarchy,</q> we
+            mean the one which starts from individuals.
+        </p>
+        <p>
+            It is to be observed that when we have the assertion of a propositional
+            function, say <q><m>\vdash \mathrel{.} \phi x</m>,</q> the <m>x</m> must be of some definite type, <em>i.e.</em> we only assert
+            that <m>\phi x</m> is true whatever <m>x</m> may be within some one type. Thus <em>e.g.</em> <q><m>\vdash \mathrel{.} x = x</m></q>
+            does not assert more than that this assertion holds for any <m>x</m> of a given type.
+            It is true that symbolically the same assertion holds in other types, but other
+            <!-- page viii (PDF 12) -->
+            types cannot be included under one assertion-sign, because no variable can
+            travel beyond its type.
+        </p>
+        <p>
+            The process of rendering the types of variables ambiguous is begun in
+            <m>{\ast}8</m><!-- XREF: *8 (Volume I, not in this book) -->
+            and <m>{\ast}9</m><!-- XREF: *9 (Volume I, not in this book) -->, where we take the first step in regard to the <em>propositional</em> hierarchy.
+            Before <m>{\ast}8</m> and <m>{\ast}9</m>, our variables are <em>elementary propositions</em>. These are such as
+            contain no apparent variables. Hence the only functions that occur are matrices,
+            and these only occur through their values. The assumption involved in the
+            transition from Section A to Section B (Part I)<!-- XREF: Volume I, Part I, Sections A and B (not in this book) --> is that, given <q><m>\vdash \mathrel{.} fp</m>,</q> where
+            <m>p</m> is an elementary proposition, we may substitute for <m>p</m> <q><m>\phi\,!\,(x, y, z, \ldots)</m>,</q> where
+            <m>\phi</m> is any matrix. Thus instead of <q><m>\vdash \mathrel{.} fp</m>,</q> which contained one variable <m>p</m> of
+            a given type, we have <q><m>\vdash \mathrel{.} f\{\phi\,!\,(x, y, z, \ldots)\}</m>,</q> which contains several variables
+            of several types (any finite number of variables and types is possible). This
+            assumption involves some rather difficult points<!-- As printed: no full stop after "points". --> It is to be remembered
+            that no <em>value</em> of <m>\phi</m> contains <m>\phi</m> as a constituent, and therefore <m>\phi</m> is not a
+            constituent of <m>fp</m> even if <m>p</m> is a value of <m>\phi</m>. Thus we pass, above, from an
+            assertion containing no function as a constituent to one containing one or
+            more functions as constituents. The assertion <q><m>\vdash \mathrel{.} fp</m></q> concerns <em>any</em> elementary
+            proposition, whereas <q><m>\vdash \mathrel{.} f\{\phi\,!\,(x, y, z, \ldots)\}</m></q> concerns <em>any of a certain set</em>
+            of elementary propositions, namely any of those that are values of <m>\phi</m>.
+            Different types of functions give different sorts of ways of picking out
+            elementary propositions.
+        </p>
+        <p>
+            Having assumed or proved <q><m>\vdash \mathrel{.} fp</m>,</q> where <m>p</m> is elementary and therefore
+            involves no ambiguity of type, we thus assert
+            <md>
+                \vdash \mathrel{.} f\{\phi\,!\,(x, y, z, \ldots)\},
+            </md>
+            where the types of the arguments and the number of them are wholly
+            arbitrary, except that they must belong to the functional hierarchy including
+            individuals. (The assumption that propositions are incomplete symbols
+            excludes the possibility that the arguments to <m>\phi</m> are propositions.) The noteworthy
+            point is that we thus obtain an assertion in which there may be any
+            finite number of variables and the variables have unlimited typical ambiguity,
+            from an assertion containing one variable of a perfectly definite type. All
+            this is presupposed before we embark on the propositional hierarchy.
+        </p>
+        <p>
+            It should be observed that all elementary propositions are values of
+            predicative functions of one individual, <em>i.e.</em> of <m>\phi\,!\,\hat{x}</m>, where <m>\hat{x}</m> is individual.
+            Thus we need not <em>assume</em> that elementary propositions form a type; we may
+            replace <m>p</m> by <q><m>\phi\,!\,x</m></q> in <q><m>\vdash \mathrel{.} fp</m>.</q> In this way, propositions as variables wholly
+            disappear.
+        </p>
+        <p>
+            In extending statements concerning elementary propositions so as formally
+            to apply to first-order propositions, we have to assume afresh the primitive
+            proposition <m>{\ast}1{\cdot}11</m><!-- XREF: *1·11 (Volume I, not in this book) -->
+            (<m>{\ast}1{\cdot}1</m><!-- XREF: *1·1 (Volume I, not in this book) --> is never used), <em>i.e.</em> given <q><m>\vdash \mathrel{.} \phi x</m></q> and <q><m>\vdash \mathrel{.} \phi x \supset \psi x</m>,</q>
+            we have <q><m>\vdash \mathrel{.} \psi x</m>,</q> which is practically
+            <m>{\ast}9{\cdot}12</m><!-- XREF: *9·12 (Volume I, not in this book) -->. This was asserted in <m>{\ast}1{\cdot}11</m>
+            for any case in which <m>\phi x</m> and <m>\psi x</m> are elementary propositions. There was
+            <!-- page ix (PDF 13) -->
+            here already an ambiguity of type, owing to the fact that <m>x</m> need not be
+            an individual, but might be a function of any order. <em>E.g.</em> we might use
+            <m>{\ast}1{\cdot}11</m> to pass from
+            <md>
+                \text{“}\vdash \mathrel{.} \phi\,!\,a\text{” and “}\vdash \mathrel{.} \phi\,!\,a \supset \phi\,!\,b\text{” to “}\vdash \mathrel{.} \phi\,!\,b\text{,”}
+            </md>
+            where <m>\phi</m> replaces the <m>x</m> of <m>{\ast}1{\cdot}11</m>, and <m>\hat{\phi}\,!\,a</m>, <m>\hat{\phi}\,!\,b</m> replace <m>\phi\hat{x}</m> and <m>\psi\hat{x}</m>. Thus
+            <m>{\ast}1{\cdot}11</m>, even before its extension in <m>{\ast}9</m>, already states a fresh primitive proposition
+            for each fresh type of functions considered. The novelty in <m>{\ast}9</m> is that
+            we allow <m>\phi</m> and <m>\psi</m> to contain one apparent variable. This may be of any
+            functional type (including Indiv); thus we get another set of symbolically
+            identical primitive propositions. In passing, as indicated at the end of <m>{\ast}9</m>,
+            to more than one apparent variable, we introduce a new batch of primitive
+            propositions with each additional apparent variable.
+        </p>
+        <p>
+            Similar remarks apply to the other primitive propositions of <m>{\ast}9</m>.
+        </p>
+        <p>
+            What makes the above process legitimate is that nothing in the treatment
+            of functions of order <m>n</m> <em>presupposes</em> functions of higher order. We can
+            deal with each new type of functions as it arises, without having to take
+            account of the fact that there are later types. From symbolic analogy we
+            <q>see</q> that the process can be repeated indefinitely. This possibility rests
+            upon two things:
+            <ol marker="(1)">
+                <li>
+                    A fresh interpretation of our constants<mdash/><m>\vee</m>, <m>\sim</m>, <m>!</m>, <m>(x) \mathrel{.}</m>, <m>(\exists x) \mathrel{.}</m><mdash/>at each
+                    fresh stage;
+                </li>
+                <li>
+                    A fresh assumption, symbolically unchanged, of the primitive propositions
+                    which we found sufficient at an earlier stage<mdash/>the possibility of avoiding
+                    symbolic change being due to the fresh interpretation of our constants.
+                </li>
+            </ol>
+        </p>
+        <p>
+            The above remarks apply to the axiom of reducibility as well as to our
+            other primitive propositions. If, at any stage, we wish to deal with a class
+            defined by a function of the 30,000th type, we shall have to repeat our
+            arguments and assumptions 30,000 times. But there is still no necessity to
+            speak of the hierarchy as a whole, or to suppose that statements can be made
+            about <q>all types.</q>
+        </p>
+        <p>
+            We come now to the extensional hierarchy. This starts from some one
+            point in the functional hierarchy. We usually suppose it to start from
+            individuals, but any other starting-point is equally legitimate. Whatever type
+            of functions (including Indiv) we start from, all higher types of functions
+            are excluded from the extensional hierarchy, and also all lower types (if
+            any). Some complications arise here. Suppose we start from Indiv. Then if
+            <m>\phi\,!\,\hat{z}</m> is any predicative function of individuals, <m>\hat{z}(\phi\,!\,z) = \phi\,!\,\hat{z}</m>. But if we
+            adopt the theory of <m>{\ast}20</m><!-- XREF: *20 (Volume I, not in this book) -->, as opposed to that suggested in the Introduction
+            to the second edition<!-- XREF: Introduction to the second edition (Volume I, not in this book) -->, identity between a function and a class does not have
+            the usual properties of identity; in fact, though every function is identical
+            with some class, and vice versa, the number of functions is likely to be
+            <!-- page x (PDF 14) -->
+            greater than the number of classes. This is due to the fact that we may have
+            <m>\hat{z}(\phi\,!\,z) = \psi\,!\,\hat{z} \mathrel{.} \hat{z}(\phi\,!\,z) = \chi\,!\,\hat{z}</m> without having <m>\psi\,!\,\hat{z} = \chi\,!\,\hat{z}</m>.
+        </p>
+        <p>
+            In the extensional hierarchy, we prove the extension from classes to
+            classes of classes, and so on, without fresh primitive propositions
+            (<m>{\ast}20</m>, <m>{\ast}21</m><!-- XREF: *20, *21 (Volume I, not in this book) -->)<!-- As printed: no full stop after "(*20, *21)". -->
+            The primitive propositions involved are those concerning the <em>functional</em>
+            hierarchy.
+        </p>
+        <p>
+            From all these various modes of extension we <q>see</q> that whatever <em>can
+            be proved</em> for lower types, whether functional or extensional, can also be
+            proved for higher types<fn>But cf. <xref ref="prefatory-statement-exact-principle" text="custom">next page</xref> for a more exact statement of this principle.</fn>. Hence we assume that it is unnecessary to know
+            the types of our variables, though they must always be confined within some
+            one definite type.
+        </p>
+        <p>
+            Now although everything that can be proved for lower types can be
+            proved for higher types, the converse does not hold. In Vol. I only two
+            propositions occur which can be proved for higher but not for lower types.
+            These are <m>\exists\,!\,2</m> and <m>\exists\,!\,2_r</m>. These can be proved for any type except that of
+            individuals. It is to be observed that we do <em>not</em> state that whatever is <em>true</em>
+            for lower types is <em>true</em> for higher types, but only that whatever <em>can be proved</em>
+            for lower types <em>can be proved</em> for higher types. If, for example, <m>\mathrm{Nc}\descf\mathrm{Indiv} = \nu</m>,
+            then this proposition is false for any higher type; but this proposition,
+            <m>\mathrm{Nc}\descf\mathrm{Indiv} = \nu</m>, is one which cannot be proved logically; in fact, it is only
+            ascertainable by a census, not by logic. Thus among the propositions which
+            can be proved by logic, there are some which can only be proved for higher
+            types, but none which can only be proved for lower types.
+        </p>
+        <p>
+            The propositions which can be proved in some types but not in others all
+            are or depend upon existence-theorems for cardinals. We can prove
+            <md>
+                <mrow>\amp \exists\,!\,0,\ \exists\,!\,1, \text{ universally,}</mrow>
+                <mrow>\amp \exists\,!\,2, \text{ except for Indiv,}</mrow>
+                <mrow>\amp \exists\,!\,3,\ \exists\,!\,4, \text{ except for Indiv, } \mathrm{Cl}\descf\mathrm{Indiv}\text{; } \mathrm{Rl}\descf\mathrm{Indiv}\text{; and so on.}</mrow>
+            </md>
+            <!-- PDF 14: the semicolon after Cl‘Indiv is faint and tilted on the page; read as a semicolon, like the one after Rl‘Indiv. -->
+            Exactly similar remarks would apply to the functional hierarchy. In both
+            cases, the possibility of proving these propositions depends upon the axiom
+            of reducibility and the definition of identity. Suppose there is only one
+            individual, <m>x</m>. Then <m>\hat{y} = x</m>, <m>\hat{y} \neq x</m> are two different functions, which, by the
+            axiom of reducibility, are equivalent to two different predicative functions.
+            Hence there are at least two predicative functions of <m>x</m>, and at least two
+            classes <m>\iota\descf x</m>, <m>\Lambda_x</m>. This argument fails both for classes and functions if either
+            we deny the axiom of reducibility or we suppose that there may be two
+            different individuals which agree in all their predicates, <em>i.e.</em> that the definition
+            of identity is misleading.
+        </p>
+        <p>
+            The statement that what can be proved for lower types can be proved for
+            higher types requires certain limitations, or rather, a more exact formulation.
+            <!-- page xi (PDF 15) -->
+            Taking Indiv as a primitive idea, put
+            <md>
+                \mathrm{Kl} = \mathrm{Cl}\descf\mathrm{Indiv} \quad \mathrm{Df}, \qquad \mathrm{Kl}^2 = \mathrm{Cl}\descf\mathrm{Kl} \quad \mathrm{Df}, \quad \text{etc.}
+            </md>
+            Then consider the proposition <m>\mathrm{Nc}\descf\mathrm{Kl} = \Lambda</m>. We can prove
+            <md>
+                \mathrm{Nc}\descf\mathrm{Kl} \cap t\descf\mathrm{Indiv} = \Lambda \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\mathrm{Kl} \cap t\descf\mathrm{Kl} \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\mathrm{Kl} \cap t\descf\mathrm{Kl}^2 \mathrel{.} \text{etc.}
+            </md>
+            Thus <m>\mathrm{Nc}\descf\mathrm{Kl} = \Lambda</m> can be proved in the lowest type in which it is significant,
+            and disproved in any other. The difficulty, however, is avoided if Indiv is
+            replaced by a variable <m>\alpha</m>, and Kl by <m>\mathrm{Cl}\descf t_0\descf\alpha</m>. Then we have
+            <md xml:id="prefatory-statement-exact-principle">
+                \mathrm{Nc}\descf\mathrm{Cl}\descf t_0\descf\alpha \cap t\descf\alpha = \Lambda,
+            </md>
+            and this holds whatever the type of <m>\alpha</m> may be. Thus in order that our
+            principle about lower and higher types may be true, it is necessary that any
+            relation there may be between two types occurring in a proposition should be
+            preserved; in other words, when one constant type is <em>defined</em> in terms of
+            another (as Kl and Indiv), the definition must be restored before the type is
+            varied, so that when one type is varied, so is the other. With this proviso,
+            our principle about higher and lower types holds.
+        </p>
+        <p>
+            With the above proviso, the truth of our statement is manifest. For we
+            have shown that the same primitive propositions, symbolically, which hold
+            for the lowest type concerned in our reasoning, hold also for subsequent
+            types; and therefore all our proofs can be repeated symbolically unchanged.
+        </p>
+        <p>
+            The importance of this lies in the fact that, when we have proved a
+            proposition for the lowest significant type, we <q>see</q> that it holds in any
+            other assigned significant type. Hence every proposition which is proved
+            without the mention of any type is to be regarded as proved for the lowest
+            significant type, and extended by analogy to any other significant type.
+        </p>
+        <p>
+            By exactly similar considerations we <q>see</q> that a proposition which can be
+            proved for some type other than the lowest significant type must hold for
+            any type in the direct descent from this. <em>E.g.</em> suppose we can prove a proposition
+            (such as <m>\exists\,!\,2</m>) for the type Kl (where <m>\mathrm{Kl} = \mathrm{Cl}\descf\mathrm{Indiv}</m>); then merely
+            writing <m>\mathrm{Cl}\descf\mathrm{Indiv}</m> for Kl, we have a proposition which is proved concerning
+            Indiv, namely <m>\exists\,!\,2 \cap t\descf\mathrm{Cl}\descf\mathrm{Indiv}</m>, and here, by what was said before, Indiv
+            may be replaced by any higher type.
+        </p>
+        <p>
+            Thus given a typically ambiguous relation <m>R</m>, such that, if <m>\tau</m> is a type,
+            <m>R\descf\tau</m> is a type (Cl or Rl is such a relation), we <q>see</q> that, if we can prove
+            <m>\phi(R\descf\mathrm{Indiv})</m>, we can also prove <m>\phi(R\descf\tau)</m>, where <m>\tau</m> is any type, and <m>\phi</m> is
+            composed of typically ambiguous symbols. Similarly if we can prove
+            <m>\phi(\mathrm{Indiv}, R\descf\mathrm{Indiv})</m>, we can prove <m>\phi(\tau, R\descf\tau)</m>, where <m>\tau</m> is any type. But we
+            cannot in general prove <m>\phi(\mathrm{Indiv}, R\descf\tau)</m> or <m>\phi(\tau, R\descf\mathrm{Indiv})</m>, and these may be
+            in fact untrue. <em>E.g.</em> we have <m>\exists\,!\,\mathrm{Nc}\,(\mathrm{Kl})\descf\mathrm{Indiv} \mathrel{.} \sim\exists\,!\,\mathrm{Nc}\,(\mathrm{Kl})\descf\mathrm{Kl}^2</m>.
+        </p>
+        <p>
+            Thus more generally, when a proposition containing several ambiguities
+            can be proved for the types <m>R\descf\mathrm{Indiv}</m>, <m>S\descf\mathrm{Indiv}</m>, ..., but not for lower types, it
+            <!-- page xii (PDF 16) -->
+            is to be regarded as a function of Indiv, and then it becomes true for <em>any</em>
+            type; that is, given
+            <md>
+                \phi(R\descf\mathrm{Indiv}, S\descf\mathrm{Indiv}, \ldots),
+            </md>
+            we shall also have
+            <md>
+                \phi(R\descf\tau, S\descf\tau, \ldots),
+            </md>
+            where <m>\tau</m> is any type. In this way, <em>all</em> demonstrable propositions are in the
+            first instance about Indiv, and when so expressed remain true if any other
+            type is substituted for Indiv.
+        </p>
+        <p>
+            When a proposition containing typically ambiguous symbols <em>can be proved</em>
+            to be true in the lowest significant type, and we can <q>see</q> that symbolically
+            the same proof holds in any other assigned type, we say that the proposition
+            has <q>permanent truth.</q> (We may also say, loosely, that it is <q>true in all
+            types.</q>) When a proposition containing typically ambiguous symbols <em>can be
+            proved</em> to be false in the lowest significant type, and we can <q>see</q> that it is
+            false in any other assigned type, we say that it has <q>permanent falsehood.</q>
+            Any other proposition containing typically ambiguous symbols is said to be
+            <q>fluctuating,</q> or to have <q>fluctuating truth-value,</q> as opposed to <q>permanent
+            truth-value,</q> which belongs to propositions that have either permanent truth<!-- A speck after "permanent" on the page. -->
+            or permanent falsehood.
+        </p>
+        <p>
+            In what follows, ambiguities concerned with the propositional hierarchy
+            will be ignored, since they never lead to fluctuating propositions. Thus disjunction
+            and negation and their derivatives will not receive explicit typical
+            determination, but only such typical determination as results from assigning
+            the types of the other typically ambiguous symbols involved.
+        </p>
+        <p>
+            It is convenient to call the symbolic form of a propositional function
+            simply a <q><em>symbolic form</em>.</q> Thus, if a symbolic form contains symbols of
+            ambiguous type it represents different propositional functions according as
+            the types of its ambiguous symbols are differently adjusted. The adjustment
+            is of course always limited by the necessity for the preservation of meaning.
+            It is evident that the ideas of <q>permanent truth-value</q> and <q>fluctuating truth-value</q>
+            apply in reality to symbolic forms and not to propositions or propositional
+            functions. Ambiguity of type can only exist in the process of
+            determination of meaning. When the meaning has been assigned to a
+            symbolic form and a propositional function thereby obtained, all ambiguity
+            of type has vanished.
+        </p>
+        <p>
+            To <q>assert a symbolic form</q> is to assert each of the propositional functions
+            arising for the set of possible typical determinations which are somewhere
+            enumerated. We have in fact enumerated a very limited number of types
+            starting from that of individuals, and we <q>see</q> that this process can be
+            indefinitely continued by analogy. The form is always asserted so far as the
+            enumeration has arrived; and this is sufficient for all purposes, since it is
+            essentially impossible to use a type which has not been arrived at by successive
+            enumeration from the lower types.
+        </p>
+        <p>
+            <!-- page xiii (PDF 17) -->
+            The only difficulties which arise in Cardinal Arithmetic in connection
+            with the ambiguities of type of the symbols are those which enter through
+            the use of the symbol sm, or of the symbol Nc, which is <m>\overrightarrow{\mathrm{sm}}</m>. For it may
+            happen that a class in one type has no class similar to it in some lower type
+            (cf. <m>{\ast}102{\cdot}72{\cdot}73</m><!-- XREF: *102·72·73, in star-102 -->). All fallacious reasoning in cardinal or ordinal arithmetic in
+            connection with types, apart from that due to the mere absence of meaning
+            in symbols, is due to this fact<mdash/>in other words to the fact that in some types
+            <m>\exists\,!\,\mathrm{Nc}\descf\alpha</m> is true, and in other types <m>\exists\,!\,\mathrm{Nc}\descf\alpha</m> may not be true. The fallacy
+            consists in neglecting this latter possibility of the failure of <m>\exists\,!\,\mathrm{Nc}\descf\alpha</m> for a
+            limited number of types, that is, in taking the <q>fluctuating</q> form <m>\exists\,!\,\mathrm{Nc}\descf\alpha</m>
+            as though it possessed a <q>permanent</q> truth-value.
+        </p>
+        <p>
+            A fluctuating form however often possesses what is here termed a
+            <q>stable</q> truth-value, which is as important as the permanent truth-value
+            of other forms. For example, anticipating our definitions of elementary
+            arithmetic, consider <m>2 +_{\mathrm{c}} 3 = 5</m>. There is no abstract logical proof that there
+            are two individuals; so suppose 2 and 3 refer to classes of individuals, but
+            5 refers to classes of a high enough type, then with these determinations
+            <m>2 +_{\mathrm{c}} 3 = 5</m> cannot be proved. But <m>2 +_{\mathrm{c}} 3 = 5</m> has a <em>stable</em> truth-value, since
+            it can always be proved when all the types are high enough. In this case
+            the fact that our empirical census of individuals (at least of the <q>relative</q>
+            individuals of ordinary life) has outrun the capacity of logical proof, makes
+            the fluctuation in the truth-value of the form to be entirely unimportant.
+        </p>
+        <p>
+            In order to make this idea precise, it is necessary to have a convention
+            as to the order in which the types of symbols in a symbolic form are assigned.
+            The rule we adopt is that the types of the <em>real variables</em> are to be first
+            assigned, and then those of the <em>constant symbols</em>. The types of the apparent
+            variables, if any, will then be completely determinate.
+        </p>
+        <p>
+            A symbolic form has a <em>stable</em> truth-value if, after any assignment of types
+            to the real variables, types can be assigned to the constant symbols so that
+            the truth-value of the proposition thus obtained is the same as the truth-value
+            of any proposition obtained by modifying it by the assignment of higher types
+            to some or all of the constant symbols. This truth-value is the <em>stable</em> truth-value.
+        </p>
+    </paragraphs>
+
+    <!-- Original: II. Formal Numbers -->
+    <paragraphs xml:id="prefatory-statement-formal-numbers">
+        <title>II. Formal Numbers</title>
+        <p>
+            The conventions, which we shall give below as to the assignment of types,
+            practically restrict our interpretation of fluctuating symbolic forms to types
+            in which the forms possess their stable truth-value. The assumption that
+            these truth-values are stable never enters into the reasoning. But we judge
+            a truth-value to be stable when any method of raising the types of the
+            constant symbols by one step leaves it unaltered.
+        </p>
+        <p>
+            In practice the fluctuation of truth-values only enters into our consideration
+            through a limited number of symbols called <q>formal numbers.</q>
+        </p>
+        <p>
+            <!-- page xiv (PDF 18) -->
+            Formal numbers may be <q>constant</q> or <q>functional.</q>
+        </p>
+        <p>
+            A <em>constant</em> formal number is any constant symbol for which there is a
+            constant <m>\alpha</m> such that, in whatever type the constant symbol is determined,
+            it is, in that type, identical with <m>\mathrm{Nc}\descf\alpha</m>. In other words if <m>\sigma</m> be a constant
+            symbol, then <m>\sigma</m> is a formal number provided that <q>truth</q> is the permanent
+            truth-value of <m>\sigma = \mathrm{Nc}\descf\alpha</m>, for some constant <m>\alpha</m>.
+        </p>
+        <p>
+            The <em>functional</em> formal numbers are defined by enumeration; they are
+            <md>
+                \mathrm{Nc}\descf\alpha, \quad \Sigma\mathrm{Nc}\descf\kappa, \quad \Pi\mathrm{Nc}\descf\kappa, \quad \mathrm{sm}\pldescf\mu, \quad \mu +_{\mathrm{c}} \nu, \quad \mu -_{\mathrm{c}} \nu, \quad \mu \times_{\mathrm{c}} \nu, \quad \mu^{\nu},
+            </md>
+            where in each formal number the symbols <m>\alpha</m>, <m>\kappa</m>, <m>\mu</m>, <m>\nu</m> occurring in it are called
+            the arguments of the functional form even when they are complex symbols.
+            The argument of <m>\mathrm{Nc}\descf(\alpha + \beta)</m> is <m>\alpha + \beta</m>, and those of <m>\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)</m> are <m>\mu</m> and
+            <m>\nu +_{\mathrm{c}} \varpi</m>, and those of <m>1 +_{\mathrm{c}} 2</m> are 1 and 2.
+        </p>
+        <p>
+            Thus among the constant formal numbers are
+            <md>
+                0,\ 1,\ 2,\ \ldots,\ \aleph_0,\ 1 +_{\mathrm{c}} 2,\ 2 \times_{\mathrm{c}} \aleph_0,\ 2^2.
+            </md>
+            The references which support this statement are
+            <md>
+                {\ast}101{\cdot}11{\cdot}21{\cdot}32 \mathrel{.} {\ast}123{\cdot}36 \mathrel{.} {\ast}110{\cdot}42 \mathrel{.} {\ast}113{\cdot}23 \mathrel{.} {\ast}116{\cdot}23.
+            </md>
+            <!-- XREF: *101·11·21·32 in star-101; *123·36 in star-123; *110·42 in star-110; *113·23 in star-113; *116·23 in star-116 -->
+        </p>
+        <p>
+            Among the functional formal numbers are
+            <md>
+                \mathrm{Nc}\descf(\alpha + \beta), \quad \mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi), \quad (\mu +_{\mathrm{c}} \nu) \times_{\mathrm{c}} \varpi, \quad (\mu +_{\mathrm{c}} \nu)^{\varpi}.
+            </md>
+            It will be observed that <em>e.g.</em> <m>1 +_{\mathrm{c}} 2</m> is both a constant and a functional formal
+            number, so that the two classes are not mutually exclusive. In fact they
+            possess an indefinite number of members in common.
+        </p>
+        <p>
+            All the formal numbers, with the exception of <m>\mathrm{sm}\pldescf\mu</m> and <m>\mu -_{\mathrm{c}} \nu</m><!-- A speck above the line here on the page, not part of the sign. -->, are
+            members of NC without any hypothesis
+            [cf. <m>{\ast}100{\cdot}41{\cdot}01{\cdot}52 \mathrel{.} {\ast}110{\cdot}42 \mathrel{.} {\ast}112{\cdot}101 \mathrel{.} {\ast}113{\cdot}23 \mathrel{.} {\ast}114{\cdot}1 \mathrel{.} {\ast}116{\cdot}23</m>,
+            note to <m>{\ast}119{\cdot}12</m>, and <m>{\ast}120{\cdot}411</m>].
+            <!-- XREF: *100·41·01·52 in star-100; *110·42 in star-110; *112·101 in star-112; *113·23 in star-113; *114·1 in star-114; *116·23 in star-116; the note to *119·12 in star-119; *120·411 in star-120 -->
+        </p>
+        <p>
+            A functional formal number consists of two parts, namely, its argument
+            or arguments, and the constant <q>form.</q> An argument of a functional
+            formal number may be a complex symbol, and may be constant or variable.
+            Thus <m>\mu +_{\mathrm{c}} \nu</m> is an argument of <m>(\mu +_{\mathrm{c}} \nu) +_{\mathrm{c}} \rho</m>, and of <m>(\mu +_{\mathrm{c}} \nu) \times_{\mathrm{c}} 1</m> and of
+            <m>(\mu +_{\mathrm{c}} \nu)^{\rho}</m>; also <m>2 +_{\mathrm{c}} 3</m> is an argument of <m>(2 +_{\mathrm{c}} 3) \times_{\mathrm{c}} 1</m>. The constant form is
+            constituted by the other symbols which are constants. Two occurrences of
+            functional formal numbers are only occurrences of the same formal number
+            if the arguments and also the constant forms are identical in symbolism.
+            Thus two occurrences of <m>\mathrm{Nc}\descf\alpha</m> are occurrences of the same formal number,
+            even if they are determined to be in different types; but <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> are
+            different formal numbers. Also <m>\mu^1</m> and <m>\mu \times_{\mathrm{c}} 1</m> are different formal numbers
+            because their <q>forms</q> are different, though the arguments <m>\mu</m> and 1 are the
+            same and (in the same type) the entity denoted is the same. Thus the
+            distinction between formal numbers depends on the symbolism and not on
+            the entity denoted, and in considering them it is symbolic analogy and not
+            denotation which is to be taken into account. For example two different
+            <!-- page xv (PDF 19) -->
+            occurrences of the same formal number will not denote the same entity, if in
+            the two occurrences the ambiguity of type is determined differently.
+        </p>
+        <p>
+            The functional formal numbers are divided into three sets: (i) the
+            <em>primary</em> set consisting of the forms <m>\mathrm{Nc}\descf\alpha</m>, <m>\Sigma\mathrm{Nc}\descf\kappa</m>, <m>\Pi\mathrm{Nc}\descf\kappa</m>, (ii) the argumental
+            set consisting only of <m>\mathrm{sm}\pldescf\mu</m>, (iii) the arithmetical set consisting of <m>\mu +_{\mathrm{c}} \nu</m>,
+            <m>\mu \times_{\mathrm{c}} \nu</m>, <m>\mu^{\nu}</m>, and <m>\mu -_{\mathrm{c}} \nu</m>.
+        </p>
+        <p>
+            A functional formal number has at most two arguments. But an argument
+            of a functional formal number may itself be a functional formal number, and
+            will accordingly possess either one or two arguments, which in their turn may
+            be functional formal numbers, and so on. The whole set of arguments and of
+            arguments of arguments, thus obtained, is called the set of <em>components</em> of the
+            original formal number. Thus <m>\mu</m>, <m>\nu</m>, <m>\rho</m> and <m>\mu +_{\mathrm{c}} \nu</m> are components of <m>(\mu +_{\mathrm{c}} \nu) +_{\mathrm{c}} \rho</m>;
+            and <m>\mu</m>, <m>\nu</m> and <m>\mathrm{sm}\pldescf\mu</m> are components of <m>\nu +_{\mathrm{c}} \mathrm{sm}\pldescf\mu</m>;<!-- A speck after the semicolon on the page. --> and <m>\mu</m>, <m>\alpha</m> and <m>\mathrm{Nc}\descf\alpha</m> are components
+            of <m>\mu +_{\mathrm{c}} \mathrm{Nc}\descf\alpha</m>. The two arguments of <m>(\mu +_{\mathrm{c}} \nu) +_{\mathrm{c}} \rho</m> are <m>\mu +_{\mathrm{c}} \nu</m> and <m>\rho</m>, and
+            those of <m>\nu +_{\mathrm{c}} \mathrm{sm}\pldescf\mu</m> are <m>\nu</m> and <m>\mathrm{sm}\pldescf\mu</m>, and those of <m>\mu +_{\mathrm{c}} \mathrm{Nc}\descf\alpha</m> are <m>\mu</m> and <m>\mathrm{Nc}\descf\alpha</m>.
+        </p>
+        <p>
+            Addition, multiplication, exponentiation, and subtraction will be called
+            the arithmetical operations; and in <m>\mu +_{\mathrm{c}} \nu</m>, <m>\mu \times_{\mathrm{c}} \nu</m>, <m>\mu^{\nu}</m>, <m>\mu -_{\mathrm{c}} \nu</m>, <m>\mu</m> and <m>\nu</m> will each
+            be said to be subjected to these respective operations. The <em>arithmetical
+            components</em> of an arithmetical formal number (<em>i.e.</em> one belonging to the
+            arithmetical set) consist of those of its components which do not appear in
+            the capacity of components of a component which does not belong to the
+            arithmetical set. Thus <m>\mu</m>, <m>\nu</m>, <m>\rho</m>, <m>\mu +_{\mathrm{c}} \nu</m> are arithmetical components of <m>(\mu +_{\mathrm{c}} \nu) +_{\mathrm{c}} \rho</m>;
+            and <m>\nu</m> and <m>\mathrm{sm}\pldescf\mu</m> are arithmetical components of <m>\nu +_{\mathrm{c}} \mathrm{sm}\pldescf\mu</m>, but <m>\mu</m> is not one;
+            and <m>\mu</m> and <m>\mathrm{Nc}\descf\alpha</m> are arithmetical components of <m>\mu +_{\mathrm{c}} \mathrm{Nc}\descf\alpha</m>, but <m>\alpha</m> is not one;
+            and <m>\mu</m> and <m>\mathrm{sm}\pldescf(\nu +_{\mathrm{c}} \rho)</m> are arithmetical components of <m>\mu +_{\mathrm{c}} \mathrm{sm}\pldescf(\nu +_{\mathrm{c}} \rho)</m>, but
+            <m>\nu +_{\mathrm{c}} \rho</m> and <m>\nu</m> and <m>\rho</m> are components of <m>\mathrm{sm}\pldescf(\nu +_{\mathrm{c}} \rho)</m> and are therefore not <em>arithmetical</em>
+            components of <m>\mu +_{\mathrm{c}} \mathrm{sm}\pldescf(\nu +_{\mathrm{c}} \rho)</m>. Only arithmetical formal numbers
+            possess arithmetical components.
+        </p>
+        <p>
+            A formal number of the arithmetical set having no components which are
+            formal numbers of the argumental set is called a <em>pure</em> arithmetical formal
+            number. For example <m>\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \rho)</m> and <m>\mu +_{\mathrm{c}} \mathrm{Nc}\descf\alpha</m> are pure, but <m>\mu +_{\mathrm{c}} \mathrm{sm}\pldescf(\nu +_{\mathrm{c}} \rho)</m>
+            and <m>\mu +_{\mathrm{c}} \mathrm{sm}\pldescf\mathrm{Nc}\descf\alpha</m> are not pure.
+        </p>
+        <p>
+            There are many types involved in the consideration of a formal number.
+            For example, in <m>\mathrm{Nc}\descf\alpha</m> there is the type of <m>\mathrm{Nc}\descf\alpha</m> and of <m>\alpha</m>; in <m>\mu +_{\mathrm{c}} \nu</m> there is the
+            type of <m>\mu +_{\mathrm{c}} \nu</m>, the type of <m>\mu</m>, and the type of <m>\nu</m>; and so on for more complex
+            formal numbers. The type of a formal number as a whole in any occurrence
+            is called its <em>actual type</em>. This is the type of the entity which it then represents.
+        </p>
+        <p>
+            The other types involved in a formal number in any occurrence are called
+            its subordinate types.
+        </p>
+        <p>
+            The actual types are not indicated in the symbolism for the various formal
+            numbers as stated above. They can be indicated relatively to the type of the
+            <!-- page xvi (PDF 20) -->
+            variable <m>\xi</m> by writing <m>\mathrm{Nc}\,(\xi)\descf\alpha</m>, <m>\mathrm{sm}_{\xi}\pldescf\mu</m>, <m>(\mu +_{\mathrm{c}} \nu)_{\xi}</m>, <m>(\mu \times_{\mathrm{c}} \nu)_{\xi}</m>, <m>(\mu^{\nu})_{\xi}</m>, <m>(\mu -_{\mathrm{c}} \nu)_{\xi}</m>, by the
+            notation of <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->. Even when the actual type of a complex formal number, such
+            as <m>\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)</m>, is settled<mdash/>so for instance that we have <m>\{\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)\}_{\xi}</m><mdash/>the
+            meaning of the symbol is not completely determined, for the type of <m>\nu +_{\mathrm{c}} \varpi</m>
+            remains ambiguous. It follows, however, from
+            <md>
+                {\ast}100{\cdot}511 \mathrel{.} {\ast}110{\cdot}23 \mathrel{.} {\ast}113{\cdot}26 \mathrel{.} {\ast}119{\cdot}61{\cdot}62,
+            </md>
+            <!-- XREF: *100·511 in star-100; *110·23 in star-110; *113·26 in star-113; *119·61·62 in star-119 -->
+            that the subordinate types make no difference to the value of a formal number,
+            so long as the components are not null.
+        </p>
+        <p>
+            We can therefore make a formal number definite as soon as its actual
+            type is definite by securing that its components are not null. This is done by
+            the convention <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> (below) combined with the definitions
+            <md>
+                {\ast}110{\cdot}03{\cdot}04 \mathrel{.} {\ast}113{\cdot}04{\cdot}05 \mathrel{.} {\ast}116{\cdot}03{\cdot}04.
+            </md>
+            <!-- XREF: *110·03·04 in star-110; *113·04·05 in star-113; *116·03·04 in star-116 -->
+            When the subordinate types are adjusted in accordance with these definitions
+            and conventions, they will be said to be <em>normally adjusted</em>.
+        </p>
+        <p>
+            But in order to state this convention IIT we require a definition of what
+            is here called the <em>adequacy</em> of the actual type of a formal number. The general
+            idea of adequacy is simple enough, namely that, given the subordinate types
+            of <m>\sigma</m>, the actual type of <m>\sigma</m> should be high enough to enable us logically to
+            prove <m>\exists\,!\,\sigma</m> when such a proof is possible for types which are not too low. For
+            example, all types except the lowest for which it has meaning are adequate
+            for the constant formal number 2. It is rather difficult however to state the
+            meaning of adequacy with precision in a manner adapted to all formal numbers.
+            Fortunately the definition of the lowest type which corresponds to this general
+            idea of adequacy is not important for our purposes. It will be sufficient to
+            define as adequate some types which certainly do have the property in question.
+        </p>
+        <p>
+            The method of definition which we adopt is to replace the formal number
+            <m>\sigma</m> by another one <m>\sigma'</m> so related to <m>\sigma</m> that with the same actual type for both
+            we can prove <m>\exists\,!\,\sigma' \mathrel{.} \supset \mathrel{.} \exists\,!\,\sigma</m>, whenever <m>\sigma</m> is not equal to <m>\Lambda</m> in all types. If <m>\sigma</m>
+            be functional, we need only consider its argument, or its two arguments, and
+            can dismiss from consideration the other components; then we replace these
+            arguments by others so that the <m>\sigma'</m> has the required property. Thus:
+        </p>
+        <p>
+            (i) The actual types of <m>\mathrm{Nc}\descf\alpha</m>, <m>\Sigma\mathrm{Nc}\descf\kappa</m>, <m>\Pi\mathrm{Nc}\descf\kappa</m>, and <m>\mathrm{sm}\pldescf\mu</m> are adequate when
+            we can logically prove
+            <md>
+                \exists\,!\,\mathrm{Nc}\descf t_0\descf\alpha, \quad \exists\,!\,\Sigma\mathrm{Nc}\descf t_0\descf\kappa, \quad \exists\,!\,\Pi\mathrm{Nc}\descf t_0\descf\kappa, \quad \text{and} \quad \exists\,!\,\mathrm{sm}\pldescf t_0\descf\mu;
+            </md>
+        </p>
+        <p>
+            (ii) The actual types of <m>\mu +_{\mathrm{c}} \nu</m>, <m>\mu -_{\mathrm{c}} \nu</m>, <m>\mu \times_{\mathrm{c}} \nu</m>, and <m>\mu^{\nu}</m> are adequate when we
+            can logically prove
+            <md>
+                <mrow>\amp \exists\,!\,\mathrm{N}_0\mathrm{c}\descf t_1\descf\mu +_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf t_1\descf\nu, \quad \exists\,!\,\mathrm{N}_0\mathrm{c}\descf t_1\descf\mu -_{\mathrm{c}} 0 \cap t_0\descf\nu,</mrow>
+                <mrow>\amp \exists\,!\,\mathrm{N}_0\mathrm{c}\descf t_1\descf\mu \times_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf t_1\descf\nu, \quad \text{and} \quad \exists\,!\,\mathrm{N}_0\mathrm{c}\descf t_1\descf\mu^{\mathrm{N}_0\mathrm{c}\descf t_1\descf\nu}.</mrow>
+            </md>
+        </p>
+        <p>
+            It will be noticed that <m>t_0\descf\alpha</m>, <m>t_0\descf\kappa</m>, and <m>t_0\descf\mu</m> are the greatest classes of the same
+            type as <m>\alpha</m>, <m>\kappa</m>, and <m>\mu</m> respectively, and that <m>\mathrm{N}_0\mathrm{c}\descf t_1\descf\mu</m> and <m>\mathrm{N}_0\mathrm{c}\descf t_1\descf\nu</m> are the greatest
+            <!-- page xvii (PDF 21) -->
+            cardinal numbers of the same type as <m>\mu</m> and <m>\nu</m> respectively. These definitions
+            hold even when any of <m>\alpha</m>, <m>\kappa</m>, <m>\mu</m>, <m>\nu</m> are complex symbols.
+        </p>
+        <p>
+            The remaining formal numbers which are not functional must certainly
+            be constant. The difficulty which arises here is that if <m>\sigma</m> be such a formal
+            number and <m>\aleph_0</m> occurs in its symbolism, we have no logical method of deciding
+            as to the truth or falsehood of <m>\exists\,!\,\aleph_0</m> in any type. But we replace <m>\aleph_0</m> by <m>\mathrm{N}_0\mathrm{c}\descf t_1\descf\aleph_0</m>
+            which is the greatest existent cardinal of the same type as <m>\aleph_0</m> in that occurrence.
+            Thus:
+        </p>
+        <p>
+            (iii) If <m>\sigma</m> be a formal number which is not functional, an adequate actual
+            type of <m>\sigma</m> is one for which we can logically prove <m>\exists\,!\,\sigma'</m>, where <m>\sigma'</m> is derived
+            from <m>\sigma</m> by replacing any occurrence of <m>\aleph_0</m> in <m>\sigma</m> by <m>\mathrm{N}_0\mathrm{c}\descf t_1\descf\aleph_0</m>. Accordingly if <m>\aleph_0</m>
+            does not occur in <m>\sigma</m>, an adequate type is any actual type for which we can
+            logically prove <m>\exists\,!\,\sigma</m>.
+        </p>
+        <p>
+            In the case of members of the primary and argumental groups we have
+            substituted the V of the appropriate type in the place of each variable. When
+            the actual type is adequate we have
+            <md>
+                (\alpha) \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\alpha, \quad (\kappa) \mathrel{.} \exists\,!\,\Sigma\mathrm{Nc}\descf\kappa, \quad (\kappa) \mathrel{.} \exists\,!\,\Pi\mathrm{Nc}\descf\kappa, \quad (\mu) \mathrel{.} \exists\,!\,\mathrm{sm}\pldescf\mu.
+            </md>
+        </p>
+        <p>
+            In the case of members of the arithmetical group (except in the case of
+            <m>\mu -_{\mathrm{c}} \nu</m>), we have substituted for each argument the largest cardinal number
+            which can be obtained in the type of that argument, namely the <m>\mathrm{N}_0\mathrm{c}\descf\mathrm{V}</m> for
+            the V of the appropriate type. Accordingly we are sure (except in the case of
+            <m>\mu -_{\mathrm{c}} \nu</m>) that for all other values of the arguments which are existent cardinal
+            numbers the formal number is not null.
+        </p>
+        <p>
+            It will be noticed that normal adjustment only concerns the subordinate
+            types. For example <m>{\ast}110{\cdot}03</m><!-- XREF: *110·03, in star-110 --> secures that in <m>\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mu</m> the actual type of <m>\mathrm{Nc}\descf\alpha</m>
+            is adequate, and <m>{\ast}110{\cdot}23</m><!-- XREF: *110·23, in star-110 --> shows that any adequate actual type of <m>\mathrm{Nc}\descf\alpha</m> will do.
+            But nothing is said about the actual type of <m>\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mu</m>. We make the following
+            definition: When the subordinate types of a formal number are normally
+            adjusted, and the actual type is adequate, the types of the formal number are
+            said to be <em>arithmetically</em> adjusted.
+        </p>
+        <p>
+            We notice that for the primary set, the arithmetical adjustment of types
+            means the same thing as the adequate adjustment of the actual type. Also if
+            the arguments of a formal number of the arithmetical set are simple symbols,
+            the two ideas come to the same thing.
+        </p>
+        <p>
+            In the case of variable formal numbers of the primary set, it follows from
+            <m>{\ast}117{\cdot}22{\cdot}32</m><!-- XREF: *117·22·32, in star-117 --> that when their types are arithmetically adjusted they are not
+            equal to <m>\Lambda</m> for any values of their variables.
+        </p>
+        <p>
+            Also in the case of those variable formal numbers which are of the pure
+            arithmetical set (excluding <m>\mu -_{\mathrm{c}} \nu</m>) it follows from
+            <m>{\ast}100{\cdot}4{\cdot}52{\cdot}42 \mathrel{.} {\ast}113{\cdot}23 \mathrel{.} {\ast}116{\cdot}23</m><!-- XREF: *100·4·52·42 in star-100; *113·23 in star-113; *116·23 in star-116 -->
+            that, working from the ultimate components reached by successive analysis
+            upwards, for all values of such ultimate components which are members
+            <!-- page xviii (PDF 22) -->
+            of <m>\mathrm{NC} - \iota\descf\Lambda</m> they can be reduced to the case of the formal numbers of the
+            primary group; and that therefore they are not equal to <m>\Lambda</m> when their types
+            are arithmetically adjusted. For example in <m>\mu +_{\mathrm{c}} \{\nu +_{\mathrm{c}} (\rho +_{\mathrm{c}} \sigma)\}</m>, <m>\mu</m>, <m>\nu</m>, <m>\rho</m>, <m>\sigma</m> are
+            these ultimate components; let them be existent cardinal numbers. Hence
+            when the types are arithmetically adjusted, the actual type of <m>\rho +_{\mathrm{c}} \sigma</m> is
+            adequate and <m>\rho +_{\mathrm{c}} \sigma</m> is an existent cardinal; we can therefore substitute <m>\mathrm{N}_0\mathrm{c}\descf\alpha</m>
+            for it. By the same reasoning we can substitute <m>\mathrm{N}_0\mathrm{c}\descf\beta</m> for <m>\nu +_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\alpha</m>, and again
+            <m>\mathrm{N}_0\mathrm{c}\descf\gamma</m> for <m>\mu +_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta</m>.
+        </p>
+        <p>
+            A definite standard arithmetical adjustment of types for any formal number
+            can always be found by making every use of sm, whether explicit or concealed
+            in Nc or in some other symbol, to be homogeneous. Proofs which apply to any
+            arithmetical adjustment of types start by dealing with this standard type,
+            and then by the use of
+            <m>{\ast}104{\cdot}21 \mathrel{.} {\ast}106\ 21{\cdot}211{\cdot}212{\cdot}213</m><!-- As printed: a space, no point, between "106" and "21" (misprint for *106·21). --><!-- XREF: *104·21 in star-104; *106·21·211·212·213 in star-106 -->
+            the extension is made
+            to the adjacent higher classical and relational types. We then <q>see</q> that by
+            the analogy of symbolism this extension can always be formally proved at each
+            stage, so that we are dealing with the stable truth-value. For some constant
+            formal numbers a lower existential type can be found than that indicated by
+            this method.
+        </p>
+    </paragraphs>
+
+    <!-- Original: III. Classification of Occurrences of Formal Numbers -->
+    <paragraphs xml:id="prefatory-statement-classification">
+        <title>III. Classification of Occurrences of Formal Numbers</title>
+        <p>
+            A symbolic form of any of the kinds [cf. <m>{\ast}117{\cdot}01{\cdot}04{\cdot}05{\cdot}06</m><!-- XREF: *117·01·04·05·06, in star-117 -->]
+            <md>
+                \mu \gt \nu, \quad \mu \lt \nu, \quad \mu \geqslant \nu, \quad \mu \leqslant \nu,
+            </md>
+            is called an <em>arithmetical inequality</em>.
+        </p>
+        <p>
+            These forms only arise when we are comparing cardinal numbers in respect
+            to the relation of being <q>greater than</q> or <q>less than.</q> It might seem natural
+            to include equations among these arithmetical inequalities. Their use however,
+            even as between cardinal numbers, is not so exclusively arithmetical, and it is
+            convenient to consider them separately under another heading during our
+            preliminary investigations.
+        </p>
+        <p>
+            In the arithmetical inequalities as above written, <m>\mu</m> and <m>\nu</m>, or any symbols
+            replacing <m>\mu</m> and <m>\nu</m>, are called the <em>opposed sides</em> of the inequality, and either of
+            <m>\mu</m> or <m>\nu</m> is called a <em>side</em> of the inequality.
+        </p>
+        <p>
+            Symbolic forms of the kinds <m>\sigma = \kappa</m> and <m>\sigma \neq \kappa</m>, where either <m>\sigma</m> or <m>\kappa</m> is a formal
+            number, will be called <em>equations</em> and <em>inequations</em> respectively; and <m>\sigma</m> and <m>\kappa</m> are
+            called the <em>opposed sides</em> of the equation or inequation, and either of them is
+            simply a <em>side</em> of the equation or inequation.
+        </p>
+        <p>
+            When we reach the exclusively arithmetical point of view, it will be convenient
+            to put together equations, inequations and arithmetical inequalities
+            as one sort of symbolic form. Their separation here is for the sake of investigations
+            into the exceptions due to the failure of existence theorems in low
+            types. It is unnecessary to consider arithmetical inequalities in this connection.
+        </p>
+        <p>
+            <!-- page xix (PDF 23) -->
+            The ways in which a symbol <m>\sigma</m> can occur in a symbolic form are named as
+            follows:
+        </p>
+        <p>
+            The occurrence of <m>\sigma</m> in <m>\mathrm{sm}\pldescf\sigma</m> is called an <em>argumental</em> occurrence,
+        </p>
+        <p>
+            The occurrence of <m>\sigma</m> as an argument of an arithmetical formal number
+            (which may be a component of another formal number) or as one side of an
+            arithmetical inequality is called an <em>arithmetical</em> occurrence,
+        </p>
+        <p>
+            The occurrence of <m>\sigma</m> as one side of an equation is called an <em>equational</em>
+            occurrence,
+        </p>
+        <p>
+            The occurrence of <m>\sigma</m> in <q><m>\xi \in \sigma</m></q> is called an <em>attributive</em> occurrence,
+        </p>
+        <p>
+            Any other occurrence of <m>\sigma</m> is called a <em>logical</em> occurrence, so also is <m>\sigma = \Lambda</m>.
+        </p>
+        <p>
+            It is obvious that a pair of opposed sides of an equation or inequation
+            must be of the same type. Furthermore, if <m>\sigma</m> be a formal number, and
+            <m>{\ast}20{\cdot}18</m><!-- XREF: *20·18 (Volume I, not in this book) -->
+            is applied so as to give
+            <md>
+                \vdash \mathrel{:.} \sigma = \kappa \mathrel{.} \supset : f(\sigma) \mathrel{.} \equiv \mathrel{.} f(\kappa),
+            </md>
+            the equational occurrence of <m>\sigma</m> must be of the same type as its occurrence
+            in <m>f(\sigma)</m>, otherwise the inference is fallacious. Accordingly substitution in
+            arithmetical formulae can only be undertaken when the conventions as to the
+            relations of ambiguous types secure this identity. This question is considered
+            later in this prefatory statement, and the result appears in the text as
+            <m>{\ast}118{\cdot}01</m><!-- XREF: *118·01, in star-118 -->.
+        </p>
+        <p>
+            At this point some examples will be useful; they will also be referred to
+            subsequently in connection with the conventions limiting ambiguities of type.
+        </p>
+        <!-- Original: *100·35 (quoted from *100) -->
+        <p>
+        <md>
+            <mrow>{\ast}\mathbf{100{\cdot}35}.\quad \vdash \mathrel{:.} \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \vee \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\beta : \supset :</mrow>
+            <mrow>\qquad \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \alpha \in \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta</mrow>
+        </md>
+        <!-- XREF: *100·35, in star-100 -->
+        </p>
+        <p>
+            Here the formal numbers are <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m>, each of which has three
+            occurrences. The first occurrence of <m>\mathrm{Nc}\descf\alpha</m> is logical, its second is equational,
+            and its third is attributive.
+        </p>
+        <!-- Original: *100·42, in the demonstration (quoted from *100) -->
+        <p>
+            <m>{\ast}\mathbf{100{\cdot}42}</m><!-- XREF: *100·42, in star-100 --> (in the demonstration).
+            <md>
+                \vdash : \mu, \nu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mu \cap \nu \mathrel{.} \supset \mathrel{.} (\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{Nc}\descf\alpha \mathrel{.} \nu = \mathrm{Nc}\descf\beta \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+            </md>
+        </p>
+        <p>
+            Here <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> are the only formal numbers, and all their occurrences
+            are equational.
+        </p>
+        <!-- Original: *100·44, in the demonstration (quoted from *100) -->
+        <p>
+            <m>{\ast}\mathbf{100{\cdot}44}</m><!-- XREF: *100·44, in star-100 --> (in the demonstration).
+            <md>
+                \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.} (\exists \beta) \mathrel{.} \mu = \mathrm{Nc}\descf\beta \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+            </md>
+        </p>
+        <p>
+            Here <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> are the only formal numbers; the first occurrence of
+            <m>\mathrm{Nc}\descf\alpha</m> is logical, its second is equational; both the occurrences of <m>\mathrm{Nc}\descf\beta</m> are
+            equational.
+        </p>
+        <!-- Original: *100·511 (quoted from *100) -->
+        <p>
+        <md>
+            {\ast}\mathbf{100{\cdot}511}.\quad \vdash : \exists\,!\,\mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.} \mathrm{sm}\pldescf\mathrm{Nc}\descf\beta = \mathrm{Nc}\descf\beta
+        </md>
+        <!-- XREF: *100·511, in star-100 -->
+        </p>
+        <p>
+            Here the formal numbers are <m>\mathrm{Nc}\descf\beta</m> and <m>\mathrm{sm}\pldescf\mathrm{Nc}\descf\beta</m>. The first occurrence of
+            <m>\mathrm{Nc}\descf\beta</m> is logical, the second is argumental, the third is equational; the only
+            occurrence of <m>\mathrm{sm}\pldescf\mathrm{Nc}\descf\beta</m> is equational.
+        </p>
+        <!-- page xx (PDF 24) -->
+        <!-- Original: *100·521 (quoted from *100) -->
+        <p>
+        <md>
+            {\ast}\mathbf{100{\cdot}521}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mathrm{sm}\pldescf\mu \mathrel{.} \supset \mathrel{.} \mathrm{sm}\pldescf\mathrm{sm}\pldescf\mu = \mu
+        </md>
+        <!-- XREF: *100·521, in star-100 -->
+        </p>
+        <p>
+            Here <m>\mathrm{sm}\pldescf\mu</m> and <m>\mathrm{sm}\pldescf\mathrm{sm}\pldescf\mu</m> are the only formal numbers; <m>\mathrm{sm}\pldescf\mu</m> has two
+            occurrences, the first logical, the second argumental; <m>\mathrm{sm}\pldescf\mathrm{sm}\pldescf\mu</m> has one occurrence,
+            which is equational.
+        </p>
+        <!-- Original: *101·28, in the demonstration (quoted from *101) -->
+        <p>
+            <m>{\ast}\mathbf{101{\cdot}28}</m><!-- XREF: *101·28, in star-101 --> (in the demonstration).
+            <md>
+                \vdash : \gamma \in \mathrm{sm}\pldescf 1 \mathrel{.} \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in 1 \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha
+            </md>
+        </p>
+        <p>
+            Here the formal numbers are 1 and <m>\mathrm{sm}\pldescf 1</m>. The first occurrence of 1 is
+            argumental, the second is attributive; the occurrence of <m>\mathrm{sm}\pldescf 1</m> is attributive.
+        </p>
+        <!-- Original: *101·38 (quoted from *101) -->
+        <p>
+        <md>
+            {\ast}\mathbf{101{\cdot}38}.\quad \vdash : \exists\,!\,2 \mathrel{.} \supset \mathrel{.} s\descf\mathrm{Cl}\pldescf 2 = 0 \cup 1 \cup 2
+        </md>
+        <!-- XREF: *101·38, in star-101 -->
+        </p>
+        <p>
+            Here the formal numbers are 0, 1, and 2, and their occurrences are all
+            logical.
+        </p>
+        <!-- Original: *110·54 (quoted from *110) -->
+        <p>
+        <md>
+            {\ast}\mathbf{110{\cdot}54}.\quad \vdash \mathrel{.} (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\gamma = \mathrm{Nc}\descf(\alpha + \beta + \gamma)
+        </md>
+        <!-- XREF: *110·54, in star-110 -->
+        </p>
+        <p>
+            Here the formal numbers are
+            <md>
+                \mathrm{Nc}\descf\alpha,\ \mathrm{Nc}\descf\beta,\ \mathrm{Nc}\descf\gamma,\ \mathrm{Nc}\descf(\alpha + \beta + \gamma),\ \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta,\ (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\gamma.
+            </md>
+            The occurrence of <m>\mathrm{Nc}\descf(\alpha + \beta + \gamma)</m> and that of <m>(\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\gamma</m> are both
+            equational, and they must be of the same type since they are opposed sides
+            of the same equation. The occurrences of the other formal numbers are as
+            arithmetical components of a more complex arithmetical formal number and
+            are therefore arithmetical.
+        </p>
+        <!-- Original: *116·63 (quoted from *116) -->
+        <p>
+        <md>
+            {\ast}\mathbf{116{\cdot}63}.\quad \vdash \mathrel{.} \mu^{\nu \times_{\mathrm{c}} \varpi} = (\mu^{\nu})^{\varpi}
+        </md>
+        <!-- XREF: *116·63, in star-116 -->
+        </p>
+        <p>
+            The formal numbers are <m>\nu \times_{\mathrm{c}} \varpi</m>, <m>\mu^{\nu}</m>, <m>\mu^{\nu \times_{\mathrm{c}} \varpi}</m>, and <m>(\mu^{\nu})^{\varpi}</m>. Each formal number
+            occurs once only. The occurrences of <m>\nu \times_{\mathrm{c}} \varpi</m> and <m>\mu^{\nu}</m> are arithmetical, and those
+            of the other two are equational.
+        </p>
+        <!-- Original: *117·108 (quoted from *117) -->
+        <p>
+        <md>
+            {\ast}\mathbf{117{\cdot}108}.\quad \vdash \mathrel{:.} \mathrm{Nc}\descf\alpha \geqslant \mathrm{Nc}\descf\beta \mathrel{.} \equiv : \mathrm{Nc}\descf\alpha \gt \mathrm{Nc}\descf\beta \mathrel{.} \vee \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+        </md>
+        <!-- XREF: *117·108, in star-117 -->
+        </p>
+        <p>
+            The formal numbers are <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m>, each with three occurrences.
+            The first two occurrences of each formal number are arithmetical, the last
+            occurrence of each is equational.
+        </p>
+        <!-- Original: *120·53, in the demonstration (quoted from *120), first example -->
+        <p>
+            <m>{\ast}\mathbf{120{\cdot}53}</m><!-- XREF: *120·53, in star-120 --> (in the demonstration).
+            <md>
+                \vdash : \beta = \gamma +_{\mathrm{c}} \delta \mathrel{.} \exists\,!\,\beta \mathrel{.} \supset \mathrel{.} \alpha^{\beta} = \alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}
+            </md>
+        </p>
+        <p>
+            Here the formal numbers are <m>\gamma +_{\mathrm{c}} \delta</m>, <m>\alpha^{\beta}</m>, <m>\alpha^{\gamma}</m>, <m>\alpha^{\delta}</m>, <m>\alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}</m>. Each formal number
+            has one occurrence. Those of <m>\gamma +_{\mathrm{c}} \delta</m>, <m>\alpha^{\beta}</m> and <m>\alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}</m> are equational, and those of
+            <m>\alpha^{\gamma}</m> and <m>\alpha^{\delta}</m> are arithmetical.
+        </p>
+        <!-- Original: *120·53, in the demonstration (quoted from *120), second example -->
+        <p>
+            <m>{\ast}\mathbf{120{\cdot}53}</m><!-- XREF: *120·53, in star-120 --> (in the demonstration).
+            <md>
+                \vdash : \alpha^{\beta} = \alpha^{\gamma} \mathrel{.} \beta = \gamma +_{\mathrm{c}} \delta \mathrel{.} \exists\,!\,\alpha^{\beta} \mathrel{.} \supset \mathrel{.} \alpha^{\gamma} = \alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}
+            </md>
+        </p>
+        <p>
+            Here the formal numbers are <m>\alpha^{\beta}</m>, <m>\alpha^{\gamma}</m>, <m>\alpha^{\delta}</m>, <m>\alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}</m>, <m>\gamma +_{\mathrm{c}} \delta</m>. The first occurrence
+            of <m>\alpha^{\beta}</m> is equational, its second occurrence is logical; the first two occurrences of
+            <m>\alpha^{\gamma}</m> are equational, its third occurrence is arithmetical; the only occurrence of <m>\alpha^{\delta}</m>
+            is arithmetical; the only occurrences of <m>\alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}</m> and of <m>\gamma +_{\mathrm{c}} \delta</m> are equational.
+        </p>
+    </paragraphs>
+
+    <!-- Original: IV. The Conventions IT and IIT -->
+    <paragraphs xml:id="prefatory-statement-conventions-it-iit">
+        <title>IV. The Conventions IT and IIT</title>
+        <!-- page xxi (PDF 25) -->
+        <p>
+            Two occurrences of a formal number with the same actual type are said to
+            be <em>bound</em> to each other.
+        </p>
+        <p>
+            The choice of types for formal numbers, when they are not made definite
+            in terms of variables by the notation of <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->, is limited by the following conventions,
+            which enable us to dispense largely with the elaboration produced
+            by the definition of types.
+        </p>
+        <p xml:id="prefatory-statement-conv-it">
+            IT. <em>All logical occurrences of the same formal number are in the same
+            type; argumental occurrences are bound to logical and attributive occurrences;
+            and, if there are no argumental occurrences, equational occurrences are bound
+            to logical occurrences.</em>
+        </p>
+        <p>
+            This rule only applies, so far as meaning permits, to those types which
+            remain ambiguous after the assignment of types to the real variables.
+        </p>
+        <p>
+            It will be noticed that if there are no argumental or logical occurrences of
+            a formal number, IT does not in any way apply to the assignment of types to
+            the occurrences in the form of that formal number.
+        </p>
+        <p>
+            The identification of types in argumental and attributive occurrences by
+            IT is rendered necessary to secure the use of the equivalence
+            <md>
+                \gamma \in \mathrm{sm}\pldescf\sigma \mathrel{.} \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in \sigma \mathrel{.} \gamma \mathrel{\mathrm{sm}} \alpha,
+            </md>
+            where <m>\sigma</m> is a formal number. Without the convention, this application of
+            <m>{\ast}37{\cdot}1</m><!-- XREF: *37·1 (Volume I, not in this book) -->
+            would be fallacious. The only one of our examples to which this part of the
+            convention applies is <m>{\ast}101{\cdot}28</m> (demonstration), where it secures that the two
+            occurrences of 1 are in the same type. It is relevant however to the symbolism
+            in the demonstration of <m>{\ast}100{\cdot}521</m>.
+        </p>
+        <p>
+            It will be found in practice that this convention relates the types of
+            occurrences in the same way as would naturally be done by anyone who was
+            not thinking of the convention at all. To see how the convention works, we
+            will run through the examples which have already been given above.
+        </p>
+        <p>
+            In <m>{\ast}100{\cdot}35</m>, IT directs the logical and equational occurrences of <m>\mathrm{Nc}\descf\alpha</m> to be
+            in the same type, and similarly for <m>\mathrm{Nc}\descf\beta</m>. Also <q>meaning</q> secures that the
+            equational types of <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> are the same. Thus these four occurrences
+            are all in one type, which has no necessary relation to the types of the attributive
+            occurrences of <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m>. Thus, using the notation of
+            <m>{\ast}65{\cdot}04</m><!-- XREF: *65·04 (Volume I, not in this book) --> to
+            secure typical definiteness, <m>{\ast}100{\cdot}35</m> is to mean
+            <md>
+                <mrow>\vdash \mathrel{:.} \exists\,!\,\mathrm{Nc}\,(\xi)\descf\alpha \mathrel{.} \vee \mathrel{.} \exists\,!\,\mathrm{Nc}\,(\xi)\descf\beta : \supset :</mrow>
+                <mrow>\qquad \mathrm{Nc}\,(\xi)\descf\alpha = \mathrm{Nc}\,(\xi)\descf\beta \mathrel{.} \equiv \mathrel{.} \alpha \in \mathrm{Nc}\,(\alpha)\descf\beta \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\,(\beta)\descf\alpha \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta.</mrow>
+            </md>
+        </p>
+        <p>
+            The types of these attributive occurrences are settled by the necessity of
+            <q>meaning.</q><!-- The opening mark is printed as a single inverted comma, the closing one double. -->
+        </p>
+        <p>
+            In <m>{\ast}100{\cdot}42</m> (demonstration), since all the occurrences of formal numbers are
+            equational, IT produces no limitation of types.
+        </p>
+        <p>
+            <!-- page xxii (PDF 26) -->
+            In <m>{\ast}100{\cdot}44</m> (demonstration), IT secures that the two occurrences of <m>\mathrm{Nc}\descf\alpha</m>
+            are in the same type. Also we notice that the first occurrence of <m>\mathrm{Nc}\descf\beta</m> is really
+            (cf. <m>{\ast}65{\cdot}04</m>) <m>\mathrm{Nc}\,(\alpha)\descf\beta</m>, since <q><m>\alpha \in \mu</m></q> occurs, and thus <q>meaning</q> requires this
+            relation of types, and the second occurrence of <m>\mathrm{Nc}\descf\beta</m> is in the type of the
+            occurrences of <m>\mathrm{Nc}\descf\alpha</m>.
+        </p>
+        <p>
+            In <m>{\ast}100{\cdot}511</m>, IT directs that the logical and argumental occurrences are to
+            have the same type. In <m>{\ast}100{\cdot}521</m>, IT directs that the two occurrences of <m>\mathrm{sm}\pldescf\mu</m>
+            are to have the same type. In <m>{\ast}101{\cdot}28</m> both occurrences of 1 are to be in the
+            same type. In <m>{\ast}101{\cdot}38</m>, IT directs that all the occurrences of 2 are to have the
+            same type.
+        </p>
+        <p>
+            The convention IT in no way limits the types in <m>{\ast}110{\cdot}54</m>, nor in <m>{\ast}116{\cdot}63</m>,
+            nor in <m>{\ast}117{\cdot}108</m>.
+        </p>
+        <p>
+            In the first example from <m>{\ast}120{\cdot}53</m> (in the demonstration) convention IT
+            has no application.
+        </p>
+        <p>
+            In the second example from <m>{\ast}120{\cdot}53</m> (in the demonstration) convention
+            IT directs that the two occurrences of <m>\alpha^{\beta}</m> shall be in the same type; and the
+            necessity of <q>meaning</q> secures that the first occurrence of <m>\alpha^{\gamma}</m> shall also be in
+            this type. The same necessity secures that <m>\gamma +_{\mathrm{c}} \delta</m> shall be in the same type as
+            <m>\beta</m>; and it also secures that in <q><m>\alpha^{\gamma} = \alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}</m></q> the first occurrence of <m>\alpha^{\gamma}</m> and that
+            of <m>\alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}</m> shall have a common type, which is otherwise unfettered; also
+            nothing has been decided as to the types of <m>\alpha^{\gamma}</m> and <m>\alpha^{\delta}</m> in <m>\alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}</m>.
+        </p>
+        <p>
+            We now come to conventions embodying the outcome of arithmetical
+            ideas. The term <q>arithmetical</q> is here used to denote investigations in
+            which the interest lies in the comparison of formal numbers in respect to
+            equality or inequality, excluding the exceptional cases<mdash/>whenever the cases
+            are exceptional<mdash/>due to the failure of existence in low types. The thoroughgoing
+            arithmetical point of view, which we adopt later in the investigation
+            on Ratio and Quantity<!-- XREF: Part VI, Quantity (Volume III, not in this book) --> and also in this volume in
+            <xref ref="star-117" text="custom"><m>{\ast}117</m></xref> and <xref ref="star-126" text="custom"><m>{\ast}126</m></xref> and some
+            earlier propositions, would sweep aside as uninteresting all investigation of
+            the exact ways in which the failure of existence theorems is relevant to the
+            truth of propositions, thus concentrating attention exclusively on stable truth-values.
+            But the logical investigation has its own intrinsic interest among
+            the principles of the subject. It is obvious however that it should be
+            restrained to a consideration of the theorems of purely logical interest. In
+            practice this extrusion of uninteresting cases of the failure of arithmetical
+            theorems, even amid the logical investigations of the first part of this
+            volume, is effected by securing that <em>all arithmetical occurrences of formal
+            numbers have their actual types adequate.</em>
+        </p>
+        <p>
+            As far as formal numbers of the primary group, <em>i.e.</em> <m>\mathrm{Nc}\descf\alpha</m>, <m>\Sigma\mathrm{Nc}\descf\kappa</m>, <m>\Pi\mathrm{Nc}\descf\kappa</m>,
+            are concerned, the arithmetical adjustment of types is secured formally in
+            the symbolism by the definitions <m>{\ast}110{\cdot}03{\cdot}04</m> for addition, and <m>{\ast}113{\cdot}04{\cdot}05</m> for
+            <!-- page xxiii (PDF 27) -->
+            multiplication, and <m>{\ast}116{\cdot}03{\cdot}04</m> for exponentiation, and
+            <m>{\ast}117{\cdot}02{\cdot}03</m><!-- XREF: *117·02·03, in star-117 --> for arithmetical
+            inequalities, and <m>{\ast}119{\cdot}02{\cdot}03</m><!-- XREF: *119·02·03, in star-119 --> for subtraction.
+        </p>
+        <p>
+            We save the symbolic elaboration which would arise from the extension
+            of similar definitions to other formal numbers by the following convention:
+        </p>
+        <p xml:id="prefatory-statement-conv-iit">
+            IIT. <em>Whenever a formal number <m>\sigma</m> occurs, so that, if it were replaced by
+            <m>\mathrm{Nc}\descf\alpha</m>, the actual type of</em> <m>\mathrm{Nc}\descf\alpha</m> <em>would by definition have to be adequate, then the
+            actual type of <m>\sigma</m> is also to be adequate.</em>
+        </p>
+        <p>
+            For example in <m>\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)</m>, if <m>\nu +_{\mathrm{c}} \varpi</m> were replaced by <m>\mathrm{Nc}\descf\alpha</m>, then by
+            <m>{\ast}110{\cdot}04</m><!-- XREF: *110·04, in star-110 --> the actual type of <m>\mathrm{Nc}\descf\alpha</m> is adequate. Hence by IIT the actual type
+            of <m>\nu +_{\mathrm{c}} \varpi</m> is to be adequate: accordingly so long as <m>\nu</m> and <m>\varpi</m> are simple
+            variables and members of <m>\mathrm{NC} - \iota\descf\Lambda</m>, we can always assume <m>\exists\,!\,(\nu +_{\mathrm{c}} \varpi)</m> for the
+            type of the occurrence of <m>\nu +_{\mathrm{c}} \varpi</m> in <m>\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)</m>.
+        </p>
+        <p>
+            It is essential to notice that so long as the argument of an argumental
+            formal number, or the arguments of an arithmetical formal number, are
+            adjusted arithmetically, the exact types chosen make no difference. This
+            follows for argumental formal numbers from <m>{\ast}102{\cdot}862{\cdot}87{\cdot}88</m><!-- XREF: *102·862·87·88, in star-102 -->, for addition from
+            <m>{\ast}110{\cdot}25</m><!-- XREF: *110·25, in star-110 -->, for multiplication from <m>{\ast}113{\cdot}26</m>, for exponentiation from
+            <m>{\ast}116{\cdot}26</m><!-- XREF: *116·26, in star-116 -->, for
+            subtraction from <m>{\ast}119{\cdot}61{\cdot}62</m>. Thus (remembering also <m>{\ast}100{\cdot}511</m>) in any
+            definite type a formal number has one definite meaning provided that any
+            subordinate formal number which occurs in its symbolism is determined
+            existentially. The convention IIT directs us always to take this definite
+            meaning for any pure arithmetical formal number.
+        </p>
+        <p>
+            The convention does not determine completely the meaning of an arithmetical
+            formal number which is not pure. For example, <m>\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \rho)</m> is a
+            pure arithmetical formal number when <m>\mu</m>, <m>\nu</m>, <m>\rho</m> are determined in type; and
+            convention IIT directs that the type of <m>(\nu +_{\mathrm{c}} \rho)</m> is to be adequate. But
+            <m>\mu +_{\mathrm{c}} \mathrm{sm}\pldescf(\nu +_{\mathrm{c}} \rho)</m> is an arithmetical formal number which is not pure, and
+            convention IIT directs that the type of the domain of sm is to be adequate,
+            but does not affect the type of <m>\nu +_{\mathrm{c}} \rho</m>. Thus it is easy to see that IIT secures
+            the adequacy of the actual types of all <em>arithmetical</em> components of any
+            arithmetical formal numbers which occur, but does not affect the actual type
+            of a formal number which occurs as the argument of an argumental formal
+            number. But in this case convention IT will bind the actual type of this
+            occurrence of the argument to any logical or attributive occurrence of the
+            same formal number. For example, if <m>\exists\,!\,\nu +_{\mathrm{c}} \rho</m> and <m>\mu +_{\mathrm{c}} \mathrm{sm}\pldescf(\nu +_{\mathrm{c}} \rho)</m> occur
+            in the same form, then these two occurrences of <m>\nu +_{\mathrm{c}} \rho</m> must have the same
+            actual type. In practice argumental formal numbers are useful as components
+            of arithmetical formal numbers for the very purpose of avoiding the
+            automatic adjustment of types directed by IIT.
+        </p>
+        <p>
+            The meaning of IIT is best explained by examples. Among our previous
+            examples we need only consider those in which arithmetical formal numbers
+            occur.
+        </p>
+        <p>
+            <!-- page xxiv (PDF 28) -->
+            In <m>{\ast}110{\cdot}54</m> the convention or definitions direct us to determine the types
+            of <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> adequately when forming <m>\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta</m>, also to determine
+            <m>\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta</m> and <m>\mathrm{Nc}\descf\gamma</m> adequately when forming <m>(\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\gamma</m>.
+            The convention does not apply to the types of <m>(\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\gamma</m> and
+            <m>\mathrm{Nc}\descf(\alpha + \beta + \gamma)</m>. These types must be identical in order to secure meaning.
+        </p>
+        <p>
+            In <m>{\ast}116{\cdot}63</m> the convention directs us to adjust the types of <m>\nu \times_{\mathrm{c}} \varpi</m> and
+            <m>\mu^{\nu}</m> adequately; it does not affect the types of <m>\mu^{\nu \times_{\mathrm{c}} \varpi}</m> and <m>(\mu^{\nu})^{\varpi}</m>, which must
+            be identical to secure meaning. If we replace <m>\mu</m>, <m>\nu</m>, <m>\varpi</m> by formal numbers, by
+            2, <m>\aleph_0</m>, and 1 for example, we get <q><m>\vdash \mathrel{.} 2^{\aleph_0 \times_{\mathrm{c}} 1} = (2^{\aleph_0})^1</m>.</q> The convention now
+            directs that 1 is to be determined adequately. It so happens that any type
+            is adequate for it, since <m>\exists\,!\,1</m> can be proved in any type. Then adequate
+            types for <m>\aleph_0 \times_{\mathrm{c}} 1</m> and <m>2^{\aleph_0}</m> are types for which we can prove <m>\exists\,!\,(\mathrm{N}_0\mathrm{c}\descf t_1\descf\aleph_0) \times_{\mathrm{c}} 1</m>
+            and <m>\exists\,!\,2^{\mathrm{N}_0\mathrm{c}\descf t_1\descf\aleph_0}</m>. Thus if <m>\tau</m> is the type of <m>\aleph_0</m> in both cases, an adequate type
+            for <m>\aleph_0 \times_{\mathrm{c}} 1</m> is <m>\tau</m>, and for <m>2^{\aleph_0}</m> is <m>\mathrm{Cl}\descf\tau</m>.
+        </p>
+        <p>
+            In <m>{\ast}117{\cdot}108</m> we find arithmetical occurrences in arithmetical inequalities.
+            Thus IIT directs us to take the first two occurrences of <m>\mathrm{Nc}\descf\alpha</m> and the first
+            two of <m>\mathrm{Nc}\descf\beta</m> with adequate actual types. The type of <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> in
+            <m>\mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta</m> is not affected by it. It is evident that the conventions IT, IIT
+            are not sufficient to secure the truth of this proposition as thus symbolized.
+            It is essential that in the equation the type be adjusted adequately for both
+            formal numbers. In fact the general arithmetical convention, that types of
+            equational as well as of arithmetical occurrences are adjusted arithmetically,
+            is here used.
+        </p>
+    </paragraphs>
+
+    <!-- Original: V. Some Important Principles -->
+    <paragraphs xml:id="prefatory-statement-principles">
+        <title>V. Some Important Principles</title>
+            <!-- Run-in italic head: Principle of Arithmetical Substitution. -->
+            <p xml:id="prefatory-statement-arithmetical-substitution">
+                <em>Principle of Arithmetical Substitution.</em> In <m>{\ast}120{\cdot}53</m>, the application of IIT
+                needs a consideration of the whole question of arithmetical substitution.
+                Consider the first of the two examples. We have
+                <md>
+                    \vdash : \beta = \gamma +_{\mathrm{c}} \delta \mathrel{.} \exists\,!\,\beta \mathrel{.} \supset \mathrel{.} \alpha^{\beta} = \alpha^{\gamma} \times_{\mathrm{c}} \alpha^{\delta}.
+                </md>
+            </p>
+            <p>
+                It is obvious that unless we can pass with practical immediateness from
+                <q><m>\beta = \gamma +_{\mathrm{c}} \delta \mathrel{.} \alpha^{\beta} = \alpha^{\beta}</m></q> to <q><m>\alpha^{\beta} = \alpha^{\gamma +_{\mathrm{c}} \delta}</m></q> by <m>{\ast}20{\cdot}18</m>, arithmetic is made practically
+                impossible by the theory of types. But a difficulty arises from the application
+                of IIT. Suppose we assign the types of our real variables first. Then the
+                types of <m>\alpha</m>, <m>\beta</m>, <m>\gamma</m>, <m>\delta</m> can be arbitrarily assigned, and there is no necessary
+                connection between them which arises from the preservation of meaning.
+                Thus <m>\beta</m> may be in a type which is not an adequate type for <m>\gamma +_{\mathrm{c}} \delta</m>. Assume
+                that this is the case. But the equational use of <m>\gamma +_{\mathrm{c}} \delta</m> is in the same type
+                as <m>\beta</m>, and by IIT the arithmetical use of <m>\gamma +_{\mathrm{c}} \delta</m> in <m>\alpha^{\gamma +_{\mathrm{c}} \delta}</m> is in an adequate
+                type. Thus, on the face of it, the reasoning, appealing to <m>{\ast}20{\cdot}18</m>, by which
+                the substitution was justified, is fallacious; for the two occurrences of <m>\gamma +_{\mathrm{c}} \delta</m>
+                in fact mean different things.
+            </p>
+            <p>
+                In order to generalize our solution of this difficulty it is convenient to
+                define the term <q>arithmetical equation.</q> An <em>arithmetical equation</em> is an
+                <!-- page xxv (PDF 29) -->
+                equation between purely arithmetical formal numbers whose actual types
+                are both determined adequately. Then it is evident that from <q><m>\sigma = \tau \mathrel{.} f(\tau)</m>,</q>
+                where <m>\sigma</m> and <m>\tau</m> are formal numbers and <m>\tau</m> occurs arithmetically in <m>f(\tau)</m>, we
+                cannot infer <m>f(\sigma)</m> unless the equation <m>\sigma = \tau</m> is arithmetical. For otherwise
+                the <m>\tau</m> in the equation cannot be identified with the <m>\tau</m> in <m>f(\tau)</m>.
+            </p>
+            <p>
+                When we have <q><m>\beta = \tau \mathrel{.} f(\tau)</m>,</q> where <m>\tau</m> is a formal number and <m>\beta</m> is a
+                number in a definite type, and wish to pass to <q><m>f(\beta)</m>,</q> or <q><m>\beta = \tau \mathrel{.} f(\beta)</m></q> and
+                wish to pass to <q><m>f(\tau)</m>,</q> the occurrence of <m>\tau</m> in <m>f(\tau)</m> being arithmetical, the
+                type of <m>\beta</m> may not be an adequate type for <m>\tau</m>. Accordingly the <m>\tau</m> in <q><m>\beta = \tau</m></q>
+                cannot be identified with the <m>\tau</m> in <m>f(\tau)</m>. The type of the <m>\tau</m> in the equation
+                ought to be freed from dependence on that of <m>\beta</m>. Accordingly the transition
+                is only legitimate when we can write instead
+                <md>
+                    \text{“}\beta +_{\mathrm{c}} 0 = \tau \mathrel{.} f(\tau)\text{” or “}\beta +_{\mathrm{c}} 0 = \tau \mathrel{.} f(\beta)\text{,”}
+                </md>
+                where in both cases the equation is arithmetical. For now all the symbols
+                are subject to the same rules.
+            </p>
+            <p>
+                If this modification can be made without altering the truth-value of the
+                asserted propositions, the substitution is legitimate, otherwise it is not.
+            </p>
+            <p>
+                It is obvious that in the above our immediate passage is to or from
+                <m>f(\beta +_{\mathrm{c}} 0)</m>. But it is easy to see that, the occurrence of <m>\beta +_{\mathrm{c}} 0</m> being arithmetical,
+                we always have
+                <md>
+                    f(\beta) \mathrel{.} \equiv \mathrel{.} f(\beta +_{\mathrm{c}} 0).
+                </md>
+                In order to prove this, we have only to prove
+                <md>
+                    <mrow>\amp \alpha +_{\mathrm{c}} (\beta +_{\mathrm{c}} 0) = \alpha +_{\mathrm{c}} \beta,</mrow>
+                    <mrow>\amp \alpha \times_{\mathrm{c}} (\beta +_{\mathrm{c}} 0) = \alpha \times_{\mathrm{c}} \beta,</mrow>
+                    <mrow>\amp (\alpha +_{\mathrm{c}} 0)^{\beta} = \alpha^{\beta},</mrow>
+                    <mrow>\amp \alpha^{\beta +_{\mathrm{c}} 0} = \alpha^{\beta},</mrow>
+                    <mrow>\text{and}\quad \amp \alpha \gt \beta +_{\mathrm{c}} 0 \mathrel{.} \equiv \mathrel{.} \alpha \gt \beta \mathrel{.} \equiv \mathrel{.} \alpha +_{\mathrm{c}} 0 \gt \beta.</mrow>
+                </md>
+            </p>
+            <p>
+                The demonstration of the first of these propositions runs as follows:
+                <md>
+                    <mrow>\amp \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \supset \vdash \mathrel{:.} \beta \mathrel{\sim\in} \mathrm{NC} \mathrel{.} \vee \mathrel{.} \beta = \Lambda : \supset \mathrel{.} \beta +_{\mathrm{c}} 0 = \Lambda \mathrel{.} \alpha +_{\mathrm{c}} \beta = \Lambda \mathrel{.}</mrow>
+                    <mrow>\amp [{\ast}110{\cdot}4] \qquad\qquad \supset \mathrel{.} \alpha +_{\mathrm{c}} (\beta +_{\mathrm{c}} 0) = \Lambda = \alpha +_{\mathrm{c}} \beta \tag{1}</mrow>
+                    <mrow>\amp \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \supset \vdash \mathrel{:.} \alpha \mathrel{\sim\in} \mathrm{NC} \mathrel{.} \vee \mathrel{.} \alpha = \Lambda : \supset \mathrel{.} \alpha +_{\mathrm{c}} (\beta +_{\mathrm{c}} 0) = \Lambda = \alpha +_{\mathrm{c}} \beta \tag{2}</mrow>
+                    <mrow>\amp \vdash \mathrel{.} {\ast}110{\cdot}6 \mathrel{.} \supset \vdash : \alpha, \beta \in \mathrm{NC} - \iota\descf\Lambda \mathrel{.} \supset \mathrel{.} \alpha +_{\mathrm{c}} (\beta +_{\mathrm{c}} 0) = \alpha +_{\mathrm{c}} \mathrm{sm}\pldescf\beta</mrow>
+                    <mrow>\amp \qquad\qquad\qquad\qquad = \alpha +_{\mathrm{c}} \beta \tag{3}</mrow>
+                    <mrow>\amp \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \alpha +_{\mathrm{c}} (\beta +_{\mathrm{c}} 0) = \alpha +_{\mathrm{c}} \beta</mrow>
+                </md>
+                <!-- XREF: *110·4, *110·6, in star-110 -->
+            </p>
+            <p>
+                In the above demonstration the step to (3) is legitimate since by the
+                hypothesis <m>\beta</m> is a determination of <m>\mathrm{sm}\pldescf\beta</m> in an adequate type.
+            </p>
+            <p>
+                Similar proofs hold for the other propositions, using <m>{\ast}113{\cdot}204</m><!-- XREF: *113·204, in star-113 --> and <m>{\ast}116{\cdot}204</m><!-- XREF: *116·204, in star-116 -->
+                and <m>{\ast}117{\cdot}12</m><!-- XREF: *117·12, in star-117 --> and <m>{\ast}103{\cdot}13</m><!-- XREF: *103·13, in star-103 -->.
+            </p>
+            <p>
+                We must also consider the circumstances under which we can pass from
+                <q><m>\beta = \tau</m></q> to <q><m>\beta +_{\mathrm{c}} 0 = \tau</m>,</q> where the latter equation is arithmetical. In other
+                <!-- page xxvi (PDF 30) -->
+                words, using <m>{\ast}65{\cdot}01</m><!-- XREF: *65·01 (Volume I, not in this book) --> we require the hypothesis necessary for
+                <md>
+                    \exists\,!\,\tau_{\eta} \mathrel{.} \beta = \tau_{\xi} \mathrel{.} \supset \mathrel{.} \beta +_{\mathrm{c}} 0 = \tau_{\eta}.
+                </md>
+            </p>
+            <p>
+                We have
+                <md>
+                    <mrow>\amp \vdash \mathrel{.} {\ast}20{\cdot}18 \mathrel{.} \qquad \supset \vdash : \beta = \tau_{\xi} \mathrel{.} \supset \mathrel{.} \beta +_{\mathrm{c}} 0 = \tau_{\xi} +_{\mathrm{c}} 0 \tag{1}</mrow>
+                    <mrow>\amp \vdash \mathrel{.} {\ast}110{\cdot}35 \mathrel{.} \supset \vdash : \exists\,!\,\tau_{\xi} \mathrel{.} \exists\,!\,\tau_{\eta} \mathrel{.} \supset \mathrel{.} \tau_{\xi} +_{\mathrm{c}} 0 = \tau_{\eta} +_{\mathrm{c}} 0 \tag{2}</mrow>
+                    <mrow>\amp \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{:.} \exists\,!\,\tau_{\xi} \mathrel{.} \exists\,!\,\tau_{\eta} \mathrel{.} \supset : \beta = \tau_{\xi} \mathrel{.} \supset \mathrel{.} \beta +_{\mathrm{c}} 0 = \tau_{\eta} +_{\mathrm{c}} 0 \tag{3}</mrow>
+                    <mrow>\amp \vdash \mathrel{.} (3) \mathrel{.} \qquad \supset \vdash \mathrel{:.} \exists\,!\,\beta \mathrel{.} \exists\,!\,\tau_{\eta} \mathrel{.} \supset : \beta = \tau_{\xi} \mathrel{.} \supset \mathrel{.} \beta +_{\mathrm{c}} 0 = \tau_{\eta} +_{\mathrm{c}} 0 \tag{4}</mrow>
+                </md>
+                <!-- XREF: *110·35, in star-110 -->
+                Now in (4) the occurrences of <m>\beta +_{\mathrm{c}} 0</m> and <m>\tau_{\eta} +_{\mathrm{c}} 0</m>, which are in the same
+                type, may be chosen to be in any type we like. Hence we deduce
+                <md>
+                    <mrow>\amp \vdash \mathrel{.} (4) \mathrel{.} {\ast}110{\cdot}6 \mathrel{.} \supset \vdash \mathrel{:.} \exists\,!\,\beta \mathrel{.} \exists\,!\,\tau_{\eta} \mathrel{.} \supset : \beta = \tau_{\xi} \mathrel{.} \supset \mathrel{.} (\beta +_{\mathrm{c}} 0)_{\zeta} = \mathrm{sm}_{\zeta}\pldescf\tau_{\eta} \mathrel{.}</mrow>
+                    <mrow>\amp [{\ast}100{\cdot}511] \qquad\qquad\qquad \supset \mathrel{.} (\beta +_{\mathrm{c}} 0)_{\zeta} = \tau_{\zeta}</mrow>
+                </md>
+            </p>
+            <p>
+                Hence <m>\exists\,!\,\beta</m> is the requisite condition. Now since <m>\zeta</m> can be in any type,
+                we can also choose it in any existential type for <m>\tau</m>. Thus with IIT applying
+                to the arithmetical occurrence of <m>\tau</m> in <m>f(\tau)</m>, we have, where <m>\tau</m> is a formal
+                number and <m>\beta</m> is a number in a definite type,
+                <md>
+                    <mrow>\amp \vdash : \exists\,!\,\beta \mathrel{.} \beta = \tau \mathrel{.} f(\tau) \mathrel{.} \supset \mathrel{.} f(\beta),</mrow>
+                    <mrow>\amp \vdash : \exists\,!\,\beta \mathrel{.} \beta = \tau \mathrel{.} f(\beta) \mathrel{.} \supset \mathrel{.} f(\tau),</mrow>
+                    <mrow>\amp \vdash : \exists\,!\,\sigma \mathrel{.} \sigma = \tau \mathrel{.} f(\tau) \mathrel{.} \supset \mathrel{.} f(\sigma).</mrow>
+                </md>
+            </p>
+            <p>
+                In the last proposition by IT the equation <m>\sigma = \tau</m> is arithmetical<!-- As printed: no full stop after "arithmetical". --> These
+                equations are summed up in <m>{\ast}118{\cdot}01</m>.
+            </p>
+            <p>
+                These three fundamental theorems embody the principle of arithmetical
+                substitution. The hypothesis <m>\exists\,!\,\beta</m> is really less than is assumed in ordinary
+                life, the usual tacit assumption being <m>\beta \in \mathrm{NC} - \iota\descf\Lambda</m>. In fact unless <m>\beta \in \mathrm{NC}</m>,
+                <m>\beta = \tau</m> is necessarily false.
+            </p>
+            <!-- Run-in italic head: Principle of Identification of Types. -->
+            <p xml:id="prefatory-statement-identification-of-types">
+                <em>Principle of Identification of Types.</em> Suppose we have proved
+                <q><m>\vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \phi\sigma</m></q> and <q><m>\vdash : \phi(\sigma_{\xi}) \mathrel{.} \supset \mathrel{.} p</m>,</q> where <m>\sigma</m> is a formal number whose
+                occurrence in <q><m>\vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \phi\sigma</m></q> is in an entirely ambiguous type, and <m>\sigma_{\xi}</m> is
+                the same formal number <m>\sigma</m> with its type related to that of <m>\xi</m> by <m>{\ast}65{\cdot}01</m>.
+                Then since the type of the <m>\sigma</m> in <q><m>\vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \phi\sigma</m></q> is ambiguous, we can write
+                <q><m>\vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \phi(\sigma_{\xi})</m>,</q> and thence infer <q><m>\vdash \mathrel{.} p</m>.</q>
+            </p>
+            <p>
+                The principle is: An entirely undetermined type in an asserted symbolic
+                form can be identified with any type ambiguous or otherwise in any other
+                asserted symbolic form or in the same symbolic form.
+            </p>
+            <p>
+                For example in <m>{\ast}100{\cdot}42</m> (demonstration) considered above, since <m>\exists\,!\,\mu \cap \nu</m>
+                occurs, the first occurrences of <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> are of the same type, and so are
+                their second occurrences in <m>\mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta</m>. But the two types are not determined
+                by our conventions to have any necessary connection. In fact the type
+                in <m>\mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta</m> is entirely arbitrary. Accordingly it can be identified with the
+                other type, and thus the inference to the next line, <em>viz.</em> to <q><m>\vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mu = \nu</m>,</q>
+                is justified.
+            </p>
+            <p>
+                <!-- page xxvii (PDF 31) -->
+                In the case of arithmetical equations, it is important to notice that we
+                have
+                <md>
+                    \vdash \mathrel{.} {\ast}100{\cdot}321{\cdot}33 \mathrel{.} \supset \vdash \mathrel{:.} \exists\,!\,\mathrm{Nc}\,(\xi)\descf\alpha \mathrel{.} \supset : \mathrm{Nc}\,(\xi)\descf\alpha = \mathrm{Nc}\,(\xi)\descf\beta \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta.
+                </md>
+                <!-- XREF: *100·321·33, in star-100 -->
+                Hence if <m>\sigma</m> and <m>\tau</m> are formal numbers,
+                <md>
+                    \vdash \mathrel{:.} \exists\,!\,\sigma_{\xi} \mathrel{.} \supset : \sigma_{\xi} = \tau_{\xi} \mathrel{.} \supset \mathrel{.} \sigma = \tau.
+                </md>
+                Thus if we have <q><m>\vdash : \mathrm{Hp} \mathrel{.} \exists\,!\,\sigma \mathrel{.} \supset \mathrel{.} \sigma = \tau</m></q> and <q><m>\vdash : \mathrm{Hp}' \mathrel{.} \sigma_{\eta} = \tau_{\eta} \mathrel{.} \supset \mathrel{.} p</m>,</q> we
+                can infer from the former proposition <q><m>\vdash : \mathrm{Hp} \mathrel{.} \exists\,!\,\sigma \mathrel{.} \supset \mathrel{.} \sigma_{\eta} = \tau_{\eta}</m>,</q> and from
+                this and the latter proposition, we infer <q><m>\vdash : \mathrm{Hp}' \mathrel{.} \mathrm{Hp} \mathrel{.} \exists\,!\,\sigma \mathrel{.} \supset \mathrel{.} p</m>,</q> so the
+                general principle of identification can be employed when the <m>\phi(\sigma)</m> in the first
+                proposition is an arithmetical equation.
+            </p>
+            <p>
+                For example, in an example given above, <m>{\ast}100{\cdot}44</m> (demonstration), <em>viz.</em>
+                <md>
+                    \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.} (\exists \beta) \mathrel{.} \mu = \mathrm{Nc}\descf\beta \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta,
+                </md>
+                the equation <m>\mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta</m> is arithmetical. Accordingly we are justified in
+                asserting the propositional function
+                <md>
+                    \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.} (\exists \beta) \mathrel{.} \mu = \mathrm{Nc}\,(\alpha)\descf\beta \mathrel{.} \mathrm{Nc}\,(\alpha)\descf\alpha = \mathrm{Nc}\,(\alpha)\descf\beta,
+                </md>
+                <!-- PDF 31: a speck before the assertion sign of this display. -->
+                where <m>\mathrm{Nc}\,(\alpha)\descf\beta</m> in <q><m>\mu = \mathrm{Nc}\,(\alpha)\descf\beta</m></q> has all along been presupposed by the necessity
+                of meaning.
+            </p>
+            <p>
+                Thus the inference follows,
+                <md>
+                    <mrow>\amp \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\,(\alpha)\descf\alpha = \mu \mathrel{.}</mrow>
+                    <mrow>\amp \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mu.</mrow>
+                </md>
+            </p>
+            <p>
+                This proof loses its point when <m>\mu</m> is looked on as a variable with necessarily
+                the same type throughout. For then the proposition collapses into
+                <md>
+                    \vdash \mathrel{:.} \mu \in \mathrm{NC} \mathrel{.} \supset : \alpha \in \mu \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\,(\alpha)\descf\alpha = \mu.
+                </md>
+            </p>
+            <p>
+                But if <m>\mu</m> be a formal number necessarily a member of NC, the proposition
+                is really
+                <md>
+                    \vdash \mathrel{:.} \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \supset : \alpha \in \mu \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf\alpha = \mu.
+                </md>
+            </p>
+            <p>
+                With this presupposition we should have in the first line of the demonstration
+                <md>
+                    \text{“}\vdash : \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \mathrm{Nc}\descf\alpha = \mu \mathrel{.} \supset \mathrel{.} \alpha \in \mu\text{,”}
+                </md>
+                though with <q><m>\mu</m></q> a single variable, the line is formally correct as it stands in
+                the text.
+            </p>
+            <!-- Run-in italic head: Recognition of Particular Cases. -->
+            <p xml:id="prefatory-statement-particular-cases">
+                <em>Recognition of Particular Cases.</em> It is important to notice the conditions
+                under which <m>\phi\sigma</m> can be recognized as a particular case of <m>\phi\xi</m>, where <m>\xi</m> is a real
+                variable and <m>\sigma</m> is a formal number. In the first place obviously we must
+                substitute <m>\sigma \cap t_0\descf\xi</m> for <m>\sigma</m>, wherever it occurs in <m>\phi\sigma</m>, and thus obtain <m>\phi(\sigma \cap t_0\descf\xi)</m>.
+                Then we may find that by the application of our conventions, we can replace
+                this by <m>\phi\sigma</m>. For example we have
+            </p>
+            <!-- Original: *100·42 (quoted from *100) -->
+            <p>
+            <md>
+                {\ast}\mathbf{100{\cdot}42}.\quad \vdash : \mu, \nu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mu \cap \nu \mathrel{.} \supset \mathrel{.} \mu = \nu
+            </md>
+            <!-- XREF: *100·42, in star-100 -->
+            </p>
+            <p>
+                <!-- page xxviii (PDF 32) -->
+                Now put <m>\mathrm{Nc}\descf\alpha \cap t_0\descf\mu</m> for <m>\mu</m>, we obtain
+                <!-- PDF 32: a speck above the subscript 0 of "t0" in this line. -->
+                <md>
+                    <mrow>\amp \vdash : \mathrm{Nc}\descf\alpha \cap t_0\descf\mu, \nu \in \mathrm{NC} \mathrel{.} \exists\,!\,(\mathrm{Nc}\descf\alpha \cap t_0\descf\mu) \cap \nu \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\alpha \cap t_0\descf\mu = \nu \tag{1}</mrow>
+                    <mrow>\amp \vdash \mathrel{.} (1) \mathrel{.} {\ast}100{\cdot}41 \mathrel{.} \supset \vdash : \nu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\alpha \cap t_0\descf\mu \cap \nu \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\alpha \cap t_0\descf\mu = \nu \tag{2}</mrow>
+                </md>
+                <!-- XREF: *100·41, in star-100 -->
+                <!-- PDF 32: a speck before the assertion sign of line (2). -->
+            </p>
+            <p>
+                Now by IT, even when <m>\nu</m> is a formal number, the identity of types of the
+                two occurrences of <m>\mathrm{Nc}\descf\alpha</m> is equally secured in
+                <md>
+                    \vdash : \nu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\alpha \cap \nu \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \nu.
+                </md>
+            </p>
+            <p>
+                Thus this is a particular case of <m>{\ast}100\ 42</m>. Such deductions can be made
+                in general without any explicit formal statement.
+                <!-- As printed: "*100 42", a space and no point (misprint for *100·42). -->
+            </p>
+            <!-- Run-in italic head: Ambiguity of NC (with NC upright). -->
+            <p xml:id="prefatory-statement-ambiguity-nc">
+                <em>Ambiguity of</em> NC. It follows (cf. <m>{\ast}100{\cdot}02</m><!-- XREF: *100·02, in star-100 --> and <m>{\ast}103{\cdot}02</m><!-- XREF: *103·02, in star-103 -->) from the typical
+                ambiguity of Nc that NC is also typically ambiguous. Hence <q><m>\mu \in \mathrm{NC} \mathrel{.} \nu \in \mathrm{NC}</m></q>
+                according to our methods of interpretation would not necessitate that <m>\mu</m> and <m>\nu</m>
+                should be of the same type. We shall always interpret <q><m>\mu, \nu \in \mathrm{NC}</m></q> as standing
+                for <q><m>\mu \in \mathrm{NC} \mathrel{.} \nu \in \mathrm{NC}</m></q> and therefore as not necessarily identifying the types
+                of <m>\mu</m> and <m>\nu</m>. Similarly for <m>\mathrm{N}_0\mathrm{C}</m>, NC induct, and NC ind. For example
+            </p>
+            <!-- Original: *110·402 (quoted from *110) -->
+            <p>
+            <md>
+                {\ast}\mathbf{110{\cdot}402}.\quad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.} \exists\,!\,(\mu +_{\mathrm{c}} \nu) \cap t\descf t\descf(\mu \uparrow \nu)
+            </md>
+            <!-- XREF: *110·402, in star-110 -->
+            </p>
+            <p>
+                Here the <m>\mu</m> and <m>\nu</m> need not be of the same type. Again
+            </p>
+            <!-- Original: *110·41 (quoted from *110) -->
+            <p>
+            <md>
+                {\ast}\mathbf{110{\cdot}41}.\quad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} t\descf\mu = t\descf\nu \mathrel{.} \supset \mathrel{.} \exists\,!\,(\mu +_{\mathrm{c}} \nu) \cap t\descf\mu
+            </md>
+            <!-- XREF: *110·41, in star-110 -->
+            </p>
+            <p>
+                Here the identification of the types of <m>\mu</m> and <m>\nu</m> requires the hypothesis
+                <q><m>t\descf\mu = t\descf\nu</m>.</q>
+            </p>
+    </paragraphs>
+
+    <!-- Original: VI. Conventions AT and Infin T -->
+    <paragraphs xml:id="prefatory-statement-conventions-at-infin">
+        <title>VI. Conventions AT and Infin T</title>
+            <!-- Run-in italic head: General Arithmetical Convention. -->
+            <p xml:id="prefatory-statement-general-arithmetical-convention">
+                <em>General Arithmetical Convention.</em> Conventions IT and IIT are always
+                applied, but the following convention is not used at first. This convention
+                limits the remaining ambiguity of type by sweeping away the exceptional
+                cases in low types, due to the failure of existence theorems. The convention
+                will be cited as AT.
+            </p>
+            <p xml:id="prefatory-statement-conv-at">
+                AT. <em>All equations involving pure arithmetical formal numbers are to be
+                arithmetical.</em>
+            </p>
+            <p>
+                We have seen that from an arithmetical equation the analogous equation
+                in any other type can be deduced. Thus with AT all equations between
+                formal numbers are so determined in type that their truth in <q>any type</q> is
+                deducible. Thus in the few early propositions where AT is introduced, the
+                fact is noted by stating that the equations hold <q>in <em>any</em> type.</q> These
+                propositions are <m>{\ast}103{\cdot}16</m><!-- XREF: *103·16, in star-103 -->, <m>{\ast}110{\cdot}71{\cdot}72</m><!-- XREF: *110·71·72, in star-110 -->.
+            </p>
+            <p>
+                The effect of applying AT to other propositions in <xref ref="star-100" text="custom"><m>{\ast}100</m></xref> is to render some
+                of the hypotheses (usually logical forms affirming existence) unnecessary, but
+                also materially to limit the scope of the propositions. Take for example
+            </p>
+            <!-- Original: *100·35 (quoted from *100) -->
+            <p>
+            <md>
+                <mrow>{\ast}\mathbf{100{\cdot}35}.\quad \vdash : \exists\,!\,\mathrm{Nc}\descf\alpha \mathrel{.} \vee \mathrel{.} \exists\,!\,\mathrm{Nc}\descf\beta : \supset :</mrow>
+                <mrow>\qquad \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \alpha \in \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta</mrow>
+            </md>
+            <!-- XREF: *100·35, in star-100 -->
+            <!-- As printed: "⊢ :" here, where the same proposition on PDF 23 has "⊢ :." -->
+            </p>
+            <p>
+                If we apply AT to this, we can write
+                <md>
+                    \vdash : \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \alpha \in \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \beta \in \mathrm{Nc}\descf\alpha \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta.
+                </md>
+            </p>
+            <p>
+                <!-- page xxix (PDF 33) -->
+                For the equational occurrences of <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> are by AT and IIT to
+                be with adequate actual types. But if <m>\alpha</m> is a small class in a high type, an
+                adequate actual type for <m>\mathrm{Nc}\descf\alpha</m> will be a high type, whereas <m>\exists\,!\,\mathrm{Nc}\descf\alpha</m> may
+                hold in a low type. Thus with AT, for the sake of simplicity we abandon
+                the statement of the minimum of hypothesis necessary for our propositions.
+                The enunciation of no other proposition in <m>{\ast}100</m> is affected.
+            </p>
+            <p>
+                The enunciation of no proposition in <xref ref="star-101" text="custom"><m>{\ast}101</m></xref> is affected by AT, though it
+                would unduly limit the scope of <m>{\ast}101{\cdot}34</m><!-- XREF: *101·34, in star-101 -->. In <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>, AT would unduly limit
+                the scope of such propositions as
+                <md>
+                    {\ast}110{\cdot}22{\cdot}23{\cdot}24{\cdot}25{\cdot}251{\cdot}252{\cdot}3{\cdot}31{\cdot}32{\cdot}331{\cdot}34{\cdot}35{\cdot}351{\cdot}44{\cdot}51{\cdot}54
+                </md>
+                <!-- XREF: *110·22·23·24·25·251·252·3·31·32·331·34·35·351·44·51·54, in star-110 -->
+                and of many others, without altering their enunciations. There is no
+                proposition in <m>{\ast}110</m> whose enunciation it would alter. AT is already
+                applied to <m>{\ast}110{\cdot}71{\cdot}72</m>; if AT is removed from these propositions, then
+                <m>\exists\,!\,\mathrm{Nc}\descf\alpha</m> must be added as an hypothesis to both of them. The effect of AT
+                on <xref ref="star-113" text="custom"><m>{\ast}113</m></xref> and <xref ref="star-116" text="custom"><m>{\ast}116</m></xref> is entirely analogous to that on <m>{\ast}110</m>; in neither of these
+                two numbers is there any proposition to which AT is applied in the text.
+            </p>
+            <p>
+                As regards <xref ref="star-117" text="custom"><m>{\ast}117</m></xref>, AT is applied throughout, so that the propositions are
+                all in the form suitable for subsequent investigations in which the interest is
+                purely arithmetical. It is important however to analyse the effect of AT on
+                the enunciations for the sake of logical investigations, especially in connection
+                with <xref ref="star-120" text="custom"><m>{\ast}120</m></xref>. First, AT can only affect propositions in which equations or
+                inequations occur, and among such propositions it does not affect the enunciations
+                of those in which both sides of the equations are not formal numbers,
+                so that the equations are not arithmetical after the application of AT. These
+                propositions are <m>{\ast}117{\cdot}104{\cdot}14{\cdot}24{\cdot}241{\cdot}243{\cdot}31{\cdot}551</m><!-- XREF: *117·104·14·24·241·243·31·551, in star-117 -->. These propositions, which
+                are characterized by the presence of a single letter on one side of any
+                equation involved, can be recognized at a glance. The propositions involving
+                arithmetical equations whose enunciations are unaltered by the removal of
+                AT are <m>{\ast}117{\cdot}21{\cdot}54{\cdot}592</m><!-- XREF: *117·21·54·592, in star-117 -->. Propositions involving inequations whose enunciations
+                are unaltered by the removal of AT are <m>{\ast}117{\cdot}26{\cdot}27</m><!-- XREF: *117·26·27, in star-117 -->. Finally the only
+                propositions of <m>{\ast}117</m> whose enunciations are altered by the removal of AT
+                are <m>{\ast}117{\cdot}108{\cdot}211{\cdot}23{\cdot}25{\cdot}3</m><!-- XREF: *117·108·211·23·25·3, in star-117 -->.
+            </p>
+            <p>
+                In <xref ref="star-118" text="custom"><m>{\ast}118</m></xref> and <xref ref="star-119" text="custom"><m>{\ast}119</m></xref> AT is not used.
+            </p>
+            <p>
+                In <m>{\ast}120</m>, which is devoted to those properties of inductive cardinals
+                which are of logical interest, AT is never used. None of the propositions
+                <m>{\ast}117{\cdot}108{\cdot}211{\cdot}23{\cdot}25{\cdot}3</m> are cited in it, except <m>{\ast}117{\cdot}25</m> in the demonstration of
+                <m>{\ast}120{\cdot}435</m><!-- XREF: *120·435, in star-120 --> for a use where AT is not relevant. The application of AT to <m>{\ast}120</m>
+                would simplify the hypotheses of <m>{\ast}120{\cdot}31{\cdot}41{\cdot}451{\cdot}53{\cdot}55</m><!-- XREF: *120·31·41·451·53·55, in star-120 -->, and limit the scopes
+                of the propositions.
+            </p>
+            <p>
+                One other convention, which we will call <q>Infin T,</q> is required in certain
+                propositions where the hypothesis implies that there are types in which every
+                <!-- page xxx (PDF 34) -->
+                inductive cardinal exists, <em>i.e.</em> in which V is not an inductive class. Among
+                such hypotheses are Infin ax, <m>\exists\,!\,\mathrm{Prog}</m>, <m>\exists\,!\,\aleph_0</m> (or typically definite forms of
+                these hypotheses), or <m>R \in \mathrm{Prog}</m> or <m>\alpha \in \aleph_0</m>. When such hypotheses occur, we
+                shall assume that NC induct is, whenever significance permits, to be determined
+                in a type in which every inductive cardinal exists, <em>i.e.</em> in which the
+                axiom of infinity holds (cf. <m>{\ast}120{\cdot}03{\cdot}04</m><!-- XREF: *120·03·04, in star-120 -->). The statement of this convention is
+                as follows:
+            </p>
+            <p xml:id="prefatory-statement-conv-infin">
+                Infin T. <em>When the hypothesis of a proposition implies that there is a type
+                in which every inductive cardinal exists, every occurrence of <q>NC induct</q>
+                in this proposition is to be taken (if conditions of significance permit) in a
+                sufficiently high type to insure the existence of every inductive cardinal.</em>
+            </p>
+            <p>
+                It is to be observed that this convention would be unnecessary if we
+                confined ourselves to one extensional hierarchy, for in any one such hierarchy
+                all types are inductive or all are non-inductive, so that if every inductive
+                cardinal exists in one type in the hierarchy, the same holds for any other
+                type in the hierarchy. But when we no longer confine ourselves to one
+                extensional hierarchy, this result may not follow. For example, it may be
+                the case that the number of individuals is inductive, but the number of
+                predicative functions of individuals is not inductive; at any rate, no <em>logical</em>
+                reason can be given against this possibility, which can only be rejected on
+                empirical grounds, if at all.
+            </p>
+            <p>
+                The way in which this convention is used may be illustrated by the
+                demonstration of <m>{\ast}122{\cdot}33</m><!-- XREF: *122·33, in star-122 -->. In the second line of this demonstration, we show
+                that the hypothesis implies
+                <md>
+                    \mathrm{E}!\,\nu_R \mathrel{.} \supset \mathrel{.} \mathrm{E}!\,(\nu +_{\mathrm{c}} 1)_R \tag{1}
+                </md>
+                where by <m>{\ast}121{\cdot}04</m><!-- XREF: *121·04, in star-121 -->
+                <md>
+                    \nu_R = \breve{R}_{\nu -_{\mathrm{c}} 1}\descf B\descf R \quad \mathrm{Df},
+                </md>
+                and by <m>{\ast}121{\cdot}02</m><!-- XREF: *121·02, in star-121 -->
+                <md>
+                    R_{\nu} = \hat{x}\hat{y}\{\mathrm{N}_0\mathrm{c}\descf R\,(x \intcc y) = \nu +_{\mathrm{c}} 1\} \quad \mathrm{Df}.
+                </md>
+                It will be seen that these definitions do not suffice to determine the type
+                of <m>\nu</m>. Hence in (1), the <m>\nu</m> on the left may not be of the same type as the
+                <m>\nu +_{\mathrm{c}} 1</m> on the right. Now the use of <m>{\ast}120{\cdot}473</m><!-- XREF: *120·473, in star-120 -->, which occurs in the next line
+                of the demonstration of <m>{\ast}122{\cdot}33</m>, requires that the <m>\nu</m> on the left and the <m>\nu +_{\mathrm{c}} 1</m>
+                on the right should be of the same type. This requires that the <m>\nu</m> should
+                not be taken in a type in which we have <m>\exists\,!\,\nu \mathrel{.} \nu +_{\mathrm{c}} 1 = \Lambda</m>. Hence in order
+                to apply <m>{\ast}120{\cdot}473</m>, we must choose a type in which all inductive cardinals
+                exist. Since <q><m>R \in \mathrm{Prog}</m></q> occurs in the hypothesis, we know that all inductive
+                cardinals exist in the type of <m>C\descf R</m>. But it is unnecessary to restrict ourselves
+                to the type of <m>C\descf R</m>, since any other type in which all inductive cardinals exist
+                will equally secure the validity of the demonstration. Thus the convention
+                Infin T secures the restriction required, and no more.
+            </p>
+            <p>
+                The convention Infin T is often relevant when <q>Infin ax</q> without any
+                typical determination occurs in the hypothesis. Whenever this is the case,
+                <!-- page xxxi (PDF 35) -->
+                if <q>NC induct</q> occurs in the proposition in a way which leaves its type
+                undetermined so far as conditions of significance are concerned, it is to be
+                taken in a type in which all its members exist.
+            </p>
+    </paragraphs>
+
+    <!-- Original: VII. Final Working Rule in Arithmetic -->
+    <paragraphs xml:id="prefatory-statement-final-rule">
+        <title>VII. Final Working Rule in Arithmetic</title>
+        <p>
+            It is now (whenever AT is used, together with Infin T when necessary)
+            possible finally to sweep aside all consideration of types in connection with
+            inductive numbers. For by combining <m>{\ast}126{\cdot}121{\cdot}122</m><!-- XREF: *126·121·122, in star-126 --> and
+            <m>{\ast}120{\cdot}4232{\cdot}4622</m><!-- XREF: *120·4232·4622, in star-120 -->, we
+            see that it is always possible to take the type high enough so that no definitely
+            determined inductive number shall be null (<m>\Lambda</m>), and that all the inductive
+            reasoning can take place within this type. Furthermore we have already
+            seen that the arithmetical operations are independent of the types of the
+            components, so long as they are existential. Thus, as far as the ordinary
+            arithmetic of finite numbers is concerned, all the conventions (including AT),
+            and the necessity for hypotheses as to the existence of inductive numbers, are
+            finally superseded by the following single rule:
+        </p>
+            <!-- Printed as a run-in head in small capitals: RULE OF INDEFINITE NUMBERS. -->
+            <p xml:id="prefatory-statement-rule-indefinite">
+                Rule of Indefinite Numbers. <em>The type assigned to any symbol which
+                represents an inductive number is such that the symbol is not equal to <m>\Lambda</m>.</em>
+            </p>
+            <p>
+                We make the definition
+            </p>
+            <!-- Original: *126·01 (quoted from *126) -->
+            <p>
+            <md>
+                {\ast}\mathbf{126{\cdot}01}.\quad \mathrm{Nc\ ind} = \mathrm{Nc\ induct} - \iota\descf\Lambda \quad \mathrm{Df}
+            </md>
+            <!-- XREF: *126·01, in star-126 -->
+            <!-- As printed: "Nc ind", "Nc induct", with a small c, here and in the next sentence, where the rest of the entry has "NC ind". -->
+            <!-- PDF 35: a speck above the Λ, high and to the right; read as the null class Λ, not the dotted Λ̇. -->
+            </p>
+            <p>
+                Wherever this symbol <q>Nc ind</q> for the class of <q>indefinite inductive
+                cardinal numbers</q> is used, the above rule is adhered to. In other words,
+                <q><m>\mu \in \mathrm{NC\ ind}</m></q> can always be replaced by <q><m>\mu = \mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mathrm{Cls\ induct}</m>,</q> where
+                <m>\mathrm{Nc}\descf\alpha</m> is a homogeneous or ascending cardinal, and <m>\alpha</m> is the appropriate
+                constant, or is a variable, as the case may be. In the latter case, a symbolic
+                form such as
+                <md>
+                    (\mu) \mathrel{.} f(\mu \in \mathrm{NC\ ind}, \mu)
+                </md>
+                can be replaced by
+                <md>
+                    (\mu, \alpha) \mathrel{.} f(\mu = \mathrm{Nc}\descf\alpha \mathrel{.} \alpha \in \mathrm{Cls\ induct}, \mu).
+                </md>
+            </p>
+            <p>
+                Furthermore by <m>{\ast}120{\cdot}4622</m> it follows that with this rule the result of
+                proceeding by induction in one type and then transforming to another type
+                is the same as that of proceeding by induction in the latter type. Thus
+                for example there is no advantage to be gained by discriminating between
+                <m>2_{\xi}</m> and <m>2_{\eta}</m>; for <m>\mathrm{sm}_{\eta}\pldescf 2_{\xi} = 2_{\eta}</m>, <m>\mathrm{sm}_{\xi}\pldescf 2_{\eta} = 2_{\xi}</m>, <m>\mu +_{\mathrm{c}} 2_{\xi} = \mu +_{\mathrm{c}} 2_{\eta}</m>, <m>\mu \times_{\mathrm{c}} 2_{\xi} = \mu \times_{\mathrm{c}} 2_{\eta}</m>,
+                <m>\mu^{2_{\xi}} = \mu^{2_{\eta}}</m>, <m>2_{\xi}{}^{\mu} = 2_{\eta}{}^{\mu}</m>, and <m>\mu \geqslant 2_{\xi} \mathrel{.} \equiv \mathrel{.} \mu \geqslant 2_{\eta}</m>, and so on.
+            </p>
+            <p>
+                Hence all discrimination of the types of indefinite inductive numbers
+                may be dropped; and the types are entirely indefinite and irrelevant.
+            </p>
+    </paragraphs>
 </preface>
