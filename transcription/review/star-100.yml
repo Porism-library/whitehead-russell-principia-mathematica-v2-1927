@@ -1,0 +1,17 @@
+entry: star-100
+decisions:
+  - pdf_page: 51
+    where: "note after *100·33, display \"~∃! Nc(α)‘Cl‘(α ∪ −α) ∩ ...\" (the only \\sim in the entry)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a clear tilde, the negation sign of Principia, before ∃!. {\\sim} is the right transcription. The conventions do not name it because no other glyph could be confused with it."
+  - pdf_page: 53
+    where: "*100·521, Dem., line (1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the page shows '⊃   n“sm“μ = Nc‘γ'. There is a blank space where the point and the 's' belong, so the type failed to ink there. This is not a different reading. The file already supplies '. sm“sm“μ', which line (3) and the proposition need, and a comment says what the page prints. The mathematics is unchanged, so it is not a question."
+summary: "Neither finding needed a change. The \\sim on PDF 51 is the printed tilde negation sign. The broken type in *100·521 line (1) on PDF 53 is already supplied, with a comment, as the proof requires. The file is unchanged."
