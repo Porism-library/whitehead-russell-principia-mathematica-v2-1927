@@ -1,0 +1,38 @@
+entry: star-117
+decisions:
+  - pdf_page: 201
+    where: "every ~ in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation tilde ~ (e.g. '~ ∃ ! Cl‘β ∩ Nc‘α' in *117·01, PDF 203); \\sim is its transcription, and no other sign could be meant. The conventions do not list it, but it is ordinary PM negation, not a doubtful glyph."
+  - pdf_page: 203
+    where: "*117·104, the proposition number"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page indeed lacks the full stop after '*117·104'. The file sets every proposition label in the same form and records the printed state in a comment, as it does for the many labels whose raised point is missing; this is the standing treatment of printed numbers, not a change to the text."
+  - pdf_page: 207
+    where: "*117·291, the proposition number"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "As at *117·104: the missing full stop after the label is recorded in a comment and the label kept in the file's uniform form."
+  - pdf_page: 213
+    where: "*117·68, enunciation, definition of T"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The page prints an undotted ∪ in 'R↾−ι‘ρ ∪ S↾ι‘ρ' (the dots of ∩̇ and Λ̇ in the same line are clear); the transcription had supplied ∪̇. Restored \\cup with a comment that the relational sign is meant."
+  - pdf_page: 214
+    where: "*117·682, Dem., lines (1), (2), (3) and the line after (3)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "Every ∪ in these lines is printed undotted (dots over ∩̇, Λ̇ and ∸ nearby are clear); the transcription had supplied ∪̇. Restored \\cup throughout, with a comment that the relational sign is meant."
+summary: "The undotted ∪ printed between relations in *117·68 (PDF 213) and *117·682 (PDF 214) had been silently dotted; it is now kept as printed, with a comment. The two supplied full stops after proposition numbers and the ~ check were rejected: the full stops follow the file's standing treatment of labels, and ~ is the printed negation sign."
