@@ -35,6 +35,7 @@
             \newcommand{\rdown}{\mathbin{\underset{.,}{\downarrow}}}
             \newcommand{\dplusrarr}{\mathbin{{\dot{+}}\mkern-14mu{\rightarrow}}}
             \newcommand{\dpluslarr}{\mathbin{{\leftarrow}\mkern-14mu{\dot{+}}}}
+            \newcommand{\arcrdown}{\mathord{\overset{\frown}{\underset{.,}{\downarrow}}}}
             \newcommand{\hrdown}{\mathord{\hat{\underset{.,}{\downarrow}}}}
             \newcommand{\hddown}{\mathord{\hat{\underset{,,}{\downarrow}}}}
         </macros>
