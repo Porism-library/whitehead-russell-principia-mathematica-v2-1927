@@ -1,0 +1,10 @@
+entry: star-166
+decisions:
+  - pdf_page: 421
+    where: "*166·16, Dem., third line: ∼(∃y) . yPx : ∼(∃w) . wQz"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The only \\sim in the entry; the page prints Principia's negation tilde ∼ there, and {\\sim} is how the book writes it everywhere (97 uses across 29 entries). It is the ordinary sign of negation, not a new sign."
+summary: "The Claude reviewer found nothing. The one check finding, the \\sim in the proof of *166·16, matches the page: it is the negation tilde, written {\\sim} throughout the book. No change was made to the entry."

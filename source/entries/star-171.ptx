@@ -2,7 +2,702 @@
 <!-- Original: *171. The principle of first differences (continued) -->
 <chapter xml:id="star-171" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The principle of first differences (continued)</title>
+    <!-- page 411 (PDF 447) -->
+    <!-- The heading is printed "*171. THE PRINCIPLE OF FIRST DIFFERENCES (continued)", in capitals, -->
+    <!-- with "(continued)" in italic. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-171-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Notation: the dotted inclusion of relations (a C with a dot inside) is \dot{\subset}, as in -->
+    <!-- star-151; \pluslarr is x <-+ P (*161), \relsum the sum of two relations (*160), \rsemi the -->
+    <!-- relative product S;Q, \convdom the reversed D; the barred = is \neq. -->
+
+    <paragraphs xml:id="star-171-summary">
+        <title>Summary of <m>{\ast}171</m></title>
+        <p>
+            In this number, we shall consider a more restricted form of the principle
+            of first differences, which is applicable when there is a definite first member
+            of one class not belonging to the other class. In this case, if <m>z</m> is the first
+            differing member, the part of <m>\alpha</m> which precedes <m>z</m> is to be the same as the
+            part of <m>\beta</m> which precedes <m>z</m>. If <m>z</m> belongs to <m>\alpha</m> and not to <m>\beta</m>, we put <m>\alpha</m> before <m>\beta</m>;
+            in the converse case, we put <m>\beta</m> before <m>\alpha</m>. In case <m>zPz</m>, <m>z</m> itself is not to be
+            counted among its own predecessors; thus the predecessors of <m>z</m> are to be
+            <m>\overrightarrow{P}\descf z - \iota\descf z</m>. Hence the relation in question will hold between two sub-classes
+            (<m>\alpha</m> and <m>\beta</m>) of <m>C\descf P</m> when there is a <m>z</m> such that
+            <md>
+                z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z - \iota\descf z \cap \alpha =
+                \overrightarrow{P}\descf z - \iota\descf z \cap \beta,
+            </md>
+            or, what comes to the same thing (owing to <m>z \mathrel{\sim\in} \beta</m>),
+            <md>
+                z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{P}\descf z \cap \beta.
+            </md>
+            This relation between <m>\alpha</m> and <m>\beta</m> we denote by <q><m>P_{\mathrm{df}}</m>,</q> where <q>df</q> stands for
+            <q>difference.</q>
+        </p>
+        <p>
+            Thus our definition is
+            <md>
+                P_{\mathrm{df}} = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{Cl}\descf C\descf P : (\exists z) \mathrel{.}
+                z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{P}\descf z \cap \beta\} \quad \mathrm{Df}.
+            </md>
+            On the analogy of <m>P_{\mathrm{lc}}</m>, we put also
+            <md>
+                P_{\mathrm{fd}} = \mathrm{Cnv}\descf(\breve{P})_{\mathrm{df}}.
+            </md>
+        </p>
+        <p>
+            When <m>P</m> is well-ordered, <m>P_{\mathrm{df}}</m> and <m>P_{\mathrm{fd}}</m> coincide respectively with <m>P_{\mathrm{cl}}</m> and
+            <m>P_{\mathrm{lc}}</m>. Their properties are closely analogous to those of <m>P_{\mathrm{cl}}</m> and <m>P_{\mathrm{lc}}</m>. Thus
+            <em>e g.</em><!-- Printed "e g.", without a full stop after the e. --> the following propositions remain true when <m>P_{\mathrm{df}}</m> is substituted for <m>P_{\mathrm{cl}}</m>:
+            <md>
+                {\ast}170{\cdot}17{\cdot}35{\cdot}36{\cdot}37{\cdot}38{\cdot}44{\cdot}5{\cdot}51{\cdot}52{\cdot}64{\cdot}67{\cdot}68{\cdot}69.
+            </md>
+            <!-- XREF: star-170, *170·17, *170·35, *170·36, *170·37, *170·38, *170·44, *170·5, *170·51, *170·52, *170·64, *170·67, *170·68, *170·69 -->
+        </p>
+        <p>
+            The only new propositions to be noted in this number are
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{171{\cdot}2}.\quad \vdash : P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad P_{\mathrm{df}} = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{Cl}\descf C\descf P : (\exists z) \mathrel{.}
+                    z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha = \overrightarrow{P}\descf z \cap \beta\}
+                </mrow>
+            </md>
+            <md>
+                {\ast}\mathbf{171{\cdot}21}.\quad \vdash \mathrel{.} P_{\mathrm{df}} \mathrel{\dot{\subset}} P_{\mathrm{cl}}
+            </md>
+            and the following formulae suggesting an inductive identification of <m>P_{\mathrm{cl}}</m> and
+            <m>P_{\mathrm{df}}</m> in cases to which such induction is applicable:
+            <md>
+                {\ast}\mathbf{171{\cdot}7}.\quad \vdash : P_{\mathrm{df}} = P_{\mathrm{cl}} \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+                (x \pluslarr P)_{\mathrm{df}} = (x \pluslarr P)_{\mathrm{cl}}
+            </md>
+            <md>
+                {\ast}\mathbf{171{\cdot}71}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} P_{\mathrm{df}} = P_{\mathrm{cl}} \mathrel{.}
+                Q_{\mathrm{df}} = Q_{\mathrm{cl}} \mathrel{.} \supset \mathrel{.} (P \relsum Q)_{\mathrm{df}} = (P \relsum Q)_{\mathrm{cl}}
+            </md>
+        </p>
+        <p>
+            These propositions are however superseded (at a later stage) by the proof
+            that <m>P_{\mathrm{cl}}</m> and <m>P_{\mathrm{df}}</m> coincide if <m>P</m> is well-ordered
+            (<m>{\ast}251{\cdot}37</m><!-- XREF: Volume III, *251·37, not in this book -->).
+        </p>
+        <p>
+            The chief property of <m>P_{\mathrm{df}}</m> is that its relation-number is <m>2_r</m> to the power
+            <m>\mathrm{Nr}\descf P</m>. This will be proved in <xref ref="star-177" text="custom"><m>{\ast}177</m></xref>
+            and <m>{\ast}186{\cdot}4</m><!-- XREF: star-186, *186·4 -->.
+            <!-- "2_r" is a 2 with a subscript r (the OCR read it as "2,"); no comma is printed. -->
+        </p>
+    </paragraphs>
+    <!-- A rule is printed here, between the summary and the propositions. -->
+
+    <!-- page 412 (PDF 448) -->
+    <!-- Original: *171·01 -->
     <p>
-        Not yet transcribed (printed pages 411-415).
+        <md xml:id="star-171-01">
+            {\ast}\mathbf{171{\cdot}01}.\quad P_{\mathrm{df}} = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{Cl}\descf C\descf P : (\exists z) \mathrel{.}
+            z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha - \iota\descf z = \overrightarrow{P}\descf z \cap \beta\}
+            \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *171·02 -->
+    <p>
+        <md xml:id="star-171-02">
+            {\ast}\mathbf{171{\cdot}02}.\quad P_{\mathrm{fd}} = \mathrm{Cnv}\descf(\breve{P})_{\mathrm{df}} \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *171·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-1">
+                &amp; {\ast}\mathbf{171{\cdot}1}.\quad \vdash :\mathrel{.} \alpha P_{\mathrm{df}} \beta \mathrel{.} \equiv : \alpha, \beta \in \mathrm{Cl}\descf C\descf P :
+                (\exists z) \mathrel{.} z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha - \iota\descf z = \overrightarrow{P}\descf z \cap \beta
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}171{\cdot}01)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *171·101 -->
+    <p>
+        <md xml:id="star-171-101">
+            {\ast}\mathbf{171{\cdot}101}.\quad \vdash \mathrel{.} P_{\mathrm{fd}} = \mathrm{Cnv}\descf(\breve{P})_{\mathrm{df}}
+            \qquad [({\ast}171{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *171·102 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-102">
+                &amp; {\ast}\mathbf{171{\cdot}102}.\quad \vdash :\mathrel{.} \alpha P_{\mathrm{fd}} \beta \mathrel{.} \equiv : \alpha, \beta \in \mathrm{Cl}\descf C\descf P :
+                (\exists z) \mathrel{.} z \in \beta - \alpha \mathrel{.} \overleftarrow{P}\descf z \cap \beta - \iota\descf z = \overleftarrow{P}\descf z \cap \alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}171{\cdot}1{\cdot}101]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *171·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-11">
+                &amp; {\ast}\mathbf{171{\cdot}11}.\quad \vdash ::\mathrel{.} \alpha P_{\mathrm{df}} \beta \mathrel{.} \equiv :: \alpha, \beta \in \mathrm{Cl}\descf C\descf P ::
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists z) :\mathrel{.} z \in \alpha - \beta :\mathrel{.} yPz \mathrel{.} y \neq z \mathrel{.} \supset_y : y \in \alpha \mathrel{.} \equiv \mathrel{.} y \in \beta
+                \qquad [{\ast}171{\cdot}1]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *171·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-12">
+                &amp; {\ast}\mathbf{171{\cdot}12}.\quad \vdash :\mathrel{.} \alpha P_{\mathrm{df}} \beta \mathrel{.} \equiv : \alpha, \beta \in \mathrm{Cl}\descf C\descf P :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists z) \mathrel{.} z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{P}\descf z \cap \beta - \iota\descf z
+                \qquad [{\ast}171{\cdot}1 \mathrel{.} {\ast}51{\cdot}222]
+            </mrow>
+        </md>
+        <!-- XREF: *51·222 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *171·13 -->
+    <p>
+        <md xml:id="star-171-13">
+            {\ast}\mathbf{171{\cdot}13}.\quad \vdash \mathrel{.} C\descf P_{\mathrm{df}} \subset \mathrm{Cl}\descf C\descf P
+            \qquad [{\ast}171{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *171·14 -->
+    <p>
+        <md xml:id="star-171-14">
+            {\ast}\mathbf{171{\cdot}14}.\quad \vdash : \alpha \subset C\descf P \mathrel{.} z \in \alpha \mathrel{.} \supset \mathrel{.}
+            \alpha P_{\mathrm{df}} (\alpha - \iota\descf z)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} z \in \alpha - (\alpha - \iota\descf z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}15] &amp; \qquad\qquad \supset \mathrel{.} z \in \alpha - (\alpha - \iota\descf z) \mathrel{.}
+                \overrightarrow{P}\descf z \cap \alpha - \iota\descf z = \overrightarrow{P}\descf z \cap (\alpha - \iota\descf z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}171{\cdot}12] &amp; \qquad\qquad \supset \mathrel{.} \alpha P_{\mathrm{df}} (\alpha - \iota\descf z) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·21, *13·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *171·15 -->
+    <p>
+        <md xml:id="star-171-15">
+            {\ast}\mathbf{171{\cdot}15}.\quad \vdash : \beta \subset C\descf P \mathrel{.} z \in C\descf P - \beta \mathrel{.} \supset \mathrel{.}
+            (\beta \cup \iota\descf z) P_{\mathrm{df}} \beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}16 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} z \in (\beta \cup \iota\descf z) - \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}211{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\beta \cup \iota\descf z) - \iota\descf z = \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}481] &amp; \qquad\qquad \supset \mathrel{.} \overrightarrow{P}\descf z \cap (\beta \cup \iota\descf z) - \iota\descf z = \overrightarrow{P}\descf z \cap \beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}171{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·16, *51·211, *51·22, *22·481 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *171·16 -->
+    <p>
+        <md xml:id="star-171-16">
+            {\ast}\mathbf{171{\cdot}16}.\quad \vdash \mathrel{.} \mathrm{D}\descf P_{\mathrm{df}} = \mathrm{Cl}\,\mathrm{ex}\descf C\descf P \mathrel{.}
+            \convdom\descf P_{\mathrm{df}} = \mathrm{Cl}\descf C\descf P - \iota\descf C\descf P
+        </md>
+        <!-- The l of the second "Cl" carries a speck above it; read as Cl. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}14 \mathrel{.} \supset \vdash : \alpha \in \mathrm{Cl}\,\mathrm{ex}\descf C\descf P \mathrel{.} \supset \mathrel{.}
+                \alpha \in \mathrm{D}\descf P_{\mathrm{df}} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}1 \mathrel{.} \quad \supset \vdash : \alpha \in \mathrm{D}\descf P_{\mathrm{df}} \mathrel{.} \supset \mathrel{.}
+                \alpha \in \mathrm{Cl}\,\mathrm{ex}\descf C\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash \mathrel{.} \mathrm{D}\descf P_{\mathrm{df}} = \mathrm{Cl}\,\mathrm{ex}\descf C\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}15 \mathrel{.} \supset \vdash : \beta \in \mathrm{Cl}\descf C\descf P \mathrel{.} \exists !\, C\descf P - \beta \mathrel{.}
+                \supset \mathrel{.} \beta \in \convdom\descf P_{\mathrm{df}} :
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}6] &amp; \quad\; \supset \vdash : \beta \in \mathrm{Cl}\descf C\descf P - \iota\descf C\descf P \mathrel{.} \supset \mathrel{.}
+                \beta \in \convdom\descf P_{\mathrm{df}} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}1 \mathrel{.} \quad \supset \vdash : \beta \in \convdom\descf P_{\mathrm{df}} \mathrel{.} \supset \mathrel{.}
+                \beta \in \mathrm{Cl}\descf C\descf P \mathrel{.} \exists !\, C\descf P - \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}6] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \beta \in \mathrm{Cl}\descf C\descf P - \iota\descf C\descf P \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \quad \supset \vdash \mathrel{.} \convdom\descf P_{\mathrm{df}} = \mathrm{Cl}\descf C\descf P - \iota\descf C\descf P \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (6) \mathrel{.} \quad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *24·6 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 413 (PDF 449) -->
+    <!-- Original: *171·17 -->
+    <p>
+        <md xml:id="star-171-17">
+            {\ast}\mathbf{171{\cdot}17}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} C\descf P_{\mathrm{df}} = \mathrm{Cl}\descf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}16 \mathrel{.} \supset \vdash : \alpha \in \mathrm{Cl}\descf C\descf P \mathrel{.} \alpha \neq \Lambda \mathrel{.}
+                \supset \mathrel{.} \alpha \in \mathrm{D}\descf P_{\mathrm{df}} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}16 \mathrel{.} \supset \vdash : \alpha \in \mathrm{Cl}\descf C\descf P \mathrel{.} \alpha \neq C\descf P \mathrel{.}
+                \supset \mathrel{.} \alpha \in \convdom\descf P_{\mathrm{df}} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash : \alpha \in \mathrm{Cl}\descf C\descf P \mathrel{.}
+                \sim(\alpha = \Lambda \mathrel{.} \alpha = C\descf P) \mathrel{.} \supset \mathrel{.} \alpha \in C\descf P_{\mathrm{df}} :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}171] &amp; \quad \supset \vdash : \alpha \in \mathrm{Cl}\descf C\descf P \mathrel{.} C\descf P \neq \Lambda \mathrel{.}
+                \supset \mathrel{.} \alpha \in C\descf P_{\mathrm{df}} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·171, *33·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *171·18 -->
+    <p>
+        <md xml:id="star-171-18">
+            {\ast}\mathbf{171{\cdot}18}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} B\descf P_{\mathrm{df}} = C\descf P \mathrel{.}
+            B\descf\mathrm{Cnv}\descf P_{\mathrm{df}} = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}16 \mathrel{.} \quad \supset \vdash \mathrel{.} \overrightarrow{B}\descf P_{\mathrm{df}} =
+                \mathrm{Cl}\,\mathrm{ex}\descf C\descf P - (\mathrm{Cl}\descf C\descf P - \iota\descf C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}3] &amp; \qquad\qquad\qquad\qquad\quad = \mathrm{Cl}\,\mathrm{ex}\descf C\descf P \cap \iota\descf C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}60{\cdot}35 \mathrel{.} \supset \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{B}\descf P_{\mathrm{df}} = \iota\descf C\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}16 \mathrel{.} \quad \supset \vdash \mathrel{.} \overrightarrow{B}\descf\mathrm{Cnv}\descf P_{\mathrm{df}} =
+                \mathrm{Cl}\descf C\descf P - \iota\descf C\descf P - \mathrm{Cl}\,\mathrm{ex}\descf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}60{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\quad = \iota\descf\Lambda - \iota\descf C\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf P_{\mathrm{df}} = \iota\descf\Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *24·3, *60·35, *60·24, *33·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *171·19 -->
+    <p>
+        <md xml:id="star-171-19">
+            {\ast}\mathbf{171{\cdot}19}.\quad \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} P_{\mathrm{df}} = \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}60{\cdot}33 \mathrel{.} {\ast}171{\cdot}16 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\descf P_{\mathrm{df}} = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}241] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} P_{\mathrm{df}} = \dot{\Lambda} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *60·33, *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *171·2 -->
+    <p>
+        <md xml:id="star-171-2">
+            {\ast}\mathbf{171{\cdot}2}.\quad \vdash : P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            P_{\mathrm{df}} = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{Cl}\descf C\descf P : (\exists z) \mathrel{.}
+            z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha = \overrightarrow{P}\descf z \cap \beta\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}50{\cdot}11 \mathrel{.} {\ast}32{\cdot}19 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P}\descf z \subset -\iota\descf z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}621] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{P}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{P}\descf z \cap \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}171{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *50·11, *32·19, *22·621 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *171·21 -->
+    <p>
+        <md xml:id="star-171-21">
+            {\ast}\mathbf{171{\cdot}21}.\quad \vdash \mathrel{.} P_{\mathrm{df}} \mathrel{\dot{\subset}} P_{\mathrm{cl}}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}1 \mathrel{.} {\ast}22{\cdot}43 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \alpha P_{\mathrm{df}} \beta \mathrel{.} \supset : \alpha, \beta \in \mathrm{Cl}\descf C\descf P : (\exists z) \mathrel{.}
+                z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \beta \subset \alpha :
+            </mrow>
+            <mrow>
+                [{\ast}170{\cdot}11] &amp; \quad \supset : \alpha P_{\mathrm{cl}} \beta :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *22·43 (Volume I, not in this book); star-170, *170·11 -->
+    </p>
+    <!-- Original: *171·22 -->
+    <p>
+        <md xml:id="star-171-22">
+            {\ast}\mathbf{171{\cdot}22}.\quad \vdash \mathrel{.} P_{\mathrm{df}} \mathrel{\dot{\subset}} J
+            \qquad [{\ast}170{\cdot}17 \mathrel{.} {\ast}171{\cdot}21]
+        </md>
+        <!-- XREF: star-170, *170·17 -->
+    </p>
+    <!-- Original: *171·4 -->
+    <p>
+        <md xml:id="star-171-4">
+            {\ast}\mathbf{171{\cdot}4}.\quad \vdash : S \in 1 \to 1 \mathrel{.} C\descf Q = \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            (S \rsemi Q)_{\mathrm{df}} = S_{\epsilon} \rsemi Q_{\mathrm{df}}
+            \qquad [\text{Proof as in } {\ast}170{\cdot}4]
+        </md>
+        <!-- XREF: star-170, *170·4 -->
+    </p>
+    <!-- Original: *171·41 -->
+    <p>
+        <md xml:id="star-171-41">
+            {\ast}\mathbf{171{\cdot}41}.\quad \vdash : (S \upharpoonright C\descf Q)_{\epsilon} \rsemi Q_{\mathrm{df}} = S_{\epsilon} \rsemi Q_{\mathrm{df}}
+            \qquad [\text{Proof as in } {\ast}170{\cdot}41]
+        </md>
+        <!-- XREF: star-170, *170·41 -->
+    </p>
+    <!-- Original: *171·42 -->
+    <p>
+        <md xml:id="star-171-42">
+            {\ast}\mathbf{171{\cdot}42}.\quad \vdash : S \upharpoonright C\descf Q \in 1 \to 1 \mathrel{.} C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            (S \rsemi Q)_{\mathrm{df}} = S_{\epsilon} \rsemi Q_{\mathrm{df}}
+            \qquad [{\ast}171{\cdot}4{\cdot}41]
+        </md>
+    </p>
+    <!-- Original: *171·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-43">
+                &amp; {\ast}\mathbf{171{\cdot}43}.\quad \vdash : S \upharpoonright C\descf Q \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                S_{\epsilon} \upharpoonright C\descf Q_{\mathrm{df}} \in P_{\mathrm{df}} \mathrel{\overline{\mathrm{smor}}} Q_{\mathrm{df}}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}170{\cdot}43]
+            </mrow>
+        </md>
+        <!-- XREF: star-170, *170·43 -->
+    </p>
+
+    <!-- page 414 (PDF 450) -->
+    <!-- Original: *171·44 -->
+    <p>
+        <md xml:id="star-171-44">
+            {\ast}\mathbf{171{\cdot}44}.\quad \vdash : P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} P_{\mathrm{df}} \mathrel{\mathrm{smor}} Q_{\mathrm{df}}
+            \qquad [{\ast}171{\cdot}43]
+        </md>
+    </p>
+    <!-- Original: *171·5 -->
+    <p>
+        <md xml:id="star-171-5">
+            {\ast}\mathbf{171{\cdot}5}.\quad \vdash \mathrel{.} (x \downarrow x)_{\mathrm{df}} = (\iota\descf x) \downarrow \Lambda = (x \downarrow x)_{\mathrm{cl}}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}1 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \alpha \, (x \downarrow x)_{\mathrm{df}} \, \beta \mathrel{.} \equiv : \alpha, \beta \in \mathrm{Cl}\descf\iota\descf x :
+                (\exists z) \mathrel{.} z \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow x}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{x \downarrow x}\descf z \cap \beta :
+            </mrow>
+            <mrow>
+                [{\ast}171{\cdot}16] &amp; \qquad \equiv : \alpha \in \mathrm{Cl}\,\mathrm{ex}\descf\iota\descf x \mathrel{.}
+                \beta \in \mathrm{Cl}\descf\iota\descf x - \iota\descf\iota\descf x :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists z) \mathrel{.} z \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow x}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{x \downarrow x}\descf z \cap \beta :
+            </mrow>
+            <mrow>
+                [{\ast}60{\cdot}362{\cdot}37] &amp; \qquad \equiv : \alpha = \iota\descf x \mathrel{.} \beta = \Lambda : (\exists z) \mathrel{.}
+                z \in \iota\descf x \mathrel{.} \overrightarrow{x \downarrow x}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{x \downarrow x}\descf z \cap \beta :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad \equiv : \alpha = \iota\descf x \mathrel{.} \beta = \Lambda \mathrel{.}
+                \iota\descf x \cap \alpha - \iota\descf x = \iota\descf x \cap \beta :
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}21{\cdot}23] &amp; \qquad \equiv : \alpha = \iota\descf x \mathrel{.} \beta = \Lambda \mathrel{.} \Lambda = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}15 \mathrel{.} {\ast}55{\cdot}13] &amp; \qquad \equiv : \alpha \, \{(\iota\descf x) \downarrow \Lambda\} \, \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}170{\cdot}5 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·15, *60·362, *60·37, *13·195, *24·21, *24·23, *13·15, *55·13 (Volume I, not in this book); star-170, *170·5 -->
+    </p>
+    <!-- Original: *171·51 -->
+    <p>
+        <md xml:id="star-171-51">
+            {\ast}\mathbf{171{\cdot}51}.\quad \vdash \mathrel{.} (x \downarrow y)_{\mathrm{df}} = (x \downarrow y)_{\mathrm{cl}}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}171{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \alpha \, (x \downarrow y)_{\mathrm{df}} \, \beta \mathrel{.} \equiv :
+                \alpha, \beta \in \mathrm{Cl}\descf(\iota\descf x \cup \iota\descf y) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists z) \mathrel{.} z \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{x \downarrow y}\descf z \cap \beta :
+            </mrow>
+            <mrow>
+                [{\ast}171{\cdot}16] &amp; \equiv : \alpha \in \mathrm{Cl}\,\mathrm{ex}\descf(\iota\descf x \cup \iota\descf y) \mathrel{.}
+                \beta \in \mathrm{Cl}\descf(\iota\descf x \cup \iota\descf y) - \iota\descf(\iota\descf x \cup \iota\descf y) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists z) \mathrel{.} z \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{x \downarrow y}\descf z \cap \beta :
+            </mrow>
+            <mrow>
+                [{\ast}60{\cdot}39] &amp; \equiv : \alpha = \iota\descf x \cup \iota\descf y \mathrel{.} \vee \mathrel{.} \alpha = \iota\descf x \mathrel{.} \vee \mathrel{.}
+                \alpha = \iota\descf y : \beta = \iota\descf x \mathrel{.} \vee \mathrel{.} \beta = \iota\descf y \mathrel{.} \vee \mathrel{.} \beta = \Lambda :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists z) \mathrel{.} z \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf z \cap \alpha - \iota\descf z =
+                \overrightarrow{x \downarrow y}\descf z \cap \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}13 \mathrel{.} \supset \vdash :\mathrel{.} x \neq y \mathrel{.} \supset : \overrightarrow{x \downarrow y}\descf y = \iota\descf x \mathrel{.}
+                \overrightarrow{x \downarrow y}\descf x = \Lambda : \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}222] &amp; \qquad\qquad \supset : \alpha = \iota\descf x \cup \iota\descf y \mathrel{.} \beta = \iota\descf x \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad y \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf y \cap \alpha - \iota\descf y = \iota\descf x =
+                \overrightarrow{x \downarrow y}\descf y \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad \supset \mathrel{.} \alpha P_{\mathrm{df}} \beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \supset \vdash : x \neq y \mathrel{.} \alpha = \iota\descf x \cup \iota\descf y \mathrel{.} \beta = \iota\descf y \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf x \cap \alpha - \iota\descf x = \Lambda =
+                \overrightarrow{x \downarrow y}\descf x \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad \supset \mathrel{.} \alpha P_{\mathrm{df}} \beta \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \supset \vdash : x \neq y \mathrel{.} \alpha = \iota\descf x \cup \iota\descf y \mathrel{.} \beta = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf x \cap \alpha - \iota\descf x = \Lambda =
+                \overrightarrow{x \downarrow y}\descf x \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad \supset \mathrel{.} \alpha P_{\mathrm{df}} \beta \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} x \neq y \mathrel{.} \alpha = \iota\descf x : \beta = \Lambda \mathrel{.} \vee \mathrel{.}
+                \beta = \iota\descf y : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf x \cap \alpha - \iota\descf x = \Lambda =
+                \overrightarrow{x \downarrow y}\descf x \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \supset \mathrel{.} \alpha P_{\mathrm{df}} \beta \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}24{\cdot}23 \mathrel{.} \supset \vdash : x \neq y \mathrel{.} \alpha = \iota\descf y \mathrel{.} \beta = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad y \in \alpha - \beta \mathrel{.} \overrightarrow{x \downarrow y}\descf x \cap \alpha - \iota\descf y = \Lambda =
+                \overrightarrow{x \downarrow y}\descf y \cap \beta \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} {\ast}170{\cdot}51 \mathrel{.} \supset \vdash : x \neq y \mathrel{.} \supset \mathrel{.}
+                (x \downarrow y)_{\mathrm{cl}} \mathrel{\dot{\subset}} (x \downarrow y)_{\mathrm{df}} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}171{\cdot}21] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (x \downarrow y)_{\mathrm{df}} = (x \downarrow y)_{\mathrm{cl}} \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (8) \mathrel{.} {\ast}171{\cdot}5 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In step (3) the point after the sign of implication is printed raised (a centred dot); read as the usual point. -->
+        <!-- Step (6) has no "[(1)]" in the margin, as printed.  Step (7) reads "x↓y‘x" on the left and "x↓y‘y" on the right, as printed. -->
+        <!-- XREF: *60·39, *55·13, *51·222, *24·23 (Volume I, not in this book); star-170, *170·51 -->
+    </p>
+
+    <!-- page 415 (PDF 451) -->
+    <!-- Original: *171·52 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-52">
+                &amp; {\ast}\mathbf{171{\cdot}52}.\quad \vdash : x \neq y \mathrel{.} \supset \mathrel{.} (x \downarrow y)_{\mathrm{df}} =
+                (\iota\descf x \cup \iota\descf y) \downarrow (\iota\descf x) \relsum (\iota\descf y) \downarrow \Lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}171{\cdot}51 \mathrel{.} {\ast}170{\cdot}52]
+            </mrow>
+        </md>
+        <!-- XREF: star-170, *170·52 -->
+    </p>
+    <!-- Original: *171·64 -->
+    <p>
+        <md xml:id="star-171-64">
+            {\ast}\mathbf{171{\cdot}64}.\quad \vdash : x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.} (x \pluslarr P)_{\mathrm{df}} =
+            (\iota\descf x \cup) \rsemi P_{\mathrm{df}} \relsum P_{\mathrm{df}}
+        </md>
+    </p>
+    <p>
+        The proof proceeds by the same stages as the proof of <m>{\ast}170{\cdot}64</m><!-- XREF: star-170, *170·64 -->.
+    </p>
+    <!-- Original: *171·67 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-67">
+                &amp; {\ast}\mathbf{171{\cdot}67}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+                (P \relsum Q)_{\mathrm{df}} = s \rsemi C \rsemi (P_{\mathrm{df}} \times Q_{\mathrm{df}})
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}170{\cdot}67]
+            </mrow>
+        </md>
+        <!-- XREF: star-170, *170·67 -->
+    </p>
+    <!-- Original: *171·68 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-68">
+                &amp; {\ast}\mathbf{171{\cdot}68}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad s \mathbin{|} C \upharpoonright (P_{\mathrm{df}} \times Q_{\mathrm{df}}) \in
+                (P \relsum Q)_{\mathrm{df}} \mathrel{\overline{\mathrm{smor}}} (P_{\mathrm{df}} \times Q_{\mathrm{df}})
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}170{\cdot}68]
+            </mrow>
+        </md>
+        <!-- XREF: star-170, *170·68 -->
+    </p>
+    <!-- Original: *171·69 (printed "*171 69": the point is not visible on the scan) -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-69">
+                &amp; {\ast}\mathbf{171{\cdot}69}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+                (P \relsum Q)_{\mathrm{df}} \mathrel{\mathrm{smor}} (P_{\mathrm{df}} \times Q_{\mathrm{df}})
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}171{\cdot}68]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *171·7 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-7">
+                &amp; {\ast}\mathbf{171{\cdot}7}.\quad \vdash : P_{\mathrm{df}} = P_{\mathrm{cl}} \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+                (x \pluslarr P)_{\mathrm{df}} = (x \pluslarr P)_{\mathrm{cl}}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}171{\cdot}64 \mathrel{.} {\ast}170{\cdot}64]
+            </mrow>
+        </md>
+        <!-- XREF: star-170, *170·64 -->
+    </p>
+    <!-- Original: *171·71 -->
+    <p>
+        <md>
+            <mrow xml:id="star-171-71">
+                &amp; {\ast}\mathbf{171{\cdot}71}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} P_{\mathrm{df}} = P_{\mathrm{cl}} \mathrel{.}
+                Q_{\mathrm{df}} = Q_{\mathrm{cl}} \mathrel{.} \supset \mathrel{.} (P \relsum Q)_{\mathrm{df}} = (P \relsum Q)_{\mathrm{cl}}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}170{\cdot}67 \mathrel{.} {\ast}171{\cdot}67 \mathrel{.} {\ast}160{\cdot}21{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-170, *170·67; star-160, *160·21, *160·22 -->
     </p>
 </chapter>
