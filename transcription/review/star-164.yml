@@ -1,0 +1,10 @@
+entry: star-164
+decisions:
+  - pdf_page: 409
+    where: "*164·432, second line (Λ ∼ε λ̂{...})"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The only \\sim in the entry. The page prints the negation tilde before the membership ε (Λ ∼ε, 'is not a member of'). Writing it \\mathrel{\\sim\\in} is right, and it is written the same way in over twenty other entries of this volume (star-101, star-117, star-161, ...). The tilde has no rule of its own in conventions.md, but its reading is not in doubt."
+summary: "The Claude reviewer found nothing. The one worker check, about the \\sim in *164·432 on PDF 409, was rejected: the page prints the negation tilde ∼ε, which the file and the rest of the book write as \\sim\\in. The transcription is unchanged."
