@@ -1,0 +1,10 @@
+entry: star-118
+decisions:
+  - pdf_page: 223
+    where: "every \\sim in the entry (e.g. *118·471 on PDF 225)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation sign as a plain tilde ∼ (e.g. '∼(μ, ν, ϖ ε N₀C)' in *118·471, PDF 225; '∼ε' and '∼∃ !' elsewhere); \\sim is that sign. The conventions do not list it, but nothing could be written in its place, so no new rule is needed."
+summary: "The Claude reviewer found nothing. The one worker check (\\sim not named in the conventions) is rejected: the scan prints the tilde negation sign ∼, and \\sim is right. The entry is unchanged."
