@@ -1,0 +1,10 @@
+entry: star-126
+decisions:
+  - pdf_page: 326
+    where: "*126·5, Dem., line before (4): ∼(ν ⩾ μ)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The only \\sim in the entry. The page prints Principia's negation sign ∼ in front of (ν ⩾ μ), and \\sim is the usual way to write it. No other sign is meant and no new rule is needed."
+summary: "The Claude reviewer found no errors. The one automated check (an unnamed \\sim on PDF 326) is the negation sign the page prints, so it is rejected and the transcription is unchanged."
