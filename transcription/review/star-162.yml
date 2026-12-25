@@ -1,0 +1,10 @@
+entry: star-162
+decisions:
+  - pdf_page: 389
+    where: "*162·212 and *162·213, the sign before ε"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde of Principia (Λ̇ ~ε D‘P). \\sim is the obvious way to write it, and 24 other entries write it the same way. The conventions simply do not list it, and nothing here can be read two ways."
+summary: "The only reviewer found nothing. The one worker check, a \\sim the conventions do not name, is the negation tilde the page prints in *162·212 and *162·213, and it is already written correctly. I made no changes to the entry."
