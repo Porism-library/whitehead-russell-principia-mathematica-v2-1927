@@ -1,0 +1,10 @@
+entry: star-164
+decisions:
+  - pdf_page: 409
+    where: "*164·432, second line of the display"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The only \\sim in the entry is in 'Λ ~ε λ̂{...}'; the page plainly prints the negation tilde before ε. It is the book's ordinary negation sign (~), written \\mathrel{\\sim\\in} in the same way in many other entries, so no new rule is needed."
+summary: "The reviewer found nothing. The single automated check, the \\sim at *164·432 on PDF 409, matches the page, which prints the negation sign ~ε. The transcription is unchanged."

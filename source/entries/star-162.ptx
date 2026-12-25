@@ -2,7 +2,985 @@
 <!-- Original: *162. The sum of the relations of a field -->
 <chapter xml:id="star-162" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The sum of the relations of a field</title>
+    <!-- page 352 (PDF 388) -->
+    <!-- The heading is printed "*162. THE SUM OF THE RELATIONS OF A FIELD", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-162-NNN; PreTeXt numbers none of them.  References inside the -->
+    <!-- mathematics cannot be links; each display that cites propositions is followed by an XREF comment. -->
+    <!-- \relsum is the relational sum of *160 (an upward arrow crossed by a bar); \plusrarr and \pluslarr are -->
+    <!-- the signs of *161 for adding a term at the end and at the beginning (an arrow crossed by a bar). -->
+    <!-- A union with a dot in the cup (relations) is \mathbin{\dot{\cup}}; a plain cup (classes) is \cup. -->
+
+    <paragraphs xml:id="star-162-summary">
+        <title>Summary of <m>{\ast}162</m></title>
+        <p>
+            The form of summation defined in
+            <xref ref="star-160" text="custom"><m>{\ast}160</m></xref> cannot be extended beyond
+            a finite number of summands, since it involves explicit mention of all the
+            summands. In the present number, we shall be concerned with a form of
+            summation which is not subject to this restriction. It will be observed that,
+            since relational summation is not permutative, we cannot define the sum
+            of a <em>class</em> of relations, for this would not determine the order in which the
+            summation is to be effected. Our relations must be given as the field
+            of some relation which orders them; thus the sum appears not as the sum
+            of a class, but as the sum of a relation, namely of a relation whose field is the
+            relations to be summed. In the case of two relations <m>Q</m> and <m>R</m>, the sum of
+            <m>Q \downarrow R</m>, as defined in the present number, will be equal to
+            <m>Q \relsum R</m>; similarly for
+            three, the sum of <m>Q \downarrow R \mathbin{\dot{\cup}} Q \downarrow S \mathbin{\dot{\cup}} R \downarrow S</m>
+            will be equal to <m>Q \relsum R \relsum S</m>, and so on
+            for any finite number of summands.
+        </p>
+        <p>
+            As explained in the
+            <xref ref="part4-section-b" text="custom">introduction to this Section</xref>,
+            if <m>P</m> is a relation between relations, we put
+            <md>
+                \Sigma\descf P = \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F \rsemi P \qquad \mathrm{Df.}
+            </md>
+            It is convenient to suppose that <m>P</m> is serial, and that every member of <m>C\descf P</m> is
+            also serial. Then <m>\Sigma\descf P</m> holds between <m>x</m> and <m>y</m> if either (1) there is a series,
+            in the field of <m>P</m>, in which <m>x</m> precedes <m>y</m>, or (2) <m>x</m> belongs to a series which is
+            earlier, in the <m>P</m>-series, than the series to which <m>y</m> belongs. The following are
+            the chief propositions of this number:
+            <md>
+                {\ast}\mathbf{162{\cdot}22{\cdot}23}.\quad \vdash \mathrel{.} C\descf\Sigma\descf P = s\descf C\pldescf C\descf P
+                = C\descf\dot{s}\descf C\descf P = F\pldescf C\descf P = \overrightarrow{F^{2}}\descf P
+            </md>
+            <md>
+                {\ast}\mathbf{162{\cdot}26}.\quad \vdash \mathrel{.} \Sigma\descf(P \mathbin{\dot{\cup}} Q) = \Sigma\descf P
+                \mathbin{\dot{\cup}} \Sigma\descf Q
+            </md>
+            <md>
+                {\ast}\mathbf{162{\cdot}3}.\quad \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) = Q \relsum R
+            </md>
+            <md>
+                {\ast}\mathbf{162{\cdot}31}.\quad \vdash \mathrel{.} \Sigma\descf Q \relsum \Sigma\descf R = \Sigma\descf(Q \relsum R)
+            </md>
+            <md>
+                {\ast}\mathbf{162{\cdot}34}.\quad \vdash \mathrel{.} \Sigma\descf\Sigma \rsemi P = \Sigma\descf\Sigma\descf P
+                \qquad [\text{Associative Law. Cf. } {\ast}42{\cdot}1.]
+            </md>
+            <!-- XREF: *42·1 (Volume I, not in this book) -->
+            <md>
+                {\ast}\mathbf{162{\cdot}35}.\quad \vdash : C\descf\Sigma\descf Q \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+                \Sigma\descf R{\dagger} \rsemi Q = R \rsemi \Sigma\descf Q
+            </md>
+        </p>
+        <p>
+            This is the analogue of <m>{\ast}40{\cdot}38</m><!-- XREF: *40·38, Volume I, not in this book -->.
+            (Cf. note to <xref ref="star-162-35" text="custom"><m>{\ast}162{\cdot}35</m></xref>, below.)
+            <md>
+                {\ast}\mathbf{162{\cdot}4}.\quad \vdash \mathrel{.} \Sigma\descf\dot{\Lambda} = \dot{\Lambda}
+            </md>
+            <md>
+                {\ast}\mathbf{162{\cdot}42}.\quad \vdash : \dot{\exists} !\, \Sigma\descf P \mathrel{.} \equiv \mathrel{.}
+                \dot{\exists} !\, \dot{s}\descf C\descf P \mathrel{.} \equiv \mathrel{.} \exists !\, C\descf P - \iota\descf\dot{\Lambda}
+            </md>
+            <md>
+                {\ast}\mathbf{162{\cdot}43}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+                \Sigma\descf(P \plusrarr R) = \Sigma\descf P \relsum R
+            </md>
+        </p>
+        <p>
+            It should be observed that the ordinal analogues of propositions about
+            classes of classes often involve the substitution of <m>\Sigma</m> (not <m>\dot{s}</m>) for <m>s</m>. Examples
+            are afforded by
+            <xref ref="star-162-34" text="custom"><m>{\ast}162{\cdot}34</m></xref><xref ref="star-162-35" text="custom"><m>{\cdot}35</m></xref>,
+            quoted above.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule is printed here, between the summary and the propositions. -->
+    <!-- page 353 (PDF 389) -->
+    <!-- Original: *162·01 -->
     <p>
-        Not yet transcribed (printed pages 352-357).
+        <md xml:id="star-162-01">
+            {\ast}\mathbf{162{\cdot}01}.\quad \Sigma\descf P = \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F \rsemi P
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *162·1 -->
+    <p>
+        <md xml:id="star-162-1">
+            {\ast}\mathbf{162{\cdot}1}.\quad \vdash \mathrel{.} \Sigma\descf P = \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F \rsemi P
+            \qquad [({\ast}162{\cdot}01)]
+        </md>
+        <!-- XREF: *162·01 (star-162-01) -->
+    </p>
+    <!-- Original: *162·11 -->
+    <p>
+        <md xml:id="star-162-11">
+            {\ast}\mathbf{162{\cdot}11}.\quad \vdash :. x \, (\Sigma\descf P) \, y \mathrel{.} \equiv : x \, (\dot{s}\descf C\descf P) \, y
+            \mathrel{.} \vee \mathrel{.} x \, (F \rsemi P) \, y \qquad [{\ast}162{\cdot}1]
+        </md>
+        <!-- XREF: *162·1 (star-162-1) -->
+    </p>
+    <!-- Original: *162·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-162-12">
+                &amp; {\ast}\mathbf{162{\cdot}12}.\quad \vdash :. x \, (\Sigma\descf P) \, y \mathrel{.} \equiv : (\exists Q) \mathrel{.}
+                Q \in C\descf P \mathrel{.} xQy \mathrel{.} \vee \mathrel{.} (\exists Q, R) \mathrel{.} xFQ \mathrel{.} yFR \mathrel{.} QPR
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}162{\cdot}1 \mathrel{.} {\ast}41{\cdot}11 \mathrel{.} {\ast}150{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1); star-150, *150·11; *41·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·13 -->
+    <p>
+        <md>
+            <mrow xml:id="star-162-13">
+                &amp; {\ast}\mathbf{162{\cdot}13}.\quad \vdash :. x \, (\Sigma\descf P) \, y \mathrel{.} \equiv : (\exists Q) \mathrel{.}
+                Q \in C\descf P \mathrel{.} xQy \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \vee \mathrel{.} (\exists Q, R) \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf R
+                \mathrel{.} QPR \qquad [{\ast}161{\cdot}12 \mathrel{.} {\ast}33{\cdot}51]
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·12; *33·51 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-162-14">
+                &amp; {\ast}\mathbf{162{\cdot}14}.\quad \vdash :. x \, (\Sigma\descf P) \, y \mathrel{.} \equiv : (\exists Q) \mathrel{.}
+                QFP \mathrel{.} xQy \mathrel{.} \vee \mathrel{.} (\exists Q, R) \mathrel{.} xFQ \mathrel{.} yFR \mathrel{.} QPR
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}161{\cdot}12 \mathrel{.} {\ast}33{\cdot}51]
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·12; *33·51 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·2 -->
+    <p>
+        <md xml:id="star-162-2">
+            {\ast}\mathbf{162{\cdot}2}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf\Sigma\descf P = \Sigma\descf\mathrm{Cnv} \rsemi \breve{P}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}13 \mathrel{.} \supset \vdash :. x \, (\Sigma\descf\mathrm{Cnv} \rsemi \breve{P}) \, y
+                \mathrel{.} \equiv : (\exists Q) \mathrel{.} Q \in C\descf\mathrm{Cnv} \rsemi \breve{P} \mathrel{.} xQy \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \vee \mathrel{.} (\exists Q, R) \mathrel{.} Q \, (\mathrm{Cnv} \rsemi \breve{P}) \, R \mathrel{.}
+                x \in C\descf Q \mathrel{.} y \in C\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22{\cdot}41] &amp; \qquad \equiv : (\exists Q) \mathrel{.} Q \in \mathrm{Cnv}\pldescf C\descf P \mathrel{.}
+                xQy \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \vee \mathrel{.} (\exists Q, R) \mathrel{.} \breve{Q}\breve{P}\breve{R} \mathrel{.}
+                x \in C\descf Q \mathrel{.} y \in C\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}64 \mathrel{.} {\ast}33{\cdot}22] &amp; \qquad \equiv : (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.}
+                yQx \mathrel{.} \vee \mathrel{.} (\exists Q, R) \mathrel{.} RPQ \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}13] &amp; \qquad \equiv : y \, (\Sigma\descf P) \, x :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·13 (star-162-13); star-150, *150·22, *150·41; *37·64, *33·22 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·21 -->
+    <!-- The heading prints "*162 21." with the raised point faint or missing, and a stray mark after the full stop. -->
+    <p>
+        <md xml:id="star-162-21">
+            {\ast}\mathbf{162{\cdot}21}.\quad \vdash \mathrel{.} \mathrm{D}\descf\Sigma\descf P = s\descf\mathrm{D}\pldescf C\descf P
+            \cup s\descf C\pldescf\mathrm{D}\descf(P \upharpoonright -\iota\descf\dot{\Lambda})
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}13 \mathrel{.} \supset \vdash :. x \in \mathrm{D}\descf\Sigma\descf P \mathrel{.}
+                \equiv : (\exists Q, y) \mathrel{.} Q \in C\descf P \mathrel{.} xQy \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \vee \mathrel{.} (\exists Q, R, y) \mathrel{.} QPR \mathrel{.} x \in C\descf Q \mathrel{.}
+                y \in C\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}13{\cdot}24] &amp; \qquad \equiv : (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.}
+                x \in \mathrm{D}\descf Q \mathrel{.} \vee \mathrel{.} (\exists Q, R) \mathrel{.} QPR \mathrel{.} x \in C\descf Q \mathrel{.}
+                \dot{\exists} !\, R :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}4 \mathrel{.} {\ast}35{\cdot}101] &amp; \equiv : x \in s\descf\mathrm{D}\pldescf C\descf P \mathrel{.}
+                \vee \mathrel{.} x \in s\descf C\pldescf\mathrm{D}\descf(P \upharpoonright -\iota\descf\dot{\Lambda}) :. \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·13 (star-162-13); *33·13, *33·24, *40·4, *35·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·211 -->
+    <p>
+        <md xml:id="star-162-211">
+            {\ast}\mathbf{162{\cdot}211}.\quad \vdash \mathrel{.} \convdom\descf\Sigma\descf P = s\descf\convdom\pldescf C\descf P
+            \cup s\descf C\pldescf\convdom\descf(-\iota\descf\dot{\Lambda}) \upharpoonleft P
+        </md>
+    </p>
+    <!-- Original: *162·212 -->
+    <!-- The heading prints "*162 212." with the raised point faint or missing. -->
+    <p>
+        <md xml:id="star-162-212">
+            {\ast}\mathbf{162{\cdot}212}.\quad \vdash : \dot{\Lambda} \mathrel{\sim\in} \convdom\descf P \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf\Sigma\descf P = s\descf C\pldescf\mathrm{D}\descf P \cup
+            s\descf\mathrm{D}\pldescf\overrightarrow{B}\descf\breve{P}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\descf\Sigma\descf P = s\descf\mathrm{D}\pldescf C\descf P \cup s\descf C\pldescf\mathrm{D}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}31 \mathrel{.} {\ast}93{\cdot}12] &amp; \qquad\qquad\qquad\qquad = s\descf\mathrm{D}\pldescf\mathrm{D}\descf P
+                \cup s\descf\mathrm{D}\pldescf\overrightarrow{B}\descf\breve{P} \cup s\descf C\pldescf\mathrm{D}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}57] &amp; \qquad\qquad\qquad\qquad = s\descf\mathrm{D}\pldescf\overrightarrow{B}\descf\breve{P}
+                \cup s\descf C\pldescf\mathrm{D}\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·21 (star-162-21); *40·31, *93·12, *40·57 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·213 -->
+    <p>
+        <md xml:id="star-162-213">
+            {\ast}\mathbf{162{\cdot}213}.\quad \vdash : \dot{\Lambda} \mathrel{\sim\in} \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.}
+            \convdom\descf\Sigma\descf P = s\descf C\pldescf\convdom\descf P \cup
+            s\descf\convdom\pldescf\overrightarrow{B}\descf P
+        </md>
+    </p>
+    <p>
+        The above proposition is used in
+        <m>{\ast}163{\cdot}22</m><!-- XREF: star-163, *163·22 -->.
+    </p>
+    <p>
+        The two following propositions are used very often.
+    </p>
+    <!-- Original: *162·22 -->
+    <p>
+        <md xml:id="star-162-22">
+            {\ast}\mathbf{162{\cdot}22}.\quad \vdash \mathrel{.} C\descf\Sigma\descf P = s\descf C\pldescf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}21{\cdot}211 \mathrel{.} {\ast}40{\cdot}57 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} C\descf\Sigma\descf P = s\descf C\pldescf C\descf P \cup
+                s\descf C\pldescf\mathrm{D}\descf(P \upharpoonright -\iota\descf\dot{\Lambda}) \cup
+                s\descf C\pldescf\convdom\descf(-\iota\descf\dot{\Lambda}) \upharpoonleft P
+            </mrow>
+            <mrow>
+                &amp; [{\ast}40{\cdot}161] = s\descf C\pldescf C\descf P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·21 (star-162-21), *162·211 (star-162-211); *40·57, *40·161 (Volume I, not in this book) -->
+    </p>
+    <!-- page 354 (PDF 390) -->
+    <!-- Original: *162·23 -->
+    <p>
+        <md xml:id="star-162-23">
+            {\ast}\mathbf{162{\cdot}23}.\quad \vdash \mathrel{.} C\descf\Sigma\descf P = C\descf\dot{s}\descf C\descf P
+            = F\pldescf C\descf P = \overrightarrow{F^{2}}\descf P \qquad [{\ast}162{\cdot}22 \mathrel{.} {\ast}42{\cdot}2]
+        </md>
+        <!-- XREF: *162·22 (star-162-22); *42·2 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·26 -->
+    <p>
+        <md xml:id="star-162-26">
+            {\ast}\mathbf{162{\cdot}26}.\quad \vdash \mathrel{.} \Sigma\descf(P \mathbin{\dot{\cup}} Q) = \Sigma\descf P
+            \mathbin{\dot{\cup}} \Sigma\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(P \mathbin{\dot{\cup}} Q)
+                = \dot{s}\descf C\descf(P \mathbin{\dot{\cup}} Q) \mathbin{\dot{\cup}} F \rsemi (P \mathbin{\dot{\cup}} Q)
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}262 \mathrel{.} {\ast}41{\cdot}171 \mathrel{.} {\ast}150{\cdot}3] &amp; = \dot{s}\descf C\descf P
+                \mathbin{\dot{\cup}} \dot{s}\descf C\descf Q \mathbin{\dot{\cup}} F \rsemi P \mathbin{\dot{\cup}} F \rsemi Q
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}1] &amp; = \Sigma\descf P \mathbin{\dot{\cup}} \Sigma\descf Q \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1); star-150, *150·3; *33·262, *41·171 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·27 -->
+    <p>
+        <md xml:id="star-162-27">
+            {\ast}\mathbf{162{\cdot}27}.\quad \vdash \mathrel{.} \Sigma\descf S \rsemi (P \mathbin{\dot{\cup}} Q) =
+            \Sigma\descf S \rsemi P \mathbin{\dot{\cup}} \Sigma\descf S \rsemi Q \qquad
+            [{\ast}162{\cdot}26 \mathrel{.} {\ast}150{\cdot}3]
+        </md>
+        <!-- XREF: *162·26 (star-162-26); star-150, *150·3 -->
+    </p>
+    <!-- Original: *162·3 -->
+    <p>
+        <md xml:id="star-162-3">
+            {\ast}\mathbf{162{\cdot}3}.\quad \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) = Q \relsum R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The first step cites *160·1, as printed (checked at 600 dpi). -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) =
+                \dot{s}\descf C\descf(Q \downarrow R) \mathbin{\dot{\cup}} F \rsemi (Q \downarrow R)
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}15 \mathrel{.} {\ast}150{\cdot}7] &amp; \qquad = \dot{s}\descf(\iota\descf Q \cup \iota\descf R)
+                \mathbin{\dot{\cup}} \overrightarrow{F}\descf Q \uparrow \overrightarrow{F}\descf R
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}13 \mathrel{.} {\ast}33{\cdot}5] &amp; \qquad = Q \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}}
+                C\descf Q \uparrow C\descf R
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad = Q \relsum R \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-160, *160·1; star-150, *150·7; *55·15, *53·13, *33·5 (Volume I, not in this book) -->
+    </p>
+    <p>
+        This proposition establishes the connection between the two kinds of
+        arithmetical addition of relations.
+    </p>
+    <!-- Original: *162·31 -->
+    <p>
+        <md xml:id="star-162-31">
+            {\ast}\mathbf{162{\cdot}31}.\quad \vdash \mathrel{.} \Sigma\descf Q \relsum \Sigma\descf R = \Sigma\descf(Q \relsum R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The second step cites "*162·123", as printed; there is no *162·123 (probably *162·1·23 is meant). -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf Q \relsum \Sigma\descf R
+                = \Sigma\descf Q \mathbin{\dot{\cup}} \Sigma\descf R \mathbin{\dot{\cup}} C\descf\Sigma\descf Q \uparrow
+                C\descf\Sigma\descf R
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}123] &amp; \qquad = \dot{s}\descf C\descf Q \mathbin{\dot{\cup}} F \rsemi Q \mathbin{\dot{\cup}}
+                \dot{s}\descf C\descf R \mathbin{\dot{\cup}} F \rsemi R \mathbin{\dot{\cup}} (F\pldescf C\descf Q) \uparrow
+                (F\pldescf C\descf R)
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}73] &amp; \qquad = \dot{s}\descf C\descf Q \mathbin{\dot{\cup}} \dot{s}\descf C\descf R
+                \mathbin{\dot{\cup}} F \rsemi Q \mathbin{\dot{\cup}} F \rsemi R \mathbin{\dot{\cup}} F \rsemi (C\descf Q \uparrow C\descf R)
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}171 \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} {\ast}150{\cdot}3 \mathrel{.} {\ast}160{\cdot}1] &amp;
+                = \dot{s}\descf C\descf(Q \relsum R) \mathbin{\dot{\cup}} F \rsemi (Q \relsum R)
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}1] &amp; \qquad = \Sigma\descf(Q \relsum R) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1); star-160, *160·1, *160·14; star-150, *150·73, *150·3; *41·171 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following propositions lead up to
+        <xref ref="star-162-34" text="custom"><m>{\ast}162{\cdot}34</m></xref>.
+    </p>
+    <!-- Original: *162·32 -->
+    <p>
+        <md xml:id="star-162-32">
+            {\ast}\mathbf{162{\cdot}32}.\quad \vdash \mathrel{.} \Sigma\descf\dot{s}\descf\kappa = \dot{s}\descf\Sigma\pldescf\kappa
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}6 \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash
+                \mathrel{.} \dot{s}\descf\Sigma\pldescf\kappa = \dot{s}\descf\dot{s}\pldescf C\pldescf\kappa \mathbin{\dot{\cup}}
+                \dot{s}\descf F{\dagger}\pldescf\kappa
+            </mrow>
+            <mrow>
+                [{\ast}42{\cdot}12 \mathrel{.} {\ast}150{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = \dot{s}\descf s\descf C\pldescf\kappa \mathbin{\dot{\cup}} F \rsemi \dot{s}\descf\kappa
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}45] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = \dot{s}\descf C\descf\dot{s}\descf\kappa \mathbin{\dot{\cup}} F \rsemi \dot{s}\descf\kappa
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = \Sigma\descf\dot{s}\descf\kappa \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1); star-150, *150·1, *150·16; *41·6, *42·12, *41·45 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·33 -->
+    <p>
+        <md xml:id="star-162-33">
+            {\ast}\mathbf{162{\cdot}33}.\quad \vdash \mathrel{.} \Sigma\descf\Sigma\descf P = \dot{s}\descf C\descf\dot{s}\descf C\descf P
+            \mathbin{\dot{\cup}} F \rsemi \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F^{2} \rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf\Sigma\descf P =
+                \dot{s}\descf C\descf\Sigma\descf P \mathbin{\dot{\cup}} F \rsemi \Sigma\descf P
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}23] &amp; \qquad\qquad = \dot{s}\descf C\descf\dot{s}\descf C\descf P \mathbin{\dot{\cup}}
+                F \rsemi (\dot{s}\descf C\descf P \mathbin{\dot{\cup}} F \rsemi P)
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}3{\cdot}13] &amp; \qquad\qquad = \dot{s}\descf C\descf\dot{s}\descf C\descf P \mathbin{\dot{\cup}}
+                F \rsemi \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F^{2} \rsemi P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1), *162·23 (star-162-23); star-150, *150·3, *150·13 -->
+    </p>
+    <!-- Original: *162·331 -->
+    <p>
+        <md xml:id="star-162-331">
+            {\ast}\mathbf{162{\cdot}331}.\quad \vdash \mathrel{.} F \mid \Sigma = F \mid \dot{s} \mid C = F^{2}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}7 \mathrel{.} \supset \vdash : x \, (F \mid \Sigma) \, P \mathrel{.} \equiv \mathrel{.}
+                xF(\Sigma\descf P) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}51] &amp; \qquad\qquad\qquad \equiv \mathrel{.} x \in C\descf\Sigma\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}23] &amp; \qquad\qquad\qquad \equiv \mathrel{.} xF^{2}P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}7 \mathrel{.} \supset \vdash : x \, (F \mid \dot{s} \mid C) \, P \mathrel{.}
+                \equiv \mathrel{.} xF(\dot{s}\descf C\descf P) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}51] &amp; \qquad\qquad\qquad \equiv \mathrel{.} x \in C\descf\dot{s}\descf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}42{\cdot}2] &amp; \qquad\qquad\qquad \equiv \mathrel{.} xF^{2}P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·23 (star-162-23); *71·7, *33·51, *42·2 (Volume I, not in this book) -->
+    </p>
+    <!-- page 355 (PDF 391) -->
+    <!-- Original: *162·332 -->
+    <p>
+        <md xml:id="star-162-332">
+            {\ast}\mathbf{162{\cdot}332}.\quad \vdash \mathrel{.} \Sigma\descf\Sigma \rsemi P = \dot{s}\descf C\descf\dot{s}\descf C\descf P
+            \mathbin{\dot{\cup}} F \rsemi \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F^{2} \rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf\Sigma \rsemi P =
+                \dot{s}\descf C\descf\Sigma \rsemi P \mathbin{\dot{\cup}} F \rsemi \Sigma \rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22{\cdot}13] &amp; \qquad\qquad = \dot{s}\descf\Sigma\pldescf C\descf P \mathbin{\dot{\cup}}
+                (F \mid \Sigma) \rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}32{\cdot}331] &amp; \qquad\qquad = \Sigma\descf\dot{s}\descf C\descf P \mathbin{\dot{\cup}}
+                F^{2} \rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}1] &amp; \qquad\qquad = \dot{s}\descf C\descf\dot{s}\descf C\descf P \mathbin{\dot{\cup}}
+                F \rsemi \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F^{2} \rsemi P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1), *162·32 (star-162-32), *162·331 (star-162-331); star-150, *150·22, *150·13 -->
+    </p>
+    <!-- Original: *162·34 -->
+    <p>
+        <md xml:id="star-162-34">
+            {\ast}\mathbf{162{\cdot}34}.\quad \vdash \mathrel{.} \Sigma\descf\Sigma \rsemi P = \Sigma\descf\Sigma\descf P \qquad
+            [{\ast}162{\cdot}33{\cdot}332]
+        </md>
+        <!-- XREF: *162·33 (star-162-33), *162·332 (star-162-332) -->
+    </p>
+    <p>
+        This is the associative law for arithmetical sums of relations.
+    </p>
+    <p>
+        The following propositions lead up to
+        <xref ref="star-162-35" text="custom"><m>{\ast}162{\cdot}35</m></xref>.
+    </p>
+    <!-- Original: *162·341 -->
+    <p>
+        <md xml:id="star-162-341">
+            {\ast}\mathbf{162{\cdot}341}.\quad \vdash :. C\descf Q \subset \convdom\descf R \mathrel{.} \supset :
+            x \, (F \mid R{\dagger}) \, Q \mathrel{.} \equiv \mathrel{.} x \, (R \mid F) \, Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}7 \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash :
+                x \, (F \mid R{\dagger}) \, Q \mathrel{.} \equiv \mathrel{.} xF(R \rsemi Q) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}51] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} x \in C\descf R \rsemi Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.}
+                \supset : x \, (F \mid R{\dagger}) \, Q \mathrel{.} \equiv \mathrel{.} x \in R\pldescf C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} x \in
+                R\pldescf\overrightarrow{F}\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}3 \mathrel{.} {\ast}32{\cdot}18] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.}
+                x \, (R \mid F) \, Q :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·1, *150·22; *71·7, *33·51, *33·5, *37·3, *32·18 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·342 -->
+    <p>
+        <md xml:id="star-162-342">
+            {\ast}\mathbf{162{\cdot}342}.\quad \vdash : C\descf\dot{s}\descf\lambda \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            (F \mid R{\dagger}) \upharpoonright \lambda = (R \mid F) \upharpoonright \lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}13 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : Q \in \lambda
+                \mathrel{.} \supset \mathrel{.} C\descf Q \subset \convdom\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}341] &amp; \qquad\qquad \supset : Q \in \lambda \mathrel{.} x \, (F \mid R{\dagger}) \, Q \mathrel{.}
+                \equiv \mathrel{.} Q \in \lambda \mathrel{.} x \, (R \mid F) \, Q :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·341 (star-162-341); *41·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·343 -->
+    <p>
+        <md xml:id="star-162-343">
+            {\ast}\mathbf{162{\cdot}343}.\quad \vdash : C\descf\Sigma\descf P \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            F \rsemi R{\dagger} \rsemi P = R \rsemi F \rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}23 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\descf\dot{s}\descf C\descf P \subset \convdom\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}342] &amp; \qquad\qquad \supset \mathrel{.} (F \mid R{\dagger}) \upharpoonright (C\descf P) \rsemi P
+                = (R \mid F) \upharpoonright (C\descf P) \rsemi P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}32] &amp; \qquad\qquad \supset \mathrel{.} (F \mid R{\dagger}) \rsemi P = (R \mid F) \rsemi P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}13] &amp; \qquad\qquad \supset \mathrel{.} F \rsemi R{\dagger} \rsemi P = R \rsemi F \rsemi P :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·23 (star-162-23), *162·342 (star-162-342); star-150, *150·32, *150·13 -->
+    </p>
+    <!-- Original: *162·35 -->
+    <p>
+        <md xml:id="star-162-35">
+            {\ast}\mathbf{162{\cdot}35}.\quad \vdash : C\descf\Sigma\descf Q \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf R{\dagger} \rsemi Q = R \rsemi \Sigma\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.}
+                \Sigma\descf R{\dagger} \rsemi Q = \dot{s}\descf R{\dagger}\pldescf C\descf Q \mathbin{\dot{\cup}}
+                F \rsemi R{\dagger} \rsemi Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = R \rsemi \dot{s}\descf C\descf Q
+                \mathbin{\dot{\cup}} F \rsemi R{\dagger} \rsemi Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}162{\cdot}343 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \Sigma\descf R{\dagger} \rsemi Q = R \rsemi \dot{s}\descf C\descf Q \mathbin{\dot{\cup}}
+                R \rsemi F \rsemi Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}3 \mathrel{.} {\ast}162{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = R \rsemi \Sigma\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1), *162·343 (star-162-343); star-150, *150·22, *150·16, *150·3 -->
+    </p>
+    <p>
+        This proposition is important, since it enables us to infer (with a suitable
+        hypothesis) that if <m>R \rsemi M</m> is always like <m>M</m> when <m>M \in C\descf Q</m>, then the arithmetical
+        sum of all such relations as <m>R \rsemi M</m> is like <m>\Sigma\descf Q</m>, being in fact
+        <m>R \rsemi \Sigma\descf Q</m>. In other
+        words, if, whenever <m>M \in C\descf Q</m>, <m>R \upharpoonright C\descf M</m> is a correlator of
+        <m>R \rsemi M</m> and <m>M</m>, then
+        <m>R \upharpoonright \Sigma\descf Q</m> is a correlator of <m>\Sigma\descf R{\dagger} \rsemi Q</m> and
+        <m>\Sigma\descf Q</m>. This proposition is analogous in
+        its uses to the proposition
+        <md>
+            s\descf R_{\epsilon}\pldescf\kappa = R\pldescf s\descf\kappa,
+        </md>
+        <!-- page 356 (PDF 392) -->
+        which is <m>{\ast}40{\cdot}38</m><!-- XREF: *40·38, Volume I, not in this book -->. In general,
+        in obtaining relational analogues of cardinal
+        propositions, <m>R\pldescf\kappa</m> is to be replaced by <m>R \rsemi Q</m>, <m>R_{\epsilon}</m> by
+        <m>R{\dagger}</m>, and <m>s</m> by <m>\Sigma</m>. When
+        these substitutions are made in <m>s\descf R_{\epsilon}\pldescf\kappa = R\pldescf s\descf\kappa</m>,
+        <xref ref="star-162-35" text="custom"><m>{\ast}162{\cdot}35</m></xref> results, except for
+        its hypothesis.
+    </p>
+    <p>
+        If we regard <m>R \rsemi Q</m> as a kind of product of <m>R</m> and <m>Q</m>,
+        <xref ref="star-162-35" text="custom"><m>{\ast}162{\cdot}35</m></xref> becomes
+        a distributive law. For it asserts that if we multiply each member of <m>C\descf Q</m>
+        by <m>R</m>, and then sum the resulting products, we get the same relation as
+        if we first sum <m>C\descf Q</m>, and then multiply by <m>R</m>. The following application
+        of <xref ref="star-162-35" text="custom"><m>{\ast}162{\cdot}35</m></xref> to the sum of two
+        relations makes its distributive character more evident.
+    </p>
+    <!-- Original: *162·36 -->
+    <p>
+        <md xml:id="star-162-36">
+            {\ast}\mathbf{162{\cdot}36}.\quad \vdash : C\descf P \cup C\descf Q \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            R \rsemi P \relsum R \rsemi Q = R \rsemi (P \relsum Q)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}3 \mathrel{.} \qquad \supset \vdash \mathrel{.} R \rsemi P \relsum R \rsemi Q
+                = \Sigma\descf\{(R \rsemi P) \downarrow (R \rsemi Q)\}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1{\cdot}71] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \Sigma\descf R{\dagger} \rsemi (P \downarrow Q) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}162{\cdot}35 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                R \rsemi P \relsum R \rsemi Q = R \rsemi \Sigma\descf(P \downarrow Q)
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}3] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = R \rsemi (P \relsum Q) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·3 (star-162-3), *162·35 (star-162-35); star-150, *150·1, *150·71 -->
+    </p>
+    <p>
+        This proposition can be extended to any finite number of summands.
+    </p>
+    <!-- Original: *162·37 -->
+    <p>
+        <md xml:id="star-162-37">
+            {\ast}\mathbf{162{\cdot}37}.\quad \vdash : \exists !\, \lambda \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf(\lambda \uparrow \mu) = \dot{s}\descf\lambda \relsum \dot{s}\descf\mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}85{\cdot}86 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\descf(\lambda \uparrow \mu) = \lambda \cup \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}1] &amp; \qquad\qquad\qquad \supset \mathrel{.} \Sigma\descf(\lambda \uparrow \mu) =
+                \dot{s}\descf(\lambda \cup \mu) \mathbin{\dot{\cup}} F \rsemi (\lambda \uparrow \mu)
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}171 \mathrel{.} {\ast}150{\cdot}73] &amp; \qquad\qquad\qquad\qquad\qquad
+                = \dot{s}\descf\lambda \mathbin{\dot{\cup}} \dot{s}\descf\mu \mathbin{\dot{\cup}} (F\pldescf\lambda) \uparrow
+                (F\pldescf\mu)
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}45 \mathrel{.} {\ast}40{\cdot}56] &amp; \qquad\qquad\qquad\qquad\qquad
+                = \dot{s}\descf\lambda \mathbin{\dot{\cup}} \dot{s}\descf\mu \mathbin{\dot{\cup}} (C\descf\dot{s}\descf\lambda)
+                \uparrow (C\descf\dot{s}\descf\mu)
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad
+                = \dot{s}\descf\lambda \relsum \dot{s}\descf\mu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1); star-150, *150·73; star-160, *160·1; *35·85, *35·86, *41·171, *41·45, *40·56 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·371 -->
+    <p>
+        <md xml:id="star-162-371">
+            {\ast}\mathbf{162{\cdot}371}.\quad \vdash : \exists !\, \alpha \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf(\alpha \uparrow \iota\descf Q) = \dot{s}\descf\alpha \relsum Q \qquad
+            [{\ast}162{\cdot}37 \mathrel{.} {\ast}53{\cdot}04]
+        </md>
+        <!-- XREF: *162·37 (star-162-37); *53·04 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·372 -->
+    <!-- As printed: the parenthesis closes after ι‘P, not after β. -->
+    <p>
+        <md xml:id="star-162-372">
+            {\ast}\mathbf{162{\cdot}372}.\quad \vdash : \exists !\, \beta \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf(\iota\descf P) \uparrow \beta = P \relsum \dot{s}\descf\beta
+        </md>
+    </p>
+    <!-- Original: *162·4 -->
+    <p>
+        <md xml:id="star-162-4">
+            {\ast}\mathbf{162{\cdot}4}.\quad \vdash \mathrel{.} \Sigma\descf\dot{\Lambda} = \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} {\ast}41{\cdot}21 \mathrel{.} \supset \vdash \mathrel{.}
+                \dot{s}\descf C\descf\dot{\Lambda} = \dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}42 \mathrel{.} \qquad\qquad \supset \vdash \mathrel{.}
+                F \rsemi \dot{\Lambda} = \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1); star-150, *150·42; *33·241, *41·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·41 -->
+    <p>
+        <md xml:id="star-162-41">
+            {\ast}\mathbf{162{\cdot}41}.\quad \vdash \mathrel{.} \Sigma\descf(\dot{\Lambda} \downarrow \dot{\Lambda}) = \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}3 \mathrel{.} \supset \vdash \mathrel{.}
+                \Sigma\descf(\dot{\Lambda} \downarrow \dot{\Lambda}) = \dot{\Lambda} \relsum \dot{\Lambda}
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}21] &amp; \qquad\qquad\qquad\qquad\qquad = \dot{\Lambda} \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·3 (star-162-3); star-160, *160·21 -->
+    </p>
+    <!-- Original: *162·42 -->
+    <p>
+        <md xml:id="star-162-42">
+            {\ast}\mathbf{162{\cdot}42}.\quad \vdash : \dot{\exists} !\, \Sigma\descf P \mathrel{.} \equiv \mathrel{.}
+            \dot{\exists} !\, \dot{s}\descf C\descf P \mathrel{.} \equiv \mathrel{.} \exists !\, C\descf P - \iota\descf\dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- As printed, the proof ends without the closing "⊃ ⊢ . Prop". -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}23 \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash :
+                \dot{\exists} !\, \Sigma\descf P \mathrel{.} \equiv \mathrel{.} \dot{\exists} !\, \dot{s}\descf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}26] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.}
+                \exists !\, C\descf P - \iota\descf\dot{\Lambda}
+            </mrow>
+        </md>
+        <!-- XREF: *162·23 (star-162-23); *33·24, *41·26 (Volume I, not in this book) -->
+    </p>
+    <!-- page 357 (PDF 393) -->
+    <!-- Original: *162·43 -->
+    <p>
+        <md xml:id="star-162-43">
+            {\ast}\mathbf{162{\cdot}43}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf(P \plusrarr R) = \Sigma\descf P \relsum R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}26 \mathrel{.} {\ast}161{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                \Sigma\descf(P \plusrarr R) = \Sigma\descf P \mathbin{\dot{\cup}} \Sigma\descf(C\descf P \uparrow \iota\descf R) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}371 \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash :
+                \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.} \Sigma\descf(C\descf P \uparrow \iota\descf R) =
+                \dot{s}\descf C\descf P \relsum R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\descf(P \plusrarr R) = \Sigma\descf P
+                \mathbin{\dot{\cup}} \dot{s}\descf C\descf P \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}}
+                (C\descf\dot{s}\descf C\descf P) \uparrow C\descf R
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}1{\cdot}23] &amp; \qquad\qquad\qquad\qquad = \Sigma\descf P \mathbin{\dot{\cup}} R
+                \mathbin{\dot{\cup}} (C\descf\Sigma\descf P) \uparrow C\descf R
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad\qquad\qquad = \Sigma\descf P \relsum R : \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162-1), *162·23 (star-162-23), *162·26 (star-162-26), *162·371 (star-162-371) -->
+        <!-- XREF: star-161, *161·1; star-160, *160·1; *33·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·431 -->
+    <p>
+        <md xml:id="star-162-431">
+            {\ast}\mathbf{162{\cdot}431}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf(R \pluslarr P) = R \relsum \Sigma\descf P \qquad
+            [\text{Proof as in } {\ast}162{\cdot}43]
+        </md>
+        <!-- XREF: *162·43 (star-162-43) -->
+    </p>
+    <p>
+        Observe that in
+        <xref ref="star-162-43" text="custom"><m>{\ast}162{\cdot}43</m></xref><xref ref="star-162-431" text="custom"><m>{\cdot}431</m></xref>,
+        <m>P</m> and <m>R</m> must be of different types, in fact
+        <m>R</m> must be of the type to which members of <m>C\descf P</m> belong.
+        <xref ref="star-162-43" text="custom"><m>{\ast}162{\cdot}43</m></xref><xref ref="star-162-431" text="custom"><m>{\cdot}431</m></xref>
+        are often useful.
+    </p>
+    <!-- Original: *162·44 -->
+    <p>
+        <md xml:id="star-162-44">
+            {\ast}\mathbf{162{\cdot}44}.\quad \vdash \mathrel{.} \Sigma\descf(P \plusrarr \dot{\Lambda}) =
+            \Sigma\descf(\dot{\Lambda} \pluslarr P) = \Sigma\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}43 \mathrel{.} \qquad\qquad \supset \vdash : \dot{\exists} !\, P \mathrel{.}
+                \supset \mathrel{.} \Sigma\descf(P \plusrarr \dot{\Lambda}) = \Sigma\descf P \relsum \dot{\Lambda}
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}21] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \Sigma\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} {\ast}35{\cdot}88 \mathrel{.} \supset \vdash : P = \dot{\Lambda}
+                \mathrel{.} \supset \mathrel{.} C\descf P \uparrow \iota\descf\dot{\Lambda} = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \Sigma\descf(C\descf P \uparrow \iota\descf\dot{\Lambda}) = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}25{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \Sigma\descf P = \Sigma\descf P \mathbin{\dot{\cup}} \Sigma\descf(C\descf P \uparrow \iota\descf\dot{\Lambda})
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}26] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \Sigma\descf(P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf\dot{\Lambda})
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \Sigma\descf(P \plusrarr \dot{\Lambda}) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(P \plusrarr \dot{\Lambda})
+                = \Sigma\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \text{Similarly}\qquad \vdash \mathrel{.} \Sigma\descf(\dot{\Lambda} \pluslarr P) = \Sigma\descf P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·4 (star-162-4), *162·26 (star-162-26), *162·43 (star-162-43); star-160, *160·21; star-161, *161·1 -->
+        <!-- XREF: *33·241, *35·88, *25·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *162·45 -->
+    <p>
+        <md xml:id="star-162-45">
+            {\ast}\mathbf{162{\cdot}45}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \Sigma\descf P = \dot{\Lambda} \mathrel{.} \equiv \mathrel{.}
+            P = \dot{\Lambda} \downarrow \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}42 \mathrel{.} \supset \vdash : \Sigma\descf P = \dot{\Lambda} \mathrel{.} \equiv
+                \mathrel{.} C\descf P \subset \iota\descf\dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}16] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \mathrm{D}\descf P \subset \iota\descf\dot{\Lambda}
+                \mathrel{.} \convdom\descf P \subset \iota\descf\dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash : \dot{\exists} !\, P \mathrel{.} \equiv \mathrel{.}
+                \exists !\, \mathrm{D}\descf P \mathrel{.} \exists !\, \convdom\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}51{\cdot}4 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \dot{\exists} !\, P \mathrel{.} \Sigma\descf P = \dot{\Lambda} \mathrel{.} \equiv \mathrel{.}
+                \mathrm{D}\descf P = \iota\descf\dot{\Lambda} \mathrel{.} \convdom\descf P = \iota\descf\dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}16] &amp; \qquad\qquad \equiv \mathrel{.} P = \dot{\Lambda} \downarrow \dot{\Lambda} : \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·42 (star-162-42); *33·16, *33·24, *51·4, *55·16 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition is used in
+        <m>{\ast}174{\cdot}162</m><!-- XREF: star-174, *174·162 -->.
     </p>
 </chapter>

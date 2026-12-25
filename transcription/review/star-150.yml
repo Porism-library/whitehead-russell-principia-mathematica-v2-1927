@@ -1,0 +1,10 @@
+entry: star-150
+decisions:
+  - pdf_page: 342
+    where: "*150·75, hypothesis ~(yQy)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The only \\sim in the entry is in *150·75. The page prints the tilde negation sign there, ∼(yQy), which is Principia's usual negation. \\sim is the plain LaTeX for it and nothing else on the page looks like it, so no new rule is needed."
+summary: "The Claude reviewer found nothing. The one automatic check, the \\sim in *150·75 that the conventions do not name, matches the negation sign printed on PDF 342, so it is rejected and the transcription is unchanged."
