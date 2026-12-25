@@ -2,7 +2,1108 @@
 <!-- Original: *232. On the oscillation of a function as the argument approaches a given limit -->
 <chapter xml:id="star-232" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the oscillation of a function as the argument approaches a given limit</title>
+    <!-- page 708 (PDF 744) -->
+    <!-- The heading is printed "*232. ON THE OSCILLATION OF A FUNCTION AS THE ARGUMENT APPROACHES A GIVEN LIMIT", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-232-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; each display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Signs: R with a bar over it is \overline{R}; P with a breve is \breve{P}; Q with an asterisk suffix -->
+    <!-- is Q_{\ast}, and with an arrow over it \overleftarrow{Q_{\ast}}; the restriction hook (Q_* followed by -->
+    <!-- a sign like a bracket opening downward, then alpha) is \upharpoonright, as in star-100; the reversed C -->
+    <!-- (converse domain) is \convdom; the inverted commas are \descf, \pldescf and \trdescf; limax, limin, -->
+    <!-- max, min, seq, prec are roman with the suffix outside an arrow printed over the letters only. -->
+
+    <paragraphs xml:id="star-232-summary">
+        <title>Summary of <m>{\ast}232</m></title>
+        <p>
+            In the preceding number, we considered the ultimate oscillation of a
+            function when the argument grows without limit. If, in the propositions of
+            the last number, we confine the field of <m>Q</m> to <m>\overrightarrow{Q}\descf x</m>, where <m>x \in \convdom\descf Q</m>, the ultimate
+            oscillation becomes the ultimate oscillation as the argument approaches <m>x</m>
+            from below. If the ultimate oscillation consists of a single term, this is the
+            limit of the function as the argument approaches <m>x</m> from below. If, instead
+            of confining the argument to <m>\overrightarrow{Q}\descf x</m>, we confine it to any other class whose limit
+            is <m>x</m>, we shall, under a very usual hypothesis, obtain the same value for the
+            ultimate oscillation as if we confined it to <m>\overrightarrow{Q}\descf x</m>. And more generally, under
+            a similar hypothesis, if <m>\alpha</m> and <m>\beta</m> are two classes of arguments which define the
+            same section (<em>i.e.</em> such that <m>Q_{\ast}\pldescf\alpha = Q_{\ast}\pldescf\beta</m>), then, whether or not this section
+            has a limit, the ultimate sections and the ultimate oscillation are the same
+            for <m>\alpha</m> as they are for <m>\beta</m>. Hence we are led to consider first the result of
+            confining the field of <m>Q</m>, not to <m>\overrightarrow{Q}\descf x</m>, but to any class <m>\alpha</m>. In order not to have
+            to exclude explicitly the case in which <m>\alpha \in 1</m>, we deal with <m>Q_{\ast} \upharpoonright \alpha</m>, not <m>Q \upharpoonright \alpha</m>.
+            Hence we are led to the following definitions:
+            <md>
+                {\ast}\mathbf{232{\cdot}01}.\quad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = P\overline{R}_{\mathrm{sc}}\,(Q_{\ast} \upharpoonright \alpha) \quad \mathrm{Df}
+            </md>
+            <md>
+                {\ast}\mathbf{232{\cdot}02}.\quad (P\overline{R}Q)_{\mathrm{os}}\descf\alpha
+                = P\overline{R}_{\mathrm{os}}\,(Q_{\ast} \upharpoonright \alpha) \quad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            Most of the propositions of the present number are immediate consequences
+            of corresponding propositions in <xref ref="star-231" text="custom"><m>{\ast}231</m></xref>. The most important
+            application of the propositions of the present number is to the case where <m>\alpha</m>
+            is of the form <m>\overrightarrow{Q}\descf x</m>, <m>x</m> being a member of <m>\delta_Q\descf\convdom\descf R</m>. We may, in this case, take
+            in place of <m>\overrightarrow{Q}\descf x</m> any other class of arguments (<em>e.g.</em> a progression of arguments
+            <m>x_1, x_2, \ldots x_\nu, \ldots</m>) having <m>x</m> for its limit, without altering the limiting sections
+            or the ultimate oscillation. Hence the limit of the function for a given
+            argument (if it exists) may be determined by choosing any selection of
+            arguments having the given argument as their limit (cf. <m>{\ast}233{\cdot}142</m><!-- XREF: star-233, *233·142 -->, below).
+        </p>
+        <p>
+            From the definition of <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> we obtain immediately
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{232{\cdot}11}.\quad \vdash :\mathrel{.} x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \equiv :
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad y \in \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{.} \supset_y \mathrel{.}
+                    x \in P_{\ast}\pldescf R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y) : x \in C\descf P
+                </mrow>
+            </md>
+        </p>
+        <p>
+            We prove that <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (P\overline{R}Q)_{\mathrm{sc}}\descf(\alpha \cap C\descf Q \cap \convdom\descf R)</m>
+            (<xref ref="star-232-131" text="custom"><m>{\ast}232{\cdot}131</m></xref>), and that
+            if <m>\alpha \cap C\descf Q \cap \convdom\descf R = \Lambda</m>, the two limiting sections and the ultimate oscillation
+            are all equal to <m>C\descf P</m> (<xref ref="star-232-15" text="custom"><m>{\ast}232{\cdot}15</m></xref>). Also we have
+            <md>
+                {\ast}\mathbf{232{\cdot}14}.\quad \vdash : Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.}
+                \alpha \cap C\descf Q \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = P\overline{R}_{\mathrm{sc}}\,(Q \upharpoonright \alpha)
+            </md>
+        </p>
+        <!-- page 709 (PDF 745) -->
+        <p>
+            Thus the substitution of <m>Q_{\ast}</m> for <m>Q</m> in our definitions has the effect of
+            making them applicable to unit classes, and of enabling us to substitute the
+            hypothesis <m>Q_{\ast} \in \mathrm{connex}</m> for <m>Q \in \mathrm{trans} \cap \mathrm{connex}</m>. But when <m>Q</m> is transitive and
+            connected (and therefore when <m>Q</m> is a series), the substitution of <m>Q_{\ast}</m> for <m>Q</m> in
+            the definitions makes no difference unless <m>\alpha</m> is a unit class. This case is
+            trivial, since the only interest of our definitions is when <m>\alpha</m> has no maximum
+            in <m>Q</m>.
+        </p>
+        <p>
+            From <m>{\ast}231{\cdot}22</m><!-- XREF: star-231, *231·22 --> we obtain
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{232{\cdot}22}.\quad \vdash : P_{\ast}, Q_{\ast} \upharpoonright \alpha \in \mathrm{connex} \mathrel{.}
+                    R\pldescf(\alpha \cap C\descf Q) \subset C\descf P \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad C\descf P = (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                </mrow>
+            </md>
+        </p>
+        <p>
+            We have next a set of propositions concerned in discovering circumstances
+            under which two classes <m>\alpha</m> and <m>\beta</m> which determine the same section in <m>Q</m> (and
+            therefore have the same limit, if any) give the same values for the two
+            limiting sections. For this purpose, it is only necessary to discover circumstances
+            under which we may substitute <m>Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)</m> for <m>\alpha</m>. When this can
+            be done, the ultimate oscillation of the function as the argument approaches
+            the limit of <m>\alpha</m> can be determined by taking any set of arguments having this
+            limit. We have
+            <md>
+                {\ast}\mathbf{232{\cdot}301}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                \subset (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </md>
+            <md>
+                {\ast}\mathbf{232{\cdot}32}.\quad \vdash : (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 0 \cup 1
+                \mathrel{.} \supset \mathrel{.} (P\overline{R}Q)_{\mathrm{os}}\descf\alpha \in 0 \cup 1
+            </md>
+        </p>
+        <p>
+            Thus if the function has a limit as the argument approaches the limit of
+            <m>Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)</m>, it also has a limit as the argument approaches the limit of <m>\alpha</m>.
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{232{\cdot}33}.\quad \vdash : P_{\ast}, Q_{\ast} \upharpoonright \alpha \in \mathrm{connex} \mathrel{.}
+                    R\pldescf(\alpha \cap C\descf Q) \subset C\descf P \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                    = (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                    \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = C\descf P
+                </mrow>
+            </md>
+            whence
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{232{\cdot}34}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}33 \mathrel{.}
+                    (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = \Lambda \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                    \mathrel{.} (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            We have also
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{232{\cdot}341}.\quad \vdash : P_{\ast} \in \mathrm{connex} \mathrel{.}
+                    \exists !\, (P\overline{R}Q)_{\mathrm{os}}\descf\alpha \mathrel{.}
+                    (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 1 \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                    \mathrel{.} (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Hence we arrive at the conclusion that, if <m>P_{\mathrm{po}}</m> is a series, and <m>x</m> is the
+            limit of the function for the class <m>Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)</m>, if <m>x</m> is a member of
+            <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>, it is its maximum (<xref ref="star-232-352" text="custom"><m>{\ast}232{\cdot}352</m></xref>), while if <m>x</m> is not a member of
+            <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>, it is its sequent (<xref ref="star-232-356" text="custom"><m>{\ast}232{\cdot}356</m></xref>), assuming <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P</m>,
+            which, as we saw (<m>{\ast}233{\cdot}22</m><!-- XREF: star-233, *233·22 (so printed; probably meant *232·22, which this entry gives above) -->), is generally the case, and assuming also <m>P \in \mathrm{Ser}</m>.
+            On the other hand, if <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> has no maximum, <m>x</m> is the minimum of
+            <m>(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>; and if <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> has a maximum other than <m>x</m>, this is <m>P_1\descf x</m>
+            <!-- page 710 (PDF 746) -->
+            (<xref ref="star-232-357" text="custom"><m>{\ast}232{\cdot}357</m></xref><xref ref="star-232-358" text="custom"><m>{\cdot}358</m></xref>). This latter case is impossible unless <m>x</m> has an immediate
+            predecessor. Hence we arrive at the following proposition:
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{232{\cdot}38}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} Q_{\ast} \upharpoonright \alpha \in \mathrm{connex} \mathrel{.}
+                    R\pldescf(\alpha \cap C\descf Q) \subset C\descf P \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 0 \cup (1 - \mathrm{Cl}\descf C\descf P_1) \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{limax}}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                    = \overrightarrow{\mathrm{limax}}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \mathrel{.}
+                </mrow>
+                <mrow>
+                    <!-- The last alpha before the equals sign is damaged on the page, like an upright a. -->
+                    &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{limin}}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                    = \overrightarrow{\mathrm{limin}}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Applying this to a series having Dedekindian continuity, we know that
+            <m>P_1 = \dot{\Lambda}</m>, and that the limax and limin always exist. Hence
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{232{\cdot}39}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \cap \mathrm{Ded} \mathrel{.} P^2 = P \mathrel{.}
+                    Q_{\ast} \in \mathrm{connex} \mathrel{.} R\pldescf C\descf Q \subset C\descf P \mathrel{.} \supset :
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 0 \cup 1 \mathrel{.} \supset_\alpha \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                    = \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) =
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                    = \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            That is to say, if the value-series <m>P</m> has Dedekindian continuity, and
+            contains all values for arguments in <m>C\descf Q</m>, then, provided the function has
+            a definite limit for the class <m>Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)</m>, this is its limit also for the class <m>\alpha</m>;
+            that is to say, any collection of arguments having the same limit or maximum
+            as a given section will give the same limit for the function.
+        </p>
+    </paragraphs>
+
+    <!-- Original: *232·01 -->
     <p>
-        Not yet transcribed (printed pages 708-715).
+        <md xml:id="star-232-01">
+            {\ast}\mathbf{232{\cdot}01}.\quad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            = P\overline{R}_{\mathrm{sc}}\,(Q_{\ast} \upharpoonright \alpha) \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *232·02 -->
+    <p>
+        <md xml:id="star-232-02">
+            {\ast}\mathbf{232{\cdot}02}.\quad (P\overline{R}Q)_{\mathrm{os}}\descf\alpha
+            = P\overline{R}_{\mathrm{os}}\,(Q_{\ast} \upharpoonright \alpha) \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *232·1 -->
+    <p>
+        <md xml:id="star-232-1">
+            {\ast}\mathbf{232{\cdot}1}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            = P\overline{R}_{\mathrm{sc}}\,(Q_{\ast} \upharpoonright \alpha)
+            \qquad [({\ast}232{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *232·101 -->
+    <p>
+        <md xml:id="star-232-101">
+            {\ast}\mathbf{232{\cdot}101}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{os}}\descf\alpha
+            = P\overline{R}_{\mathrm{os}}\,(Q_{\ast} \upharpoonright \alpha)
+            = (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cap (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            \quad [({\ast}232{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *232·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-11">
+                &amp; {\ast}\mathbf{232{\cdot}11}.\quad \vdash :\mathrel{.} x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad y \in \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{.} \supset_y \mathrel{.}
+                x \in P_{\ast}\pldescf R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y) : x \in C\descf P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}41{\cdot}42 \mathrel{.} {\ast}231{\cdot}112 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \equiv :
+                y \in \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{.} \supset_y \mathrel{.}
+                x \in P_{\ast}\pldescf R\pldescf\overleftarrow{(Q_{\ast} \upharpoonright \alpha)}\descf y : x \in C\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}102] &amp; \equiv : y \in \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{.} \supset_y \mathrel{.}
+                x \in P_{\ast}\pldescf R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y) : x \in C\descf P :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *90·41·42, *35·102 (Volume I, not in this book); star-231, *231·112 -->
+    </p>
+    <!-- Original: *232·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-12">
+                &amp; {\ast}\mathbf{232{\cdot}12}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = p\descf P_{\ast}\trdescf R\trdescf(\alpha \cap)\pldescf\overleftarrow{Q_{\ast}}\pldescf(\alpha \cap C\descf Q \cap \convdom\descf R) \cap C\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}11]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·121 -->
+    <p>
+        <md xml:id="star-232-121">
+            {\ast}\mathbf{232{\cdot}121}.\quad \vdash : \gamma = \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = p\descf P_{\ast}\trdescf R\trdescf(\gamma \cap)\pldescf\overleftarrow{Q_{\ast}}\pldescf\gamma \cap C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.}
+                \alpha \cap \overleftarrow{Q_{\ast}}\descf y = \alpha \cap C\descf Q \cap \overleftarrow{Q_{\ast}}\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}26] &amp; \supset \vdash \mathrel{.} R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y)
+                = R\pldescf(\alpha \cap C\descf Q \cap \convdom\descf R \cap \overleftarrow{Q_{\ast}}\descf y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}232{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *90·13, *37·26 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *232·13 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-13">
+                &amp; {\ast}\mathbf{232{\cdot}13}.\quad \vdash : \alpha \cap C\descf Q \cap \convdom\descf R = \beta \cap C\descf Q \cap \convdom\descf R
+                \mathrel{.} \supset \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (P\overline{R}Q)_{\mathrm{sc}}\descf\beta
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}121]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 711 (PDF 747) -->
+    <!-- Original: *232·131 -->
+    <p>
+        <md xml:id="star-232-131">
+            {\ast}\mathbf{232{\cdot}131}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            = (P\overline{R}Q)_{\mathrm{sc}}\descf(\alpha \cap C\descf Q \cap \convdom\descf R)
+            \qquad [{\ast}232{\cdot}13]
+        </md>
+    </p>
+    <p>
+        From the above propositions it follows that the values of <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>,
+        <m>(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>, and <m>(P\overline{R}Q)_{\mathrm{os}}\descf\alpha</m> depend only upon <m>\alpha \cap C\descf Q \cap \convdom\descf R</m>; thus if <m>\alpha</m> is not
+        contained in <m>C\descf Q \cap \convdom\descf R</m>, the part not contained in <m>C\descf Q \cap \convdom\descf R</m> is irrelevant.
+    </p>
+    <!-- Original: *232·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-14">
+                &amp; {\ast}\mathbf{232{\cdot}14}.\quad \vdash : Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.}
+                \alpha \cap C\descf Q \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = P\overline{R}_{\mathrm{sc}}\,(Q \upharpoonright \alpha)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}1 \mathrel{.} {\ast}202{\cdot}54{\cdot}541]
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·54·541 -->
+    </p>
+    <!-- Original: *232·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-15">
+                &amp; {\ast}\mathbf{232{\cdot}15}.\quad \vdash : \alpha \cap C\descf Q \cap \convdom\descf R = \Lambda \mathrel{.} \supset \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = (P\overline{R}Q)_{\mathrm{os}}\descf\alpha = C\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}12{\cdot}101 \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} {\ast}40{\cdot}2]
+            </mrow>
+        </md>
+        <!-- XREF: *37·29, *40·2 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *232·151 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-151">
+                &amp; {\ast}\mathbf{232{\cdot}151}.\quad \vdash : \dot{\exists}\,!\, P \mathrel{.} (P\overline{R}Q)_{\mathrm{os}}\descf\alpha = \Lambda
+                \mathrel{.} \supset \mathrel{.} \exists !\, \alpha \cap C\descf Q \cap \convdom\descf R
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}15 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}33{\cdot}24]
+            </mrow>
+        </md>
+        <!-- XREF: *33·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *232·2 -->
+    <p>
+        <md xml:id="star-232-2">
+            {\ast}\mathbf{232{\cdot}2}.\quad \vdash : C\descf Q \cap \convdom\descf R \subset \alpha \mathrel{.} \supset \mathrel{.}
+            (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = P\overline{R}_{\mathrm{sc}}\,Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}621 \mathrel{.} {\ast}232{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \equiv :
+                y \in C\descf Q \cap \convdom\descf R \mathrel{.} \supset_y \mathrel{.} x \in P_{\ast}\pldescf R\pldescf\overleftarrow{Q_{\ast}}\descf y :
+            </mrow>
+            <mrow>
+                [{\ast}231{\cdot}112] &amp; \qquad\qquad \equiv : x \in P\overline{R}_{\mathrm{sc}}\,Q :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *22·621 (Volume I, not in this book); star-231, *231·112 -->
+    </p>
+    <!-- Original: *232·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-21">
+                &amp; {\ast}\mathbf{232{\cdot}21}.\quad \vdash : P_{\ast}, Q_{\ast} \upharpoonright \alpha \in \mathrm{connex} \mathrel{.}
+                \alpha \cap C\descf Q \cap \convdom\descf R \subset Q_{\ast}\pldescf(\alpha \cap \breve{R}\pldescf C\descf P) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad C\descf P = (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \left[{\ast}231{\cdot}21\,\frac{Q_{\ast} \upharpoonright \alpha}{Q}\right]
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·21 -->
+    </p>
+    <!-- Original: *232·22 (a speck beside the star of the number) -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-22">
+                &amp; {\ast}\mathbf{232{\cdot}22}.\quad \vdash : P_{\ast}, Q_{\ast} \upharpoonright \alpha \in \mathrm{connex} \mathrel{.}
+                R\pldescf(\alpha \cap C\descf Q) \subset C\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad C\descf P = (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                \quad [{\ast}231{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·22 -->
+    </p>
+    <!-- Original: *232·23 -->
+    <p>
+        <md xml:id="star-232-23">
+            {\ast}\mathbf{232{\cdot}23}.\quad \vdash : y \in C\descf Q \cap \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            (P\overline{R}Q)_{\mathrm{sc}}\descf\iota\descf y = P_{\ast}\pldescf\overrightarrow{R}\descf y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}11 \mathrel{.} {\ast}13{\cdot}191 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\iota\descf y \mathrel{.} \equiv \mathrel{.}
+                x \in P_{\ast}\pldescf R\pldescf(\iota\descf y \cap \overleftarrow{Q_{\ast}}\descf y) :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·191 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *232·24 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-24">
+                &amp; {\ast}\mathbf{232{\cdot}24}.\quad \vdash : Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.}
+                \mathrm{E}!\, \mathrm{max}_Q\descf(\alpha \cap \convdom\descf R) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = P_{\ast}\pldescf\overrightarrow{R}\descf\mathrm{max}_Q\descf(\alpha \cap \convdom\descf R)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = P\overline{R}_{\mathrm{sc}}\,\{Q \upharpoonright (\alpha \cap \convdom\descf R)\}
+            </mrow>
+            <mrow>
+                [{\ast}231{\cdot}4 \mathrel{.} {\ast}205{\cdot}9] &amp; = P_{\ast}\pldescf\overrightarrow{R}\descf\mathrm{max}_Q\descf(\alpha \cap \convdom\descf R) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}17 \mathrel{.} {\ast}232{\cdot}23{\cdot}131 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \alpha \cap C\descf Q \cap \convdom\descf R \in 1 \mathrel{.} \supset \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = P_{\ast}\pldescf\overrightarrow{R}\descf\mathrm{max}_Q\descf(\alpha \cap \convdom\descf R) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·4; star-205, *205·9, *205·17 -->
+    </p>
+    <!-- page 712 (PDF 748) -->
+    <!-- Original: *232·3 -->
+    <p>
+        <md xml:id="star-232-3">
+            {\ast}\mathbf{232{\cdot}3}.\quad \vdash : \alpha \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \subset (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}3 \mathrel{.} \supset \vdash : y \in Q_{\ast}\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+                (\exists z) \mathrel{.} z \in \alpha \cap C\descf Q \mathrel{.} \overleftarrow{Q_{\ast}}\descf z \subset \overleftarrow{Q_{\ast}}\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Fact} \mathrel{.} {\ast}37{\cdot}2] &amp; \supset \mathrel{.} (\exists z) \mathrel{.} z \in \alpha \cap C\descf Q \mathrel{.}
+                P_{\ast}\pldescf R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf z) \subset P_{\ast}\pldescf R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}232{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset : y \in Q_{\ast}\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+                x \in P_{\ast}\pldescf R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}33] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} x \in P_{\ast}\pldescf R\pldescf(Q_{\ast}\pldescf\alpha \cap \overleftarrow{Q_{\ast}}\descf y) :
+            </mrow>
+            <mrow>
+                [{\ast}232{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                \supset : x \in (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf\alpha :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·3, *37·2, *90·33 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *232·301 -->
+    <p>
+        <md xml:id="star-232-301">
+            {\ast}\mathbf{232{\cdot}301}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            \subset (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = (P\overline{R}Q)_{\mathrm{sc}}\descf(\alpha \cap \convdom\descf R)
+            </mrow>
+            <mrow>
+                [{\ast}232{\cdot}3] &amp; \qquad\qquad\qquad\qquad
+                \subset (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·31 -->
+    <p>
+        <md xml:id="star-232-31">
+            {\ast}\mathbf{232{\cdot}31}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{os}}\descf\alpha
+            \subset (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}301\,\frac{\breve{P}}{P} \mathrel{.} \supset \vdash \mathrel{.}
+                (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha \subset (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}301 \mathrel{.} (1) \mathrel{.} {\ast}232{\cdot}101 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·32 -->
+    <p>
+        <md xml:id="star-232-32">
+            {\ast}\mathbf{232{\cdot}32}.\quad \vdash : (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 0 \cup 1
+            \mathrel{.} \supset \mathrel{.} (P\overline{R}Q)_{\mathrm{os}}\descf\alpha \in 0 \cup 1 \quad [{\ast}232{\cdot}31]
+        </md>
+    </p>
+    <!-- Original: *232·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-33">
+                &amp; {\ast}\mathbf{232{\cdot}33}.\quad \vdash : P_{\ast}, Q_{\ast} \upharpoonright \alpha \in \mathrm{connex} \mathrel{.}
+                R\pldescf(\alpha \cap C\descf Q) \subset C\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = C\descf P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}22{\cdot}301 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                <!-- A speck over the tag (1) on the page. -->
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf P \subset
+                (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}231{\cdot}131 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·131 -->
+    </p>
+    <!-- Original: *232·34 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-34">
+                &amp; {\ast}\mathbf{232{\cdot}34}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}33 \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                \mathrel{.} (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}33{\cdot}301 \mathrel{.} {\ast}24{\cdot}482]
+            </mrow>
+        </md>
+        <!-- XREF: *24·482 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *232·341 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-341">
+                &amp; {\ast}\mathbf{232{\cdot}341}.\quad \vdash : P_{\ast} \in \mathrm{connex} \mathrel{.}
+                \exists !\, (P\overline{R}Q)_{\mathrm{os}}\descf\alpha \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- As printed: in the second sentence of this line R has no bar, both times (the summary prints the bars). -->
+                &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                \mathrel{.} (\breve{P}RQ)_{\mathrm{sc}}\descf\alpha = (\breve{P}RQ)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}231{\cdot}192 \mathrel{.} {\ast}232{\cdot}31 \mathrel{.} {\ast}60{\cdot}38]
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·192; *60·38 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *232·35 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-35">
+                &amp; {\ast}\mathbf{232{\cdot}35}.\quad \vdash : P_{\ast} \in \mathrm{connex} \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = \iota\descf x \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \subset \overrightarrow{P_{\ast}}\descf x
+                \mathrel{.} (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha \subset \overleftarrow{P_{\ast}}\descf x
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}301 \mathrel{.} {\ast}231{\cdot}191]
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·191 -->
+    </p>
+    <!-- Original: *232·351 -->
+    <p>
+        <md xml:id="star-232-351">
+            {\ast}\mathbf{232{\cdot}351}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}35 \mathrel{.} x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            \mathrel{.} \supset \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \overrightarrow{P_{\ast}}\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}231{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P_{\ast}}\descf x \subset (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}232{\cdot}35 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·13 -->
+    </p>
+    <!-- page 713 (PDF 749) -->
+    <!-- Original: *232·352 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-352">
+                &amp; {\ast}\mathbf{232{\cdot}352}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}351 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+                \mathrel{.} \supset \mathrel{.} x = \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}211{\cdot}8 \mathrel{.} {\ast}205{\cdot}197 \mathrel{.} {\ast}232{\cdot}351]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·8; star-205, *205·197 -->
+    </p>
+    <!-- Original: *232·353 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-353">
+                &amp; {\ast}\mathbf{232{\cdot}353}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}35 \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P \mathrel{.}
+                x \mathrel{\sim\in} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \overleftarrow{P_{\ast}}\descf x
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}231{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x \in (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}232{\cdot}351] &amp; \qquad\qquad \supset \mathrel{.} (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \overleftarrow{P_{\ast}}\descf x : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·13 -->
+    </p>
+    <!-- Original: *232·354 -->
+    <p>
+        <md xml:id="star-232-354">
+            {\ast}\mathbf{232{\cdot}354}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}353 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+            \mathrel{.} \supset \mathrel{.} x = \mathrm{min}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            \quad \left[{\ast}232{\cdot}352\,\frac{\breve{P}}{P}\right]
+        </md>
+    </p>
+    <!-- Original: *232·355 -->
+    <p>
+        <md xml:id="star-232-355">
+            {\ast}\mathbf{232{\cdot}355}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}353 \mathrel{.} \supset \mathrel{.}
+            (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \overrightarrow{P_{\mathrm{po}}}\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}35 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \subset \overrightarrow{P_{\ast}}\descf x - \iota\descf x
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}542] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \subset \overrightarrow{P_{\mathrm{po}}}\descf x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}353 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\descf P - \overleftarrow{P_{\ast}}\descf x \subset C\descf P - (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}101 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                \overrightarrow{P_{\mathrm{po}}}\descf x \subset (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·542 (Volume I, not in this book); star-202, *202·101 -->
+    </p>
+    <!-- Original: *232·356 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-356">
+                &amp; {\ast}\mathbf{232{\cdot}356}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P \mathrel{.} \supset :
+                x \mathrel{\sim\in} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.}
+                x = \mathrm{seq}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}206{\cdot}172 \mathrel{.} {\ast}231{\cdot}13 \mathrel{.} {\ast}232{\cdot}355]
+            </mrow>
+        </md>
+        <!-- XREF: star-206, *206·172; star-231, *231·13 -->
+    </p>
+    <!-- Original: *232·357 -->
+    <p>
+        <md xml:id="star-232-357">
+            {\ast}\mathbf{232{\cdot}357}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}35 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            {\sim}\mathrm{E}!\, \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.}
+            x = \mathrm{min}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}352 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x \mathrel{\sim\in} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A speck in the left margin of this line on the page. -->
+                [{\ast}232{\cdot}354] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                x = \mathrm{min}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·358 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-358">
+                &amp; {\ast}\mathbf{232{\cdot}358}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}35 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{E}!\, \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
+                \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \neq x \mathrel{.} \supset \mathrel{.}
+                \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{P_1} x
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}352 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x \mathrel{\sim\in} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}232{\cdot}356] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                x = \mathrm{seq}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{P_1} x : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-206, *206·5 -->
+    </p>
+    <!-- Original: *232·36 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-36">
+                &amp; {\ast}\mathbf{232{\cdot}36}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad x \in (P\overline{R}Q)_{\mathrm{os}}\descf\alpha \mathrel{.} \supset \mathrel{.}
+                x = \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{min}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha :
+            </mrow>
+            <mrow>
+                <!-- As printed: the breve stands over the P of the max term, not of the prec term. -->
+                &amp; \qquad x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha - (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.}
+                x = \mathrm{max}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{prec}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha :
+            </mrow>
+            <mrow>
+                &amp; \qquad x \in (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha - (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.}
+                x = \mathrm{seq}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{min}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}352{\cdot}354{\cdot}356]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 714 (PDF 750) -->
+    <!-- Original: *232·361 (a stray mark beside the suffix sc of the last term) -->
+    <p>
+        <md xml:id="star-232-361">
+            {\ast}\mathbf{232{\cdot}361}.\quad \vdash : \mathrm{Hp}\,{\ast}232{\cdot}36 \mathrel{.} x \mathrel{\sim\in} \convdom\descf P_1
+            \mathrel{.} \supset \mathrel{.} x = \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}358 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mathrm{E}!\, \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}352 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : {\sim}\mathrm{E}!\, \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                \mathrel{.} \supset \mathrel{.} x \mathrel{\sim\in} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- As printed: (P R-bar Q) here has no suffix sc. -->
+                [{\ast}232{\cdot}356] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                x = \mathrm{seq}_P\descf(P\overline{R}Q)\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}207{\cdot}46 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-207, *207·46 -->
+    </p>
+    <!-- Original: *232·37 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-37">
+                <!-- As printed: Cl‘(reversed C)‘P_1 here, where *232·38 has Cl‘C‘P_1. -->
+                &amp; {\ast}\mathbf{232{\cdot}37}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 1 - \mathrm{Cl}\descf\convdom\descf P_1 \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \breve{\iota}\descf(P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}361 \mathrel{.} {\ast}231{\cdot}193]
+            </mrow>
+        </md>
+        <!-- XREF: star-231, *231·193 -->
+    </p>
+    <!-- Original: *232·38 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-38">
+                &amp; {\ast}\mathbf{232{\cdot}38}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} Q_{\ast} \upharpoonright \alpha \in \mathrm{connex} \mathrel{.}
+                R\pldescf(\alpha \cap C\descf Q) \subset C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A speck below the last dot of this line. -->
+                &amp; \qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 0 \cup (1 - \mathrm{Cl}\descf C\descf P_1) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A stray mark beside the first suffix sc; the last reversed C is damaged. -->
+                &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{limax}}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = \overrightarrow{\mathrm{limax}}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{limin}}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = \overrightarrow{\mathrm{limin}}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}33{\cdot}34{\cdot}37]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·39 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-39">
+                &amp; {\ast}\mathbf{232{\cdot}39}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \cap \mathrm{Ded} \mathrel{.} P^2 = P \mathrel{.}
+                Q_{\ast} \in \mathrm{connex} \mathrel{.} R\pldescf C\descf Q \subset C\descf P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 0 \cup 1 \mathrel{.} \supset_\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad = \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}63 \mathrel{.} {\ast}232{\cdot}38 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 0 \cup 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha
+                = \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}231{\cdot}193 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                = \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}42 \mathrel{.} {\ast}232{\cdot}33 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.}
+                (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                = \mathrm{limin}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-201, *201·63; star-231, *231·193; star-214, *214·42 -->
+    </p>
+    <!-- Original: *232·5 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-5">
+                &amp; {\ast}\mathbf{232{\cdot}5}.\quad \vdash \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf x
+                = C\descf P \cap \hat{y}\,\{z \in \overrightarrow{Q}\descf x \cap \convdom\descf R \mathrel{.} \supset_z \mathrel{.}
+                y \in P_{\ast}\pldescf R\pldescf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z)\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}232{\cdot}11]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·51 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-51">
+                &amp; {\ast}\mathbf{232{\cdot}51}.\quad \vdash : Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.}
+                \mathrm{E}!\, \mathrm{max}_Q\descf(\overrightarrow{Q}\descf x \cap \convdom\descf R) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf x
+                = P_{\ast}\pldescf\overrightarrow{R}\descf\mathrm{max}_Q\descf(\overrightarrow{Q}\descf x \cap \convdom\descf R)
+                \quad [{\ast}232{\cdot}24]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 715 (PDF 751) -->
+    <!-- Original: *232·511 -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-511">
+                &amp; {\ast}\mathbf{232{\cdot}511}.\quad \vdash : Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.}
+                \mathrm{E}!\, R\descf\mathrm{max}_Q\descf(\overrightarrow{Q}\descf x \cap \convdom\descf R) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf x
+                = \overrightarrow{P_{\ast}}\descf R\descf\mathrm{max}_Q\descf(\overrightarrow{Q}\descf x \cap \convdom\descf R)
+                \quad [{\ast}232{\cdot}51]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·52 (a speck below the point of the number) -->
+    <p>
+        <md>
+            <mrow xml:id="star-232-52">
+                &amp; {\ast}\mathbf{232{\cdot}52}.\quad \vdash : Q \in \mathrm{connex} \mathrel{.} y \mathrel{Q} x \mathrel{.}
+                \overrightarrow{Q}\descf x \cap (\overleftarrow{Q}\descf y \cup \iota\descf y) \cap \convdom\descf R = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf x
+                = (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf y \quad [{\ast}232{\cdot}13]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *232·53 -->
+    <p>
+        <md xml:id="star-232-53">
+            {\ast}\mathbf{232{\cdot}53}.\quad \vdash : Q \in \mathrm{connex} \mathrel{.} z \in \overrightarrow{Q}\descf x \cap \convdom\descf R
+            \mathrel{.} \supset \mathrel{.} (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf x
+            = (P\overline{R}Q)_{\mathrm{sc}}\descf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}5 \mathrel{.} {\ast}96{\cdot}3 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                y \in (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf x \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad u \in \overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z \cap \convdom\descf R \mathrel{.} \supset_u \mathrel{.}
+                y \in P_{\ast}\pldescf R\pldescf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf u) \mathrel{.}
+                \overleftarrow{Q_{\ast}}\descf u \subset \overleftarrow{Q_{\ast}}\descf z :
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}621 \mathrel{.} {\ast}232{\cdot}11] &amp; \supset : y \in (P\overline{R}Q)_{\mathrm{sc}}\descf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}232{\cdot}11 \mathrel{.} {\ast}37{\cdot}2 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                y \in (P\overline{R}Q)_{\mathrm{sc}}\descf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z) \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad u \in \overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z \cap \convdom\descf R \mathrel{.} \supset_u \mathrel{.}
+                y \in P_{\ast}\pldescf R\pldescf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf u) \tag{2}
+            </mrow>
+            <mrow>
+                <!-- The point of *96·3 is blotted into the 3, with a speck above; read as *96·3, cited so above. -->
+                [{\ast}96{\cdot}3] &amp; \supset : u \in \overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z \cap \convdom\descf R \mathrel{.} \supset_u \mathrel{.}
+                y \in P_{\ast}\pldescf R\pldescf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf u) \tag{3}
+            </mrow>
+            <mrow>
+                <!-- Specks above and after (2) on the page. -->
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}\,(2) \mathrel{.} \supset :
+                u \in \overrightarrow{Q}\descf x \cap \convdom\descf R \mathrel{.} \supset_u \mathrel{.}
+                y \in P_{\ast}\pldescf R\pldescf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf u) :
+            </mrow>
+            <mrow>
+                [{\ast}232{\cdot}5] &amp; \qquad\qquad\qquad\qquad \supset : y \in (P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf x \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·3, *22·621, *37·2 (Volume I, not in this book) -->
     </p>
 </chapter>
