@@ -1,8 +1,700 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *153. The relation-numbers 0r, 2r, and 1s -->
 <chapter xml:id="star-153" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>The relation-numbers 0r, 2r, and 1s</title>
+    <title>The relation-numbers <m>0_r</m>, <m>2_r</m> and <m>1_s</m></title>
+    <shorttitle>The relation-numbers 0r, 2r and 1s</shorttitle>
+    <!-- page 324 (PDF 360) -->
+    <!-- The heading is printed "*153. THE RELATION-NUMBERS 0_r, 2_r AND 1_s", in capitals, with no comma before AND. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-153-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; each display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+
+    <paragraphs xml:id="star-153-summary">
+        <title>Summary of <m>{\ast}153</m></title>
+        <p>
+            The relation-numbers <m>0_r</m> and <m>2_r</m> have already been defined
+            (in <m>{\ast}56</m><!-- XREF: *56, Volume I, not in this book -->),
+            though it remains for the present number to show that they are relation-numbers.
+            They are the ordinal 0 and 2 respectively, <em>i.e.</em> they are the ordinal
+            numbers of series of no terms and series of two terms respectively. But
+            there is no means of introducing an ordinal 1 which shall be analogous to the
+            cardinal 1 as completely as <m>0_r</m> and <m>2_r</m> are analogous to 0 and 2. The only
+            relations whose fields are unit classes are relations of the form <m>x \downarrow x</m>. We
+            therefore put
+            <md xml:id="star-153-01-summary">
+                {\ast}\mathbf{153{\cdot}01}.\quad 1_s = \hat{R}\{(\exists x) \mathrel{.} R = x \downarrow x\}
+                \quad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            The above definition gives the nearest possible approach to an ordinal 1.
+            <m>1_s</m> so defined is a relation-number, and is the relation-number corresponding
+            to 1 in the sense that it is the relation-number of all such relations as have
+            a field consisting of one term. But <m>1_s</m> is not what is called an <q>ordinal
+            number,</q> because this term is confined by usage to the relation-numbers
+            of well-ordered series, and <m>x \downarrow x</m> is not a serial relation. It is essential
+            to a serial relation to be contained in diversity; and if, by definition, we
+            include <m>x \downarrow x</m> among series, we introduce more exceptions than we avoid.
+            Moreover <m>1_s</m> does not have the kind of properties which we wish 1 to have;
+            <em>e.g.</em> <m>1_s \dotplus 1_s</m> is not <m>2_r</m>.
+        </p>
+        <p>
+            We do not use <m>1_r</m>, because we shall at a later stage define <m>\nu_r</m> as the class
+            of those <em>well-ordered series</em> whose fields have <m>\nu</m> terms, so that <m>1_r = \Lambda</m>, while
+            <m>0_r</m> and <m>2_r</m> have the values <m>\iota\descf\dot{\Lambda}</m> and
+            <m>\hat{R}\{(\exists x, y) \mathrel{.} x \neq y \mathrel{.} R = x \downarrow y\}</m>, as already
+            defined. On account of this general definition of <m>\nu_r</m>, we choose a different
+            symbol for the relation-number 1, and <m>1_s</m> has the merit of being as like <m>1_r</m> as
+            possible.
+        </p>
+        <p>
+            To illustrate, by anticipation, the way in which <m>1_s</m> differs from proper
+            ordinal numbers, we may point out that if <m>1_s</m> is added to <m>2_r</m>, we do not obtain
+            <m>3_r</m>. We shall define <m>3_r</m> as the class of series which consist of three terms, <em>i.e.</em>
+            the class of relations of the form
+            <md>
+                x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z,
+            </md>
+            where <m>x \neq y \mathrel{.} x \neq z \mathrel{.} y \neq z</m>. We shall define the sum of two ordinal numbers
+            as the ordinal number of the sum of two relations having these ordinal
+            numbers (cf. <xref ref="star-180" text="custom"><m>{\ast}180</m></xref>), and it will appear that if <m>P</m> and <m>Q</m> are relations whose
+            fields have no members in common, then
+            <md>
+                P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q
+            </md>
+            has a relation-number which is the sum of those of <m>P</m> and <m>Q</m>. Suppose now
+            <!-- page 325 (PDF 361) -->
+            <m>P = x \downarrow y</m> and <m>Q = z \downarrow z</m>, where
+            <m>x \neq y \mathrel{.} x \neq z \mathrel{.} y \neq z</m>. Then
+            <md>
+                P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q
+                = x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z
+                \mathbin{\dot{\cup}} z \downarrow z.
+            </md>
+            <!-- A speck stands after "z ↓ z" (above the full stop) in the next sentence; not transcribed. -->
+            This is not a member of <m>3_r</m>, because of the additional term <m>z \downarrow z</m>. Thus the
+            addition of one term to a series <m>P</m> does not give the same number as results
+            from the addition of <m>1_s</m> to <m>\mathrm{Nr}\descf P</m>. Hence the addition of 1 to an ordinal
+            number has to be separately treated<fn>Cf. <xref ref="star-161" text="custom"><m>{\ast}161</m></xref>
+            and <xref ref="star-181" text="custom"><m>{\ast}181</m></xref>, where this point is more fully
+            elucidated.</fn>.
+        </p>
+        <p>
+            We prove in this number that <m>0_r = \mathrm{Nr}\descf\dot{\Lambda}</m>
+            (<xref ref="star-153-11" text="custom"><m>{\ast}153{\cdot}11</m></xref>), that
+            <m>2_r = \mathrm{Nr}\descf(\Lambda \downarrow \iota\descf x)</m>
+            (<xref ref="star-153-24" text="custom"><m>{\ast}153{\cdot}24</m></xref>; observe that we have to take a couple of <em>classes</em> (or relations) in
+            order to be sure of the existence of two different objects of the class in
+            question), and that <m>1_s = \mathrm{Nr}\descf(y \downarrow y)</m>
+            (<xref ref="star-153-32" text="custom"><m>{\ast}153{\cdot}32</m></xref>). We prove
+            <m>C\pldescf 0_r = 0</m> (<xref ref="star-153-18" text="custom"><m>{\ast}153{\cdot}18</m></xref>),
+            <m>C\pldescf 2_r = 2</m> (<xref ref="star-153-212" text="custom"><m>{\ast}153{\cdot}212</m></xref>), and
+            <m>C\pldescf 1_s = 1</m> (<xref ref="star-153-36" text="custom"><m>{\ast}153{\cdot}36</m></xref>). We have also
+            <m>\breve{C}\pldescf 0 = 0_r</m> (not
+            proved) and <m>\breve{C}\pldescf 1 = 1_s</m>
+            (<xref ref="star-153-301" text="custom"><m>{\ast}153{\cdot}301</m></xref>). But we do not have
+            <m>\breve{C}\pldescf 2 = 2_r</m>; <em>e.g.</em>
+            <m>(x \downarrow y \mathbin{\dot{\cup}} y \downarrow x) \in \breve{C}\pldescf 2</m> if <m>x \neq y</m>, but
+            <m>(x \downarrow y \mathbin{\dot{\cup}} y \downarrow x) \mathrel{\sim\in} 2_r</m>. We have <m>\exists !\, 0_r</m>
+            (<xref ref="star-153-12" text="custom"><m>{\ast}153{\cdot}12</m></xref>)
+            and <m>\exists !\, 1_s</m> (<xref ref="star-153-34" text="custom"><m>{\ast}153{\cdot}34</m></xref>), but from our primitive propositions we cannot deduce
+            <m>\exists !\, 2_r</m> unless we rise above the lowest type of relations. The case is exactly
+            analogous to that of <m>\exists !\, 2</m> (cf. <xref ref="star-101" text="custom"><m>{\ast}101</m></xref>); we have
+            <md xml:id="star-153-26-262-summary">
+                {\ast}\mathbf{153{\cdot}26{\cdot}262}.\quad \vdash \mathrel{.} \exists !\, 2_r \cap
+                \mathrm{Rl}\descf(\mathrm{Cls} \uparrow \mathrm{Cls}) \mathrel{.} \exists !\, 2_r \cap \mathrm{Rel}^2
+            </md>
+        </p>
+        <p>
+            But if, as monists aver, there is only one individual, we shall not have
+            <m>\exists !\, 2_r</m> in the type of relations of
+            <!-- "individuals": the first i carries a blot below it, so that it looks like "indjviduals"; read as a damaged i. -->
+            individuals to individuals. Our primitive
+            propositions do not suffice to disprove this supposition.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *153·01 -->
     <p>
-        Not yet transcribed (printed pages 324-328).
+        <md xml:id="star-153-01">
+            {\ast}\mathbf{153{\cdot}01}.\quad 1_s = \hat{R}\{(\exists x) \mathrel{.} R = x \downarrow x\}
+            \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *153·1 -->
+    <p>
+        <md xml:id="star-153-1">
+            {\ast}\mathbf{153{\cdot}1}.\quad \vdash : P \in 0_r \mathrel{.} \equiv \mathrel{.} P = \dot{\Lambda}
+            \qquad [{\ast}56{\cdot}104]
+        </md>
+        <!-- XREF: *56·104 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·101 -->
+    <p>
+        <md xml:id="star-153-101">
+            {\ast}\mathbf{153{\cdot}101}.\quad \vdash : P \mathrel{\mathrm{smor}} \dot{\Lambda} \mathrel{.} \equiv \mathrel{.}
+            P = \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}32 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :
+                P \mathrel{\mathrm{smor}} \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \sim\dot{\exists}!\, P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}13 \mathrel{.} \qquad\quad \supset \vdash : P = \dot{\Lambda}
+                \mathrel{.} \supset \mathrel{.} P \mathrel{\mathrm{smor}} \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·32; star-151, *151·13 -->
+    </p>
+    <!-- Original: *153·11 -->
+    <p>
+        <md xml:id="star-153-11">
+            {\ast}\mathbf{153{\cdot}11}.\quad \vdash \mathrel{.} 0_r = \mathrm{Nr}\descf\dot{\Lambda}
+            \qquad [{\ast}153{\cdot}1{\cdot}101 \mathrel{.} {\ast}152{\cdot}1]
+        </md>
+        <!-- XREF: star-152, *152·1 -->
+    </p>
+    <!-- Original: *153·111 -->
+    <p>
+        <!-- A blot is printed after "NR"; not transcribed. -->
+        <md xml:id="star-153-111">
+            {\ast}\mathbf{153{\cdot}111}.\quad \vdash \mathrel{.} 0_r \in \mathrm{NR}
+            \qquad [{\ast}152{\cdot}41 \mathrel{.} {\ast}153{\cdot}11]
+        </md>
+        <!-- XREF: star-152, *152·41 -->
+    </p>
+    <!-- Original: *153·12 -->
+    <p>
+        <md xml:id="star-153-12">
+            {\ast}\mathbf{153{\cdot}12}.\quad \vdash \mathrel{.} \exists !\, 0_r
+            \qquad [{\ast}51{\cdot}161]
+        </md>
+        <!-- XREF: *51·161 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·13 -->
+    <p>
+        <!-- The second Lambda is printed without a dot (checked at 600 dpi). -->
+        <md xml:id="star-153-13">
+            {\ast}\mathbf{153{\cdot}13}.\quad \vdash \mathrel{.} \exists !\, 0_r \cap \mathrm{Rl}\descf R \mathrel{.}
+            \Lambda \in 0_r \cap \mathrm{Rl}\descf R
+            \qquad [{\ast}61{\cdot}3]
+        </md>
+        <!-- XREF: *61·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·14 -->
+    <p>
+        <!-- The Lambda is printed without a dot here (checked at 600 dpi), with a dot in the last line of the proof. -->
+        <md xml:id="star-153-14">
+            {\ast}\mathbf{153{\cdot}14}.\quad \vdash : \mathrm{Nr}\descf P = 0_r \mathrel{.} \equiv \mathrel{.} P = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}44 \mathrel{.} {\ast}153{\cdot}111{\cdot}12 \mathrel{.} \supset \vdash :
+                \mathrm{Nr}\descf P = 0_r \mathrel{.} \equiv \mathrel{.} P \in 0_r \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} P = \dot{\Lambda} :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·44; star-152, *152·1 -->
+    </p>
+
+    <!-- page 326 (PDF 362) -->
+    <!-- Original: *153·15 -->
+    <p>
+        <md xml:id="star-153-15">
+            {\ast}\mathbf{153{\cdot}15}.\quad \vdash \mathrel{.} \mathrm{smor}\pldescf 0_r = 0_r
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}51 \mathrel{.} {\ast}153{\cdot}111{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{smor}\pldescf 0_r = \mathrm{Nr}\descf\dot{\Lambda}
+            </mrow>
+            <mrow>
+                [{\ast}153{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = 0_r \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·51 -->
+    </p>
+    <!-- Original: *153·16 -->
+    <p>
+        <md xml:id="star-153-16">
+            {\ast}\mathbf{153{\cdot}16}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NR} - \iota\descf 0_r \mathrel{.} \supset :
+            P \in \mu \mathrel{.} \supset_{P} \mathrel{.} \dot{\exists}!\, P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}13 \mathrel{.} {\ast}152{\cdot}42 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mu \in \mathrm{NR} \mathrel{.} \supset : \dot{\Lambda} \in \mu \mathrel{.} \supset \mathrel{.} \mu = 0_r :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : \mu \neq 0_r \mathrel{.} \supset \mathrel{.}
+                \dot{\Lambda} \mathrel{\sim\in} \mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}25{\cdot}63 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·42; *25·63 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·17 -->
+    <p>
+        <!-- The reference is printed on a line of its own below the formula. -->
+        <md xml:id="star-153-17">
+            {\ast}\mathbf{153{\cdot}17}.\quad \vdash : \dot{\Lambda} \in \mathrm{Nr}\descf P \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Nr}\descf P = 0_r \mathrel{.} \equiv \mathrel{.} \mathrm{Nr}\descf P = \mathrm{Nr}\descf\dot{\Lambda}
+            \mathrel{.} \equiv \mathrel{.} P = \dot{\Lambda}
+            \qquad [{\ast}152{\cdot}35 \mathrel{.} {\ast}153{\cdot}11{\cdot}14]
+        </md>
+        <!-- XREF: star-152, *152·35 -->
+    </p>
+    <!-- Original: *153·18 -->
+    <p>
+        <md xml:id="star-153-18">
+            {\ast}\mathbf{153{\cdot}18}.\quad \vdash \mathrel{.} C\pldescf 0_r = 0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}53{\cdot}31 \mathrel{.} \supset \vdash \mathrel{.}
+                C\pldescf\iota\descf\dot{\Lambda} = \iota\descf C\descf\dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} ({\ast}56{\cdot}03 \mathrel{.} {\ast}54{\cdot}01)
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *53·31, *33·241, *56·03, *54·01 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·2 -->
+    <p>
+        <md xml:id="star-153-2">
+            {\ast}\mathbf{153{\cdot}2}.\quad \vdash : P \in 2_r \mathrel{.} \equiv \mathrel{.} (\exists x, y) \mathrel{.} x \neq y
+            \mathrel{.} P = x \downarrow y
+            \qquad [{\ast}56{\cdot}11]
+        </md>
+        <!-- XREF: *56·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·201 -->
+    <p>
+        <md xml:id="star-153-201">
+            {\ast}\mathbf{153{\cdot}201}.\quad \vdash : x \neq y \mathrel{.} \equiv \mathrel{.} x \downarrow y \in 2_r
+            \qquad [{\ast}56{\cdot}17]
+        </md>
+        <!-- XREF: *56·17 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·202 -->
+    <p>
+        <!-- A speck is printed below the line, between the formula and the reference; not transcribed. -->
+        <md xml:id="star-153-202">
+            {\ast}\mathbf{153{\cdot}202}.\quad \vdash : P, Q \in 2_r \mathrel{.} \supset \mathrel{.} P \mathrel{\mathrm{smor}} Q
+            \qquad [{\ast}151{\cdot}63 \mathrel{.} {\ast}153{\cdot}2]
+        </md>
+        <!-- XREF: star-151, *151·63 -->
+    </p>
+    <!-- Original: *153·203 -->
+    <p>
+        <md xml:id="star-153-203">
+            {\ast}\mathbf{153{\cdot}203}.\quad \vdash : Q \in 2_r \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            P \in 2_r
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}123 \mathrel{.} \supset \vdash : S \in 1 \rightarrow \mathrm{Cls} \mathrel{.}
+                z, w \in \convdom\descf S \mathrel{.} \supset \mathrel{.} S{;}(z \downarrow w) = (S\descf z) \downarrow (S\descf w) :
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}15] &amp; \quad \supset \vdash : S \in 1 \rightarrow \mathrm{Cls} \mathrel{.}
+                C\descf(z \downarrow w) = \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad S{;}(z \downarrow w) = (S\descf z) \downarrow (S\descf w) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}56 \mathrel{.} \quad \supset \vdash :\mathrel{.} S \in 1 \rightarrow 1 \mathrel{.}
+                C\descf(z \downarrow w) = \convdom\descf S \mathrel{.} \supset : z = w \mathrel{.} \equiv \mathrel{.}
+                S\descf z = S\descf w :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : z \neq w \mathrel{.} \equiv \mathrel{.}
+                S\descf z \neq S\descf w \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}153{\cdot}201 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \vdash : S \in 1 \rightarrow 1 \mathrel{.} z \neq w \mathrel{.} C\descf(z \downarrow w) =
+                \convdom\descf S \mathrel{.} P = S{;}(z \downarrow w) \mathrel{.} \supset \mathrel{.} P \in 2_r :
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}1] &amp; \quad \supset \vdash : z \neq w \mathrel{.} P \mathrel{\mathrm{smor}} (z \downarrow w)
+                \mathrel{.} \supset \mathrel{.} P \in 2_r :
+            </mrow>
+            <mrow>
+                [{\ast}153{\cdot}2] &amp; \quad \supset \vdash : Q \in 2_r \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.}
+                \supset \mathrel{.} P \in 2_r : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·123; star-151, *151·1; *55·15, *71·56 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·21 -->
+    <p>
+        <!-- A blot is printed on the closing bracket; not transcribed. -->
+        <md xml:id="star-153-21">
+            {\ast}\mathbf{153{\cdot}21}.\quad \vdash : P \in 2_r \mathrel{.} \supset \mathrel{.} 2_r = \mathrm{Nr}\descf P
+            \qquad [{\ast}153{\cdot}202{\cdot}203]
+        </md>
+    </p>
+    <!-- Original: *153·211 -->
+    <p>
+        <md xml:id="star-153-211">
+            {\ast}\mathbf{153{\cdot}211}.\quad \vdash : x \neq y \mathrel{.} \supset \mathrel{.} 2_r = \mathrm{Nr}\descf(x \downarrow y)
+            \qquad [{\ast}153{\cdot}21{\cdot}201]
+        </md>
+    </p>
+    <!-- Original: *153·212 -->
+    <p>
+        <md xml:id="star-153-212">
+            {\ast}\mathbf{153{\cdot}212}.\quad \vdash \mathrel{.} C\pldescf 2_r = 2
+            \qquad [{\ast}55{\cdot}15 \mathrel{.} {\ast}56{\cdot}11 \mathrel{.} {\ast}54{\cdot}101]
+        </md>
+        <!-- XREF: *55·15, *56·11, *54·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·22 -->
+    <p>
+        <!-- The t carries two small strokes like primes, then the inverted comma: read as t'' (see notes). -->
+        <md xml:id="star-153-22">
+            {\ast}\mathbf{153{\cdot}22}.\quad \vdash : \exists !\, 2_r \cap t^{\prime\prime}\descf z \mathrel{.} \equiv \mathrel{.}
+            \exists !\, 2(z) \mathrel{.} \equiv \mathrel{.} (\exists x, y) \mathrel{.} x \neq y \mathrel{.} x \in t\descf z
+            \qquad [{\ast}153{\cdot}211 \mathrel{.} {\ast}101{\cdot}4]
+        </md>
+        <!-- XREF: star-101, *101·4 -->
+    </p>
+    <!-- Original: *153·23 -->
+    <p>
+        <md xml:id="star-153-23">
+            {\ast}\mathbf{153{\cdot}23}.\quad \vdash : P \in 2_r \mathrel{.} \supset \mathrel{.} \mathrm{Rl}\descf P \subset 0_r \cup 2_r
+            \qquad [{\ast}56{\cdot}261]
+        </md>
+        <!-- XREF: *56·261 (Volume I, not in this book) -->
+    </p>
+    <p>
+        This proposition illustrates the reasons for not putting
+        <md>
+            1_r = \hat{P}\{(\exists x) \mathrel{.} P = x \downarrow x\} \quad \mathrm{Df}.
+        </md>
+        <!-- page 327 (PDF 363) -->
+        We want the inductive ordinals, like the inductive cardinals, to form a series
+        in order of magnitude; but, as the above proposition illustrates, the
+        relation-number of such relations as <m>x \downarrow x</m> is not in the same series with
+        <m>0_r</m> and <m>2_r</m>. The above proposition should be contrasted with
+        <m>{\ast}54{\cdot}411</m><!-- XREF: *54·411, Volume I, not in this book -->.
+    </p>
+
+    <!-- Original: *153·24 -->
+    <p>
+        <md xml:id="star-153-24">
+            {\ast}\mathbf{153{\cdot}24}.\quad \vdash \mathrel{.} 2_r = \mathrm{Nr}\descf(\Lambda \downarrow \iota\descf x)
+            \qquad [{\ast}153{\cdot}211 \mathrel{.} {\ast}51{\cdot}161]
+        </md>
+        <!-- XREF: *51·161 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·25 -->
+    <p>
+        <md xml:id="star-153-25">
+            {\ast}\mathbf{153{\cdot}25}.\quad \vdash \mathrel{.} 2_r \in \mathrm{NR}
+            \qquad [{\ast}153{\cdot}24 \mathrel{.} {\ast}152{\cdot}41]
+        </md>
+        <!-- XREF: star-152, *152·41 -->
+    </p>
+    <!-- Original: *153·251 -->
+    <p>
+        <!-- A speck is printed after the formula; not transcribed. -->
+        <md xml:id="star-153-251">
+            {\ast}\mathbf{153{\cdot}251}.\quad \vdash \mathrel{.} 2_r \neq 0_r \mathrel{.} 2_r \cap 0_r = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}212{\cdot}18 \mathrel{.} {\ast}101{\cdot}34{\cdot}35 \mathrel{.} \supset \vdash \mathrel{.}
+                C\pldescf 2_r \neq C\pldescf 0_r \mathrel{.} C\pldescf 2_r \cap C\pldescf 0_r = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}37{\cdot}21] &amp; \qquad \supset \vdash \mathrel{.}
+                2_r \neq 0_r \mathrel{.} C\pldescf(2_r \cap 0_r) = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}45] &amp; \qquad \supset \vdash \mathrel{.} 2_r \neq 0_r \mathrel{.} 2_r \cap 0_r = \Lambda
+            </mrow>
+        </md>
+        <!-- XREF: star-101, *101·34·35; *13·12, *37·21, *37·45 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·26 -->
+    <p>
+        <md xml:id="star-153-26">
+            {\ast}\mathbf{153{\cdot}26}.\quad \vdash \mathrel{.} \exists !\, 2_r \cap \mathrm{Rl}\descf(\mathrm{Cls} \uparrow \mathrm{Cls})
+            \qquad [{\ast}153{\cdot}24 \mathrel{.} {\ast}152{\cdot}3]
+        </md>
+        <!-- XREF: star-152, *152·3 -->
+    </p>
+    <!-- Original: *153·261 -->
+    <p>
+        <md xml:id="star-153-261">
+            {\ast}\mathbf{153{\cdot}261}.\quad \vdash \mathrel{.} \dot{\Lambda} \downarrow (x \downarrow x) \in 2_r
+            \qquad [{\ast}55{\cdot}134 \mathrel{.} {\ast}56{\cdot}11]
+        </md>
+        <!-- XREF: *55·134, *56·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·262 -->
+    <p>
+        <md xml:id="star-153-262">
+            {\ast}\mathbf{153{\cdot}262}.\quad \vdash \mathrel{.} \exists !\, 2_r \cap \mathrm{Rel}^2
+            \qquad [{\ast}153{\cdot}261 \mathrel{.} ({\ast}61{\cdot}03)]
+        </md>
+        <!-- XREF: *61·03 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·27 -->
+    <p>
+        <!-- The reference is printed on a line of its own below the formula. -->
+        <md xml:id="star-153-27">
+            {\ast}\mathbf{153{\cdot}27}.\quad \vdash \mathrel{.} 2_r = \mathrm{smor}\pldescf(2_r \cap \mathrm{Rl}\descf\mathrm{Cls})
+            = \mathrm{smor}\pldescf(2_r \cap \mathrm{Rel}^2)
+            \qquad [{\ast}152{\cdot}53 \mathrel{.} {\ast}153{\cdot}26{\cdot}262{\cdot}24]
+        </md>
+        <!-- XREF: star-152, *152·53 -->
+    </p>
+    <!-- Original: *153·28 -->
+    <p>
+        <!-- A speck is printed before the assertion sign; not transcribed. -->
+        <md xml:id="star-153-28">
+            {\ast}\mathbf{153{\cdot}28}.\quad \vdash : x \neq y \mathrel{.} \supset \mathrel{.} B\descf(x \downarrow y) = x \mathrel{.}
+            B\descf\mathrm{Cnv}\descf(x \downarrow y) = y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}93{\cdot}101 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \overrightarrow{B}\descf(x \downarrow y) = \iota\descf x \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf(x \downarrow y) = \iota\descf y : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·101, *55·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·281 -->
+    <p>
+        <md xml:id="star-153-281">
+            {\ast}\mathbf{153{\cdot}281}.\quad \vdash : P \in 2_r \mathrel{.} \supset \mathrel{.} B\descf P =
+            \breve{\iota}\descf\mathrm{D}\descf P \mathrel{.} B\descf\breve{P} = \breve{\iota}\descf\convdom\descf P
+            \qquad [{\ast}153{\cdot}28 \mathrel{.} {\ast}55{\cdot}15]
+        </md>
+        <!-- XREF: *55·15 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition is used in the theory of series
+        (<m>{\ast}204{\cdot}48</m><!-- XREF: star-204, *204·48 -->).
+    </p>
+    <!-- Original: *153·3 -->
+    <p>
+        <md xml:id="star-153-3">
+            {\ast}\mathbf{153{\cdot}3}.\quad \vdash \mathrel{.} 1_s = \dot{2} - 2_r = \hat{R}\{(\exists x) \mathrel{.} R = x \downarrow x\}
+            \qquad [{\ast}56{\cdot}13 \mathrel{.} ({\ast}153{\cdot}01)]
+        </md>
+        <!-- XREF: *56·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·301 -->
+    <p>
+        <md xml:id="star-153-301">
+            {\ast}\mathbf{153{\cdot}301}.\quad \vdash \mathrel{.} 1_s = \breve{C}\pldescf 1
+            \qquad [{\ast}153{\cdot}3 \mathrel{.} {\ast}56{\cdot}39]
+        </md>
+        <!-- XREF: *56·39 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·31 -->
+    <p>
+        <md xml:id="star-153-31">
+            {\ast}\mathbf{153{\cdot}31}.\quad \vdash \mathrel{.} x \downarrow y \in (x \downarrow x) \mathrel{\overline{\mathrm{smor}}} (y \downarrow y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}182 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.}
+                x \downarrow y \in 1 \rightarrow 1 \mathrel{.} \convdom\descf(x \downarrow y) = C\descf(y \downarrow y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}89 \mathrel{.} {\ast}55{\cdot}1 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                x \downarrow y \mathbin{|} y \downarrow y = x \downarrow y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1 \mathrel{.} {\ast}55{\cdot}14] &amp; \quad \supset \vdash \mathrel{.}
+                (x \downarrow y){;}(y \downarrow y) = x \downarrow y \mathbin{|} y \downarrow x
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}89 \mathrel{.} {\ast}55{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\quad = x \downarrow x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·1; star-151, *151·11; *72·182, *55·15, *35·89, *55·1, *55·14 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·311 -->
+    <p>
+        <md xml:id="star-153-311">
+            {\ast}\mathbf{153{\cdot}311}.\quad \vdash : Q \in 1_s \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} P \in 1_s
+        </md>
+    </p>
+    <p>
+        <!-- Two specks are printed in this proof (right of the first line, and after "[*153·3]"); not transcribed. -->
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}3 \mathrel{.} {\ast}151{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists S, y) \mathrel{.} Q = y \downarrow y \mathrel{.} S \in 1 \rightarrow 1 \mathrel{.}
+                \convdom\descf S = \iota\descf y \mathrel{.} P = S{;}Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}71] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists S, y) \mathrel{.} P = (S\descf y) \downarrow (S\descf y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}153{\cdot}3] &amp; \qquad\qquad\qquad \supset \mathrel{.} P \in 1_s : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·1; star-150, *150·71 -->
+    </p>
+
+    <!-- page 328 (PDF 364) -->
+    <!-- Original: *153·32 -->
+    <p>
+        <md xml:id="star-153-32">
+            {\ast}\mathbf{153{\cdot}32}.\quad \vdash \mathrel{.} 1_s = \mathrm{Nr}\descf(y \downarrow y)
+            \qquad [{\ast}153{\cdot}31{\cdot}311]
+        </md>
+    </p>
+    <!-- Original: *153·33 -->
+    <p>
+        <!-- A speck is printed above the star of the reference; not transcribed. -->
+        <md xml:id="star-153-33">
+            {\ast}\mathbf{153{\cdot}33}.\quad \vdash \mathrel{.} 1_s \in \mathrm{NR}
+            \qquad [{\ast}153{\cdot}32]
+        </md>
+    </p>
+    <!-- Original: *153·34 -->
+    <p>
+        <md xml:id="star-153-34">
+            {\ast}\mathbf{153{\cdot}34}.\quad \vdash \mathrel{.} \exists !\, 1_s \mathrel{.} 1_s \neq 0_r \mathrel{.} 1_s \neq 2_r \mathrel{.}
+            1_s \cap 0_r = \Lambda \mathrel{.} 1_s \cap 2_r = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}3 \mathrel{.} \qquad\qquad \supset \vdash \mathrel{.} x \downarrow x \in 1_s \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24] &amp; \qquad\qquad\qquad\qquad\quad \supset \vdash \mathrel{.} \exists !\, 1_s \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}56{\cdot}103{\cdot}104 \mathrel{.} \qquad \supset \vdash \mathrel{.} 1_s \cap 0_r = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \qquad\qquad \supset \vdash \mathrel{.} 1_s \neq 0_r \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}301 \mathrel{.} {\ast}56{\cdot}113 \mathrel{.} \supset \vdash \mathrel{.}
+                1_s \cap 2_r \subset \breve{C}\pldescf 1 \cap \breve{C}\pldescf 2 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}41 \mathrel{.} {\ast}101{\cdot}35] &amp; \qquad\qquad\qquad\qquad\quad \supset \vdash \mathrel{.}
+                1_s \cap 2_r = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad\qquad\quad \supset \vdash \mathrel{.} 1_s \neq 2_r \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-101, *101·35; *10·24, *56·103·104, *56·113, *72·41 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·341 -->
+    <p>
+        <md xml:id="star-153-341">
+            {\ast}\mathbf{153{\cdot}341}.\quad \vdash : R \in 1_s \mathrel{.} \equiv \mathrel{.} \mathrm{Nr}\descf R = 1_s
+            \qquad [{\ast}153{\cdot}33{\cdot}34 \mathrel{.} {\ast}152{\cdot}44]
+        </md>
+        <!-- XREF: star-152, *152·44 -->
+    </p>
+    <!-- Original: *153·35 -->
+    <p>
+        <md xml:id="star-153-35">
+            {\ast}\mathbf{153{\cdot}35}.\quad \vdash : R \in 1_s \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nc}\descf C\descf R = C\pldescf\mathrm{Nr}\descf R = 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} {\ast}153{\cdot}3 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Nc}\descf C\descf R = 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}152{\cdot}7 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·7; *55·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *153·36 -->
+    <p>
+        <md xml:id="star-153-36">
+            {\ast}\mathbf{153{\cdot}36}.\quad \vdash \mathrel{.} C\pldescf 1_s = 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}301 \mathrel{.} \supset \vdash \mathrel{.} C\pldescf 1_s = C\pldescf\breve{C}\pldescf 1
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}502] &amp; \qquad\qquad\qquad\qquad = 1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *72·502 (Volume I, not in this book) -->
     </p>
 </chapter>

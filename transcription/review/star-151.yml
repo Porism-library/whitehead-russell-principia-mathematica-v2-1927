@@ -1,0 +1,10 @@
+entry: star-151
+decisions:
+  - pdf_page: 353
+    where: "*151·4, Dem., second line (before [*150·361])"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints the reference as \"*36 33\" with no centred point (confirmed by zoom); the transcription had supplied the point. Now kept as printed ({\\ast}36\\;33) with a comment saying *36·33 is meant, as the entry does for \"e g.\" on PDF 350."
+summary: "The single finding was confirmed on the scan: a missing point in the reference \"*36 33\" on PDF 353 had been silently supplied. It is now kept as printed, with a comment. No other changes."
