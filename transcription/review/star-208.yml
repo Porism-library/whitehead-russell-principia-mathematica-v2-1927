@@ -1,0 +1,10 @@
+entry: star-208
+decisions:
+  - pdf_page: 622
+    where: "every \\sim in the entry (*208·43, *208·431, *208·47 and their Dem.)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation tilde, e.g. '~(∃x)' in *208·43 and '~(Q smor P)' in *208·47; \\sim (and \\sim\\in for the negated membership) is the standard and only sensible LaTeX for it. The conventions are silent on it because the sign is unambiguous; no other glyph is confused with it here."
+summary: "The Claude reviewer found no errors. The one check finding (\\sim not named in the conventions) is rejected: the page prints the ordinary negation tilde and \\sim transcribes it correctly. No changes to the entry."
