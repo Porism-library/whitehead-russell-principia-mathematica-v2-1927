@@ -2378,12 +2378,13 @@
         <!-- XREF: star-115, *115·16, *115·11 -->
     </p>
     <!-- Original: *117·68 -->
+    <!-- The ∪ between the relations in the definition of T is printed undotted (the relational ∪̇ is meant); kept as printed. -->
     <p>
         <md>
             <mrow xml:id="star-117-68">
                 &amp; {\ast}\mathbf{117{\cdot}68}.\quad \vdash : R, S \in \epsilon_{\Delta}\descf\kappa \mathrel{.} R
                 \mathbin{\dot{\cap}} S = \dot{\Lambda} \mathrel{.} T = \hat{P}\hat{\rho}\, \{\rho \in \kappa \mathrel{.} P
-                = R \upharpoonright -\iota\descf\rho \mathbin{\dot{\cup}} S \upharpoonright \iota\descf\rho\}
+                = R \upharpoonright -\iota\descf\rho \cup S \upharpoonright \iota\descf\rho\}
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} T \in 1 \to 1 \mathrel{.}
@@ -2457,14 +2458,15 @@
         </md>
     </p>
     <!-- The first reference is printed "*80 65", without its raised point; a speck stands at the left of -->
-    <!-- the line marked (2). -->
+    <!-- the line marked (2). Every ∪ between relations in this proof (lines (1), (2), (3) and the line after (3)) -->
+    <!-- is printed undotted, though the relational ∪̇ is meant; kept as printed. -->
     <p>
         <em>Dem.</em>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}80{\cdot}65 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
                 \supset : R \in \epsilon_{\Delta}\descf\kappa \mathrel{.} S \in \epsilon_{\Delta}\descf(\lambda - \kappa)
-                \mathrel{.} \supset \mathrel{.} R \mathbin{\dot{\cup}} S \in \epsilon_{\Delta}\descf\lambda \tag{1}
+                \mathrel{.} \supset \mathrel{.} R \cup S \in \epsilon_{\Delta}\descf\lambda \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} \supset \vdash : R \in
@@ -2477,17 +2479,17 @@
             </mrow>
             <mrow>
                 [{\ast}25{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (R
-                \mathbin{\dot{\cup}} S) \mathbin{\dot{-}} S = R \tag{2}
+                \cup S) \mathbin{\dot{-}} S = R \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}13{\cdot}171 \mathrel{.} \supset \vdash : Q, R \in
                 \epsilon_{\Delta}\descf\lambda \mathrel{.} S \in \epsilon_{\Delta}\descf(\lambda - \kappa) \mathrel{.} Q
-                \mathbin{\dot{\cup}} S = R \mathbin{\dot{\cup}} S \mathrel{.} \supset \mathrel{.} Q = R \tag{3}
+                \cup S = R \cup S \mathrel{.} \supset \mathrel{.} Q = R \tag{3}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} S \in
-                \epsilon_{\Delta}\descf(\lambda - \kappa) \mathrel{.} \supset \mathrel{.} (\dot{\cup}\, S)
-                \upharpoonright \epsilon_{\Delta}\descf\kappa \in 1 \to 1 \mathrel{.} (\dot{\cup}\,
+                \epsilon_{\Delta}\descf(\lambda - \kappa) \mathrel{.} \supset \mathrel{.} (\cup\, S)
+                \upharpoonright \epsilon_{\Delta}\descf\kappa \in 1 \to 1 \mathrel{.} (\cup\,
                 S)\pldescf\epsilon_{\Delta}\descf\kappa \subset \epsilon_{\Delta}\descf\lambda \mathrel{.}
             </mrow>
             <mrow>
