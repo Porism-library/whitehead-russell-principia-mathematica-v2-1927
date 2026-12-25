@@ -10,6 +10,8 @@
         <macros>
             \newcommand{\convdom}{\text{ꓷ}}
             \newcommand{\fsign}{\text{♀}}
+            \newcommand{\fsigndd}{\mathord{\underset{,,}{\fsign}}}
+            \newcommand{\fsignsc}{\mathord{\underset{.,}{\fsign}}}
             \newcommand{\fieldlim}{\mathbin{\text{⥏}}}
             \newcommand{\descf}{\mathord{\text{‘}}}
             \newcommand{\pldescf}{\mathord{\text{“}}}
