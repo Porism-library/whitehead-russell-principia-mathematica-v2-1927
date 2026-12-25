@@ -22,6 +22,9 @@
             \newcommand{\dnarr}{\mathord{\underset{,,}{\downarrow}}}
             \newcommand{\dnbar}{\mathord{\underline{\downarrow}}}
             \newcommand{\riota}{\mathord{\text{℩}}}
+            \newcommand{\intoc}{\mathrel{\dashv}}
+            \newcommand{\intco}{\mathrel{\vdash}}
+            \newcommand{\intoo}{\mathrel{-}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
