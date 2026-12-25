@@ -1,0 +1,26 @@
+entry: star-200
+decisions:
+  - pdf_page: 538
+    pdf_pages: [538, 540]
+    where: "*200·38, in the Summary (PDF 538) and as the proposition (PDF 540)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\dot{-}", "\\dot{\\cap}"]
+    note: "Both places print P_po = P_* ∩̇ J, with a dotted cap (as in *200·2), not a dotted minus; corrected to \\mathbin{\\dot{\\cap}} in both."
+  - pdf_page: 538
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the usual tilde negation sign (~(xPx), x ~ε C‘P), and {\\sim} / \\mathrel{\\sim\\in} gives it. No other sign is being written this way. conventions.md does not list it yet, but no transcription choice depends on that."
+  - pdf_page: 542
+    where: "*200·5, Dem., last line ⊢ . (2) . (3) . ⊃ ⊢ . Prop"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the figure has both loops closed and looks like an 8, but the proof has no step (8), and the line cites the step (3) just above it. The same 3 is read as 8 elsewhere in this scan (the *200·22 step (3) on PDF 539). So this is a filled or worn 3, not a printed misprint. The file keeps (3), and an existing comment records how it looks on the page."
+summary: "One real error, fixed: the dotted cap in *200·38 had been written as a dotted minus, in the Summary and in the proposition. The doubtful (3) in the proof of *200·5 and the checker's flag on \\sim were rejected: the file already gives the sense the page prints."

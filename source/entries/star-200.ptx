@@ -53,7 +53,7 @@
             <em>I.e.</em> if <m>P^2 \mathrel{\dot{\subset}} J</m>, no term precedes itself or any of its predecessors, and no term
             succeeds itself or any of its successors.
             <md>
-                {\ast}\mathbf{200{\cdot}38}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_{\mathrm{po}} = P_{\ast} \mathbin{\dot{-}} J
+                {\ast}\mathbf{200{\cdot}38}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_{\mathrm{po}} = P_{\ast} \mathbin{\dot{\cap}} J
             </md>
             <md>
                 {\ast}\mathbf{200{\cdot}39}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.}
@@ -381,7 +381,7 @@
     <!-- Original: *200·38 -->
     <p>
         <md xml:id="star-200-38">
-            {\ast}\mathbf{200{\cdot}38}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_{\mathrm{po}} = P_{\ast} \mathbin{\dot{-}} J \qquad [{\ast}91{\cdot}541]
+            {\ast}\mathbf{200{\cdot}38}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_{\mathrm{po}} = P_{\ast} \mathbin{\dot{\cap}} J \qquad [{\ast}91{\cdot}541]
         </md>
         <!-- XREF: *91·541, Volume I, not in this book -->
     </p>
