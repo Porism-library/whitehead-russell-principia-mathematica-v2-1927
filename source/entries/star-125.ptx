@@ -2,7 +2,596 @@
 <!-- Original: *125. The axiom of infinity -->
 <chapter xml:id="star-125" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The axiom of infinity</title>
+    <!-- page 281 (PDF 317) -->
+    <!-- The heading is printed "*125. THE AXIOM OF INFINITY", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-125-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: "Infin ax" is \mathrm{Infin\,ax}; "∼ε" is \mathrel{\sim\in} and "≠" (printed as ‡) is \neq, -->
+    <!-- as in star-118; the limited-domain sign of (+c 1)↾ is \upharpoonright; the left arrows over D and over -->
+    <!-- the reversed D (\convdom) are \overleftarrow, the right arrow over B is \overrightarrow; t (italic -->
+    <!-- Latin, a type) and ι (iota, unit class) are told apart on the page. -->
+
+    <paragraphs xml:id="star-125-summary">
+        <title>Summary of <m>{\ast}125</m></title>
+        <p>
+            The present number is merely concerned to give a few equivalent forms
+            of the axiom of infinity, and of the kindred assumption of the existence
+            of <m>\aleph_0</m>.
+        </p>
+        <p>
+            In virtue of <xref ref="star-125-24" text="custom"><m>{\ast}125{\cdot}24</m></xref><xref ref="star-125-25" text="custom"><m>{\cdot}25</m></xref>
+            below, if the axiom of infinity holds in any one
+            type, then it holds in any other type which can be derived from this one, or
+            from any type from which this one can be derived. Hence if we assume, as
+            it seems natural to do, that all extensional types are derived from a first type,
+            namely that of individuals, then the axiom of infinity in any such type is
+            equivalent to the assumption that the number of individuals is not inductive.
+        </p>
+        <p>
+            We deal, in this number, first with equivalent forms of <m>\mathrm{Infin\,ax}</m>, then
+            with equivalent forms of <m>\mathrm{Infin\,ax}\,(x)</m>, then with equivalent forms of
+            <m>\exists !\, \aleph_0</m> or <m>\exists !\, \aleph_0(x)</m>. When
+            <q><m>\mathrm{Infin\,ax}</m></q> or <q><m>\exists !\, \aleph_0</m></q> occurs in this number without
+            typical definition, it and all other typically ambiguous symbols are to be
+            taken in the lowest logically possible types, or with the same <em>relative</em> types
+            as if this had been done. The propositions of this number are often not
+            referred to in the sequel, but are here collected together on account of their
+            intrinsic interest.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *125·1 -->
     <p>
-        Not yet transcribed (printed pages 281-284).
+        <md xml:id="star-125-1">
+            {\ast}\mathbf{125{\cdot}1}.\quad \vdash :\mathrel{.} \mathrm{Infin\,ax} \mathrel{.} \equiv : \alpha \in
+            \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha
+            \qquad [{\ast}120{\cdot}3]
+        </md>
+        <!-- XREF: star-120, *120·3 -->
+    </p>
+    <!-- Original: *125·11 -->
+    <p>
+        <md xml:id="star-125-11">
+            {\ast}\mathbf{125{\cdot}11}.\quad \vdash :\mathrel{.} \mathrm{Infin\,ax} \mathrel{.} \equiv : \alpha \in
+            \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \alpha \neq \alpha +_{\mathrm{c}} 1
+            \qquad [{\ast}120{\cdot}33]
+        </md>
+        <!-- XREF: star-120, *120·33 -->
+    </p>
+    <!-- Original: *125·12 -->
+    <p>
+        <md xml:id="star-125-12">
+            {\ast}\mathbf{125{\cdot}12}.\quad \vdash :\mathrel{.} \mathrm{Infin\,ax} \mathrel{.} \equiv : \alpha \in
+            \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha +_{\mathrm{c}} 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}101{\cdot}12 \mathrel{.} {\ast}125{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Infin\,ax} \mathrel{.} \equiv : \alpha \in \mathrm{NC}\,\mathrm{induct}
+                - \iota\descf 0 \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}423] &amp; \qquad \equiv : \alpha \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \supset_{\alpha} \mathrel{.} \exists !\, \alpha +_{\mathrm{c}} 1 :\mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-101, *101·12; star-120, *120·423 -->
+    </p>
+    <!-- Original: *125·13 -->
+    <p>
+        <md xml:id="star-125-13">
+            {\ast}\mathbf{125{\cdot}13}.\quad \vdash : \mathrm{Infin\,ax} \mathrel{.} \equiv \mathrel{.} \Lambda
+            \mathrel{\sim\in} \mathrm{NC}\,\mathrm{induct} \qquad [{\ast}125{\cdot}1 \mathrel{.} {\ast}24{\cdot}63]
+        </md>
+        <!-- XREF: *24·63 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *125·14 -->
+    <p>
+        <md xml:id="star-125-14">
+            {\ast}\mathbf{125{\cdot}14}.\quad \vdash : \mathrm{Infin\,ax} \mathrel{.} \equiv \mathrel{.}
+            (+_{\mathrm{c}} 1) \upharpoonright \mathrm{NC}\,\mathrm{induct} \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}22{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Infin\,ax}
+                \mathrel{.} \supset \mathrel{.} (+_{\mathrm{c}} 1) \upharpoonright \mathrm{NC}\,\mathrm{induct}
+                \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}55 \mathrel{.} \supset \vdash :\mathrel{.} (+_{\mathrm{c}} 1)
+                \upharpoonright \mathrm{NC}\,\mathrm{induct} \in 1 \to 1 \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \alpha, \beta \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \alpha +_{\mathrm{c}} 1
+                = \beta +_{\mathrm{c}} 1 \mathrel{.} \supset_{\alpha, \beta} \mathrel{.} \alpha = \beta :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad \supset : \alpha, \beta \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \alpha \neq \beta \mathrel{.} \supset_{\alpha, \beta} \mathrel{.} \alpha +_{\mathrm{c}} 1 \neq
+                \beta +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}1] &amp; \qquad \supset : \Lambda, \beta \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \Lambda \neq \beta \mathrel{.} \supset_{\beta} \mathrel{.} \Lambda +_{\mathrm{c}} 1 \neq
+                \beta +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}4 \mathrel{.} \mathrm{Transp}] &amp; \qquad \supset : \Lambda \in
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \beta \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \exists !\, \beta \mathrel{.} \supset_{\beta} \mathrel{.} \exists !\, (\beta +_{\mathrm{c}} 1) \tag{2}
+            </mrow>
+            <!-- page 282 (PDF 318) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}101{\cdot}12 \mathrel{.} {\ast}120{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} (+_{\mathrm{c}} 1) \upharpoonright \mathrm{NC}\,\mathrm{induct} \in 1 \to 1
+                \mathrel{.} \Lambda \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset : \beta \in
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\beta} \mathrel{.} \exists !\, \beta :
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}63] &amp; \qquad\qquad \supset : \Lambda \mathrel{\sim\in} \mathrm{NC}\,\mathrm{induct}
+                \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}2{\cdot}01 \mathrel{.} {\ast}125{\cdot}13 \mathrel{.}
+                \supset \vdash : (+_{\mathrm{c}} 1) \upharpoonright \mathrm{NC}\,\mathrm{induct} \in 1 \to 1
+                \mathrel{.} \supset \mathrel{.} \mathrm{Infin\,ax} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In step (2) the subscript of the first "+" is worn and looks like "3"; it is the c of the other three. -->
+        <!-- A slanted speck stands above the point after "∃ ! β" in step (2); the point is kept. -->
+        <!-- A stray mark stands above "*101·12" at the top of page 282; not transcribed. -->
+        <!-- XREF: star-123, *123·22, *123·24; *71·55, *10·1, *24·63, *2·01 (Volume I, not in this book); star-110, *110·4; star-101, *101·12; star-120, *120·13 -->
+    </p>
+    <!-- Original: *125·15 -->
+    <p>
+        <md xml:id="star-125-15">
+            {\ast}\mathbf{125{\cdot}15}.\quad \vdash :\mathrel{.} \mathrm{Infin\,ax} \mathrel{.} \equiv : \rho \in
+            \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset_{\rho} \mathrel{.} \exists !\, -\rho
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}63 \mathrel{.} \supset \vdash : x \mathrel{\sim\in} \rho
+                \mathrel{.} \supset_{x} \mathrel{.} \rho \cup \iota\descf x \in \mathrm{Nc}\descf\rho +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}28] &amp; \supset \vdash : \exists !\, -\rho \mathrel{.} \supset \mathrel{.} \exists !\,
+                \mathrm{Nc}\descf\rho +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [\mathrm{Syll}] &amp; \supset \vdash :\mathrel{.} \rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+                \supset_{\rho} \mathrel{.} \exists !\, -\rho : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset_{\rho} \mathrel{.}
+                \exists !\, \mathrm{Nc}\descf\rho +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}2] &amp; \qquad\qquad \supset : \alpha \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \rho \in \alpha \mathrel{.} \supset_{\alpha, \rho} \mathrel{.} \exists !\, \mathrm{Nc}\descf\rho
+                +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}45] &amp; \qquad\qquad \supset : \alpha \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \exists !\, \alpha \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}13 \mathrel{.} {\ast}101{\cdot}12] &amp; \qquad\qquad \supset : \alpha \in
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}13{\cdot}12 \mathrel{.} \supset \vdash :\mathrel{.} \alpha \in
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, (\alpha
+                +_{\mathrm{c}} 1) : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \alpha \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\rho
+                = \alpha \mathrel{.} \supset_{\alpha, \rho} \mathrel{.} \exists !\, (\mathrm{N}_0\mathrm{c}\descf\rho
+                +_{\mathrm{c}} 1) :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}21] &amp; \supset : \rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset_{\rho}
+                \mathrel{.} \exists !\, (\mathrm{N}_0\mathrm{c}\descf\rho +_{\mathrm{c}} 1) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}11 \mathrel{.} {\ast}63{\cdot}101 \mathrel{.} {\ast}110{\cdot}63] &amp; \supset_{\rho}
+                \mathrel{.} (\exists \gamma, z) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \rho \mathrel{.} z
+                \mathrel{\sim\in} \gamma \mathrel{.} \gamma \in \iota\descf\rho \cup -\iota\descf\rho \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}13{\cdot}12 \mathrel{.} {\ast}10{\cdot}24 \mathrel{.} \supset \vdash :
+                \gamma = \rho \mathrel{.} z \mathrel{\sim\in} \gamma \mathrel{.} \supset \mathrel{.} \exists !\, -\rho
+                \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}426 \mathrel{.} {\ast}24{\cdot}6 \mathrel{.} \supset \vdash :
+                \rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \gamma \neq \rho \mathrel{.} \gamma \subset \rho
+                \mathrel{.} \supset \mathrel{.} \mathord{\sim}(\gamma \mathrel{\mathrm{sm}} \rho) :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad \supset \vdash : \rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \rho \mathrel{.} \gamma \neq \rho \mathrel{.} \supset \mathrel{.}
+                \exists !\, \gamma - \rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}561] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, -\rho \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash :\mathrel{.} \rho \in
+                \mathrm{Cls}\,\mathrm{induct} : (\exists \gamma, z) \mathrel{.} \gamma \mathrel{\mathrm{sm}} \rho
+                \mathrel{.} z \mathrel{\sim\in} \gamma \mathrel{.} \gamma \in \iota\descf\rho \cup -\iota\descf\rho :
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \exists !\, -\rho \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} \supset \vdash :\mathrel{.} \alpha \in
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, (\alpha
+                +_{\mathrm{c}} 1) : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset_{\rho}
+                \mathrel{.} \exists !\, -\rho \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (6) \mathrel{.} {\ast}125{\cdot}12{\cdot}1 \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks stand above the point after "∃ ! −ρ" in the [*10·28] line, above the point after -->
+        <!-- "Cls induct" in the [Syll] line, and below the point after "*63·101" in the bracket of step (2); -->
+        <!-- each is read as an ordinary point. -->
+        <!-- XREF: star-110, *110·63; *10·28, *13·12, *10·24, *24·6, *24·561, *63·101 (Volume I, not in this book); star-120, *120·2, *120·13, *120·21, *120·426; star-100, *100·45; star-101, *101·12; star-103, *103·11 -->
+    </p>
+    <!-- Original: *125·16 -->
+    <p>
+        <md>
+            <mrow xml:id="star-125-16">
+                &amp; {\ast}\mathbf{125{\cdot}16}.\quad \vdash : \mathrm{Infin\,ax} \mathrel{.} \equiv \mathrel{.}
+                \exists !\, \mathrm{Cls} - \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \equiv \mathrel{.} \exists !\,
+                \mathrm{N}_0\mathrm{C} - \mathrm{NC}\,\mathrm{induct} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{V} \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}125{\cdot}15 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Infin\,ax}
+                \mathrel{.} \equiv : \rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset_{\rho} \mathrel{.}
+                \rho \neq \mathrm{V} :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}196] &amp; \qquad\qquad \equiv : \mathrm{V} \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct}
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}481 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :
+                \exists !\, \mathrm{Cls} - \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \mathrm{V}
+                \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}120{\cdot}21 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·196 (Volume I, not in this book); star-120, *120·481, *120·21 -->
+    </p>
+    <!-- Original: *125·2 -->
+    <p>
+        <md xml:id="star-125-2">
+            {\ast}\mathbf{125{\cdot}2}.\quad \vdash :\mathrel{.} \mathrm{Infin\,ax}\,(x) \mathrel{.} \equiv : \alpha \in
+            \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha(x)
+            \qquad [{\ast}120{\cdot}301]
+        </md>
+        <!-- XREF: star-120, *120·301 -->
+    </p>
+    <!-- Original: *125·21 -->
+    <p>
+        <md xml:id="star-125-21">
+            {\ast}\mathbf{125{\cdot}21}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \equiv \mathrel{.}
+            t\descf x \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}125{\cdot}15 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Infin\,ax}\,(x)
+                \mathrel{.} \equiv : \rho \in \mathrm{Cls}\,\mathrm{induct} \cap \mathrm{Cl}\descf t\descf x \mathrel{.}
+                \supset_{\rho} \mathrel{.} \exists !\, -\rho :
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}102] &amp; \qquad\qquad \equiv : \rho \in \mathrm{Cls}\,\mathrm{induct} \cap
+                \mathrm{Cl}\descf t\descf x \mathrel{.} \supset_{\rho} \mathrel{.} \rho \neq t\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}196] &amp; \qquad\qquad \equiv : t\descf x \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct}
+                :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·102, *13·196 (Volume I, not in this book) -->
+    </p>
+    <!-- page 283 (PDF 319) -->
+    <!-- Original: *125·22 -->
+    <p>
+        <md xml:id="star-125-22">
+            {\ast}\mathbf{125{\cdot}22}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \equiv \mathrel{.}
+            t^{3}\descf x \in \mathrm{Cls}\,\mathrm{refl}
+            \qquad [{\ast}125{\cdot}21 \mathrel{.} {\ast}63{\cdot}66 \mathrel{.} {\ast}124{\cdot}6]
+        </md>
+        <!-- The index of t is read as 3; at the scan's resolution the small digit looks closed, like an 8 (see notes). -->
+        <!-- XREF: *63·66 (Volume I, not in this book); star-124, *124·6 -->
+    </p>
+    <!-- Original: *125·23 -->
+    <p>
+        <md xml:id="star-125-23">
+            {\ast}\mathbf{125{\cdot}23}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \equiv \mathrel{.}
+            \exists !\, \aleph_0(t^{2}\descf x)
+            \qquad [{\ast}125{\cdot}22 \mathrel{.} {\ast}124{\cdot}15]
+        </md>
+        <!-- XREF: star-124, *124·15 -->
+    </p>
+    <!-- Original: *125·24 -->
+    <p>
+        <md xml:id="star-125-24">
+            {\ast}\mathbf{125{\cdot}24}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Infin\,ax}\,(t\descf x) \mathrel{.} \equiv \mathrel{.} \mathrm{Infin\,ax}\,(t^{2}\descf x)
+            \mathrel{.} \equiv \mathrel{.} \mathrm{etc.}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}125{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Infin\,ax}\,(x)
+                \mathrel{.} \equiv \mathrel{.} t\descf x \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}74] &amp; \qquad\qquad \equiv \mathrel{.} \mathrm{Cl}\descf t\descf x \mathrel{\sim\in}
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}66] &amp; \qquad\qquad \equiv \mathrel{.} t^{2}\descf x \mathrel{\sim\in}
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}125{\cdot}21] &amp; \qquad\qquad \equiv \mathrel{.} \mathrm{Infin\,ax}\,(t\descf x) : \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·74; *63·66 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *125·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-125-25">
+                &amp; {\ast}\mathbf{125{\cdot}25}.\quad \vdash : \mathrm{Infin\,ax}\,(\alpha) \mathrel{.} \equiv \mathrel{.}
+                \mathrm{Infin\,ax}\,(t_{00}\descf\alpha) \mathrel{.} \equiv \mathrel{.}
+                \mathrm{Infin\,ax}\,(t_0^{1}\descf\alpha) \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Infin\,ax}\,(t^{11}\descf\alpha) \mathrel{.} \equiv
+                \mathrel{.} \mathrm{etc.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}116{\cdot}91{\cdot}92 \mathrel{.} {\ast}120{\cdot}56{\cdot}52 \mathrel{.}
+                {\ast}125{\cdot}21]
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·91, *116·92; star-120, *120·56, *120·52 -->
+    </p>
+    <!-- Original: *125·3 -->
+    <p>
+        <md xml:id="star-125-3">
+            {\ast}\mathbf{125{\cdot}3}.\quad \vdash : \exists !\, \aleph_0 \mathrel{.} \equiv \mathrel{.} \exists !\,
+            (1 \to 1) \cap \hat{R}\,(\exists !\, \overrightarrow{B}\descf R \mathrel{.} \mathord{\sim}\exists !\,
+            \overrightarrow{B}\descf\breve{R})
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}1 \mathrel{.} \supset \vdash : \exists !\, \aleph_0 \mathrel{.}
+                \equiv \mathrel{.} \exists !\, \mathrm{Prog} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}11{\cdot}141] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, (1 \to 1) \cap
+                \hat{R}\,(\exists !\, \overrightarrow{B}\descf R \mathrel{.} \mathord{\sim}\exists !\,
+                \overrightarrow{B}\descf\breve{R}) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}192 \mathrel{.} \supset \vdash : \exists !\, (1 \to 1) \cap
+                \hat{R}\,(\exists !\, \overrightarrow{B}\descf R \mathrel{.} \mathord{\sim}\exists !\,
+                \overrightarrow{B}\descf\breve{R}) \mathrel{.} \supset \mathrel{.} \exists !\, \aleph_0 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·1, *123·192; star-122, *122·11, *122·141 -->
+    </p>
+    <!-- Original: *125·31 -->
+    <p>
+        <md xml:id="star-125-31">
+            {\ast}\mathbf{125{\cdot}31}.\quad \vdash : \exists !\, \aleph_0(x) \mathrel{.} \equiv \mathrel{.}
+            t\descf x \in \mathrm{Cls}\,\mathrm{refl} \qquad [{\ast}124{\cdot}15]
+        </md>
+        <!-- XREF: star-124, *124·15 -->
+    </p>
+    <!-- Original: *125·32 -->
+    <p>
+        <md xml:id="star-125-32">
+            {\ast}\mathbf{125{\cdot}32}.\quad \vdash : \exists !\, \aleph_0(x) \mathrel{.} \equiv \mathrel{.} \exists !\,
+            (1 \to 1) \cap \overleftarrow{\mathrm{D}}\descf t\descf x - \overleftarrow{\convdom}\descf t\descf x
+        </md>
+        <!-- The minus is printed short here, like a hyphen; it is the minus of the proof below. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}63{\cdot}102 \mathrel{.} \supset \vdash : \exists !\, (1 \to 1) \cap
+                \overleftarrow{\mathrm{D}}\descf t\descf x - \overleftarrow{\convdom}\descf t\descf x \mathrel{.}
+                \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = t\descf x
+                \mathrel{.} \convdom\descf R \subset t\descf x \mathrel{.} \exists !\, t\descf x - \convdom\descf R
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}1] &amp; \qquad \equiv \mathrel{.} t\descf x \in \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}125{\cdot}31 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·102 (Volume I, not in this book); star-124, *124·1 -->
+    </p>
+    <!-- Original: *125·33 -->
+    <p>
+        <md xml:id="star-125-33">
+            {\ast}\mathbf{125{\cdot}33}.\quad \vdash :\mathrel{.} \exists !\, \aleph_0(x) \mathrel{.} \equiv : \alpha
+            \subset t\descf x \mathrel{.} \exists !\, \alpha \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\,
+            (1 \to 1) \cap \overleftarrow{\mathrm{D}}\descf\alpha - \overleftarrow{\convdom}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}7 \mathrel{.} {\ast}51{\cdot}222 \mathrel{.} \supset \vdash :
+                \alpha \subset t\descf x \mathrel{.} y \in \alpha \mathrel{.} z \in t\descf x - \alpha \mathrel{.}
+                \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} (\alpha - \iota\descf y) \cup \iota\descf z :
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}1] &amp; \qquad \supset \mathrel{.} (\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.}
+                \mathrm{D}\descf R = \alpha \mathrel{.} \convdom\descf R = (\alpha - \iota\descf y) \cup
+                \iota\descf z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}6{\cdot}61] &amp; \qquad \supset \mathrel{.} \exists !\, (1 \to 1) \cap
+                \overleftarrow{\mathrm{D}}\descf\alpha - \overleftarrow{\convdom}\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash : \exists !\, \alpha \mathrel{.} \exists !\,
+                t\descf x - \alpha \mathrel{.} \supset \mathrel{.} \exists !\, (1 \to 1) \cap
+                \overleftarrow{\mathrm{D}}\descf\alpha - \overleftarrow{\convdom}\descf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}102] &amp; \supset \vdash : \exists !\, \alpha \mathrel{.} \alpha \subset t\descf x
+                \mathrel{.} \alpha \neq t\descf x \mathrel{.} \supset \mathrel{.} \exists !\, (1 \to 1) \cap
+                \overleftarrow{\mathrm{D}}\descf\alpha - \overleftarrow{\convdom}\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}125{\cdot}32 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·7, *51·222, *73·1, *33·6, *33·61, *63·102 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *125·34 -->
+    <p>
+        <md xml:id="star-125-34">
+            {\ast}\mathbf{125{\cdot}34}.\quad \vdash : \exists !\, \aleph_0(x) \mathrel{.} \equiv \mathrel{.}
+            \iota\descf t\descf x \mathrel{\sim\in} \mathrm{NC}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}125{\cdot}32 \mathrel{.} \supset \vdash :\mathrel{.} \mathord{\sim}\exists !\,
+                \aleph_0(x) \mathrel{.} \equiv : R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = t\descf x \mathrel{.}
+                \supset_{R} \mathrel{.} \convdom\descf R = t\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}13] &amp; \qquad\qquad \equiv : \mathrm{Nc}\descf t\descf x = \iota\descf t\descf x
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}41{\cdot}45] &amp; \qquad\qquad \equiv : \iota\descf t\descf x \in \mathrm{NC} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-100, *100·13, *100·41, *100·45 -->
+    </p>
+    <!-- page 284 (PDF 320) -->
+    <!-- Original: *125·35 -->
+    <p>
+        <md xml:id="star-125-35">
+            {\ast}\mathbf{125{\cdot}35}.\quad \vdash :\mathrel{.} \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.}
+            \supset : \exists !\, \aleph_0(x) \mathrel{.} \equiv \mathrel{.} \mathrm{Infin\,ax}\,(x)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}125{\cdot}21 \mathrel{.} {\ast}124{\cdot}56 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \mathrm{Infin\,ax}\,(x) \mathrel{.} \equiv \mathrel{.} t\descf x \in
+                \mathrm{Cls}\,\mathrm{refl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}125{\cdot}31] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \exists !\, \aleph_0(x)
+                :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-124, *124·56 -->
+    </p>
+    <!-- Original: *125·36 -->
+    <p>
+        <md xml:id="star-125-36">
+            {\ast}\mathbf{125{\cdot}36}.\quad \vdash : \mathrm{Infin\,ax}\,(\mathrm{Cls}) \mathrel{.} \equiv \mathrel{.}
+            \exists !\, \aleph_0(\mathrm{Cls})
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}24{\cdot}14 \mathrel{.} {\ast}63{\cdot}102{\cdot}66 \mathrel{.} \supset \vdash
+                \mathrel{.} t^{2}\descf x = \mathrm{Cl}\descf\mathrm{V}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}11] &amp; \qquad\qquad\qquad = \mathrm{Cls} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}125{\cdot}24 \mathrel{.} \supset \vdash :
+                \mathrm{Infin\,ax}\,(\mathrm{Cls}) \mathrel{.} \equiv \mathrel{.} \mathrm{Infin\,ax}\,(x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}125{\cdot}23 \mathrel{.} (1)] &amp; \qquad\qquad\qquad \equiv \mathrel{.} \exists !\,
+                \aleph_0(\mathrm{Cls}) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck stands before "≡" in the last line; not transcribed. -->
+        <!-- XREF: *24·14, *63·102, *63·66, *24·11 (Volume I, not in this book) -->
     </p>
 </chapter>
