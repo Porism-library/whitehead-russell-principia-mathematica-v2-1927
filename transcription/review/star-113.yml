@@ -1,0 +1,53 @@
+entry: star-113
+decisions:
+  - pdf_page: 139
+    pdf_pages: [139, 147]
+    where: "every \\sim in the entry (e.g. *113·204, *113·205 on PDF 147)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde ∼, as in ∼(μ, ν ∈ NC) at *113·204–205; \\sim is its standard transcription and no other sign is confused with it. No book-wide rule needed."
+  - pdf_page: 141
+    where: "*113·117, cited reference *41·43·44"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The point is missing from the type (a lost or unprinted point, not a different number); it changes nothing in the sense. Per the standing rule for faint or missing marks, the transcription keeps the sensible reading *41·43·44 and already says in a comment what the page shows."
+  - pdf_page: 143
+    where: "Note to *113·144: \"In virtue of *113·143\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Same as above: the point is missing in print; the sensible reading *113·143 is kept with a comment recording the page."
+  - pdf_page: 147
+    where: "*113·222, the proposition number"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoom confirms the page prints '*113 222' with no point; the number is plainly *113·222 (cited as such). The transcription keeps the sensible reading with a comment saying what the page shows, as the standing rule asks."
+  - pdf_page: 149
+    where: "*113·31, the proposition number"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Missing point in print; sensible reading *113·31 kept with a comment recording the page."
+  - pdf_page: 150
+    where: "*113·45, the proposition number"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Missing point in print; sensible reading *113·45 kept with a comment recording the page."
+  - pdf_page: 154
+    where: "*113·65, Dem., first line, *55·21"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Missing point in print; sensible reading *55·21 kept with a comment recording the page."
+summary: "No changes to the transcription. The six missing points in star numbers are real on the page but do not change the sense; the transcription already keeps the evident reading with a comment, as the standing rules ask. The \\sim check is the plain negation sign, correctly transcribed."
