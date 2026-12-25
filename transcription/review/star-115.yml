@@ -1,0 +1,18 @@
+entry: star-115
+decisions:
+  - pdf_page: 169
+    where: "Note after *115·22 Dem., the displayed formula in quotation marks"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints the display inside quotation marks, with the comma inside the closing mark (“α, β ∈ κ . ∃! s‘α ∩ s‘β . ⊃_{α,β} . α = β,”). An md cannot stand inside a q element, so the marks stay as characters in \\text, as the comment in the file says. The reading is correct."
+  - pdf_page: 169
+    pdf_pages: [169, 172]
+    where: "every \\sim: Λ ~ε κ, ι‘Λ ~ε κ (PDF 169); ~∃! Prod‘λ in *115·502 Dem. (1), (2), (3) (PDF 172)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde negation sign: '~ε' (not a member) on PDF 169 and '~∃!' on PDF 172. \\sim is that printed tilde, and no other sign could be meant. This is the plain negation sign of the book, not a glyph that conventions.md writes some other way."
+summary: "I checked both findings on the page images and rejected both. The quotation marks around the display on PDF 169 are kept as text because PreTeXt cannot nest a display in q, and every \\sim matches the tilde of negation printed on PDF 169 and 172. The transcription is unchanged."
