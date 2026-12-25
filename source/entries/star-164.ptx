@@ -2,7 +2,1400 @@
 <!-- Original: *164. Double likeness -->
 <chapter xml:id="star-164" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Double likeness</title>
+    <!-- page 365 (PDF 401) -->
+    <!-- The heading is printed "*164. DOUBLE LIKENESS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-164-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: "smor smor" (double likeness) is \mathrm{smor}\,\mathrm{smor}, and with a bar over each word -->
+    <!-- (the class of double correlators) \overline{\mathrm{smor}}\,\overline{\mathrm{smor}}; "sm sm" with bars as -->
+    <!-- in star-111; S†;Q is S{\dagger}{;}Q (the raised semicolon {;}, as in star-154); the limiting sign is -->
+    <!-- \upharpoonright; the relational inclusion (a C with a dot inside) is \dot{\subset}; the cup with a dot -->
+    <!-- inside (M ∪̇ N) is \dot{\cup}; the dotted s of ṡ‘D‘R is \dot{s}; ε_Δ is \epsilon_{\Delta}; the dotted -->
+    <!-- null relation is \dot{\Lambda}; P ↓ Q is \downarrow; the up-arrow with a crossbar of *160·47 (P ⤉ Q) is -->
+    <!-- the book macro \crossup. -->
+
+    <paragraphs xml:id="star-164-summary">
+        <title>Summary of <m>{\ast}164</m></title>
+        <p>
+            The subject of this number is of great importance throughout relation-arithmetic
+            and its applications. Double likeness, or double ordinal similarity,
+            is a relation which is to hold between <m>P</m> and <m>Q</m> when (1) <m>P</m> and <m>Q</m> are like,
+            (2) correlated members of the fields of <m>P</m> and <m>Q</m> are like, with a specific given
+            correlator in each case. (It is necessary, in general, to have a given correlator
+            in each case, to avoid the necessity of the multiplicative axiom for selecting
+            among correlators.) This definition can be somewhat simplified by starting
+            from a relation correlating <m>\Sigma\descf P</m> and <m>\Sigma\descf Q</m>. If <m>S</m> is such a correlator, so that
+            <md>
+                S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.} \Sigma\descf P = S{;}\Sigma\descf Q,
+            </md>
+            we want <m>S</m> to be such that it not only correlates the whole of <m>\Sigma\descf P</m> with the
+            whole of <m>\Sigma\descf Q</m>, but also correlates each member of <m>C\descf P</m> with the corresponding
+            member of <m>C\descf Q</m>, <em>i.e.</em> such that, if <m>N</m> is any member of <m>C\descf Q</m>, <m>S{;}N</m> is the
+            corresponding member of <m>C\descf P</m>. This requires
+            <md>
+                NQN' \mathrel{.} \equiv \mathrel{.} (S{;}N) \mathrel{P} (S{;}N'),
+            </md>
+            <em>i.e.</em> writing <m>S{\dagger}\descf N</m>, <m>S{\dagger}\descf N'</m> in place of <m>S{;}N</m>, <m>S{;}N'</m>, it requires
+            <md>
+                P = S{\dagger}{;}Q.
+            </md>
+            When <m>P = S{\dagger}{;}Q</m> and <m>\convdom\descf S = C\descf\Sigma\descf Q</m>, we have <m>\Sigma\descf P = S{;}\Sigma\descf Q</m>
+            by <m>{\ast}162{\cdot}35</m><!-- XREF: star-162, *162·35 -->. Hence
+            double likeness will subsist if there is a relation <m>S</m> such that
+            <md>
+                S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.} P = S{\dagger}{;}Q.
+            </md>
+        </p>
+        <p>
+            A relation <m>S</m> fulfilling this condition will be called a <em>double correlator</em> of
+            <m>P</m> and <m>Q</m>. Thus two relations <m>P</m> and <m>Q</m> have double likeness when there
+            exists a double correlator of <m>P</m> and <m>Q</m>, <em>i.e.</em> when
+            <md>
+                (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.} P = S{\dagger}{;}Q.
+            </md>
+            A double correlator of <m>P</m> and <m>Q</m> is a relation <m>S</m> which is a correlator of <m>\Sigma\descf P</m>
+            and <m>\Sigma\descf Q</m> and is such that <m>S{\dagger} \upharpoonright C\descf Q</m> is a correlator of <m>P</m> and <m>Q</m>.
+        </p>
+        <p>
+            It will be seen that this definition has the usual analogy to the corresponding
+            definition in cardinals
+            (<xref ref="star-111-01" text="custom"><m>{\ast}111{\cdot}01</m></xref>). The two inverted commas of the
+            cardinal definition are replaced by the semi-colon, and <m>S_{\epsilon}</m> is replaced by <m>S{\dagger}</m>,
+            and <m>s\descf\lambda</m> is replaced by <m>\Sigma\descf Q</m> or <m>C\descf\Sigma\descf Q</m>. The propositions of the present number
+            consist largely of analogues of the propositions of <xref ref="star-111" text="custom"><m>{\ast}111</m></xref>, in accordance with
+            the above substitutions.
+        </p>
+        <p>
+            <!-- PDF 401: a speck is printed above the "ffi" of "difficulty"; not transcribed. -->
+            If it were not for the difficulty of choice among correlators, we could
+            define two relations as having double likeness when they are like relations of
+            like relations, <em>i.e.</em> when, if <m>P</m> and <m>Q</m> are the two relations, they have a correlator
+            <m>S</m> such that, if <m>MSN</m>, then <m>M \mathrel{\mathrm{smor}} N</m>. In this case,
+            <m>S \in P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}</m>.
+            <!-- page 366 (PDF 402) -->
+            Thus we have to consider the relations of the class
+            <m>P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}</m> to the
+            class of double correlators, and we have to consider the relation of the relation
+            <q><m>\exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}</m></q> to the relation of double likeness. The propositions
+            to be proved on this subject in the present number are analogous to the
+            propositions of <xref ref="star-111" text="custom"><m>{\ast}111</m></xref>. But at a later stage
+            (<m>{\ast}251{\cdot}61</m><!-- XREF: *251·61, Volume III, not in this book -->) we shall show that if
+            the field of <m>P</m> consists entirely of relations which generate <em>well-ordered</em> series,
+            then the use of the multiplicative axiom ceases to be necessary in identifying
+            double likeness with the relation <m>\exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}</m>, the reason being
+            that two well-ordered series can never be correlated in more than one way.
+        </p>
+        <p>
+            Our definitions are
+            <md>
+                {\ast}\mathbf{164{\cdot}01}.\quad P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q = (1 \to 1) \cap
+                \overleftarrow{\convdom}\descf C\descf\Sigma\descf Q \cap \hat{S}\,(P = S{\dagger}{;}Q) \qquad \mathrm{Df}
+            </md>
+            <md>
+                {\ast}\mathbf{164{\cdot}02}.\quad \mathrm{smor}\,\mathrm{smor} = \hat{P}\hat{Q}\,(\exists !\, P
+                \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q) \qquad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            The principal propositions of this number are
+            <md>
+                {\ast}\mathbf{164{\cdot}15}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+                S \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf Q \mathrel{.} (S{\dagger}) \upharpoonright C\descf Q \in
+                P \mathrel{\overline{\mathrm{smor}}} Q
+            </md>
+            whence
+            <md>
+                {\ast}\mathbf{164{\cdot}151}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+                \Sigma\descf P \mathrel{\mathrm{smor}} \Sigma\descf Q \mathrel{.} P \mathrel{\mathrm{smor}} Q
+            </md>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{164{\cdot}18}.\quad \vdash : S \upharpoonright C\descf\Sigma\descf Q \in
+                    P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.}
+                    C\descf\Sigma\descf Q \subset \convdom\descf S \mathrel{.} P = S{\dagger}{;}Q
+                </mrow>
+            </md>
+        </p>
+        <p>
+            This is usually the most convenient proposition when a double correlation
+            has to be proved.
+        </p>
+        <p>
+            <m>{\ast}\mathbf{164{\cdot}201{\cdot}211{\cdot}221}.</m> Double likeness is reflexive, symmetrical and transitive.
+            <md>
+                {\ast}\mathbf{164{\cdot}31}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+                S \in (C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf Q) \mathrel{.}
+                P = S{\dagger}{;}Q
+            </md>
+            (Cf. note to <xref ref="star-164-31-note" text="custom"><m>{\ast}164{\cdot}31</m></xref>, below.)
+        </p>
+        <p>
+            We then have a set of propositions
+            (<xref ref="star-164-4" text="custom"><m>{\ast}164{\cdot}4</m></xref> to the end) on the identification
+            of <m>\exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}</m> with double likeness by means of the
+            multiplicative axiom. We have
+            <!-- PDF 402: a speck stands before "of the" in this line; not transcribed. -->
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{164{\cdot}43}.\quad \vdash :\mathrel{.} P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                    S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad \mu = \hat{\lambda}\,\{(\exists N) \mathrel{.} N \in C\descf Q \mathrel{.}
+                    \lambda = (S\descf N) \mathrel{\overline{\mathrm{smor}}} N\} \mathrel{.} \supset :
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad R \in \epsilon_{\Delta}\descf\mu \mathrel{.} \supset \mathrel{.} \dot{s}\descf\mathrm{D}\descf R \in
+                    P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.}
+                    S = (\dot{s}\descf\mathrm{D}\descf R){\dagger} \upharpoonright C\descf Q
+                </mrow>
+            </md>
+        </p>
+        <p>
+            That is to say, given that <m>P</m> and <m>Q</m> are like relations of like mutually
+            exclusive relations, if we can pick out one correlator for each pair of correlated
+            members of <m>C\descf P</m> and <m>C\descf Q</m>, then the sum (<m>\dot{s}</m>) of such selected correlators is a
+            double correlator of <m>P</m> and <m>Q</m>. Hence, observing that if <m>S</m> is a double correlator
+            of <m>P</m> and <m>Q</m>, <m>(S{\dagger}) \upharpoonright C\descf Q \in P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}</m>
+            (<xref ref="star-164-15" text="custom"><m>{\ast}164{\cdot}15</m></xref><xref ref="star-164-16" text="custom"><m>{\cdot}16</m></xref>), we arrive at
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{164{\cdot}45}.\quad \vdash :: \mathrm{Mult\,ax} \mathrel{.} \supset :\mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset : \exists !\, P
+                    \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor} \mathrel{.} \equiv \mathrel{.}
+                    P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q
+                </mrow>
+            </md>
+        </p>
+        <p>
+            From <xref ref="star-164-43" text="custom"><m>{\ast}164{\cdot}43</m></xref> we deduce also
+            <!-- page 367 (PDF 403) -->
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{164{\cdot}46}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \exists !\, P
+                    \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor} \mathrel{.} \supset \mathrel{.}
+                    \Sigma\descf P \mathrel{\mathrm{smor}} \Sigma\descf Q
+                </mrow>
+            </md>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{164{\cdot}48}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : R, S \in
+                    \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.} C\descf R, C\descf S \in
+                    \mathrm{Cl}\descf\mathrm{Nr}\descf P \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad R \mathrel{\mathrm{smor}\,\mathrm{smor}} S \mathrel{.}
+                    \Sigma\descf R \mathrel{\mathrm{smor}} \Sigma\descf S
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> in effect, assuming the multiplicative axiom, if two series (<m>\Sigma\descf R</m> and
+            <m>\Sigma\descf S</m>) can each be divided into <m>\beta</m> sets of <m>\alpha</m> terms (<m>\alpha</m>, <m>\beta</m> being relation-numbers),
+            then the two series are ordinally similar, and the <m>\beta</m> sets in the one case have
+            double similarity with the <m>\beta</m> sets in the other. (Here we have written <m>\alpha</m>, <m>\beta</m>
+            in place of the <m>\mathrm{Nr}\descf P</m> and <m>\mathrm{Nr}\descf Q</m> of the enunciation.)
+        </p>
+        <p>
+            It is by means of the above propositions that ordinal addition and
+            multiplication are connected, as will appear in <xref ref="star-166" text="custom"><m>{\ast}166</m></xref>.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule (printed broken) separates the summary from the propositions. -->
+    <!-- Original: *164·01 -->
     <p>
-        Not yet transcribed (printed pages 365-374).
+        <md xml:id="star-164-01">
+            {\ast}\mathbf{164{\cdot}01}.\quad P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q = (1 \to 1) \cap
+            \overleftarrow{\convdom}\descf C\descf\Sigma\descf Q \cap \hat{S}\,(P = S{\dagger}{;}Q) \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *164·02 -->
+    <p>
+        <md xml:id="star-164-02">
+            {\ast}\mathbf{164{\cdot}02}.\quad \mathrm{smor}\,\mathrm{smor} = \hat{P}\hat{Q}\,(\exists !\, P
+            \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q) \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *164·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-1">
+                &amp; {\ast}\mathbf{164{\cdot}1}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q
+                \mathrel{.} \equiv \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.}
+                P = S{\dagger}{;}Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}164{\cdot}01)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *164·11 -->
+    <p>
+        <md xml:id="star-164-11">
+            {\ast}\mathbf{164{\cdot}11}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.}
+            \exists !\, P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \qquad [({\ast}164{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *164·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-12">
+                &amp; {\ast}\mathbf{164{\cdot}12}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.}
+                (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.}
+                P = S{\dagger}{;}Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}164{\cdot}1{\cdot}11]
+            </mrow>
+        </md>
+        <!-- PDF 403: the dot after "1 → 1" is printed low and comma-like; read as the usual dot. -->
+    </p>
+    <!-- Original: *164·13 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-13">
+                &amp; {\ast}\mathbf{164{\cdot}13}.\quad \vdash : S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.}
+                C\descf\Sigma\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.} (S{\dagger}) \upharpoonright C\descf Q
+                \in 1 \to 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}150{\cdot}152 \mathrel{.} {\ast}162{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·152; star-162, *162·22 -->
+    </p>
+    <!-- Original: *164·131 -->
+    <p>
+        <md xml:id="star-164-131">
+            {\ast}\mathbf{164{\cdot}131}.\quad \vdash : \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.} P = S{\dagger}{;}Q
+            \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf S = C\descf\Sigma\descf P \mathrel{.} \Sigma\descf P = S{;}\Sigma\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}35 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \Sigma\descf P = S{;}\Sigma\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}23 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} C\descf\Sigma\descf P = \mathrm{D}\descf S \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·35; star-150, *150·23 -->
+    </p>
+    <!-- Original: *164·14 -->
+    <p>
+        <md xml:id="star-164-14">
+            {\ast}\mathbf{164{\cdot}14}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            S \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf Q \qquad
+            [{\ast}164{\cdot}1{\cdot}131 \mathrel{.} {\ast}151{\cdot}11]
+        </md>
+        <!-- XREF: star-151, *151·11 -->
+    </p>
+    <p>
+        The two following propositions are required for proving
+        <xref ref="star-164-18" text="custom"><m>{\ast}164{\cdot}18</m></xref>.
+    </p>
+    <!-- Original: *164·141 -->
+    <p>
+        <md xml:id="star-164-141">
+            {\ast}\mathbf{164{\cdot}141}.\quad \vdash : C\descf\Sigma\descf Q \subset \alpha \mathrel{.} \supset \mathrel{.}
+            (T \upharpoonright \alpha){\dagger}{;}Q = T{\dagger}{;}Q \qquad [{\ast}150{\cdot}171 \mathrel{.} {\ast}162{\cdot}22]
+        </md>
+        <!-- XREF: star-150, *150·171; star-162, *162·22 -->
+    </p>
+    <!-- Original: *164·142 -->
+    <p>
+        <md xml:id="star-164-142">
+            {\ast}\mathbf{164{\cdot}142}.\quad \vdash \mathrel{.} (T \upharpoonright C\descf\Sigma\descf Q){\dagger}{;}Q = T{\dagger}{;}Q =
+            \{(T{\dagger}) \upharpoonright C\descf Q\}{;}Q \qquad [{\ast}164{\cdot}141 \mathrel{.} {\ast}150{\cdot}32]
+        </md>
+        <!-- PDF 403: the point of "*150·32" is not visible in the print ("*150 32"); read as *150·32. -->
+        <!-- XREF: star-150, *150·32 -->
+    </p>
+    <!-- Original: *164·143 -->
+    <p>
+        <md xml:id="star-164-143">
+            {\ast}\mathbf{164{\cdot}143}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            (S{\dagger}) \upharpoonright C\descf Q \in P \mathrel{\overline{\mathrm{smor}}} Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1{\cdot}13 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (S{\dagger}) \upharpoonright C\descf Q \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}65 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                \convdom\descf(S{\dagger}) \upharpoonright C\descf Q = C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} {\ast}150{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} P = \{(S{\dagger}) \upharpoonright C\descf Q\}{;}Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·65 (Volume I, not in this book); star-150, *150·32; star-151, *151·11 -->
+    </p>
+    <!-- page 368 (PDF 404) -->
+    <!-- Original: *164·15 -->
+    <p>
+        <md xml:id="star-164-15">
+            {\ast}\mathbf{164{\cdot}15}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+            S \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf Q \mathrel{.} (S{\dagger}) \upharpoonright C\descf Q \in
+            P \mathrel{\overline{\mathrm{smor}}} Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}14{\cdot}143 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                S \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf Q \mathrel{.} (S{\dagger}) \upharpoonright C\descf Q \in
+                P \mathrel{\overline{\mathrm{smor}}} Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf Q \mathrel{.} (S{\dagger}) \upharpoonright
+                C\descf Q \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.}
+                P = \{(S{\dagger}) \upharpoonright C\descf Q\}{;}Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}150{\cdot}32 \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf Q \mathrel{.} (S{\dagger}) \upharpoonright
+                C\descf Q \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11; star-150, *150·32 -->
+    </p>
+    <!-- Original: *164·151 -->
+    <p>
+        <md xml:id="star-164-151">
+            {\ast}\mathbf{164{\cdot}151}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf P \mathrel{\mathrm{smor}} \Sigma\descf Q \mathrel{.} P \mathrel{\mathrm{smor}} Q \qquad
+            [{\ast}164{\cdot}15{\cdot}11]
+        </md>
+    </p>
+    <!-- Original: *164·16 -->
+    <p>
+        <md xml:id="star-164-16">
+            {\ast}\mathbf{164{\cdot}16}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            (S{\dagger}) \upharpoonright C\descf Q \mathrel{\dot{\subset}} \mathrm{smor}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}101 \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash :
+                M \,\{(S{\dagger}) \upharpoonright C\descf Q\}\, N \mathrel{.} \equiv \mathrel{.} N \in C\descf Q \mathrel{.}
+                M = S{;}N \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : S \in 1 \to 1 : N \in C\descf Q \mathrel{.} \supset_{N} \mathrel{.}
+                C\descf N \subset \convdom\descf S :
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}23] &amp; \qquad\qquad\qquad \supset : N \in C\descf Q \mathrel{.} M = S{;}N \mathrel{.}
+                \supset_{M, N} \mathrel{.} M \mathrel{\mathrm{smor}} N
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad \supset : M \,\{(S{\dagger}) \upharpoonright C\descf Q\}\, N \mathrel{.}
+                \supset_{M, N} \mathrel{.} M \mathrel{\mathrm{smor}} N :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- PDF 404: the point of "*164·1" in the second line is faint ("*164 1"); read as *164·1. -->
+        <!-- XREF: *35·101 (Volume I, not in this book); star-150, *150·1; star-162, *162·22; star-151, *151·23 -->
+    </p>
+    <!-- Original: *164·17 -->
+    <p>
+        <md xml:id="star-164-17">
+            {\ast}\mathbf{164{\cdot}17}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            \exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor} \qquad
+            [{\ast}164{\cdot}143{\cdot}16]
+        </md>
+    </p>
+    <p>
+        This proposition states that when <m>P</m> and <m>Q</m> have double likeness, there is
+        a correlator of <m>P</m> and <m>Q</m> which couples like with like relations; <em>i.e.</em> if <m>S</m> is the
+        correlator, then, if <m>MSN</m>, <m>M</m> and <m>N</m> are ordinally similar. The converse of
+        this proposition, namely, that if <m>P</m> and <m>Q</m> have a correlator which couples
+        ordinally similar relations, then <m>P</m> and <m>Q</m> have double likeness, can be proved
+        if the multiplicative axiom is assumed, but not otherwise, except in special
+        cases, such as that of well-ordered series.
+    </p>
+    <p>
+        The following proposition is used frequently, owing to the fact that, in the
+        cases we are concerned with, double correlators generally have the form
+        <m>S \upharpoonright C\descf\Sigma\descf Q</m>, where <m>S</m> is some relation for which we have
+        <m>(y) \mathrel{.} \mathrm{E}!\, S\descf y</m>.
+    </p>
+    <!-- Original: *164·18 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-18">
+                &amp; {\ast}\mathbf{164{\cdot}18}.\quad \vdash : S \upharpoonright C\descf\Sigma\descf Q \in
+                P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.}
+                C\descf\Sigma\descf Q \subset \convdom\descf S \mathrel{.} P = S{\dagger}{;}Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}64 \mathrel{.} {\ast}22{\cdot}621 \mathrel{.} \supset \vdash :
+                \convdom\descf(S \upharpoonright C\descf\Sigma\descf Q) = C\descf\Sigma\descf Q \mathrel{.} \equiv \mathrel{.}
+                C\descf\Sigma\descf Q \subset \convdom\descf S \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}142 \mathrel{.} \qquad \supset \vdash :
+                P = (S \upharpoonright C\descf\Sigma\descf Q){\dagger}{;}Q \mathrel{.} \equiv \mathrel{.} P = S{\dagger}{;}Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \qquad \supset \vdash : S \upharpoonright C\descf\Sigma\descf Q
+                \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.}
+                \convdom\descf(S \upharpoonright C\descf\Sigma\descf Q) = C\descf\Sigma\descf Q \mathrel{.}
+                P = (S \upharpoonright C\descf\Sigma\descf Q){\dagger}{;}Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·64, *22·621 (Volume I, not in this book) -->
+    </p>
+    <!-- page 369 (PDF 405) -->
+    <!-- Original: *164·181 -->
+    <p>
+        <md xml:id="star-164-181">
+            {\ast}\mathbf{164{\cdot}181}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.}
+            (\exists S) \mathrel{.} S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.}
+            C\descf\Sigma\descf Q \subset \convdom\descf S \mathrel{.} P = S{\dagger}{;}Q
+        </md>
+        <!-- PDF 405: a small dot is printed at the foot of the space between "C‘Σ‘Q" and "⊂"; a stray mark, not transcribed. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}66 \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.} C\descf\Sigma\descf Q \subset \convdom\descf S
+                \mathrel{.} P = S{\dagger}{;}Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}164{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} (\exists S) \mathrel{.}
+                S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.} C\descf\Sigma\descf Q \subset \convdom\descf S
+                \mathrel{.} P = S{\dagger}{;}Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}18{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : (\exists S) \mathrel{.} S \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.}
+                C\descf\Sigma\descf Q \subset \convdom\descf S \mathrel{.} P = S{\dagger}{;}Q \mathrel{.} \supset \mathrel{.}
+                P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·66 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following propositions are concerned in proving that double likeness is
+        reflexive, symmetrical, and transitive.
+    </p>
+    <!-- Original: *164·2 -->
+    <p>
+        <md xml:id="star-164-2">
+            {\ast}\mathbf{164{\cdot}2}.\quad \vdash \mathrel{.} I \upharpoonright C\descf\Sigma\descf P \in
+            P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}121 \mathrel{.} \supset \vdash \mathrel{.} I \upharpoonright C\descf\Sigma\descf P
+                \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf P \mathrel{.} I \upharpoonright C\descf P \in
+                P \mathrel{\overline{\mathrm{smor}}} P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}101 \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : M \,\{(I \upharpoonright C\descf\Sigma\descf P){\dagger} \upharpoonright C\descf P\}\, N \mathrel{.}
+                \equiv \mathrel{.} N \in C\descf P \mathrel{.} M = (I \upharpoonright C\descf\Sigma\descf P){;}N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}33 \mathrel{.} {\ast}162{\cdot}22] &amp; \qquad\qquad \equiv \mathrel{.} N \in C\descf P \mathrel{.}
+                M = I{;}N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}53] &amp; \qquad\qquad \equiv \mathrel{.} M \mathrel{(I \upharpoonright C\descf P)} N \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} I \upharpoonright C\descf\Sigma\descf P
+                \in \Sigma\descf P \mathrel{\overline{\mathrm{smor}}} \Sigma\descf P \mathrel{.}
+                (I \upharpoonright C\descf\Sigma\descf P){\dagger} \upharpoonright C\descf P \in
+                P \mathrel{\overline{\mathrm{smor}}} P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}164{\cdot}15] &amp; \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·121; *35·101 (Volume I, not in this book); star-150, *150·1, *150·33, *150·53; star-162, *162·22 -->
+    </p>
+    <!-- Original: *164·201 -->
+    <p>
+        <md xml:id="star-164-201">
+            {\ast}\mathbf{164{\cdot}201}.\quad \vdash \mathrel{.} P \mathrel{\mathrm{smor}\,\mathrm{smor}} P \qquad
+            [{\ast}164{\cdot}2{\cdot}11]
+        </md>
+        <!-- PDF 405: the point of the number is not visible in the print ("*164 201"). -->
+    </p>
+    <!-- Original: *164·21 -->
+    <p>
+        <md xml:id="star-164-21">
+            {\ast}\mathbf{164{\cdot}21}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+            \breve{S} \in Q \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} {\ast}71{\cdot}212 \mathrel{.} \supset \vdash :
+                S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} \breve{S} \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}131{\cdot}1 \mathrel{.} \qquad \supset \vdash :
+                S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                \convdom\descf\breve{S} = C\descf\Sigma\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}94 \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.}
+                \supset \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                Q = \breve{S}{\dagger}{;}P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \supset \vdash :
+                S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                \breve{S} \in Q \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \frac{\breve{S}, Q, P}{S, P, Q} \mathrel{.} \qquad \supset \vdash :
+                \breve{S} \in Q \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} P \mathrel{.} \supset \mathrel{.}
+                S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·212 (Volume I, not in this book); star-150, *150·94; star-162, *162·22 -->
+    </p>
+    <!-- Original: *164·211 -->
+    <p>
+        <md xml:id="star-164-211">
+            {\ast}\mathbf{164{\cdot}211}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.}
+            Q \mathrel{\mathrm{smor}\,\mathrm{smor}} P \qquad [{\ast}164{\cdot}21{\cdot}11]
+        </md>
+    </p>
+    <!-- Original: *164·22 -->
+    <p>
+        <md xml:id="star-164-22">
+            {\ast}\mathbf{164{\cdot}22}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.}
+            T \in Q \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} R \mathrel{.} \supset \mathrel{.}
+            S \mathbin{|} T \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} R
+        </md>
+        <!-- PDF 405: the point of the number is not visible in the print ("*164 22"). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                S, T \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}252] &amp; \qquad\qquad\qquad \supset \mathrel{.} S \mathbin{|} T \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1{\cdot}131 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \convdom\descf S = C\descf\Sigma\descf Q \mathrel{.} \mathrm{D}\descf T = C\descf\Sigma\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}323] &amp; \qquad\qquad\qquad \supset \mathrel{.} \convdom\descf(S \mathbin{|} T) = \convdom\descf T \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}164{\cdot}1] &amp; \qquad\qquad\qquad \supset \mathrel{.} \convdom\descf(S \mathbin{|} T) = C\descf\Sigma\descf R \tag{2}
+            </mrow>
+            <!-- page 370 (PDF 406) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}13{\cdot}14 \mathrel{.} \supset \vdash \mathrel{.}
+                (S \mathbin{|} T){\dagger}{;}R = S{\dagger}{;}T{\dagger}{;}R \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                T{\dagger}{;}R = Q \mathrel{.} S{\dagger}{;}Q = P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (S \mathbin{|} T){\dagger}{;}R = P \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·252, *37·323 (Volume I, not in this book); star-150, *150·13, *150·14 -->
+    </p>
+    <!-- Original: *164·221 -->
+    <p>
+        <md xml:id="star-164-221">
+            {\ast}\mathbf{164{\cdot}221}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.}
+            Q \mathrel{\mathrm{smor}\,\mathrm{smor}} R \mathrel{.} \supset \mathrel{.} P \mathrel{\mathrm{smor}\,\mathrm{smor}} R \qquad
+            [{\ast}164{\cdot}22{\cdot}11]
+        </md>
+    </p>
+    <!-- Original: *164·23 -->
+    <p>
+        <md xml:id="star-164-23">
+            {\ast}\mathbf{164{\cdot}23}.\quad \vdash :\mathrel{.} P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset :
+            P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} Q \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}12 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                (\exists T) \mathrel{.} T \in 1 \to 1 \mathrel{.} \convdom\descf T = C\descf\Sigma\descf Q \mathrel{.}
+                P = T{\dagger}{;}Q :
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}3] &amp; \qquad\qquad\qquad \supset : Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+                P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}164{\cdot}211 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} Q \in \mathrm{Rel}^2\,\mathrm{excl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-163, *163·3 -->
+    </p>
+    <!-- Original: *164·3 -->
+    <p>
+        <md xml:id="star-164-3">
+            {\ast}\mathbf{164{\cdot}3}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            S \in (C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf Q)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = s\descf C\pldescf C\descf Q \mathrel{.}
+                P = S{\dagger}{;}Q \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}931] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\pldescf C\descf P =
+                S_{\epsilon}\pldescf C\pldescf C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}111{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- PDF 406: line (1) ends with a full stop before the label, as printed. -->
+        <!-- XREF: star-162, *162·22; star-150, *150·931; star-111, *111·1 -->
+    </p>
+    <!-- Original: *164·301 -->
+    <p>
+        <md xml:id="star-164-301">
+            {\ast}\mathbf{164{\cdot}301}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            C\pldescf C\descf P \mathrel{\mathrm{sm}\,\mathrm{sm}} C\pldescf C\descf Q \qquad
+            [{\ast}164{\cdot}3{\cdot}11 \mathrel{.} {\ast}111{\cdot}4]
+        </md>
+        <!-- XREF: star-111, *111·4 -->
+    </p>
+    <!-- Original: *164·31 -->
+    <p>
+        <md xml:id="star-164-31">
+            {\ast}\mathbf{164{\cdot}31}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \equiv \mathrel{.}
+            S \in (C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf Q) \mathrel{.}
+            P = S{\dagger}{;}Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}3{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                S \in (C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf Q) \mathrel{.}
+                P = S{\dagger}{;}Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}111{\cdot}1 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in (C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf Q)
+                \mathrel{.} \supset \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf\Sigma\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \mathrm{Fact} \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in (C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf Q)
+                \mathrel{.} P = S{\dagger}{;}Q \mathrel{.} \supset \mathrel{.}
+                S \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-111, *111·1; star-162, *162·22 -->
+    </p>
+    <p xml:id="star-164-31-note">
+        This proposition has the merit of reducing the ordinal element in double
+        likeness to a minimum. The proof of
+        <md>
+            S \in (C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf Q)
+        </md>
+        is a cardinal problem, and what has to be added for ordinal purposes is merely
+        <md>
+            P = S{\dagger}{;}Q.
+        </md>
+    </p>
+    <!-- Original: *164·32 -->
+    <p>
+        <md xml:id="star-164-32">
+            {\ast}\mathbf{164{\cdot}32}.\quad \vdash \mathrel{.} \dot{\Lambda} \in (\dot{\Lambda}
+            \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} \dot{\Lambda}) \mathrel{.}
+            \dot{\Lambda} \mathrel{\mathrm{smor}\,\mathrm{smor}} \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        In this proposition, the various <m>\dot{\Lambda}</m>'s need not be of the same type. Hence
+        <q><m>\dot{\Lambda} \mathrel{\mathrm{smor}\,\mathrm{smor}} \dot{\Lambda}</m></q> is not an immediate consequence of
+        <xref ref="star-164-201" text="custom"><m>{\ast}164{\cdot}201</m></xref>.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}1 \mathrel{.} {\ast}162{\cdot}4 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                \dot{\Lambda} \in 1 \to 1 \mathrel{.} \convdom\descf\dot{\Lambda} = C\descf\Sigma\descf\dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}42 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                \dot{\Lambda} = \dot{\Lambda}{;}\dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                \dot{\Lambda} \in (\dot{\Lambda} \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} \dot{\Lambda}) \mathrel{.} \tag{3}
+            </mrow>
+            <mrow>
+                [{\ast}164{\cdot}11] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                \dot{\Lambda} \mathrel{\mathrm{smor}\,\mathrm{smor}} \dot{\Lambda} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *72·1 (Volume I, not in this book); star-162, *162·4; star-150, *150·42 -->
+    </p>
+    <!-- page 371 (PDF 407) -->
+    <!-- Original: *164·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-33">
+                &amp; {\ast}\mathbf{164{\cdot}33}.\quad \vdash : M \in P \mathrel{\overline{\mathrm{smor}}} R \mathrel{.}
+                N \in Q \mathrel{\overline{\mathrm{smor}}} S \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.}
+                C\descf R \cap C\descf S = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad M \mathbin{\dot{\cup}} N \in (P \mathbin{\downarrow} Q)
+                \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} (R \mathbin{\downarrow} S)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}47 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                M \mathbin{\dot{\cup}} N \in (P \crossup Q) \mathrel{\overline{\mathrm{smor}}} (R \crossup S) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}3 \mathrel{.} {\ast}151{\cdot}11] &amp; \qquad\qquad \supset \mathrel{.} M \mathbin{\dot{\cup}} N \in 1 \to 1
+                \mathrel{.} \convdom\descf(M \mathbin{\dot{\cup}} N) = C\descf\Sigma\descf(R \mathbin{\downarrow} S) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}32 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (M \mathbin{\dot{\cup}} N){;}R = \{(M \mathbin{\dot{\cup}} N) \upharpoonright C\descf R\}{;}R
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}644 \mathrel{.} {\ast}150{\cdot}32] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = M{;}R
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = P \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (M \mathbin{\dot{\cup}} N){;}S = Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}71{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (M \mathbin{\dot{\cup}} N){\dagger}{;}(R \mathbin{\downarrow} S) = \{(M \mathbin{\dot{\cup}} N){;}R\} \mathbin{\downarrow}
+                \{(M \mathbin{\dot{\cup}} N){;}S\}
+            </mrow>
+            <mrow>
+                [(2) \mathrel{.} (3)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = P \mathbin{\downarrow} Q \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-160, *160·47; star-162, *162·3; star-151, *151·11; star-150, *150·32, *150·71, *150·1; *35·644 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *164·34 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-34">
+                &amp; {\ast}\mathbf{164{\cdot}34}.\quad \vdash : P \mathrel{\mathrm{smor}} R \mathrel{.} Q \mathrel{\mathrm{smor}} S \mathrel{.}
+                C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \mathbin{\downarrow} Q
+                \mathrel{\mathrm{smor}\,\mathrm{smor}} R \mathbin{\downarrow} S
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}164{\cdot}33{\cdot}11 \mathrel{.} {\ast}151{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·12 -->
+    </p>
+    <p>
+        The following propositions are concerned in showing that, if <m>P</m> and <m>Q</m> are
+        like relations, and the correlator of <m>P</m> and <m>Q</m> is contained in likeness (<em>i.e.</em>
+        correlates relations which have the relation of likeness), a correlator being
+        given for each pair of relations coupled by the correlator of <m>P</m> and <m>Q</m>, then
+        the logical sum of such correlators is a double correlator of <m>P</m> and <m>Q</m>, provided
+        <m>P</m> and <m>Q</m> are relations of mutually exclusive relations. That is, assuming <m>S</m>
+        to be the correlator of <m>P</m> and <m>Q</m>, and assuming that <m>S\descf N \mathrel{\mathrm{smor}} N</m> whenever
+        <m>N \in C\descf Q</m>, let it be possible to choose one correlator out of the class of correlators
+        <m>(S\descf N) \mathrel{\overline{\mathrm{smor}}} N</m>, for every <m>N</m> which belongs to <m>C\descf Q</m>. That is, assume that
+        it is possible to make a selection from the class of classes of correlators.
+        If <m>\mu</m> is such a selection, then <m>\dot{s}\descf\mu</m> will be a double correlator of <m>P</m> and <m>Q</m>, if
+        <m>P, Q \in \mathrm{Rel}^2\,\mathrm{excl}</m>.
+    </p>
+    <p>
+        The following propositions, down to
+        <xref ref="star-164-421" text="custom"><m>{\ast}164{\cdot}421</m></xref>, are lemmas for
+        <xref ref="star-164-43" text="custom"><m>{\ast}164{\cdot}43</m></xref>.
+    </p>
+    <!-- Original: *164·4 -->
+    <p>
+        <md xml:id="star-164-4">
+            {\ast}\mathbf{164{\cdot}4}.\quad \vdash :\mathrel{.} N \in C\descf Q \mathrel{.} \supset_{N} \mathrel{.} R\descf N \in
+            (S\descf N) \mathrel{\overline{\mathrm{smor}}} N : \supset \mathrel{.}
+            \convdom\descf\dot{s}\descf R\pldescf C\descf Q = C\descf\Sigma\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}44 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                \convdom\descf\dot{s}\descf R\pldescf C\descf Q = s\descf\convdom\pldescf R\pldescf C\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                N \in C\descf Q \mathrel{.} \supset \mathrel{.} \convdom\descf R\descf N = C\descf N :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}68] &amp; \qquad\qquad\qquad \supset : \convdom\pldescf R\pldescf C\descf Q = C\pldescf C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \convdom\descf\dot{s}\descf R\pldescf C\descf Q = s\descf C\pldescf C\descf Q
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad = C\descf\Sigma\descf Q : \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *41·44, *37·68 (Volume I, not in this book); star-151, *151·11; star-162, *162·22 -->
+    </p>
+    <!-- Original: *164·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-41">
+                &amp; {\ast}\mathbf{164{\cdot}41}.\quad \vdash :\mathrel{.} Q \in \mathrm{Rel}^2\,\mathrm{excl} : N \in C\descf Q
+                \mathrel{.} \supset_{N} \mathrel{.} R\descf N \in (S\descf N) \mathrel{\overline{\mathrm{smor}}} N : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \dot{s}\descf R\pldescf C\descf Q \in 1 \to \mathrm{Cls}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                M, N \in C\descf Q \mathrel{.} \exists !\, \convdom\descf R\descf M \cap \convdom\descf R\descf N \mathrel{.}
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \exists !\, C\descf M \cap C\descf N \mathrel{.}
+            </mrow>
+            <!-- page 372 (PDF 408) -->
+            <mrow>
+                [{\ast}163{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} M = N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} R\descf M = R\descf N \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                M \in C\descf Q \mathrel{.} \supset \mathrel{.} R\descf M \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}72{\cdot}32 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11; star-163, *163·11; *30·37, *72·32 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *164·411 -->
+    <p>
+        <md xml:id="star-164-411">
+            {\ast}\mathbf{164{\cdot}411}.\quad \vdash : S{;}Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+            S \upharpoonright C\descf Q \in 1 \to 1 \mathrel{.} \mathrm{Hp}\,{\ast}164{\cdot}4 \mathrel{.} \supset \mathrel{.}
+            \dot{s}\descf R\pldescf C\descf Q \in \mathrm{Cls} \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                M, N \in C\descf Q \mathrel{.} \exists !\, \mathrm{D}\descf R\descf M \cap \mathrm{D}\descf R\descf N \mathrel{.}
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \exists !\, C\descf S\descf M \cap C\descf S\descf N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}11 \mathrel{.} {\ast}150{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                S\descf M = S\descf N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}532] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} M = N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} R\descf M = R\descf N \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                M \in C\descf Q \mathrel{.} \supset \mathrel{.} R\descf M \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}72{\cdot}321 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11; star-163, *163·11; star-150, *150·22; *71·532, *30·37, *72·321 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *164·412 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-412">
+                &amp; {\ast}\mathbf{164{\cdot}412}.\quad \vdash :\mathrel{.} S{;}Q, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                S \upharpoonright C\descf Q \in 1 \to 1 :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad N \in C\descf Q \mathrel{.} \supset_{N} \mathrel{.} R\descf N \in
+                (S\descf N) \mathrel{\overline{\mathrm{smor}}} N : \supset \mathrel{.} \dot{s}\descf R\pldescf C\descf Q \in 1 \to 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}164{\cdot}41{\cdot}411]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *164·413 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-413">
+                &amp; {\ast}\mathbf{164{\cdot}413}.\quad \vdash :\mathrel{.} \mathrm{Hp}\,{\ast}164{\cdot}41 \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad N \in C\descf Q \mathrel{.} \supset \mathrel{.} R\descf N =
+                (\dot{s}\descf R\pldescf C\descf Q) \upharpoonright C\descf N \mathrel{.}
+                S\descf N = (\dot{s}\descf R\pldescf C\descf Q){;}N
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- PDF 408: a speck stands in the margin before "Dem."; not transcribed. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}13 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} N \in C\descf Q
+                \mathrel{.} \supset \mathrel{.} R\descf N \mathrel{\dot{\subset}} \dot{s}\descf R\pldescf C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}92 \mathrel{.} {\ast}164{\cdot}41] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} R\descf N =
+                (\dot{s}\descf R\pldescf C\descf Q) \upharpoonright \convdom\descf R\descf N
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}11 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = (\dot{s}\descf R\pldescf C\descf Q) \upharpoonright C\descf N \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} N \in C\descf Q
+                \mathrel{.} \supset \mathrel{.} S\descf N = (R\descf N){;}N
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}150{\cdot}32] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = (\dot{s}\descf R\pldescf C\descf Q){;}N \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *41·13, *72·92 (Volume I, not in this book); star-151, *151·11; star-150, *150·32 -->
+    </p>
+    <!-- Original: *164·414 -->
+    <p>
+        <md xml:id="star-164-414">
+            {\ast}\mathbf{164{\cdot}414}.\quad \vdash : \mathrm{Hp}\,{\ast}164{\cdot}41 \mathrel{.} \supset \mathrel{.}
+            S{;}Q = (\dot{s}\descf R\pldescf C\descf Q){\dagger}{;}Q \qquad
+            [{\ast}164{\cdot}413 \mathrel{.} {\ast}150{\cdot}1{\cdot}35]
+        </md>
+        <!-- XREF: star-150, *150·1, *150·35 -->
+    </p>
+    <!-- Original: *164·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-42">
+                &amp; {\ast}\mathbf{164{\cdot}42}.\quad \vdash :\mathrel{.} Q, S{;}Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                S \upharpoonright C\descf Q \in 1 \to 1 :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad N \in C\descf Q \mathrel{.} \supset_{N} \mathrel{.} R\descf N \in
+                (S\descf N) \mathrel{\overline{\mathrm{smor}}} N : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \dot{s}\descf R\pldescf C\descf Q \in (S{;}Q)
+                \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \qquad
+                [{\ast}164{\cdot}4{\cdot}412{\cdot}414{\cdot}1]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *164·421 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-421">
+                &amp; {\ast}\mathbf{164{\cdot}421}.\quad \vdash :\mathrel{.} P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                S \upharpoonright C\descf Q \in P \mathrel{\overline{\mathrm{smor}}} Q :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad N \in C\descf Q \mathrel{.} \supset_{N} \mathrel{.} R\descf N \in
+                (S\descf N) \mathrel{\overline{\mathrm{smor}}} N : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \dot{s}\descf R\pldescf C\descf Q \in
+                P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \qquad [{\ast}164{\cdot}42]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following proposition, besides being used in proving all subsequent
+        propositions of this number (except
+        <xref ref="star-164-432" text="custom"><m>{\ast}164{\cdot}432</m></xref><xref ref="star-164-433" text="custom"><m>{\cdot}433</m></xref>,
+        which are mere lemmas for
+        <xref ref="star-164-44" text="custom"><m>{\ast}164{\cdot}44</m></xref>), is used in
+        <m>{\ast}251{\cdot}6</m><!-- XREF: *251·6, Volume III, not in this book -->, in the theory of ordinal numbers.
+    </p>
+    <!-- page 373 (PDF 409) -->
+    <!-- Original: *164·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-43">
+                &amp; {\ast}\mathbf{164{\cdot}43}.\quad \vdash :\mathrel{.} P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mu = \hat{\lambda}\,\{(\exists N) \mathrel{.} N \in C\descf Q \mathrel{.}
+                \lambda = (S\descf N) \mathrel{\overline{\mathrm{smor}}} N\} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R \in \epsilon_{\Delta}\descf\mu \mathrel{.} \supset \mathrel{.} \dot{s}\descf\mathrm{D}\descf R \in
+                P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.}
+                S = (\dot{s}\descf\mathrm{D}\descf R){\dagger} \upharpoonright C\descf Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}2{\cdot}22 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                R \in \epsilon_{\Delta}\descf\mu \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad N \in C\descf Q \mathrel{.} \supset \mathrel{.}
+                R\descf\{(S\descf N) \mathrel{\overline{\mathrm{smor}}} N\} \in (S\descf N) \mathrel{\overline{\mathrm{smor}}} N :
+                \dot{s}\descf\mathrm{D}\descf R = R\pldescf\mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}\,(1) \mathrel{.}
+                T = \hat{\lambda}\hat{N}\,\{N \in C\descf Q \mathrel{.} \lambda = (S\descf N) \mathrel{\overline{\mathrm{smor}}} N\}
+                \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad N \in C\descf Q \mathrel{.} \supset \mathrel{.} R\descf T\descf N \in
+                (S\descf N) \mathrel{\overline{\mathrm{smor}}} N : \dot{s}\descf\mathrm{D}\descf R = R\pldescf T\pldescf C\descf Q :
+                \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \left[{\ast}164{\cdot}42 \frac{R \mathbin{|} T}{R}\right] \supset : \dot{s}\descf\mathrm{D}\descf R \in
+                P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}164{\cdot}413 \frac{R \mathbin{|} T}{R} \mathrel{.} {\ast}151{\cdot}11
+                \mathrel{.} {\ast}35{\cdot}71 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.}
+                S = (\dot{s}\descf\mathrm{D}\descf R){\dagger} \upharpoonright C\descf Q \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *83·2, *83·22, *35·71 (Volume I, not in this book); star-151, *151·11 -->
+    </p>
+    <!-- Original: *164·431 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-431">
+                &amp; {\ast}\mathbf{164{\cdot}431}.\quad \vdash :\mathrel{.} P, Q \in \mathrm{Rel}^2\,\mathrm{excl} : (\exists S) \mathrel{.}
+                S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \exists !\, \epsilon_{\Delta}\descf\hat{\lambda}\,\{(\exists N) \mathrel{.} N \in C\descf Q \mathrel{.}
+                \lambda = (S\descf N) \mathrel{\overline{\mathrm{smor}}} N\} : \supset \mathrel{.} P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}163{\cdot}43{\cdot}11]
+            </mrow>
+        </md>
+        <!-- PDF 409: the subscript Δ of ε_Δ is broken in the print (it shows as an open angle); read as Δ, as everywhere else. -->
+        <!-- XREF: star-163, *163·43 -->
+    </p>
+    <!-- Original: *164·432 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-432">
+                &amp; {\ast}\mathbf{164{\cdot}432}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \Lambda \mathrel{\sim\in} \hat{\lambda}\,\{(\exists N) \mathrel{.}
+                N \in C\descf Q \mathrel{.} \lambda = (S\descf N) \mathrel{\overline{\mathrm{smor}}} N\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                N \in C\descf Q \mathrel{.} \supset \mathrel{.} N \in \convdom\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}31] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (S\descf N) \mathrel{S} N \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (S\descf N) \mathrel{\mathrm{smor}} N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, (S\descf N)
+                \mathrel{\overline{\mathrm{smor}}} N :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11, *151·12; *71·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *164·433 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-433">
+                &amp; {\ast}\mathbf{164{\cdot}433}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : S \in
+                P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \exists !\, \epsilon_{\Delta}\descf\hat{\lambda}\,\{(\exists N) \mathrel{.}
+                N \in C\descf Q \mathrel{.} \lambda = (S\descf N) \mathrel{\overline{\mathrm{smor}}} N\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}164{\cdot}432 \mathrel{.} {\ast}88{\cdot}37]
+            </mrow>
+        </md>
+        <!-- PDF 409: a speck stands above the "⊃" that ends the first line; not transcribed. -->
+        <!-- XREF: *88·37 (Volume I, not in this book) -->
+    </p>
+    <p>
+        All the remaining propositions of the number are important.
+    </p>
+    <!-- Original: *164·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-44">
+                &amp; {\ast}\mathbf{164{\cdot}44}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : P, Q \in
+                \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap
+                \mathrm{Rl}\descf\mathrm{smor} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q
+                \qquad [{\ast}164{\cdot}433{\cdot}431]
+            </mrow>
+        </md>
+        <!-- PDF 409: the last letter of "excl" is broken in the print (it looks like "exc!"); read as excl. -->
+    </p>
+    <!-- Original: *164·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-45">
+                &amp; {\ast}\mathbf{164{\cdot}45}.\quad \vdash :: \mathrm{Mult\,ax} \mathrel{.} \supset :\mathrel{.} P, Q \in
+                \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}
+                \mathrel{.} \equiv \mathrel{.} P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \qquad [{\ast}164{\cdot}44{\cdot}17]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *164·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-46">
+                &amp; {\ast}\mathbf{164{\cdot}46}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : P, Q \in
+                \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap
+                \mathrm{Rl}\descf\mathrm{smor} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Sigma\descf P \mathrel{\mathrm{smor}} \Sigma\descf Q
+                \qquad [{\ast}164{\cdot}44{\cdot}151]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 374 (PDF 410) -->
+    <!-- Original: *164·47 -->
+    <p>
+        <md xml:id="star-164-47">
+            {\ast}\mathbf{164{\cdot}47}.\quad \vdash : R, S \in \mathrm{Nr}\descf Q \mathrel{.} C\descf R, C\descf S \in
+            \mathrm{Cl}\descf\mathrm{Nr}\descf P \mathrel{.} \supset \mathrel{.} \exists !\, R \mathrel{\overline{\mathrm{smor}}} S \cap
+            \mathrm{Rl}\descf\mathrm{smor}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}5{\cdot}4 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                R \mathrel{\mathrm{smor}} S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}12] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, R \mathrel{\overline{\mathrm{smor}}} S \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}60{\cdot}2 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                M \in C\descf R \mathrel{.} N \in C\descf S \mathrel{.} \supset \mathrel{.} M, N \in \mathrm{Nr}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}5{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                M \mathrel{\mathrm{smor}} N \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}1{\cdot}131 \mathrel{.} \supset \vdash :\mathrel{.} T \in
+                R \mathrel{\overline{\mathrm{smor}}} S \mathrel{.} \supset : MTN \mathrel{.} \supset \mathrel{.} M \in C\descf R
+                \mathrel{.} N \in C\descf S \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                T \in R \mathrel{\overline{\mathrm{smor}}} S \mathrel{.} \supset \mathrel{.} T \mathrel{\dot{\subset}} \mathrm{smor} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·5, *152·4; star-151, *151·12, *151·1, *151·131; *60·2 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *164·48 -->
+    <p>
+        <md>
+            <mrow xml:id="star-164-48">
+                &amp; {\ast}\mathbf{164{\cdot}48}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : R, S \in
+                \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.} C\descf R, C\descf S \in
+                \mathrm{Cl}\descf\mathrm{Nr}\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad R \mathrel{\mathrm{smor}\,\mathrm{smor}} S \mathrel{.}
+                \Sigma\descf R \mathrel{\mathrm{smor}} \Sigma\descf S \qquad [{\ast}164{\cdot}47{\cdot}44{\cdot}46]
+            </mrow>
+        </md>
     </p>
 </chapter>
