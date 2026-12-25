@@ -33,6 +33,7 @@
             \newcommand{\addtermr}{\mathbin{\rightarrow\mkern-10.25mu{\scriptstyle |}\mkern7.75mu}}
             \newcommand{\addterml}{\mathbin{\leftarrow\mkern-10.25mu{\scriptstyle |}\mkern7.75mu}}
             \newcommand{\rdown}{\mathbin{\underset{.,}{\downarrow}}}
+            \newcommand{\arcrdown}{\mathord{\overset{\frown}{\underset{.,}{\downarrow}}}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
