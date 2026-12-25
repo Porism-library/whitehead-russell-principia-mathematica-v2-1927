@@ -1,0 +1,10 @@
+entry: star-112
+decisions:
+  - pdf_page: 135
+    where: "*112·341 (the only \\sim in the entry)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'β ∼ε κ': Principia's tilde of negation before the membership ε. The file gives \\mathrel{\\sim\\in}, the same form star-101 to star-115 use. Nothing else could be meant by the glyph. If the maintainers want it stated, conventions.md could add a line for ∼ (negation, written \\sim)."
+summary: "The Claude reviewer found nothing on PDF 129-136. The one check finding, the \\sim in *112·341, matches the scan (∼ε, negated membership) and is rejected. The transcription is unchanged."

@@ -2,7 +2,1210 @@
 <!-- Original: *112. The arithmetical sum of a class of classes -->
 <chapter xml:id="star-112" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The arithmetical sum of a class of classes</title>
+    <!-- page 93 (PDF 129) -->
+    <!-- The heading is printed "*112. THE ARITHMETICAL SUM OF A CLASS OF CLASSES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-112-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; each display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation of this entry: the sign of *85·5 printed as a down arrow with a short bar at its head, in -->
+    <!-- "ε⤓α", "ε⤓“κ", is \bardownarrow (an overlined \downarrow); the arrow of *55 (x ↓ α, ↓ α“α) is \downarrow. -->
+    <!-- Membership used as a relation (ε⤓, ε ↾ λ, T_ε, ε_Δ) is {\in}, per conventions.md.  The triple inverted -->
+    <!-- comma (R‘‘‘κ) is \trdescf.  The dotted inclusion of relations (S ⊂̇ sm) is \dot{\subset}.  "≠" (printed as = -->
+    <!-- with a stroke) is \neq; "∼ε" is \mathrel{\sim\in}, as in the other entries. -->
+
+    <paragraphs xml:id="star-112-summary">
+        <title>Summary of <m>{\ast}112</m></title>
+        <p>
+            In this number, we return to the arithmetical operations. The definition of addition in
+            <xref ref="star-110" text="custom"><m>{\ast}110</m></xref> was only applicable to a finite
+            number of summands, because the summands had to be enumerated. In the present number, we
+            define the arithmetical sum of a class of classes, so that the summands are given as the
+            members of a class, and do not require to be enumerated. Hence the definition in this number
+            is as applicable to an infinite number of summands as to a finite number.
+        </p>
+        <p>
+            If <m>\kappa</m> is a class of mutually exclusive classes, the number of
+            <m>s\descf\kappa</m> will be the sum of the numbers of members of <m>\kappa</m>;
+            <em>i.e.</em> if we write <q><m>\Sigma\mathrm{Nc}\descf\kappa</m></q> for the sum of the
+            numbers of members of <m>\kappa</m>,
+            <md>
+                \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nc}\descf s\descf\kappa = \Sigma\mathrm{Nc}\descf\kappa.
+            </md>
+            But when the members of <m>\kappa</m> are not mutually exclusive, a term <m>x</m> which is a
+            member of two members (say <m>\alpha</m> and <m>\beta</m>) of <m>\kappa</m> has to be counted
+            twice over in obtaining the arithmetical sum of <m>\kappa</m>, whereas in the logical sum
+            <m>x</m> is only counted once. Thus we need a construction which shall duplicate <m>x</m>,
+            taking it first as a member of <m>\alpha</m>, and then as a member of <m>\beta</m>. This is
+            effected if we replace <m>x</m> first by <m>x \downarrow \alpha</m>, and then by
+            <m>x \downarrow \beta</m>. In fact, <m>x \downarrow \alpha</m> has the kind of arithmetical
+            properties which we mean to secure when we speak of <q><m>x</m> considered as a member of
+            <m>\alpha</m></q><mdash/>a phrase which, as it stands, does not serve our purpose, for
+            <m>x</m> is simply <m>x</m> however we may choose to consider it. Thus we replace
+            <m>\alpha</m> by <m>{\downarrow}\,\alpha\pldescf\alpha</m> and <m>\beta</m> by
+            <m>{\downarrow}\,\beta\pldescf\beta</m> and so on; <em>i.e.</em> (using
+            <m>{\ast}85{\cdot}5</m><!-- XREF: Volume I, *85·5, not in this book -->), we replace
+            <m>\alpha</m> by <m>{\in}\,\bardownarrow\,\alpha</m> and <m>\beta</m> by
+            <m>{\in}\,\bardownarrow\,\beta</m> and so on. These new classes are similar to <m>\alpha</m>
+            and <m>\beta</m> and so on, and are mutually exclusive. Hence their <em>logical</em> sum has
+            the number of terms which is wanted for the <em>arithmetical</em> sum of the members of
+            <m>\kappa</m>. Thus we put
+            <md>
+                <mrow>
+                    \Sigma\descf\kappa = s\descf{\in}\,\bardownarrow\pldescf\kappa \quad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    \Sigma\mathrm{Nc}\descf\kappa = \mathrm{Nc}\descf\Sigma\descf\kappa \quad \mathrm{Df}.
+                </mrow>
+            </md>
+        </p>
+        <p>
+            With regard to the second of these definitions, it is to be observed that
+            <m>\Sigma\mathrm{Nc}\descf\kappa</m> is not a function of <m>\mathrm{Nc}\pldescf\kappa</m>,
+            unless no two members of <m>\kappa</m> are similar; for <m>\mathrm{Nc}\pldescf\kappa</m>
+            cannot contain the same number twice over. For the same reason, if <m>\lambda</m> is a class
+            of cardinals, and we define <q><m>\mathrm{Sum}\descf\lambda</m>,</q> we do not get what is
+            wanted for arithmetical addition, because our definition will not enable us to deal with
+            summations in which there are numbers that are repeated. We could, if it were worth while,
+            define <q><m>\mathrm{Sum}\descf\lambda</m></q> as follows: Take a class of classes
+            <m>\kappa</m>, consisting of one class having each number which is a member of
+            <m>\lambda</m>, <em>i.e.</em> let <m>\kappa</m>
+            <!-- page 94 (PDF 130) -->
+            be a selection from <m>\lambda</m>; then <m>\Sigma\descf\kappa</m> will have the required
+            number of terms. <em>I.e.</em> we might put
+            <md>
+                \mathrm{Sum}\descf\lambda = \hat{\xi}\,\{(\exists\kappa) \mathrel{.}
+                \kappa \in \mathrm{D}\pldescf{\in}_{\Delta}\descf\lambda \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} \Sigma\descf\kappa\} \quad \mathrm{Df}.
+            </md>
+            But since this definition is only available for sums in which no number is repeated, it is
+            not worth while to introduce it.
+        </p>
+        <p>
+            In this number we prove the following propositions among others.
+            <md>
+                {\ast}\mathbf{112{\cdot}15}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+                \supset \mathrel{.} s\descf\kappa \in \Sigma\mathrm{Nc}\descf\kappa
+            </md>
+        </p>
+        <p>
+            This is an extension of
+            <xref ref="star-110-32" text="custom"><m>{\ast}110{\cdot}32</m></xref>.
+            <md>
+                {\ast}\mathbf{112{\cdot}17}.\quad \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda
+                \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda
+                \mathrel{.} \Sigma\descf\kappa \mathrel{\mathrm{sm}} \Sigma\descf\lambda
+            </md>
+        </p>
+        <p>
+            The chief point in the above proposition is that it does not require
+            <m>\kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl}</m>.
+        </p>
+        <p>
+            <xref ref="star-112-2" text="custom"><m>{\ast}112{\cdot}2</m></xref><mdash/><xref ref="star-112-24" text="custom"><m>{\cdot}24</m></xref>
+            are concerned with the use of the multiplicative axiom and the propositions of
+            <xref ref="star-111" text="custom"><m>{\ast}111</m></xref> in which it appears as hypothesis.
+            We have
+            <md>
+                {\ast}\mathbf{112{\cdot}22}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+                \exists !\, ({\in}\,\bardownarrow\pldescf\kappa) \mathrel{\overline{\mathrm{sm}}}
+                ({\in}\,\bardownarrow\pldescf\lambda) \cap \mathrm{Rl}\descf\mathrm{sm} \mathrel{.} \supset
+                \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda
+            </md>
+            whence we derive the proposition
+            <md>
+                {\ast}\mathbf{112{\cdot}24}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+                \mu, \nu \in \mathrm{NC} \mathrel{.} \kappa, \lambda \in \mu \cap \mathrm{Cl}\descf\nu
+                \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> assuming the multiplicative axiom, two classes which each consist of
+            <m>\mu</m> classes of <m>\nu</m> terms each have the same number of terms in their sum. This
+            number would naturally be defined as <m>\mu</m> multiplied by <m>\nu</m>, but owing to the
+            necessity of the multiplicative axiom in this proposition, we have selected a different
+            definition of multiplication
+            (<xref ref="star-113" text="custom"><m>{\ast}113</m></xref>) which does not depend upon the
+            multiplicative axiom. The reader should observe that the similarity of two classes, each of
+            which consists of <m>\mu</m> mutually exclusive sets of <m>\nu</m> terms, cannot be proved in
+            general without the multiplicative axiom.
+        </p>
+        <p>
+            The remaining propositions of this number give properties of <m>\Sigma</m> in special cases.
+            We prove that <m>\Sigma\descf\Lambda = \Lambda</m>
+            (<xref ref="star-112-3" text="custom"><m>{\ast}112{\cdot}3</m></xref>), that
+            <m>\Sigma\mathrm{Nc}\descf\iota\descf\alpha = \mathrm{Nc}\descf\alpha</m>
+            (<xref ref="star-112-321" text="custom"><m>{\ast}112{\cdot}321</m></xref>), that
+            <m>\alpha \neq \beta \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf(\iota\descf\alpha
+            \cup \iota\descf\beta) = \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta</m>
+            (<xref ref="star-112-34" text="custom"><m>{\ast}112{\cdot}34</m></xref>), which connects the
+            definition of addition in this number with that in
+            <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>. Finally we prove the general
+            associative law for addition, in the following two forms:
+            <md>
+                {\ast}\mathbf{112{\cdot}41}.\quad \vdash \mathrel{.} s\descf\Sigma\pldescf\lambda
+                = \Sigma\descf s\descf\lambda
+            </md>
+            <md>
+                {\ast}\mathbf{112{\cdot}43}.\quad \vdash : \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Nc}\descf\Sigma\descf\Sigma\pldescf\lambda
+                = \mathrm{Nc}\descf\Sigma\descf s\descf\lambda
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A short broken rule separates the summary from the propositions. -->
+    <!-- Original: *112·01 -->
     <p>
-        Not yet transcribed (printed pages 93-100).
+        <md xml:id="star-112-01">
+            {\ast}\mathbf{112{\cdot}01}.\quad \Sigma\descf\kappa = s\descf{\in}\,\bardownarrow\pldescf\kappa
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *112·02 -->
+    <p>
+        <md xml:id="star-112-02">
+            {\ast}\mathbf{112{\cdot}02}.\quad \Sigma\mathrm{Nc}\descf\kappa = \mathrm{Nc}\descf\Sigma\descf\kappa
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *112·1 -->
+    <p>
+        <md xml:id="star-112-1">
+            {\ast}\mathbf{112{\cdot}1}.\quad \vdash \mathrel{.} \Sigma\descf\kappa
+            = s\descf{\in}\,\bardownarrow\pldescf\kappa
+            \qquad [{\ast}20{\cdot}2 \mathrel{.} ({\ast}112{\cdot}01)]
+        </md>
+        <!-- XREF: *20·2 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·101 -->
+    <p>
+        <md xml:id="star-112-101">
+            {\ast}\mathbf{112{\cdot}101}.\quad \vdash \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa
+            = \mathrm{Nc}\descf\Sigma\descf\kappa = \mathrm{Nc}\descf s\descf{\in}\,\bardownarrow\pldescf\kappa
+            \qquad [{\ast}20{\cdot}2 \mathrel{.} {\ast}112{\cdot}1 \mathrel{.} ({\ast}112{\cdot}02)]
+        </md>
+        <!-- XREF: *20·2 (Volume I, not in this book) -->
+    </p>
+    <!-- page 95 (PDF 131) -->
+    <!-- Original: *112·102 -->
+    <p>
+        <md xml:id="star-112-102">
+            {\ast}\mathbf{112{\cdot}102}.\quad \vdash \mathrel{.} \Sigma\descf\kappa = \hat{R}\,\{(\exists \alpha, x)
+            \mathrel{.} \alpha \in \kappa \mathrel{.} x \in \alpha \mathrel{.} R = x \downarrow \alpha\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}85{\cdot}6 \mathrel{.} {\ast}40{\cdot}11 \mathrel{.} {\ast}112{\cdot}1
+                \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad \vdash \mathrel{.} \Sigma\descf\kappa = \hat{R}\,\{(\exists \mu, \alpha) \mathrel{.}
+                \alpha \in \kappa \mathrel{.} \mu = {\downarrow}\,\alpha\pldescf\alpha \mathrel{.} R \in \mu\}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; = \hat{R}\,\{(\exists \alpha) \mathrel{.} \alpha \in \kappa \mathrel{.}
+                R \in {\downarrow}\,\alpha\pldescf\alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}231] &amp; = \hat{R}\,\{(\exists \alpha, x) \mathrel{.} \alpha \in \kappa \mathrel{.}
+                x \in \alpha \mathrel{.} R = x \downarrow \alpha\} \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *85·6, *40·11, *13·195, *55·231 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·103 -->
+    <p>
+        <md xml:id="star-112-103">
+            {\ast}\mathbf{112{\cdot}103}.\quad \vdash \mathrel{.} \Sigma\descf\kappa = s\descf\hat{\mu}\,
+            \{(\exists \alpha) \mathrel{.} \alpha \in \kappa \mathrel{.} \mu = {\downarrow}\,\alpha\pldescf\alpha\}
+            \qquad [{\ast}112{\cdot}1 \mathrel{.} {\ast}85{\cdot}6]
+        </md>
+        <!-- XREF: *85·6 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·11 -->
+    <p>
+        <md xml:id="star-112-11">
+            {\ast}\mathbf{112{\cdot}11}.\quad \vdash : \beta \in \Sigma\mathrm{Nc}\descf\kappa \mathrel{.} \equiv
+            \mathrel{.} \beta \mathrel{\mathrm{sm}} s\descf{\in}\,\bardownarrow\pldescf\kappa
+            \qquad [{\ast}112{\cdot}101]
+        </md>
+    </p>
+    <!-- Original: *112·12 -->
+    <p>
+        <!-- The page prints no full stop after the number "*112·12". -->
+        <md xml:id="star-112-12">
+            {\ast}\mathbf{112{\cdot}12}\quad \vdash \mathrel{.} s\descf{\in}\,\bardownarrow\pldescf\kappa
+            \in \Sigma\mathrm{Nc}\descf\kappa
+            \qquad [{\ast}112{\cdot}11]
+        </md>
+    </p>
+    <!-- Original: *112·13 -->
+    <p>
+        <md xml:id="star-112-13">
+            {\ast}\mathbf{112{\cdot}13}.\quad \vdash : \lambda \mathrel{\mathrm{sm}\,\mathrm{sm}}
+            {\in}\,\bardownarrow\pldescf\kappa \mathrel{.} \supset \mathrel{.} s\descf\lambda \in
+            \Sigma\mathrm{Nc}\descf\kappa
+            \qquad [{\ast}111{\cdot}44 \mathrel{.} {\ast}112{\cdot}11]
+        </md>
+        <!-- XREF: star-111, *111·44 -->
+    </p>
+    <!-- Original: *112·14 -->
+    <p>
+        <md xml:id="star-112-14">
+            {\ast}\mathbf{112{\cdot}14}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+            \supset \mathrel{.} {\in}\,\bardownarrow\pldescf\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \kappa
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- In the first line the page shows a speck over the α of "(∃α)"; it is read as a plain α. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} T = \hat{R}\hat{x}\,\{(\exists \alpha) \mathrel{.} \alpha \in \kappa \mathrel{.}
+                x \in \alpha \mathrel{.} R = x \downarrow \alpha\} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad xTR \mathrel{.} yTR \mathrel{.} \supset \mathrel{.} (\exists \alpha, \beta) \mathrel{.}
+                R = x \downarrow \alpha \mathrel{.} R = y \downarrow \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}31] &amp; \qquad\qquad \supset \mathrel{.} x = y :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}17] &amp; \supset : T \in 1 \to \mathrm{Cls} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp}\,(1) \mathrel{.} xTR \mathrel{.} xTS \mathrel{.} \supset \mathrel{.}
+                (\exists \alpha, \beta) \mathrel{.} \alpha, \beta \in \kappa \mathrel{.} x \in \alpha \cap \beta
+                \mathrel{.} R = x \downarrow \alpha \mathrel{.} S = x \downarrow \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}84{\cdot}11.\mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} (\exists \alpha, \beta)
+                \mathrel{.} \alpha = \beta \mathrel{.} R = x \downarrow \alpha \mathrel{.} S = x \downarrow \beta
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad \supset \mathrel{.} R = S :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}171] &amp; \supset : T \in \mathrm{Cls} \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}131 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}\,(1)
+                \mathrel{.} \supset : x \in \convdom\descf T \mathrel{.} \equiv \mathrel{.} (\exists R, \alpha)
+                \mathrel{.} \alpha \in \kappa \mathrel{.} x \in \alpha \mathrel{.} R = x \downarrow \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}12] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} x \in s\descf\kappa \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} \alpha \in \kappa \mathrel{.} \supset :
+                R \in T_{\in}\descf\alpha \mathrel{.} \equiv \mathrel{.} (\exists x, \beta) \mathrel{.}
+                x \in \alpha \cap \beta \mathrel{.} \beta \in \kappa \mathrel{.} R = x \downarrow \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}84{\cdot}11.\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists x, \beta)
+                \mathrel{.} x \in \alpha \cap \beta \mathrel{.} \beta \in \kappa \mathrel{.} \alpha = \beta
+                \mathrel{.} R = x \downarrow \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists x) \mathrel{.}
+                x \in \alpha \mathrel{.} R = x \downarrow \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}85{\cdot}601] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} R \in {\in}\,\bardownarrow\descf\alpha
+                :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}69] &amp; \supset :\mathrel{.} T_{\in}\pldescf\kappa = {\in}\,\bardownarrow\pldescf\kappa
+                \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.}
+                {\ast}111{\cdot}4 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *21·33, *55·31, *71·17, *84·11, *13·195, *71·171, *33·131, *55·12, *37·1·11, *85·601, *37·69 (Volume I, not in this book) -->
+        <!-- XREF: star-111, *111·4 -->
+    </p>
+    <!-- Original: *112·15 -->
+    <p>
+        <md xml:id="star-112-15">
+            {\ast}\mathbf{112{\cdot}15}.\quad \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+            \supset \mathrel{.} s\descf\kappa \in \Sigma\mathrm{Nc}\descf\kappa
+            \qquad [{\ast}112{\cdot}14{\cdot}11 \mathrel{.} {\ast}111{\cdot}44]
+        </md>
+        <!-- XREF: star-111, *111·44 -->
+    </p>
+    <!-- Original: *112·151 -->
+    <p>
+        <!-- The page prints no assertion sign after the number of *112·151. -->
+        <md xml:id="star-112-151">
+            {\ast}\mathbf{112{\cdot}151}.\quad s\descf{\in}\,\bardownarrow\pldescf\lambda = \hat{R}\,
+            \{(\exists \alpha, x) \mathrel{.} \alpha \in \lambda \mathrel{.} x \in \alpha \mathrel{.}
+            R = x \downarrow \alpha\} \mathrel{.} \dot{s}\descf s\descf{\in}\,\bardownarrow\pldescf\lambda
+            = {\in} \upharpoonright \lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}11 \mathrel{.} ({\ast}85{\cdot}5) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} s\descf{\in}\,\bardownarrow\pldescf\lambda = \hat{R}\,\{(\exists \alpha)
+                \mathrel{.} \alpha \in \lambda \mathrel{.} R \in {\downarrow}\,\alpha\pldescf\alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}38{\cdot}131] &amp; = \hat{R}\,\{(\exists \alpha, x) \mathrel{.} \alpha \in \lambda \mathrel{.}
+                x \in \alpha \mathrel{.} R = x \downarrow \alpha\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}41{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} \dot{s}\descf s\descf{\in}\,\bardownarrow\pldescf\lambda = \hat{y}\hat{\beta}\,
+                \{(\exists R, \alpha, x) \mathrel{.} \alpha \in \lambda \mathrel{.} x \in \alpha \mathrel{.}
+                R = x \downarrow \alpha \mathrel{.} yR\beta\}
+            </mrow>
+            <!-- page 96 (PDF 132) -->
+            <mrow>
+                [{\ast}13{\cdot}195 \mathrel{.} {\ast}55{\cdot}13] &amp; = \hat{y}\hat{\beta}\,\{(\exists \alpha, x)
+                \mathrel{.} \alpha \in \lambda \mathrel{.} x \in \alpha \mathrel{.} y = x \mathrel{.} \beta = \alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp; = \hat{y}\hat{\beta}\,\{\beta \in \lambda \mathrel{.} y \in \beta\}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}101] &amp; = {\in} \upharpoonright \lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·11, *85·5, *38·131, *41·11, *13·195, *55·13, *13·22, *35·101 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following proposition is a lemma for
+        <xref ref="star-112-153" text="custom"><m>{\ast}112{\cdot}153</m></xref>, which is required for
+        <xref ref="star-112-16" text="custom"><m>{\ast}112{\cdot}16</m></xref>.
+        <xref ref="star-112-16" text="custom"><m>{\ast}112{\cdot}16</m></xref> in turn is used in
+        <xref ref="star-112-17" text="custom"><m>{\ast}112{\cdot}17</m></xref>, which is a fundamental
+        proposition in the theory of addition.
+    </p>
+    <!-- Original: *112·152 -->
+    <p>
+        <md xml:id="star-112-152">
+            {\ast}\mathbf{112{\cdot}152}.\quad \vdash : T \in 1 \to \mathrm{Cls} \mathrel{.} \beta \subset
+            \convdom\descf T \mathrel{.} \supset \mathrel{.} (T \parallel \breve{T}_{\in})\pldescf{\in}\,\bardownarrow\,\beta
+            = {\in}\,\bardownarrow\,(T\pldescf\beta)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}6 \mathrel{.} {\ast}85{\cdot}601 \mathrel{.} \supset \vdash
+                \mathrel{.} (T \parallel \breve{T}_{\in})\pldescf{\in}\,\bardownarrow\,\beta = \hat{R}\,
+                \{(\exists y) \mathrel{.} y \in \beta \mathrel{.} R = (T \parallel \breve{T}_{\in})\descf
+                (y \downarrow \beta)\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}55{\cdot}61 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (T \parallel \breve{T}_{\in})\pldescf
+                {\in}\,\bardownarrow\,\beta = \hat{R}\,\{(\exists y) \mathrel{.} y \in \beta \mathrel{.}
+                R = (T\descf y) \downarrow (T_{\in}\descf\beta)\}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}11] &amp; \qquad\qquad\qquad\quad = \hat{R}\,\{(\exists y) \mathrel{.} y \in \beta
+                \mathrel{.} R = (T\descf y) \downarrow (T\pldescf\beta)\}
+            </mrow>
+            <mrow>
+                [{\ast}38{\cdot}131] &amp; \qquad\qquad\qquad\quad = {\downarrow}\,(T\pldescf\beta)\pldescf
+                (T\pldescf\beta)
+            </mrow>
+            <mrow>
+                [{\ast}85{\cdot}601] &amp; \qquad\qquad\qquad\quad = {\in}\,\bardownarrow\,(T\pldescf\beta) :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·6, *85·601, *55·61, *37·11, *38·131 (Volume I, not in this book) -->
+    </p>
+    <p>
+        In the following proposition, we have a double correlator of a sort which will frequently occur
+        in cardinal arithmetic, namely <m>T \parallel \breve{T}_{\in}</m> with its converse domain
+        limited, where <m>T</m> is a given double correlator (or single correlator, on other occasions).
+        <!-- The page shows a faint speck under "single"; it is not a mark of the text. -->
+        As appears from the propositions used in the above proof of
+        <xref ref="star-112-152" text="custom"><m>{\ast}112{\cdot}152</m></xref>, if <m>T</m> is a
+        correlator whose converse domain includes <m>\beta</m> and has <m>y</m> as a member,
+        <m>(T \parallel \breve{T}_{\in})\descf(y \downarrow \beta) = (T\descf y) \downarrow
+        (T\pldescf\beta)</m><!-- No full stop is printed after "(T“β)". --> Thus
+        <m>T \parallel \breve{T}_{\in}</m> is an operation which, when operating on suitable relations
+        of individuals to classes (including selectors), turns the individuals into their correlates and
+        the classes into the classes of their members<rsq/> correlates. This is why it is a useful
+        relation.
+    </p>
+    <!-- Original: *112·153 -->
+    <p>
+        <!-- The page prints no assertion sign after the number of *112·153. -->
+        <md xml:id="star-112-153">
+            {\ast}\mathbf{112{\cdot}153}.\quad T \in \kappa \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}}
+            \lambda \mathrel{.} \supset \mathrel{.} (T \parallel \breve{T}_{\in}) \upharpoonright
+            s\descf{\in}\,\bardownarrow\pldescf\lambda \in ({\in}\,\bardownarrow\pldescf\kappa)
+            \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} ({\in}\,\bardownarrow\pldescf\lambda)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}151 \mathrel{.} {\ast}41{\cdot}43{\cdot}44 \mathrel{.}
+                \supset \vdash \mathrel{.} s\descf\mathrm{D}\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda
+                = \mathrm{D}\descf({\in} \upharpoonright \lambda) \mathrel{.}
+                s\descf\convdom\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda
+                = \convdom\descf({\in} \upharpoonright \lambda) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}62{\cdot}41{\cdot}43] &amp; \qquad\qquad \supset \vdash \mathrel{.}
+                s\descf\mathrm{D}\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda = s\descf\lambda \mathrel{.}
+                s\descf\convdom\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda = \lambda - \iota\descf\Lambda
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}111{\cdot}1 \mathrel{.} {\ast}37{\cdot}231 \mathrel{.}
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                s\descf\mathrm{D}\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda \subset \convdom\descf T
+                \mathrel{.} s\descf\convdom\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda \subset
+                \convdom\descf T_{\in} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}111{\cdot}1 \mathrel{.} {\ast}71{\cdot}29 \mathrel{.} \qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} T \upharpoonright
+                s\descf\mathrm{D}\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda \in 1 \to 1 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}111{\cdot}11 \mathrel{.} (1) \mathrel{.} \qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} T_{\in} \upharpoonright
+                s\descf\convdom\pldescf s\descf{\in}\,\bardownarrow\pldescf\lambda \in 1 \to 1 \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}74{\cdot}775\,
+                \frac{s\descf{\in}\,\bardownarrow\pldescf\lambda,\, T,\, T_{\in}}{\lambda,\quad Q,\, \breve{R}}
+                \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (T \parallel \breve{T}_{\in}) \upharpoonright s\descf{\in}\,\bardownarrow\pldescf\lambda
+                \in 1 \to 1 \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}43{\cdot}302 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                s\descf{\in}\,\bardownarrow\pldescf\lambda \subset \convdom\descf(T \parallel \breve{T}_{\in})
+                \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}152 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} (T \parallel \breve{T}_{\in})\trdescf{\in}\,\bardownarrow\pldescf\lambda
+                = {\in}\,\bardownarrow\pldescf T\trdescf\lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}11] &amp; \qquad\qquad \supset \mathrel{.} (T \parallel \breve{T}_{\in})_{\in}\pldescf
+                {\in}\,\bardownarrow\pldescf\lambda = {\in}\,\bardownarrow\pldescf T_{\in}\pldescf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}111{\cdot}1.\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = {\in}\,\bardownarrow\pldescf\kappa \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} {\ast}111{\cdot}14
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In (5) the substitution for *74·775 is printed with the breve of R̆ below the R, under the -->
+        <!-- fraction rule; it is written as \breve{R}. -->
+        <!-- XREF: *41·43·44, *62·41·43, *37·231, *71·29, *74·775, *43·302, *37·11 (Volume I, not in this book) -->
+        <!-- XREF: star-111, *111·1, *111·11, *111·14 -->
+    </p>
+    <!-- page 97 (PDF 133) -->
+    <!-- Original: *112·16 -->
+    <p>
+        <md xml:id="star-112-16">
+            {\ast}\mathbf{112{\cdot}16}.\quad \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.}
+            \supset \mathrel{.} {\in}\,\bardownarrow\pldescf\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}}
+            {\in}\,\bardownarrow\pldescf\lambda
+            \qquad [{\ast}112{\cdot}153 \mathrel{.} {\ast}111{\cdot}4]
+        </md>
+        <!-- XREF: star-111, *111·4 -->
+    </p>
+    <!-- Original: *112·17 -->
+    <p>
+        <md xml:id="star-112-17">
+            {\ast}\mathbf{112{\cdot}17}.\quad \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.}
+            \supset \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda \mathrel{.}
+            \Sigma\descf\kappa \mathrel{\mathrm{sm}} \Sigma\descf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}16 \mathrel{.} {\ast}111{\cdot}44 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} s\descf{\in}\,\bardownarrow\pldescf\kappa
+                \mathrel{\mathrm{sm}} s\descf{\in}\,\bardownarrow\pldescf\lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}112{\cdot}1{\cdot}101 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-111, *111·44 -->
+    </p>
+    <!-- Original: *112·18 -->
+    <p>
+        <md xml:id="star-112-18">
+            {\ast}\mathbf{112{\cdot}18}.\quad \vdash \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa
+            = \Sigma\mathrm{Nc}\descf{\in}\,\bardownarrow\pldescf\kappa
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}85{\cdot}61 \mathrel{.} {\ast}112{\cdot}15 \mathrel{.} \supset \vdash
+                \mathrel{.} s\descf{\in}\,\bardownarrow\pldescf\kappa \in
+                \Sigma\mathrm{Nc}\descf{\in}\,\bardownarrow\pldescf\kappa \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}112{\cdot}12 \mathrel{.} {\ast}100{\cdot}34 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *85·61 (Volume I, not in this book) -->
+        <!-- XREF: star-100, *100·34 -->
+    </p>
+    <!-- Original: *112·2 -->
+    <p>
+        <md>
+            <mrow xml:id="star-112-2">
+                &amp; {\ast}\mathbf{112{\cdot}2}.\quad \vdash : S \in 1 \to 1 \mathrel{.} \mathrm{D}\descf S
+                = {\in}\,\bardownarrow\pldescf\kappa \mathrel{.} \convdom\descf S = {\in}\,\bardownarrow\pldescf\lambda
+                \mathrel{.} \exists !\, {\in}_{\Delta}\descf\mathrm{Crp}\,(S)\pldescf\lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa
+                = \Sigma\mathrm{Nc}\descf\lambda \mathrel{.} \Sigma\descf\kappa \mathrel{\mathrm{sm}}
+                \Sigma\descf\lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}111{\cdot}311 \mathrel{.} {\ast}85{\cdot}61 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} s\descf{\in}\,\bardownarrow\pldescf\kappa
+                \mathrel{\mathrm{sm}} s\descf{\in}\,\bardownarrow\pldescf\lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}112{\cdot}1{\cdot}101 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *85·61 (Volume I, not in this book) -->
+        <!-- XREF: star-111, *111·311 -->
+    </p>
+    <!-- Original: *112·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-112-21">
+                &amp; {\ast}\mathbf{112{\cdot}21}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+                (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.} S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.}
+                \mathrm{D}\descf S = {\in}\,\bardownarrow\pldescf\kappa \mathrel{.}
+                \convdom\descf S = {\in}\,\bardownarrow\pldescf\lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} {\in}\,\bardownarrow\pldescf\kappa
+                \mathrel{\mathrm{sm}\,\mathrm{sm}} {\in}\,\bardownarrow\pldescf\lambda
+                \qquad [{\ast}111{\cdot}5 \mathrel{.} {\ast}85{\cdot}61]
+            </mrow>
+        </md>
+        <!-- XREF: *85·61 (Volume I, not in this book) -->
+        <!-- XREF: star-111, *111·5 -->
+    </p>
+    <!-- Original: *112·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-112-22">
+                &amp; {\ast}\mathbf{112{\cdot}22}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+                \exists !\, ({\in}\,\bardownarrow\pldescf\kappa) \mathrel{\overline{\mathrm{sm}}}
+                ({\in}\,\bardownarrow\pldescf\lambda) \cap \mathrm{Rl}\descf\mathrm{sm} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda
+                \qquad [{\ast}112{\cdot}17{\cdot}18{\cdot}21]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *112·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-112-23">
+                &amp; {\ast}\mathbf{112{\cdot}23}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+                \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \exists !\, \kappa
+                \mathrel{\overline{\mathrm{sm}}} \lambda \cap \mathrm{Rl}\descf\mathrm{sm} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad s\descf\kappa, s\descf\lambda \in \Sigma\mathrm{Nc}\descf\kappa
+                \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+                s\descf\kappa \in \Sigma\mathrm{Nc}\descf\kappa \mathrel{.} s\descf\lambda \in
+                \Sigma\mathrm{Nc}\descf\lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}111{\cdot}51 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.}
+                \exists !\, \kappa \mathrel{\overline{\mathrm{sm}}} \lambda \cap \mathrm{Rl}\descf\mathrm{sm}
+                \mathrel{.} \supset \mathrel{.} s\descf\kappa \mathrel{\mathrm{sm}} s\descf\lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-111, *111·51 -->
+    </p>
+    <!-- Original: *112·231 -->
+    <p>
+        <md xml:id="star-112-231">
+            {\ast}\mathbf{112{\cdot}231}.\quad \vdash : S \in \kappa \mathrel{\overline{\mathrm{sm}}} \lambda \cap
+            \mathrm{Rl}\descf\mathrm{sm} \mathrel{.} \supset \mathrel{.} {\in}\,\bardownarrow \mathbin{|} S
+            \mathbin{|} \mathrm{Cnv}\descf{\in}\,\bardownarrow \in ({\in}\,\bardownarrow\pldescf\kappa)
+            \mathrel{\overline{\mathrm{sm}}} ({\in}\,\bardownarrow\pldescf\lambda) \cap \mathrm{Rl}\descf\mathrm{sm}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}63 \mathrel{.} {\ast}85{\cdot}601 \mathrel{.} \supset \vdash :
+                S \in \kappa \mathrel{\overline{\mathrm{sm}}} \lambda \mathrel{.} \supset \mathrel{.}
+                {\in}\,\bardownarrow \mathbin{|} S \mathbin{|} \mathrm{Cnv}\descf{\in}\,\bardownarrow \in
+                ({\in}\,\bardownarrow\pldescf\kappa) \mathrel{\overline{\mathrm{sm}}}
+                ({\in}\,\bardownarrow\pldescf\lambda) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}85{\cdot}601 \mathrel{.} {\ast}73{\cdot}33{\cdot}34 \mathrel{.} \supset
+                \vdash : S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.} \supset \mathrel{.}
+                {\in}\,\bardownarrow \mathbin{|} S \mathbin{|} \mathrm{Cnv}\descf{\in}\,\bardownarrow
+                \mathrel{\dot{\subset}} \mathrm{sm} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : S \in \kappa
+                \mathrel{\overline{\mathrm{sm}}} \lambda \cap \mathrm{Rl}\descf\mathrm{sm} \mathrel{.} \supset
+                \mathrel{.} {\in}\,\bardownarrow \mathbin{|} S \mathbin{|} \mathrm{Cnv}\descf{\in}\,\bardownarrow
+                \in ({\in}\,\bardownarrow\pldescf\kappa) \mathrel{\overline{\mathrm{sm}}}
+                ({\in}\,\bardownarrow\pldescf\lambda) \cap \mathrm{Rl}\descf\mathrm{sm} :
+            </mrow>
+            <mrow>
+                &amp; \qquad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·63, *85·601, *73·33·34 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·24 -->
+    <p>
+        <md xml:id="star-112-24">
+            {\ast}\mathbf{112{\cdot}24}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+            \mu, \nu \in \mathrm{NC} \mathrel{.} \kappa, \lambda \in \mu \cap \mathrm{Cl}\descf\nu \mathrel{.}
+            \supset \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}111{\cdot}52 \mathrel{.} \supset \vdash : \mu, \nu \in \mathrm{NC}
+                \mathrel{.} \kappa, \lambda \in \mu \cap \mathrm{Cl}\descf\nu \mathrel{.} \supset \mathrel{.}
+                \exists !\, \kappa \mathrel{\overline{\mathrm{sm}}} \lambda \cap \mathrm{Rl}\descf\mathrm{sm} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}231] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\,
+                ({\in}\,\bardownarrow\pldescf\kappa) \mathrel{\overline{\mathrm{sm}}}
+                ({\in}\,\bardownarrow\pldescf\lambda) \cap \mathrm{Rl}\descf\mathrm{sm} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}111{\cdot}51 \mathrel{.} {\ast}85{\cdot}61 \mathrel{.}
+                \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : \mu, \nu \in \mathrm{NC} \mathrel{.}
+                \kappa, \lambda \in \mu \cap \mathrm{Cl}\descf\nu \mathrel{.} \supset \mathrel{.}
+                s\descf{\in}\,\bardownarrow\pldescf\kappa \mathrel{\mathrm{sm}}
+                s\descf{\in}\,\bardownarrow\pldescf\lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}101] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa
+                = \Sigma\mathrm{Nc}\descf\lambda :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *85·61 (Volume I, not in this book) -->
+        <!-- XREF: star-111, *111·52, *111·51 -->
+    </p>
+    <!-- page 98 (PDF 134) -->
+    <!-- Original: *112·3 -->
+    <p>
+        <md xml:id="star-112-3">
+            {\ast}\mathbf{112{\cdot}3}.\quad \vdash \mathrel{.} \Sigma\descf\Lambda = \Lambda
+            \qquad [{\ast}37{\cdot}29 \mathrel{.} {\ast}40{\cdot}21 \mathrel{.} {\ast}112{\cdot}1]
+        </md>
+        <!-- XREF: *37·29, *40·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·301 -->
+    <p>
+        <md xml:id="star-112-301">
+            {\ast}\mathbf{112{\cdot}301}.\quad \vdash \mathrel{.} \Sigma\descf\iota\descf\Lambda = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}102 \mathrel{.} \supset \vdash \mathrel{.}
+                \Sigma\descf\iota\descf\Lambda = \hat{R}\,\{(\exists \alpha, x) \mathrel{.} \alpha \in
+                \iota\descf\Lambda \mathrel{.} x \in \alpha \mathrel{.} R = x \downarrow \alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}15] &amp; \qquad\qquad\qquad\qquad = \hat{R}\,\{(\exists x) \mathrel{.} x \in \Lambda
+                \mathrel{.} R = x \downarrow \Lambda\}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}15] &amp; \qquad\qquad\qquad\qquad = \Lambda \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·15, *24·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·302 -->
+    <p>
+        <md xml:id="star-112-302">
+            {\ast}\mathbf{112{\cdot}302}.\quad \vdash \mathrel{.} \Sigma\descf\kappa
+            = \Sigma\descf(\kappa - \iota\descf\Lambda)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}102 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf\kappa
+                = \hat{R}\,\{(\exists \alpha, x) \mathrel{.} \alpha \in \kappa \mathrel{.} x \in \alpha \mathrel{.}
+                R = x \downarrow \alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24] &amp; \qquad\qquad\qquad\qquad = \hat{R}\,\{(\exists \alpha, x) \mathrel{.}
+                \alpha \in \kappa \mathrel{.} \exists !\, \alpha \mathrel{.} x \in \alpha \mathrel{.}
+                R = x \downarrow \alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}52] &amp; \qquad\qquad\qquad\qquad = \hat{R}\,\{(\exists \alpha, x) \mathrel{.}
+                \alpha \in \kappa - \iota\descf\Lambda \mathrel{.} x \in \alpha \mathrel{.} R = x \downarrow \alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}102] &amp; \qquad\qquad\qquad\qquad = \Sigma\descf(\kappa - \iota\descf\Lambda)
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·24, *53·52 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Thus if <m>\Lambda</m> is a member of a class of classes, it does not affect the value of their
+        arithmetical sum.
+    </p>
+    <!-- Original: *112·303 -->
+    <p>
+        <md xml:id="star-112-303">
+            {\ast}\mathbf{112{\cdot}303}.\quad \vdash : \kappa \cap \lambda = \Lambda \mathrel{.} \supset \mathrel{.}
+            \Sigma\descf\kappa \cap \Sigma\descf\lambda = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}102 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : R \in \Sigma\descf\kappa \cap \Sigma\descf\lambda \mathrel{.} \equiv \mathrel{.}
+                (\exists \alpha, \beta, x, y) \mathrel{.} \alpha \in \kappa \mathrel{.} \beta \in \lambda \mathrel{.}
+                x \in \alpha \mathrel{.} y \in \beta \mathrel{.} R = x \downarrow \alpha = y \downarrow \beta
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}202] &amp; \qquad \supset \mathrel{.} (\exists \alpha, x) \mathrel{.} \alpha \in
+                \kappa \cap \lambda \mathrel{.} x \in \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}5] &amp; \qquad \supset \mathrel{.} \exists !\, \kappa \cap \lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·202, *24·5 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·304 -->
+    <p>
+        <md xml:id="star-112-304">
+            {\ast}\mathbf{112{\cdot}304}.\quad \vdash : \Sigma\descf\kappa = \Lambda \mathrel{.} \equiv \mathrel{.}
+            s\descf\kappa = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}3{\cdot}301 \mathrel{.} {\ast}53{\cdot}24 \mathrel{.} \supset
+                \vdash : s\descf\kappa = \Lambda \mathrel{.} \supset \mathrel{.} \Sigma\descf\kappa = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}102 \mathrel{.} \qquad\qquad \supset \vdash : \alpha \in
+                \kappa \mathrel{.} x \in \alpha \mathrel{.} \supset \mathrel{.} x \downarrow \alpha \in
+                \Sigma\descf\kappa :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24.{\ast}40{\cdot}11] &amp; \qquad\qquad\qquad\qquad\quad \supset \vdash :
+                \exists !\, s\descf\kappa \mathrel{.} \supset \mathrel{.} \exists !\, \Sigma\descf\kappa \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *53·24, *10·24, *40·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·31 -->
+    <p>
+        <md xml:id="star-112-31">
+            {\ast}\mathbf{112{\cdot}31}.\quad \vdash \mathrel{.} \Sigma\descf(\kappa \cup \lambda)
+            = \Sigma\descf\kappa \cup \Sigma\descf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                \Sigma\descf(\kappa \cup \lambda) = s\descf{\in}\,\bardownarrow\pldescf(\kappa \cup \lambda)
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}31] &amp; \qquad\qquad\qquad\qquad = s\descf{\in}\,\bardownarrow\pldescf\kappa \cup
+                s\descf{\in}\,\bardownarrow\pldescf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}1] &amp; \qquad\qquad\qquad\qquad = \Sigma\descf\kappa \cup \Sigma\descf\lambda
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·311 -->
+    <p>
+        <md xml:id="star-112-311">
+            {\ast}\mathbf{112{\cdot}311}.\quad \vdash : \kappa \cap \lambda = \Lambda \mathrel{.} \supset \mathrel{.}
+            \Sigma\mathrm{Nc}\descf(\kappa \cup \lambda) = \Sigma\mathrm{Nc}\descf\kappa +_{\mathrm{c}}
+            \Sigma\mathrm{Nc}\descf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}303 \mathrel{.} {\ast}110{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf(\Sigma\descf\kappa \cup
+                \Sigma\descf\lambda) = \mathrm{Nc}\descf\Sigma\descf\kappa +_{\mathrm{c}}
+                \mathrm{Nc}\descf\Sigma\descf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad\quad = \Sigma\mathrm{Nc}\descf\kappa
+                +_{\mathrm{c}} \Sigma\mathrm{Nc}\descf\lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}112{\cdot}31 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·32 -->
+    </p>
+    <!-- page 99 (PDF 135) -->
+    <!-- Original: *112·32 -->
+    <p>
+        <md xml:id="star-112-32">
+            {\ast}\mathbf{112{\cdot}32}.\quad \vdash \mathrel{.} \Sigma\descf\iota\descf\alpha
+            = {\in}\,\bardownarrow\,\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}53{\cdot}31 \mathrel{.} {\ast}112{\cdot}1 \mathrel{.} \supset \vdash
+                \mathrel{.} \Sigma\descf\iota\descf\alpha = s\descf\iota\descf{\in}\,\bardownarrow\,\alpha
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}02] &amp; \qquad\qquad\qquad\qquad = {\in}\,\bardownarrow\,\alpha \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *53·31, *53·02 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·321 -->
+    <p>
+        <md xml:id="star-112-321">
+            {\ast}\mathbf{112{\cdot}321}.\quad \vdash \mathrel{.} \Sigma\mathrm{Nc}\descf\iota\descf\alpha
+            = \mathrm{Nc}\descf\alpha
+            \qquad [{\ast}112{\cdot}32{\cdot}101 \mathrel{.} {\ast}85{\cdot}601]
+        </md>
+        <!-- XREF: *85·601 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·33 -->
+    <p>
+        <md xml:id="star-112-33">
+            {\ast}\mathbf{112{\cdot}33}.\quad \vdash \mathrel{.} \Sigma\descf(\iota\descf\alpha \cup
+            \iota\descf\beta) = {\in}\,\bardownarrow\,\alpha \cup {\in}\,\bardownarrow\,\beta
+            \qquad [{\ast}112{\cdot}32{\cdot}31]
+        </md>
+    </p>
+    <!-- Original: *112·331 -->
+    <p>
+        <!-- The page prints here the plain arrow of *55 (ε ↓ β), without the bar at its head that -->
+        <!-- the arrow of ε⤓ has everywhere else in this entry, including *112·32 and *112·33.  Kept as printed. -->
+        <md xml:id="star-112-331">
+            {\ast}\mathbf{112{\cdot}331}.\quad \vdash \mathrel{.} \Sigma\descf(\kappa \cup \iota\descf\beta)
+            = \Sigma\descf\kappa \cup {\in}\,{\downarrow}\,\beta
+            \qquad [{\ast}112{\cdot}31{\cdot}32]
+        </md>
+    </p>
+    <!-- Original: *112·34 -->
+    <p>
+        <md xml:id="star-112-34">
+            {\ast}\mathbf{112{\cdot}34}.\quad \vdash : \alpha \neq \beta \mathrel{.} \supset \mathrel{.}
+            \Sigma\mathrm{Nc}\descf(\iota\descf\alpha \cup \iota\descf\beta) = \mathrm{Nc}\descf\alpha
+            +_{\mathrm{c}} \mathrm{Nc}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}231 \mathrel{.} {\ast}112{\cdot}311 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf(\iota\descf\alpha
+                \cup \iota\descf\beta) = \Sigma\mathrm{Nc}\descf\iota\descf\alpha +_{\mathrm{c}}
+                \Sigma\mathrm{Nc}\descf\iota\descf\beta
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}321] &amp; \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nc}\descf\alpha
+                +_{\mathrm{c}} \mathrm{Nc}\descf\beta : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·231 (Volume I, not in this book) -->
+    </p>
+    <p>
+        This proposition establishes the agreement of the two definitions of addition, namely that in
+        <xref ref="star-110" text="custom"><m>{\ast}110</m></xref> and that in
+        <xref ref="star-112" text="custom"><m>{\ast}112</m></xref>. It will be seen that the definition
+        of <xref ref="star-112" text="custom"><m>{\ast}112</m></xref> is inapplicable to the addition of
+        a class to itself, if this is to give the double of the class, instead of (like logical addition)
+        simply reproducing the class. Hence the need of the condition <m>\alpha \neq \beta</m> in the
+        above proposition.
+    </p>
+    <!-- Original: *112·341 -->
+    <p>
+        <md xml:id="star-112-341">
+            {\ast}\mathbf{112{\cdot}341}.\quad \vdash : \beta \mathrel{\sim\in} \kappa \mathrel{.} \supset \mathrel{.}
+            \Sigma\mathrm{Nc}\descf(\kappa \cup \iota\descf\beta) = \Sigma\mathrm{Nc}\descf\kappa
+            +_{\mathrm{c}} \mathrm{Nc}\descf\beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}211 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \kappa \cap \iota\descf\beta = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}311] &amp; \qquad\qquad \supset \mathrel{.} \Sigma\mathrm{Nc}\descf(\kappa \cup
+                \iota\descf\beta) = \Sigma\mathrm{Nc}\descf\kappa +_{\mathrm{c}}
+                \Sigma\mathrm{Nc}\descf\iota\descf\beta
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}321] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \Sigma\mathrm{Nc}\descf\kappa +_{\mathrm{c}} \mathrm{Nc}\descf\beta : \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·211 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·35 -->
+    <p>
+        <md xml:id="star-112-35">
+            {\ast}\mathbf{112{\cdot}35}.\quad \vdash : \alpha \neq \beta \mathrel{.} \alpha \neq \gamma \mathrel{.}
+            \beta \neq \gamma \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf(\iota\descf\alpha \cup
+            \iota\descf\beta \cup \iota\descf\gamma) = \mathrm{Nc}\descf\alpha +_{\mathrm{c}}
+            \mathrm{Nc}\descf\beta +_{\mathrm{c}} \mathrm{Nc}\descf\gamma
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}231 \mathrel{.} {\ast}112{\cdot}311 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf(\iota\descf\alpha
+                \cup \iota\descf\beta \cup \iota\descf\gamma) = \Sigma\mathrm{Nc}\descf(\iota\descf\alpha \cup
+                \iota\descf\beta) +_{\mathrm{c}} \Sigma\mathrm{Nc}\descf\iota\descf\gamma
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}34{\cdot}321] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta +_{\mathrm{c}}
+                \mathrm{Nc}\descf\gamma : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·231 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Similar propositions can obviously be proved for any finite number of summands.
+    </p>
+    <!-- Original: *112·4 -->
+    <p>
+        <md xml:id="star-112-4">
+            {\ast}\mathbf{112{\cdot}4}.\quad \vdash : s\descf\kappa, s\pldescf\kappa \in
+            \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf s\descf\kappa
+            = \Sigma\mathrm{Nc}\descf s\pldescf\kappa
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \Sigma\mathrm{Nc}\descf s\descf\kappa = \mathrm{Nc}\descf s\descf s\descf\kappa
+            </mrow>
+            <mrow>
+                [{\ast}42{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \mathrm{Nc}\descf s\descf s\pldescf\kappa
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}15] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \Sigma\mathrm{Nc}\descf s\pldescf\kappa : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *42·1 (Volume I, not in this book) -->
+    </p>
+    <!-- page 100 (PDF 136) -->
+    <!-- Original: *112·41 -->
+    <p>
+        <md xml:id="star-112-41">
+            {\ast}\mathbf{112{\cdot}41}.\quad \vdash \mathrel{.} s\descf\Sigma\pldescf\lambda
+            = \Sigma\descf s\descf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                s\descf\Sigma\pldescf\lambda = s\descf s\pldescf{\in}\,\bardownarrow\trdescf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}42{\cdot}1] &amp; \qquad\qquad\qquad\qquad = s\descf s\descf{\in}\,\bardownarrow\trdescf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}38] &amp; \qquad\qquad\qquad\qquad = s\descf{\in}\,\bardownarrow\pldescf s\descf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}1] &amp; \qquad\qquad\qquad\qquad = \Sigma\descf s\descf\lambda \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *42·1, *40·38 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·42 -->
+    <p>
+        <md xml:id="star-112-42">
+            {\ast}\mathbf{112{\cdot}42}.\quad \vdash : \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+            \supset \mathrel{.} \Sigma\pldescf\lambda \in \mathrm{Cls}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- In the last line the superscript of "Cls² excl" is misshapen and could be read as a 3; it is -->
+        <!-- read as 2, the figure of the proposition being proved (see notes). -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}303 \mathrel{.} \supset \vdash :\mathrel{.} \lambda \in
+                \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \supset : \beta, \gamma \in \lambda \mathrel{.}
+                \beta \neq \gamma \mathrel{.} \supset_{\beta, \gamma} \mathrel{.} \Sigma\descf\beta \cap
+                \Sigma\descf\gamma = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37.\mathrm{Transp}.{\ast}37{\cdot}63] &amp; \qquad\qquad \supset : \mu, \nu \in
+                \Sigma\pldescf\lambda \mathrel{.} \mu \neq \nu \mathrel{.} \supset_{\mu, \nu} \mathrel{.}
+                \mu \cap \nu = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}84{\cdot}1] &amp; \qquad\qquad \supset : \Sigma\pldescf\lambda \in
+                \mathrm{Cls}^2\,\mathrm{excl} :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *30·37, *37·63, *84·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *112·43 -->
+    <p>
+        <md xml:id="star-112-43">
+            {\ast}\mathbf{112{\cdot}43}.\quad \vdash : \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+            \supset \mathrel{.} \mathrm{Nc}\descf\Sigma\descf\Sigma\pldescf\lambda
+            = \mathrm{Nc}\descf\Sigma\descf s\descf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}112{\cdot}15{\cdot}42 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\Sigma\descf\Sigma\pldescf\lambda
+                = \mathrm{Nc}\descf s\descf\Sigma\pldescf\lambda
+            </mrow>
+            <mrow>
+                [{\ast}112{\cdot}41] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \mathrm{Nc}\descf\Sigma\descf s\descf\lambda : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The above is the associative law for arithmetical addition.
     </p>
 </chapter>

@@ -16,6 +16,7 @@
             \newcommand{\intcc}{\mathrel{\vdash\!\!\!\dashv}}
             \newcommand{\trdescf}{\mathord{\text{‘‘‘}}}
             \newcommand{\tpldescf}{\mathord{\text{‘‘‘}}}
+            \newcommand{\bardownarrow}{\mathord{\overline{\downarrow}}}
             \newcommand{\ddown}{\mathbin{\underset{,,}{\downarrow}}}
             \newcommand{\ddcup}{\mathbin{\underset{,,}{\dot{\cup}}}}
         </macros>
