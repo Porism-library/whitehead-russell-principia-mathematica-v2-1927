@@ -29,6 +29,9 @@
             \newcommand{\plusrarr}{\mathbin{{+}\mkern-14mu{\rightarrow}}}
             \newcommand{\pluslarr}{\mathbin{{\leftarrow}\mkern-14mu{+}}}
             \newcommand{\relsum}{\mathbin{{+}\mkern-11.5mu{\uparrow}\mkern2.5mu}}
+            \newcommand{\relsum}{\mathbin{{+}\mkern-11.5mu\uparrow\mkern2.5mu}}
+            \newcommand{\addtermr}{\mathbin{\rightarrow\mkern-16mu{+}\mkern2mu}}
+            \newcommand{\addterml}{\mathbin{\leftarrow\mkern-16mu{+}\mkern2mu}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
