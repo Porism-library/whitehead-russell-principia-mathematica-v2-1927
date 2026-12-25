@@ -1,7 +1,526 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part4-section-c" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section C: The principle of first differences, and the multiplication and exponentiation of relations</title>
-    <p>
-        Not yet transcribed (printed pages 391-398).
-    </p>
+    <!-- page 391 (PDF 427) -->
+    <!-- The heading is printed "SECTION C" and, below it, "THE PRINCIPLE OF FIRST DIFFERENCES, AND THE -->
+    <!-- MULTIPLICATION AND EXPONENTIATION OF RELATIONS", in capitals.  The summary that follows has the -->
+    <!-- italic run-in heading "Summary of Section C."  The section prints no numbered items. -->
+    <!-- Notation, as in the entries star-170 to star-176: P_cl, P_lc, P_df with upright subscripts; the -->
+    <!-- dotted inclusion of relations (a C with a dot inside) is \mathrel{\dot{\subset}}; dotted cup and cap -->
+    <!-- of relations \mathbin{\dot{\cup}}, \mathbin{\dot{\cap}}; the sum of two relations of *160 (an upward -->
+    <!-- arrow crossed by a bar) is \relsum; a term added at the end or the beginning (*161) is \plusrarr, -->
+    <!-- \pluslarr; the relative-product semicolon is \rsemi; the arrow with ditto marks beneath is \ddown; -->
+    <!-- the field-limiting sign (barbs at top and foot) is \fieldlim, the converse-domain limiting sign -->
+    <!-- (one barb, at the top) \upharpoonright; "≠" (printed as = with a stroke) is \neq. -->
+
+    <paragraphs xml:id="part4-section-c-summary">
+        <title>Summary of Section C</title>
+        <p>
+            In the present section, we have to consider various forms of a principle
+            which is of the utmost utility in relation-arithmetic. This principle may be
+            called <q>the principle of first differences.</q> It has been explained and used
+            by Hausdorff in brilliant articles<fn xml:id="part4-section-c-fn-1"><q>Untersuchungen über Ordnungstypen,</q>
+            <pubtitle>Berichte der mathematisch-physischen Klasse der Königlich Sächsischen
+            Gesellschaft der Wissenschaften zu Leipzig</pubtitle>, Feb. 1906 and Feb. 1907. Cf.
+            also his <q>Grundzüge einer Theorie der geordneten Mengen,</q> <pubtitle>Math. Annalen</pubtitle>, 65 (1908).</fn>.
+            The results there obtained by its use
+            give some measure of its importance in relation-arithmetic. It has, however,
+            other uses besides those that are concerned with the multiplication and
+            exponentiation of relation-numbers, as, for example, in the ordering of
+            segments and stretches in a series, or of any other set of classes which are
+            contained in the field of a given relation. In the present section, after the
+            first two numbers, we shall be concerned with its arithmetical uses, but other
+            uses will occur later.
+        </p>
+        <p>
+            The principle of first differences has various forms which, though analogous,
+            cannot, in the general case, be reduced to one common genus. The simplest
+            of these is the relation <m>P_{\mathrm{cl}}</m>, by which the sub-classes of <m>C\descf P</m> are ordered.
+            This is defined as follows. If <m>\alpha</m> and <m>\beta</m> are both contained in <m>C\descf P</m>, we say that
+            <m>\alpha P_{\mathrm{cl}} \beta</m> if there are terms belonging to <m>\alpha</m> but not to <m>\beta</m> such that no terms
+            belonging to <m>\beta</m> and not to <m>\alpha</m> precede them; <em>i.e.</em> if, after taking away the terms
+            (if any) which are common to <m>\alpha</m> and <m>\beta</m>, there are terms left in <m>\alpha</m> which do not
+            come after any of the terms left in <m>\beta</m>, <em>i.e.</em> if
+            <m>\exists!\, \alpha - \beta - \breve{P}\pldescf(\beta - \alpha)</m>. Thus the
+            definition is
+            <md>
+                P_{\mathrm{cl}} = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{Cl}\descf C\descf P \mathrel{.}
+                \exists!\, \alpha - \beta - \breve{P}\pldescf(\beta - \alpha)\} \qquad \mathrm{Df.}
+            </md>
+            It will be seen that this relation holds if <m>\beta \subset \alpha \mathrel{.} \beta \neq \alpha</m>. Thus it holds between
+            any existent member of <m>\mathrm{Cl}\descf C\descf P</m> and <m>\Lambda</m>, and between <m>C\descf P</m> and any member of
+            <m>\mathrm{Cl}\descf C\descf P</m> other than <m>C\descf P</m> itself. When <m>P</m> is a serial relation (which is the
+            important case for all the relations in this section), <m>P_{\mathrm{cl}}</m> is transitive
+            (<m>P^{2}_{\mathrm{cl}} \mathrel{\dot{\subset}} P_{\mathrm{cl}}</m>)
+            and asymmetrical (<m>P_{\mathrm{cl}} \mathbin{\dot{\cap}} \breve{P}_{\mathrm{cl}} = \dot{\Lambda}</m>), but not necessarily <em>connected</em>, <em>i.e.</em> there may
+            be two members of its field of which neither has the relation <m>P_{\mathrm{cl}}</m> to the other.
+            This happens whenever <m>P</m> is not well-ordered; but when <m>P</m> is well-ordered,
+            <m>P_{\mathrm{cl}}</m> is connected, and therefore generates a series.
+        </p>
+        <!-- page 392 (PDF 428) -->
+        <p>
+            To illustrate the order generated by <m>P_{\mathrm{cl}}</m> in a simple case, consider a series
+            of three terms, <m>x</m>, <m>y</m>, <m>z</m>. Let us for the moment write <m>(x \downarrow y \downarrow z)</m> for the
+            relation
+            <md>
+                x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z, \quad
+                \textit{i.e.}\ (x \downarrow y) \plusrarr z,
+            </md>
+            and similarly we will write <m>(x \downarrow y \downarrow z \downarrow w)</m> for
+            <m>x \downarrow y \downarrow z \plusrarr w</m>, and so on. Then
+            assuming <m>x \neq y \mathrel{.} x \neq z \mathrel{.} y \neq z</m>,
+            <md>
+                <mrow>
+                    (x \downarrow y \downarrow z)_{\mathrm{cl}} = {}\amp (\iota\descf x \cup \iota\descf y \cup \iota\descf z) \downarrow (\iota\descf x \cup \iota\descf y)
+                </mrow>
+                <mrow>
+                    \amp \qquad \downarrow (\iota\descf x \cup \iota\descf z) \downarrow \iota\descf x \downarrow (\iota\descf y \cup \iota\descf z)
+                    \downarrow \iota\descf y \downarrow \iota\descf z \downarrow \Lambda.
+                </mrow>
+            </md>
+            In this series, a class containing <m>x</m> is always earlier than one not containing <m>x</m>;
+            and of two classes of which both or neither contain <m>x</m>, one containing <m>y</m> is
+            earlier than one not containing <m>y</m>; and of two classes of which both or neither
+            contain <m>x</m>, and both or neither contain <m>y</m>, one containing <m>z</m> is earlier than one
+            not containing <m>z</m>. Thus our relation may be generated as follows: Begin with
+            <m>(\iota\descf z) \downarrow \Lambda</m>, which is <m>(z \downarrow z)_{\mathrm{cl}}</m>. Add before these terms what results from adding
+            <m>\iota\descf y</m> to each; then we have <m>(y \downarrow z)_{\mathrm{cl}}</m>, which is
+            <md>
+                (\iota\descf y \cup \iota\descf z) \downarrow \iota\descf y \downarrow \iota\descf z \downarrow \Lambda.
+            </md>
+            Now add at the beginning what results from adding <m>\iota\descf x</m> to each of the above
+            four classes, and we have <m>(x \downarrow y \downarrow z)_{\mathrm{cl}}</m>. Thus generally, if
+            <m>x \mathrel{\sim\in} C\descf P</m>,
+            <md>
+                (x \pluslarr P)_{\mathrm{cl}} = (\iota\descf x \cup) \rsemi P_{\mathrm{cl}} \relsum P_{\mathrm{cl}}.
+            </md>
+            Thus by adding one term to <m>P</m>, we double the number of terms in <m>P_{\mathrm{cl}}</m>.
+        </p>
+        <p>
+            Again, if <m>P</m> and <m>Q</m> are two relations which have no common terms in their
+            fields, we shall have
+            <md>
+                \alpha P_{\mathrm{cl}} \beta \mathrel{.} \gamma, \delta \in \mathrm{Cl}\descf C\descf Q \mathrel{.} \supset \mathrel{.}
+                (\alpha \cup \gamma) \, (P \relsum Q)_{\mathrm{cl}} \, (\beta \cup \delta)
+            </md>
+            and
+            <md>
+                \alpha \in \mathrm{Cl}\descf C\descf P \mathrel{.} \gamma Q_{\mathrm{cl}} \delta \mathrel{.} \supset \mathrel{.}
+                (\alpha \cup \gamma) \, (P \relsum Q)_{\mathrm{cl}} \, (\alpha \cup \delta),
+            </md>
+            while conversely
+            <md>
+                <mrow>
+                    \amp \alpha, \beta \in \mathrm{Cl}\descf C\descf P \mathrel{.} \gamma, \delta \in \mathrm{Cl}\descf C\descf Q \mathrel{.}
+                    (\alpha \cup \gamma) \, (P \relsum Q)_{\mathrm{cl}} \, (\beta \cup \delta) \mathrel{.} \supset :
+                </mrow>
+                <mrow>
+                    \amp \qquad\qquad\qquad\qquad \alpha P_{\mathrm{cl}} \beta \mathrel{.} \vee \mathrel{.} \alpha = \beta \mathrel{.} \gamma Q_{\mathrm{cl}} \delta.
+                </mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>
+                    (\alpha \cup \gamma) \, (P \relsum Q)_{\mathrm{cl}} \, (\beta \cup \delta) \mathrel{.} \equiv \amp \mathrel{.}
+                    (\gamma \downarrow \alpha) \, (P_{\mathrm{cl}} \times Q_{\mathrm{cl}}) \, (\delta \downarrow \beta)
+                </mrow>
+                <mrow>
+                    \equiv \amp \mathrel{.} (\alpha \cup \gamma) \, \{s \rsemi C \rsemi (P_{\mathrm{cl}} \times Q_{\mathrm{cl}})\} \, (\beta \cup \delta),
+                </mrow>
+            </md>
+            so that
+            <md>
+                \mathrm{Nr}\descf(P \relsum Q)_{\mathrm{cl}} = \mathrm{Nr}\descf P_{\mathrm{cl}} \times \mathrm{Nr}\descf Q_{\mathrm{cl}}.
+            </md>
+            These propositions illustrate the connection of <m>P_{\mathrm{cl}}</m> with multiplication.
+        </p>
+        <p>
+            Besides <m>P_{\mathrm{cl}}</m>, we often require (though not in this Part) the relation which
+            is the converse of <m>(\breve{P})_{\mathrm{cl}}</m>. This relation we call <m>P_{\mathrm{lc}}</m>, so that
+            <md>
+                P_{\mathrm{lc}} = \mathrm{Cnv}\descf(\breve{P})_{\mathrm{cl}} \qquad \mathrm{Df.}
+            </md>
+            This begins with <m>\Lambda</m>, and ends with <m>C\descf P</m>.
+            <!-- page 393 (PDF 429) -->
+            Thus we shall have, for example,
+            <md>
+                <mrow>
+                    (x \downarrow y \downarrow z)_{\mathrm{lc}} = {}\amp \Lambda \downarrow \iota\descf x \downarrow \iota\descf y \downarrow (\iota\descf x \cup \iota\descf y)
+                </mrow>
+                <mrow>
+                    \amp \qquad \downarrow \iota\descf z \downarrow (\iota\descf x \cup \iota\descf z) \downarrow (\iota\descf y \cup \iota\descf z)
+                    \downarrow (\iota\descf x \cup \iota\descf y \cup \iota\descf z).
+                </mrow>
+            </md>
+            Here, if we start from <m>\Lambda \downarrow \iota\descf x</m>, which is <m>(x \downarrow x)_{\mathrm{lc}}</m>, the series grows by adding
+            terms at the end: we add <m>\iota\descf y</m> to each member of <m>\Lambda \downarrow \iota\descf x</m>, and put the resulting
+            terms <m>\iota\descf y</m>, <m>\iota\descf x \cup \iota\descf y</m> after <m>\Lambda</m> and <m>\iota\descf x</m>; we then add <m>\iota\descf z</m> to each of the four terms
+            we already have, and add the resulting terms at the end; and so we can
+            proceed indefinitely.
+        </p>
+        <p>
+            The relation <m>P_{\mathrm{lc}}</m> with its field limited arranges the <em>segments</em> of <m>P</m> in
+            ascending order of magnitude; if the class of segments is <m>\sigma</m>, <m>P_{\mathrm{lc}} \fieldlim \sigma</m> generates
+            what may be called the natural order among the segments
+            (cf. <xref ref="star-212" text="custom"><m>{\ast}212</m></xref>).
+        </p>
+        <p>
+            A variant of <m>P_{\mathrm{cl}}</m> is afforded by the relation <m>P_{\mathrm{df}}</m>
+            (<xref ref="star-171" text="custom"><m>{\ast}171</m></xref>), which is to hold
+            between two members <m>\alpha</m>, <m>\beta</m> of <m>\mathrm{Cl}\descf C\descf P</m> when the first term of either which does
+            not belong to both belongs to <m>\alpha</m>, <em>i.e.</em> the <q>first difference</q> belongs to <m>\alpha</m>. This
+            relation implies <m>P_{\mathrm{cl}}</m>, and coincides with it if <m>P</m> is well-ordered: but when <m>P</m> is
+            not well-ordered, <m>P_{\mathrm{cl}}</m> may hold between two classes which have no <em>first</em> point of
+            difference, <em>e.g.</em> (if <m>P</m> is <q>less than</q> among rationals) if <m>\alpha</m> consists of rationals
+            between 0 and 1 (both excluded) and <m>\beta</m> of rationals between 1 and 2 (both
+            excluded). The definition of <m>P_{\mathrm{df}}</m> is
+            <md>
+                P_{\mathrm{df}} = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{Cl}\descf C\descf P : (\exists z) \mathrel{.}
+                z \in \alpha - \beta \mathrel{.} \overrightarrow{P}\descf z \cap \alpha - \iota\descf z = \overrightarrow{P}\descf z \cap \beta\} \qquad \mathrm{Df.}
+            </md>
+        </p>
+        <p>
+            The relation <m>P_{\mathrm{df}}</m> has the interesting property that its relation-number is
+            found by raising <m>2_r</m> to the power <m>\mathrm{Nr}\descf P</m>
+            (cf. <xref ref="star-177" text="custom"><m>{\ast}177</m></xref>). As the field of <m>P_{\mathrm{df}}</m> is
+            <m>\mathrm{Cl}\descf C\descf P</m>, this theorem is the ordinal analogue of
+            <m>\mathrm{Nc}\descf \mathrm{Cl}\descf \alpha = 2^{\mathrm{Nc}\descf \alpha}</m>
+            (<xref ref="star-116-72" text="custom"><m>{\ast}116{\cdot}72</m></xref>).
+        </p>
+        <p>
+            A somewhat more complicated form of the relation of first differences
+            arises when we have a series of series. Let us suppose, to begin with, that
+            <m>P</m> is a serial relation whose field consists of mutually exclusive serial relations.
+            Thus in the accompanying figure, each
+            row represents a series, the generating
+            relations of these series being <m>Q, \ldots R, \ldots</m>.
+            <!-- "themselves": the m is damaged in the print (a speck over it); read as "themselves". -->
+            But the series themselves form a series,
+            which may be regarded as generated by
+            a relation <m>P</m> whose field consists of the relations
+            <m>Q, \ldots R, \ldots</m>. (It might be thought
+            more natural to take <m>C\descf Q</m>, <m>C\descf R, \ldots</m> as
+            the field of <m>P</m>; but this would lead to confusion in the case when two or more
+            of the series have the same field.)
+        </p>
+        <!-- The figure is set to the right of the first lines of the paragraph above, without caption. -->
+        <figure xml:id="part4-section-c-figure-1">
+            <caption/>
+            <image source="part4-section-c-figure-1" width="40%">
+                <description>
+                    <p>
+                        Four rows of seven dots, each row ending in a rightward arrow; the first arrow is
+                        labelled Q and the last R. In each row one dot is enclosed in a small square and
+                        one in a small circle. To the right a vertical arrow runs downward from the first
+                        row to the last, labelled P.
+                    </p>
+                </description>
+            </image>
+        </figure>
+        <p>
+            Suppose we now wish to find a relation
+            which will order the multiplicative class of the fields of <m>Q</m>, <m>R</m>, <m>\ldots</m>, <em>i.e.</em> the class
+            <m>\mathrm{Prod}\descf C\pldescf C\descf P</m>. In the case illustrated in the figure, in which <m>P</m> generates a
+            well-ordered series, and all the members of <m>C\descf P</m> are serial, and
+            <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>,
+            we might use <m>(\Sigma\descf P)_{\mathrm{cl}}</m>; this relation, with its field limited to
+            <m>\mathrm{Prod}\descf C\pldescf C\descf P</m>,
+            will then give us what we want. This relation will, in the case supposed, put
+            <!-- page 394 (PDF 430) -->
+            a selected class <m>\mu</m> before another selected class <m>\nu</m> if, where they first differ,
+            <m>\mu</m> chooses an earlier term than <m>\nu</m>. But if the series <m>P</m> is not well-ordered<mdash/>if
+            it is (say) of the type <m>\mathrm{Cnv}\pldescf \omega</m>
+            (cf <m>{\ast}263</m><!-- XREF: *263 (Volume III, not in this book) -->)<mdash/>there may be no <em>first</em> member of
+            <!-- "cf" is printed without its full stop here (zoomed); kept. -->
+            the field of <m>P</m> where <m>\mu</m> and <m>\nu</m> differ. This will happen, for example, if <m>\mu</m>
+            consists of all the first terms, and <m>\nu</m> of all the second terms. Our ordering
+            relation can be so defined as to put <m>\mu</m> before <m>\nu</m> in this case also, but if it is so
+            defined, the associative law of multiplication only holds if <m>P</m> is well-ordered.
+            For this reason, we define our ordering relation so that, in such a case, <m>\mu</m>
+            comes neither before nor after <m>\nu</m>. Again, if <m>P</m> is not a <m>\mathrm{Rel}^2\,\mathrm{excl}</m>, a member of
+            a selected class may occur twice, once as the representative of <m>C\descf Q</m>, and once
+            as that of <m>C\descf R</m>, if <m>C\descf Q</m> and <m>C\descf R</m> have terms in common. We wish to distinguish
+            these two occurrences. Hence we proceed as follows: If <m>\mu</m> and <m>\nu</m> are two
+            selected classes of <m>C\pldescf C\descf P</m>, let there be one or more members of <m>C\descf P</m> in which
+            the <m>\mu</m>-representative precedes the <m>\nu</m>-representative, and which are such that,
+            among all earlier<fn xml:id="part4-section-c-fn-2">Here <m>Q</m> is said to be <em>earlier</em> than <m>R</m> if <m>Q</m> has the relation <m>P</m> to <m>R</m> and is not identical with <m>R</m>.</fn>
+            members of <m>C\descf P</m>, the <m>\mu</m>-representative is identical with the
+            <m>\nu</m>-representative.
+        </p>
+        <p>
+            But a further modification is desirable in order to meet the case in which
+            two or more of the members of <m>C\descf P</m> have the same field. Suppose, for example,
+            we had to deal with a series consisting of all the series that can be formed out
+            of a given set of terms: in this case, we should have to distinguish occurrences
+            of any given term not by the field, but by the generating relation. This
+            requires that we should make an <m>F</m>-selection from <m>C\descf P</m>, not an <m>\epsilon</m>-selection from
+            <m>C\pldescf C\descf P</m>. Hence we take two members of <m>F_{\Delta}\descf C\descf P</m>, say <m>M</m> and <m>N</m>, and we arrange
+            them or their domains on the following principle: We put <m>M</m> before <m>N</m> (or
+            <m>\mathrm{D}\descf M</m> before <m>\mathrm{D}\descf N</m>) if there is a relation <m>Q</m> in the field of <m>P</m> such that the
+            <m>M</m>-representative of <m>Q</m>, <em>i.e.</em> <m>M\descf Q</m>, has the relation <m>Q</m> to the <m>N</m>-representative of
+            <m>Q</m>, and such that, if <m>R</m> is any earlier member of <m>C\descf P</m>, then <m>M\descf R</m> is identical
+            with <m>N\descf R</m>. That is, <m>M</m> precedes <m>N</m> if
+            <!-- "if": the dot of the i is not printed; read as "if". -->
+            <md>
+                (\exists Q) : (M\descf Q) \, Q \, (N\descf Q) : RPQ \mathrel{.} R \neq Q \mathrel{.} \supset_R \mathrel{.} M\descf R = N\descf R.
+            </md>
+        </p>
+        <p>
+            The relation between <m>M</m> and <m>N</m> so defined has the properties required of
+            an arithmetical product; hence we put
+            <md>
+                <mrow>
+                    \amp \Pi\descf P = \hat{M}\hat{N}\,\{M, N \in F_{\Delta}\descf C\descf P :.
+                </mrow>
+                <mrow>
+                    \amp \qquad\qquad (\exists Q) : (M\descf Q) \, Q \, (N\descf Q) : RPQ \mathrel{.} R \neq Q \mathrel{.}
+                    \supset_R \mathrel{.} M\descf R = N\descf R\} \qquad \mathrm{Df.}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            This relation is the ordinal analogue of <m>\epsilon_{\Delta}\descf \kappa</m>. The ordinal analogue of
+            <m>\mathrm{Prod}\descf \kappa</m> is the corresponding relation of the domains of <m>M</m> and <m>N</m>, <em>i.e.</em>
+            <m>\mathrm{D} \rsemi \Pi\descf P</m>;
+            hence we put
+            <md>
+                \mathrm{Prod}\descf P = \mathrm{D} \rsemi \Pi\descf P \qquad \mathrm{Df.}
+            </md>
+        </p>
+        <p>
+            In case <m>P</m> is a <m>\mathrm{Rel}^2\,\mathrm{excl}</m>, we have
+            <m>\mathrm{Nr}\descf \mathrm{Prod}\descf P = \mathrm{Nr}\descf \Pi\descf P</m>. But when <m>P</m> is
+            not a <m>\mathrm{Rel}^2\,\mathrm{excl}</m>, <m>\mathrm{Prod}\descf P</m> and <m>\Pi\descf P</m> are in general not ordinally similar. We
+            can, however, always make a <m>\mathrm{Rel}^2\,\mathrm{excl}</m> by replacing the members <m>x</m>, <m>y</m>, etc. of
+            <!-- page 395 (PDF 431) -->
+            <m>C\descf Q</m> (where <m>Q \in C\descf P</m>) by <m>x \downarrow Q</m>, <m>y \downarrow Q</m>, etc. In this way, if <m>x</m> occurs twice in
+            <m>C\pldescf \Sigma\descf P</m>, once as a member of <m>C\descf Q</m>, and once as a member of <m>C\descf R</m>, the two
+            occurrences are made to correspond to <m>x \downarrow Q</m> and <m>x \downarrow R</m> respectively, and thus
+            we get a new relation which <em>is</em> a <m>\mathrm{Rel}^2\,\mathrm{excl}</m>.
+        </p>
+        <p>
+            If every member of <m>C\descf P</m> has a first term, <m>B \upharpoonright C\descf P</m> will be the first term of
+            <m>\Pi\descf P</m>, and <m>B\pldescf C\descf P</m> will be the first term of <m>\mathrm{Prod}\descf P</m>. If further there is a last
+            member of <m>C\descf P</m>, <em>i.e.</em> if <m>\mathrm{E}!\, B\descf \breve{P}</m>, and if this last member has a second term, the
+            second member of <m>\Pi\descf P</m> is obtained by taking this second term as the
+            representative of <m>B\descf \breve{P}</m>, and leaving all the other representatives unchanged. In
+            any case, if <m>B\descf \breve{P}</m> exists, the earliest successors of any member of <m>\Pi\descf P</m> are
+            those obtained by only varying the representative in <m>B\descf \breve{P}</m>. Thus, if <m>B\descf \breve{P}</m>
+            exists, those members of <m>\Pi\descf P</m> which have a given set of representatives in all
+            members of <m>\mathrm{D}\descf P</m> form a consecutive stretch of the series, and this stretch is
+            like <m>B\descf \breve{P}</m>. If <m>B\descf \breve{P}</m> has an immediate predecessor, the stretches obtained by
+            varying only the representative in this predecessor are again consecutive, and
+            form a series like the said predecessor, and so on. This makes it plain why
+            <m>\Pi\descf P</m> has the properties of a product.
+        </p>
+        <p>
+            As in the case of cardinals, the definition of exponentiation is derived from
+            that of multiplication. We put
+            <md>
+                P \exp Q = \mathrm{Prod}\descf P \ddown \rsemi Q \qquad \mathrm{Df.}
+            </md>
+            We put also
+            <md>
+                P^Q = \dot{s} \rsemi (P \exp Q) \qquad \mathrm{Df.}
+            </md>
+            This is an important relation, which deserves consideration apart from the
+            fact that it is useful in connection with exponentiation. It will be found
+            that
+            <md>
+                <mrow>
+                    \amp P^Q = \hat{M}\hat{N}\,\{M, N \in (C\descf P \uparrow C\descf Q)_{\Delta}\descf C\descf Q :.
+                </mrow>
+                <mrow>
+                    \amp \qquad\qquad (\exists y) : y \in C\descf Q \mathrel{.} (M\descf y) \, P \, (N\descf y) : xQy \mathrel{.} x \neq y \mathrel{.}
+                    \supset_x \mathrel{.} M\descf x = N\descf x\}.
+                </mrow>
+            </md>
+        </p>
+        <p>
+            This is a form of the principle of first differences which is appropriate
+            when <em>two</em> relations are concerned, instead of only one as in <m>P_{\mathrm{cl}}</m>. The principle,
+            in this case, is as follows: Let <m>M</m>, <m>N</m> be any two one-many relations which
+            relate part (or the whole) of <m>C\descf P</m> to the whole of <m>C\descf Q</m>. That is, each of the
+            two relations assigns a representative in <m>C\descf P</m> to every term of <m>C\descf Q</m>, but
+            different terms of <m>C\descf Q</m> may have the same representative. Then in travelling
+            along the series <m>Q</m>, there is to be, sooner or later, a term <m>y</m> whose <m>M</m>-representative
+            is earlier than its <m>N</m>-representative, and terms which come earlier
+            than <m>y</m> in <m>Q</m> are all to have their <m>M</m>-representatives identical with their
+            <m>N</m>-representatives.
+        </p>
+        <p>
+            The relation <m>P^Q</m> may be subjected to various restrictions which give
+            important results. This subject has been treated by Hausdorff. For
+            <!-- page 396 (PDF 432) -->
+            example, if <m>P = x \downarrow y</m> (where <m>x \neq y</m>), and <m>Q</m> is of the ordinal type which
+            Cantor calls <m>\omega</m>, <em>i.e.</em> the type of progressions (generated by transitive
+            relations), then if <m>z</m> is any member of <m>C\descf Q</m>, <m>M\descf z</m> is always either <m>x</m> or <m>y</m>. If we
+            impose the condition that <m>M\descf z</m> is to be <m>x</m> except for a finite number of values
+            of <m>z</m>, the resulting series is of the type of the rationals in order of magnitude,
+            <em>i.e.</em> the type called <m>\eta</m>. If we impose the condition that there are to be an infinite
+            number of values of <m>z</m> for which <m>M\descf z = y</m>, the resulting series is a continuum,
+            <em>i.e.</em> it is of the ordinal type called <m>\theta</m>; in this case, the contained <q>rational</q>
+            series consists of those <m>M</m>'s for which there are only a finite number of <m>z</m>'s
+            having <m>M\descf z = x</m>. If we impose no limitation, <m>P^Q</m> is of the type presented by
+            the real numbers when decimals ending in 9 recurring are counted separately
+            from the terminating decimals having the same value.
+        </p>
+        <p>
+            We may generalize <m>P^Q</m>, instead of restricting it. To begin with, we may
+            allow our <m>M</m> and <m>N</m> to have only part of <m>C\descf Q</m> for their converse domain, and
+            remove the assumption that there is a <em>first</em> member of <m>C\descf Q</m> for which <m>M\descf y</m>
+            and <m>N\descf y</m> differ; this leads to the relation
+            <md>
+                <mrow>
+                    \amp \hat{M}\hat{N}\,\{M, N \in (1 \rightarrow \mathrm{Cls}) \cap \mathrm{Rl}\descf(C\descf P \uparrow C\descf Q) :.
+                </mrow>
+                <mrow>
+                    \amp \qquad\qquad (\exists y) : (M\descf y) \, P \, (N\descf y) : xQy \mathrel{.} x \in \convdom\descf N \mathrel{.}
+                    \supset_x \mathrel{.} (M\descf x) \, (P \mathbin{\dot{\cup}} I) \, (N\descf x)\}.
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Further, we may drop the restriction to one-many relations. It will be
+            observed that if <m>(M\descf y) \, P \, (N\descf y)</m>, we have
+            <m>y \, (\breve{M} \mathbin{|} P \mathbin{|} N) \, y</m>. Thus we may consider
+            the relation
+            <!-- As printed: "MN [M̂, N̂ ∈", with the circumflexes on the M, N inside the bracket, not on the -->
+            <!-- MN before it (zoomed); kept. -->
+            <md>
+                <mrow>
+                    \amp MN\,[\hat{M}, \hat{N} \in \mathrm{Rl}\descf(C\descf P \uparrow C\descf Q) :.
+                </mrow>
+                <mrow>
+                    \amp \qquad\qquad (\exists y) : y \, (\breve{M} \mathbin{|} P \mathbin{|} N) \, y : xQy \mathrel{.}
+                    \supset_x \mathrel{.} x \, \{\breve{M} \mathbin{|} (P \mathbin{\dot{\cup}} I) \mathbin{|} N\} \, x].
+                </mrow>
+            </md>
+            This relation has for its field all relations contained in <m>C\descf P \uparrow C\descf Q</m>. We may,
+            if we like, drop even this restriction, and consider
+            <md>
+                \hat{M}\hat{N}\,[(\exists y) : y \in C\descf Q \mathrel{.} y \, (\breve{M} \mathbin{|} P \mathbin{|} N) \, y : xQy \mathrel{.}
+                \supset_x \mathrel{.} x \, \{\breve{M} \mathbin{|} (P \mathbin{\dot{\cup}} I \upharpoonright C\descf P) \mathbin{|} N\} \, x].
+            </md>
+            This represents the most general form of the principle of first differences
+            as applied to a couple of relations <m>P</m> and <m>Q</m>. In ordinal arithmetic, however,
+            <m>P^Q</m> is sufficiently general for the uses we wish to make of it.
+        </p>
+        <p>
+            The formal laws, as far as they are true, can be proved without excessive
+            difficulty. We have
+            <md>
+                \vdash : P \neq Q \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf \Pi\descf(P \downarrow Q) = \mathrm{Nr}\descf(P \times Q),
+            </md>
+            which connects the two kinds of multiplication;
+            <md>
+                <mrow>
+                    \amp \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf \Pi\descf P = \mathrm{Nr}\descf \Pi\descf Q,
+                </mrow>
+                <mrow>
+                    \amp \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                    \mathrm{Nr}\descf \Pi\descf \Pi \rsemi P = \mathrm{Nr}\descf \Pi\descf \Sigma\descf P,
+                </mrow>
+            </md>
+            which is one form of the associative law, of which another form is
+            <md>
+                \vdash : P \neq Q \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf(\Pi\descf P \times \Pi\descf Q) = \mathrm{Nr}\descf \Pi\descf(P \relsum Q).
+            </md>
+            <!-- page 397 (PDF 433) -->
+            Also
+            <md>
+                \vdash : P, \Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nr}\descf \mathrm{Prod}\descf \mathrm{Prod} \rsemi P = \mathrm{Nr}\descf \mathrm{Prod}\descf \Sigma\descf P = \mathrm{Nr}\descf \Pi\descf \Sigma\descf P,
+            </md>
+            which is the associative law for <q>Prod.</q> We have
+            <md>
+                <mrow>
+                    \amp \vdash : C\descf Q \cap C\descf R = \Lambda \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf(P^Q \times P^R) = \mathrm{Nr}\descf P^{Q \relsum R},
+                </mrow>
+                <mrow>
+                    \amp \vdash \mathrel{.} \mathrm{Nr}\descf(P^Q)^R = \mathrm{Nr}\descf(P^{R \times Q}).
+                </mrow>
+            </md>
+            But we do not have in general
+            <md>
+                \mathrm{Nr}\descf(P^R \times Q^R) = \mathrm{Nr}\descf(P \times Q)^R,
+            </md>
+            which obviously would require the commutative law for multiplication, and
+            therefore does not hold in general in spite of the fact that its cardinal
+            analogue does always hold.
+        </p>
+        <p>
+            As regards the connection with cardinals, we have
+            <md>
+                <mrow>
+                    \amp \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} C\descf \mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P,
+                </mrow>
+                <mrow>
+                    \amp \vdash : \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.} C\descf(P \exp Q) = (C\descf P) \exp (C\descf Q),
+                </mrow>
+            </md>
+            and we have already had
+            <md>
+                \vdash \mathrel{.} C\descf(P \times Q) = C\descf P \times C\descf Q.
+            </md>
+            Moreover the correlators by which similarity is established in cardinals
+            generally suffice to establish likeness in the analogous cases in relation-arithmetic.
+            Thus we have
+            <md>
+                <mrow>
+                    \amp \vdash : S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                    S_{\epsilon} \upharpoonright \mathrm{Cl}\descf C\descf Q \in P_{\mathrm{cl}} \mathrel{\overline{\mathrm{smor}}} Q_{\mathrm{cl}},
+                </mrow>
+                <mrow>
+                    \amp \vdash : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} S \upharpoonright C\descf \Sigma\descf Q \in
+                    P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \amp \qquad\qquad\qquad\qquad S_{\epsilon} \upharpoonright C\descf \mathrm{Prod}\descf Q \in (\mathrm{Prod}\descf P)
+                    \mathrel{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf Q),
+                </mrow>
+                <mrow>
+                    \amp \vdash : S \upharpoonright C\descf P' \in P \mathrel{\overline{\mathrm{smor}}} P' \mathrel{.}
+                    T \upharpoonright C\descf Q' \in Q \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \amp \qquad\qquad\qquad\qquad (S \parallel \breve{T}) \upharpoonright C\descf(P' \exp Q') \in (P \exp Q)
+                    \mathrel{\overline{\mathrm{smor}}} (P' \exp Q'),
+                </mrow>
+            </md>
+            which are all closely analogous to propositions which were proved in cardinals.
+        </p>
+        <p>
+            The applications of the propositions of this section are almost wholly to
+            series, and it is convenient to imagine our relations to be serial. But the
+            hypothesis that they are serial is not necessary to the truth of any of the
+            propositions of the present section, and it is a remarkable fact that so many
+            of the formal laws of ordinal arithmetic hold for relations in general.
+        </p>
+        <p>
+            It should be observed that <m>\Pi\descf P</m> is not always a series when <m>P</m> is a series
+            and all the relations in the field of <m>P</m> are series. A series
+            (cf. <xref ref="star-204" text="custom"><m>{\ast}204</m></xref>) is a
+            relation <m>P</m> which is (1) contained in diversity, (2) transitive, (3) connected,
+            <em>i.e.</em> such that every term of the field of <m>P</m> has the relation <m>P</m> or the relation <m>\breve{P}</m>
+            to every other term of the field. It is the third condition which may fail for
+            <m>\Pi\descf P</m>, and which in fact does fail whenever <m>P</m> is not well-ordered. Thus
+            suppose, for the sake of simplicity, that <m>P</m> is of the type <m>\mathrm{Cnv}\pldescf \omega</m>, which
+            we will call a <em>regression</em>, <em>i.e.</em> the converse of a progression
+            (cf. <m>{\ast}263</m><!-- XREF: *263 (Volume III, not in this book) -->); and
+            suppose that the field of <m>P</m> consists entirely of couples. Take a selection <m>M</m>
+            <!-- page 398 (PDF 434) -->
+            which chooses the first term of every odd couple, and the second term of
+            every even couple; and take another selection <m>N</m> which chooses the second
+            term of every odd couple, and the first term of every even couple. Neither of
+            these two selections has the relation <m>\Pi\descf P</m> to the other, for whatever term <m>Q</m>
+            of <m>C\descf P</m> we choose, if <m>M</m> is the selection which chooses the first term of <m>Q</m>,
+            there is an earlier term of <m>C\descf P</m> (namely the immediate predecessor of <m>Q</m>) in
+            which <m>N</m> chooses the first term while <m>M</m> chooses the second. Hence there is
+            no such <m>Q</m> as is required for <m>M \, (\Pi\descf P) \, N</m>; and a similar argument holds
+            against <m>N \, (\Pi\descf P) \, M</m>. In such a case, <m>\Pi\descf P</m> generates a number of different
+            series, and by suitable restrictions of the field, one of these series can be
+            extracted. Exactly similar remarks apply to <m>P^Q</m>.
+        </p>
+    </paragraphs>
 </chapter>
