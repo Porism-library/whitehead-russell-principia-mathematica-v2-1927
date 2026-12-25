@@ -942,7 +942,7 @@
                 &amp; \vdash \mathrel{.} {\ast}35{\cdot}52 \mathrel{.} {\ast}37{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (C\descf Q) \upharpoonleft \breve{T} \in 1 \to 1 \mathrel{.} \convdom\descf\{(C\descf Q) \upharpoonleft \breve{T}\} = C\descf P \tag{1}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}36{\cdot}33 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} Q = (\breve{T}{;}P) \fieldlim C\descf Q
+                &amp; \vdash \mathrel{.} {\ast}36\;33 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} Q = (\breve{T}{;}P) \fieldlim C\descf Q
             </mrow>
             <mrow>
                 [{\ast}150{\cdot}361] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \{(C\descf Q) \upharpoonleft \breve{T}\}{;}P \tag{2}
@@ -954,7 +954,7 @@
                 [{\ast}151{\cdot}131] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} T \upharpoonright C\descf Q \in P \mathrel{\overline{\mathrm{smor}}} Q : \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
-        <!-- PDF 353: "*36·33" is printed "*36 33", with no point (zoomed at 600 dpi); the point is supplied. -->
+        <!-- PDF 353: "*36·33" is printed "*36 33", with no point (zoomed at 600 dpi); misprint kept as printed (*36·33 is meant). -->
         <!-- XREF: *35·52, *37·4, *36·33 (Volume I, not in this book); star-150, *150·361 -->
     </p>
     <!-- Original: *151·401 -->
