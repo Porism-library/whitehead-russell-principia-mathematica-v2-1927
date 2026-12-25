@@ -1,0 +1,10 @@
+entry: star-119
+decisions:
+  - pdf_page: 234
+    where: "*119·44, Dem., fourth line: \"⊢ : ∼{ν −c ϖ ∈ N0C . μ ∈ N0C} . ⊃ ...\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation tilde ∼ before the brace, and {\\sim} is exactly that sign. It is the only \\sim in the entry, and the other entries of the book write negation the same way, so this is the book's ordinary negation sign rather than a new glyph needing a rule."
+summary: "The Claude reviewer found nothing. The one check finding (the \\sim in the proof of *119·44 that conventions.md does not name) is rejected: the page prints the negation sign ∼, which the file writes {\\sim} as the rest of the book does. The transcription is unchanged."

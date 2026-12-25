@@ -2,7 +2,1110 @@
 <!-- Original: *119. Subtraction -->
 <chapter xml:id="star-119" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Subtraction</title>
+    <!-- page 194 (PDF 230) -->
+    <!-- The heading is printed "*119. SUBTRACTION", in capitals (with a stray mark under the point). -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-119-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: cardinal subtraction is -_{\mathrm{c}}, cardinal addition +_{\mathrm{c}}, the arithmetical sum -->
+    <!-- of classes (*110) a plain +; sm_{δ,γ} is \mathrm{sm}_{\delta,\gamma}; the class-subscript of a bracket, -->
+    <!-- (Nc‘α -c Nc‘β)_α, is a subscript; "⩾" is \geqslant (conventions.md). -->
+
+    <paragraphs xml:id="star-119-summary">
+        <title>Summary of <m>{\ast}119</m></title>
+        <p>
+            The treatment of subtraction follows the same general lines as that of
+            addition, and is simplified by the results in <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>.
+            A difficulty arises from the fact that subtraction (in any ordinary sense of the term) is not always
+            possible; and also from the fact that the result, when possible, is not always
+            a cardinal number.
+        </p>
+        <p>
+            We put
+            <md>
+                {\ast}\mathbf{119{\cdot}01}.\quad \gamma -_{\mathrm{c}} \nu = \hat{\xi}\,\{\mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu
+                = \gamma \mathrel{.} \exists !\, \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu\} \qquad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            Thus when subtraction (in the ordinary sense of the term) is not possible,
+            <md>
+                \gamma -_{\mathrm{c}} \nu = \Lambda .
+            </md>
+        </p>
+        <p>
+            The question of existential adjustment of types is dealt with by
+            <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> of
+            the <xref ref="prefatory-statement" text="custom">prefatory statement</xref> combined with the following definitions:
+            <md>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}02}.\quad \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \nu
+                    = \mathrm{N}_0\mathrm{c}\descf\alpha -_{\mathrm{c}} \nu \qquad \mathrm{Df}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}03}.\quad \gamma -_{\mathrm{c}} \mathrm{Nc}\descf\beta
+                    = \gamma -_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta \qquad \mathrm{Df}
+                </mrow>
+            </md>
+            <!-- The page prints "II T" with a thin space; written "IIT" as in the prefatory statement. -->
+        </p>
+        <p>
+            We then proceed to deduce the elementary properties derivable from
+            these definitions.
+            <md>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}11}.\quad \vdash : \exists !\, \gamma -_{\mathrm{c}} \nu \mathrel{.} \supset
+                    \mathrel{.} \gamma, \nu \in \mathrm{N}_0\mathrm{C}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}12}.\quad \vdash : \xi \in \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta
+                    \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \xi + \beta
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}14}.\quad \vdash : \xi \in \gamma -_{\mathrm{c}} \nu \mathrel{.} \supset \mathrel{.}
+                    \mathrm{N}_0\mathrm{c}\descf\xi \subset \gamma -_{\mathrm{c}} \nu
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}25}.\quad \vdash : \gamma \geqslant \nu \mathrel{.} \supset \mathrel{.}
+                    \exists !\, (\gamma -_{\mathrm{c}} \nu) \cap t_0\descf\gamma
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}26}.\quad \vdash : \exists !\, \gamma -_{\mathrm{c}} \nu \mathrel{.} \supset \mathrel{.}
+                    \gamma \geqslant \nu
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The next group of propositions is concerned with some simple results of
+            subtraction.
+            <md>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}32}.\quad \vdash : (\gamma +_{\mathrm{c}} \nu) -_{\mathrm{c}} \nu \in \mathrm{N}_0\mathrm{C}
+                    \mathrel{.} \supset \mathrel{.} \mathrm{sm}\pldescf\gamma = (\gamma +_{\mathrm{c}} \nu) -_{\mathrm{c}} \nu
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}34}.\quad \vdash : \gamma -_{\mathrm{c}} \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+                    \supset \mathrel{.} (\gamma -_{\mathrm{c}} \nu) +_{\mathrm{c}} \nu = \mathrm{sm}\pldescf\gamma
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}35}.\quad \vdash : \gamma -_{\mathrm{c}} \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+                    \supset \mathrel{.} \alpha +_{\mathrm{c}} \gamma = (\alpha +_{\mathrm{c}} \nu) +_{\mathrm{c}} (\gamma -_{\mathrm{c}} \nu)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Associative laws are then considered.
+            <md>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}44}.\quad \vdash : \mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi) \subset
+                    (\mu +_{\mathrm{c}} \nu) -_{\mathrm{c}} \varpi
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}45}.\quad \vdash : (\mu +_{\mathrm{c}} \nu) -_{\mathrm{c}} \varpi \in \mathrm{NC}
+                    \mathrel{.} \exists !\, \{\mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi)\} \mathrel{.} \supset \mathrel{.}
+                    \mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi) = (\mu +_{\mathrm{c}} \nu) -_{\mathrm{c}} \varpi
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The question of types is then dealt with:
+            <md>
+                {\ast}\mathbf{119{\cdot}52}.\quad \vdash : \mathrm{sm}_{\delta, \gamma}\pldescf(\mu -_{\mathrm{c}} \nu)_{\gamma}
+                = (\mu -_{\mathrm{c}} \nu)_{\delta} \cap \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma}
+            </md>
+        </p>
+        <!-- page 195 (PDF 231) -->
+        <p>
+            A difficulty arises from the fact that if <m>\tau_1</m> and <m>\tau_2</m> are two complete types
+            whose members are classes, we cannot prove that, either
+            <m>\tau_1 = \mathrm{sm}\pldescf\tau_2</m> or <m>\tau_2 = \mathrm{sm}\pldescf\tau_1</m>. We put
+            <md>
+                {\ast}\mathbf{119{\cdot}54}.\quad \mathrm{SM}\,(\delta, \gamma) \mathrel{.} = : t\descf\delta
+                = \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma} \mathrel{.} \vee \mathrel{.} t\descf\gamma
+                = \mathrm{D}\descf\mathrm{sm}_{\gamma, \delta} \qquad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            Then we obtain
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{119{\cdot}541}.\quad \vdash : \mathrm{SM}\,(\delta, \gamma) \mathrel{.}
+                    (\mu -_{\mathrm{c}} \nu)_{\gamma} \in \mathrm{N}_0\mathrm{C} \mathrel{.} (\mu -_{\mathrm{c}} \nu)_{\delta}
+                    \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad \mathrm{sm}_{\delta, \gamma}\pldescf(\mu -_{\mathrm{c}} \nu)_{\gamma}
+                    = (\mu -_{\mathrm{c}} \nu)_{\delta}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Finally we show that any existential adjustment of types will suffice for
+            the components:
+            <md>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}61}.\quad \vdash : \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \exists !\,
+                    \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.} \supset \mathrel{.} \mu -_{\mathrm{c}} \nu
+                    = \mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}} \nu
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{119{\cdot}62}.\quad \vdash : \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \exists !\,
+                    \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.} \supset \mathrel{.} \mu -_{\mathrm{c}} \nu
+                    = \mu -_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Also <m>{\ast}119{\cdot}25{\cdot}26</m> are now extended to
+            <md>
+                {\ast}\mathbf{119{\cdot}64}.\quad \vdash :\mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.}
+                \supset : \mu \geqslant \nu \mathrel{.} \equiv \mathrel{.} \exists !\, (\mu -_{\mathrm{c}} \nu)_{\xi}
+            </md>
+            <!-- *119·25·26 are star-119-25 and star-119-26 below; a printed pair of numbers cannot be one link. -->
+        </p>
+        <p>
+            The only applications of the propositions of this number are in connection
+            with Inductive Cardinals (cf. <xref ref="star-120" text="custom"><m>{\ast}120</m></xref>).
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *119·01 -->
     <p>
-        Not yet transcribed (printed pages 194-199).
+        <md xml:id="star-119-01">
+            {\ast}\mathbf{119{\cdot}01}.\quad \gamma -_{\mathrm{c}} \nu = \hat{\xi}\,\{\mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu
+            = \gamma \mathrel{.} \exists !\, \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu\} \qquad \mathrm{Df}
+        </md>
     </p>
+    <p>
+        Here the suffix to the sign of subtraction is introduced to show that we
+        are concerned with <em>cardinal</em> subtraction. It will be found that
+        <m>\gamma -_{\mathrm{c}} \nu</m> is not an NC except under hypotheses for <m>\gamma</m> and <m>\nu</m>.
+        <!-- A speck above "under" on the page. -->
+    </p>
+    <!-- Original: *119·02 -->
+    <p>
+        <md xml:id="star-119-02">
+            {\ast}\mathbf{119{\cdot}02}.\quad \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \nu
+            = \mathrm{N}_0\mathrm{c}\descf\alpha -_{\mathrm{c}} \nu \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *119·03 -->
+    <p>
+        <md xml:id="star-119-03">
+            {\ast}\mathbf{119{\cdot}03}.\quad \gamma -_{\mathrm{c}} \mathrm{Nc}\descf\beta
+            = \gamma -_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *119·04 -->
+    <p>
+        <md xml:id="star-119-04">
+            {\ast}\mathbf{119{\cdot}04}.\quad \vdash \mathrel{.} \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta
+            = \mathrm{N}_0\mathrm{c}\descf\alpha -_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta
+            \qquad [{\ast}119{\cdot}02{\cdot}03]
+        </md>
+        <!-- The page shows "*119 04", the point not visible; it is supplied. -->
+    </p>
+    <p>
+        Note that the occurrence of a formal number in the place of <m>\gamma</m> or <m>\nu</m> in
+        <m>\gamma -_{\mathrm{c}} \nu</m> is an arithmetic occurrence, and accordingly
+        <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> applies to it.
+    </p>
+    <!-- Original: *119·1 -->
+    <p>
+        <md xml:id="star-119-1">
+            {\ast}\mathbf{119{\cdot}1}.\quad \vdash : \xi \in \gamma -_{\mathrm{c}} \nu \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu = \gamma \mathrel{.} \exists !\, \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu
+            \qquad [({\ast}119{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *119·101 -->
+    <p>
+        <md xml:id="star-119-101">
+            {\ast}\mathbf{119{\cdot}101}.\quad \vdash : \xi \in \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \nu \mathrel{.} \equiv
+            \mathrel{.} \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu = \mathrm{N}_0\mathrm{c}\descf\alpha
+            \qquad [({\ast}119{\cdot}02) \mathrel{.} {\ast}103{\cdot}13]
+        </md>
+        <!-- XREF: star-103, *103·13 -->
+    </p>
+    <!-- Original: *119·102 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-102">
+                &amp; {\ast}\mathbf{119{\cdot}102}.\quad \vdash : \xi \in \gamma -_{\mathrm{c}} \mathrm{Nc}\descf\beta \mathrel{.}
+                \equiv \mathrel{.} \mathrm{Nc}\descf\xi +_{\mathrm{c}} \mathrm{Nc}\descf\beta = \gamma \mathrel{.} \exists !\,
+                \mathrm{Nc}\descf\xi +_{\mathrm{c}} \mathrm{Nc}\descf\beta
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}119{\cdot}03) \mathrel{.} {\ast}110{\cdot}3]
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·3 -->
+    </p>
+    <!-- Original: *119·103 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-103">
+                &amp; {\ast}\mathbf{119{\cdot}103}.\quad \vdash : \xi \in \mathrm{Nc}\descf\alpha -_{\mathrm{c}}
+                \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf\xi +_{\mathrm{c}} \mathrm{Nc}\descf\beta
+                = \mathrm{N}_0\mathrm{c}\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}119{\cdot}04 \mathrel{.} {\ast}110{\cdot}3 \mathrel{.} {\ast}103{\cdot}13]
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·3; star-103, *103·13 -->
+    </p>
+    <!-- Original: *119·11 -->
+    <p>
+        <md xml:id="star-119-11">
+            {\ast}\mathbf{119{\cdot}11}.\quad \vdash : \exists !\, \gamma -_{\mathrm{c}} \nu \mathrel{.} \supset
+            \mathrel{.} \gamma, \nu \in \mathrm{N}_0\mathrm{C} \qquad [{\ast}110{\cdot}4{\cdot}42 \mathrel{.} {\ast}103{\cdot}34]
+        </md>
+        <!-- XREF: star-110, *110·4, *110·42; star-103, *103·34 -->
+    </p>
+    <!-- Original: *119·12 -->
+    <p>
+        <md xml:id="star-119-12">
+            {\ast}\mathbf{119{\cdot}12}.\quad \vdash : \xi \in \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta
+            \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \xi + \beta
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}103 \mathrel{.} \supset \vdash : \xi \in \mathrm{Nc}\descf\alpha
+                -_{\mathrm{c}} \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf\xi +_{\mathrm{c}}
+                \mathrm{Nc}\descf\beta = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}3] &amp; \qquad\qquad \equiv \mathrel{.} \mathrm{Nc}\descf(\xi + \beta)
+                = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}35 \mathrel{.} {\ast}103{\cdot}13] &amp; \qquad\qquad \equiv \mathrel{.} \alpha
+                \mathrel{\mathrm{sm}} \xi + \beta : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·3; star-100, *100·35; star-103, *103·13 -->
+    </p>
+    <p>
+        Thus <m>\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta</m> is an NC when
+        <m>\hat{\xi}\,(\alpha \mathrel{\mathrm{sm}} \xi + \beta)</m> is an NC.
+    </p>
+    <!-- page 196 (PDF 232) -->
+    <!-- Original: *119·13 -->
+    <p>
+        <md xml:id="star-119-13">
+            {\ast}\mathbf{119{\cdot}13}.\quad \vdash : \mathrm{N}_0\mathrm{c}\descf\gamma \subset \mathrm{Nc}\descf\alpha
+            -_{\mathrm{c}} \mathrm{Nc}\descf\beta \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} (\gamma + \beta)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{N}_0\mathrm{c}\descf\gamma
+                \subset \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta \mathrel{.} \equiv : \xi \in
+                \mathrm{N}_0\mathrm{c}\descf\gamma \mathrel{.} \supset_{\xi} \mathrel{.} \xi \in \mathrm{Nc}\descf\alpha
+                -_{\mathrm{c}} \mathrm{Nc}\descf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}12 \mathrel{.} {\ast}119{\cdot}12] &amp; \qquad\qquad \supset : \alpha \mathrel{\mathrm{sm}}
+                (\gamma + \beta) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}15 \mathrel{.} {\ast}100{\cdot}31 \mathrel{.} \supset \vdash :\mathrel{.}
+                \alpha \mathrel{\mathrm{sm}} (\gamma + \beta) \mathrel{.} \supset : \xi \in \mathrm{N}_0\mathrm{c}\descf\gamma
+                \mathrel{.} \supset \mathrel{.} (\xi + \beta) \mathrel{\mathrm{sm}} (\gamma + \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}32] &amp; \qquad\qquad \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} (\xi + \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}12] &amp; \qquad\qquad \supset \mathrel{.} \xi \in \mathrm{Nc}\descf\alpha -_{\mathrm{c}}
+                \mathrm{Nc}\descf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *22·1, *73·32 (Volume I, not in this book); star-103, *103·12; star-110, *110·15; star-100, *100·31 -->
+    </p>
+    <!-- Original: *119·14 -->
+    <p>
+        <md xml:id="star-119-14">
+            {\ast}\mathbf{119{\cdot}14}.\quad \vdash : \xi \in \gamma -_{\mathrm{c}} \nu \mathrel{.} \supset \mathrel{.}
+            \mathrm{N}_0\mathrm{c}\descf\xi \subset \gamma -_{\mathrm{c}} \nu
+            \qquad [{\ast}119{\cdot}1 \mathrel{.} {\ast}100{\cdot}31{\cdot}321]
+        </md>
+        <!-- XREF: star-100, *100·31, *100·321 -->
+    </p>
+    <!-- Original: *119·21 -->
+    <p>
+        <md xml:id="star-119-21">
+            {\ast}\mathbf{119{\cdot}21}.\quad \vdash : \beta \subset \alpha \mathrel{.} \supset \mathrel{.} \exists !\,
+            (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\alpha}
+        </md>
+    </p>
+    <p>
+        The notation is defined in <m>{\ast}65{\cdot}01</m><!-- XREF: *65·01, Volume I, not in this book -->.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}24{\cdot}411{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \alpha = \beta \cup (\alpha - \beta) \mathrel{.} \beta \cap (\alpha - \beta) = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}32] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\beta
+                +_{\mathrm{c}} \mathrm{Nc}\descf(\alpha - \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}24] &amp; \qquad\qquad \supset \mathrel{.} (\exists \xi) \mathrel{.} \xi \in t\descf\alpha
+                \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\beta +_{\mathrm{c}} \mathrm{Nc}\descf\xi \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}103] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, (\mathrm{Nc}\descf\alpha
+                -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\alpha} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *24·411, *24·21, *10·24 (Volume I, not in this book); star-110, *110·32 -->
+    </p>
+    <!-- Original: *119·22 -->
+    <p>
+        <md xml:id="star-119-22">
+            {\ast}\mathbf{119{\cdot}22}.\quad \vdash : \mathrm{Nc}\descf\alpha \geqslant \mathrm{Nc}\descf\beta \mathrel{.}
+            \supset \mathrel{.} \exists !\, (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\alpha}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}221 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\exists \rho) \mathrel{.} \rho \subset \alpha \mathrel{.} \rho \mathrel{\mathrm{sm}} \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}21] &amp; \qquad\qquad \supset \mathrel{.} (\exists \rho) \mathrel{.} \exists !\,
+                (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\rho)_{\alpha} \mathrel{.} \rho \mathrel{\mathrm{sm}}
+                \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}35 \mathrel{.} {\ast}119{\cdot}04] &amp; \qquad\qquad \supset \mathrel{.} \exists !\,
+                (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\alpha} : \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·221; star-100, *100·35 -->
+    </p>
+    <!-- Original: *119·23 -->
+    <p>
+        <md xml:id="star-119-23">
+            {\ast}\mathbf{119{\cdot}23}.\quad \vdash : \exists !\, (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)
+            \mathrel{.} \supset \mathrel{.} (\exists \delta) \mathrel{.} \delta \mathrel{\mathrm{sm}} \beta \mathrel{.}
+            \delta \subset \alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}103 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\exists \xi) \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\beta
+                +_{\mathrm{c}} \mathrm{Nc}\descf\xi \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}71] &amp; \qquad\qquad \supset \mathrel{.} (\exists \delta) \mathrel{.} \delta
+                \mathrel{\mathrm{sm}} \beta \mathrel{.} \delta \subset \alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·71 -->
+    </p>
+    <!-- Original: *119·24 -->
+    <p>
+        <md xml:id="star-119-24">
+            {\ast}\mathbf{119{\cdot}24}.\quad \vdash : \exists !\, (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)
+            \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\alpha \geqslant \mathrm{Nc}\descf\beta
+            \qquad [{\ast}119{\cdot}23 \mathrel{.} {\ast}117{\cdot}221]
+        </md>
+        <!-- XREF: star-117, *117·221 -->
+    </p>
+    <!-- Original: *119·25 -->
+    <p>
+        <md xml:id="star-119-25">
+            {\ast}\mathbf{119{\cdot}25}.\quad \vdash : \gamma \geqslant \nu \mathrel{.} \supset \mathrel{.}
+            \exists !\, (\gamma -_{\mathrm{c}} \nu) \cap t_0\descf\gamma
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists \alpha, \beta) \mathrel{.} \gamma = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu
+                = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha \geqslant
+                \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}107] &amp; \qquad\qquad \supset \mathrel{.} (\exists \alpha, \beta) \mathrel{.} \gamma
+                = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \mathrm{Nc}\descf\alpha \geqslant \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}22{\cdot}04] &amp; \qquad\qquad \supset \mathrel{.} (\exists \alpha, \beta) \mathrel{.}
+                \gamma = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \exists !\, (\mathrm{N}_0\mathrm{c}\descf\alpha -_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta)_{\alpha}
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [({\ast}63{\cdot}02) \mathrel{.} {\ast}13{\cdot}193] &amp; \qquad\qquad \supset \mathrel{.} \exists !\,
+                (\gamma -_{\mathrm{c}} \nu) \cap t_0\descf\gamma : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·02, *13·193 (Volume I, not in this book); star-117, *117·24, *117·107 -->
+    </p>
+    <!-- Original: *119·26 -->
+    <p>
+        <md xml:id="star-119-26">
+            {\ast}\mathbf{119{\cdot}26}.\quad \vdash : \exists !\, \gamma -_{\mathrm{c}} \nu \mathrel{.} \supset \mathrel{.}
+            \gamma \geqslant \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists \alpha, \beta) \mathrel{.} \gamma = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu
+                = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \exists !\, (\mathrm{N}_0\mathrm{c}\descf\alpha
+                -_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}04{\cdot}24] &amp; \qquad\qquad \supset \mathrel{.} (\exists \alpha, \beta) \mathrel{.}
+                \gamma = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \mathrm{Nc}\descf\alpha \geqslant \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}107 \mathrel{.} {\ast}13{\cdot}193] &amp; \qquad\qquad \supset \mathrel{.} \gamma \geqslant
+                \nu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·193 (Volume I, not in this book); star-117, *117·107 -->
+    </p>
+    <!-- Original: *119·27 -->
+    <p>
+        <md xml:id="star-119-27">
+            {\ast}\mathbf{119{\cdot}27}.\quad \vdash : \gamma \geqslant \nu \mathrel{.} \equiv \mathrel{.}
+            \exists !\, (\gamma -_{\mathrm{c}} \nu) \cap t_0\descf\gamma \qquad [{\ast}119{\cdot}25{\cdot}26]
+        </md>
+    </p>
+    <p>
+        For the extension of this theorem cf. <xref ref="star-119-64" text="custom"><m>{\ast}119{\cdot}64</m></xref>.
+    </p>
+    <!-- page 197 (PDF 233) -->
+    <!-- Original: *119·31 -->
+    <p>
+        <md xml:id="star-119-31">
+            {\ast}\mathbf{119{\cdot}31}.\quad \vdash : \gamma, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}\pldescf\gamma \subset (\gamma +_{\mathrm{c}} \nu) -_{\mathrm{c}} \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}1 \mathrel{.} (\mathrm{IIT}) \mathrel{.} \supset \vdash : \xi \in
+                (\gamma +_{\mathrm{c}} \nu) -_{\mathrm{c}} \nu \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf\xi +_{\mathrm{c}}
+                \nu = \gamma +_{\mathrm{c}} \nu \mathrel{.} \exists !\, \gamma +_{\mathrm{c}} \nu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}51{\cdot}521 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \xi \in \mathrm{sm}\pldescf\gamma \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\xi = \gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}22 \mathrel{.} {\ast}118{\cdot}01] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu = \gamma +_{\mathrm{c}} \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}22{\cdot}03 \mathrel{.} {\ast}103{\cdot}13] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu = \gamma +_{\mathrm{c}} \nu \mathrel{.} \exists !\, \gamma +_{\mathrm{c}}
+                \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad \supset \mathrel{.} \xi \in (\gamma +_{\mathrm{c}} \nu) -_{\mathrm{c}} \nu : \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks over the last "+c" of line (1) and after "γ +c ν ." in the fourth line on the page; not part of the signs. -->
+        <!-- XREF: star-100, *100·51, *100·521; star-103, *103·22, *103·13; star-118, *118·01; star-110, *110·22, *110·03 -->
+    </p>
+    <p>
+        The penultimate step in the proof employs the principle, explained in
+        the <xref ref="prefatory-statement" text="custom">prefatory statement</xref>, that, since in the previous line the equation
+        <md>
+            \mathrm{Nc}\descf\xi +_{\mathrm{c}} \nu = \gamma +_{\mathrm{c}} \nu
+        </md>
+        has its sides undetermined in type by the conventions
+        <xref ref="prefatory-statement-conv-it" text="custom">IT</xref> and
+        <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref>, any convenient type can be
+        chosen for them. The type chosen in this line is such
+        that <m>\exists !\, \gamma +_{\mathrm{c}} \nu</m>, and the references indicate the existence of at least one such
+        type.
+        <!-- A speck over the "e" of "line" on the page. -->
+    </p>
+    <!-- Original: *119·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-32">
+                &amp; {\ast}\mathbf{119{\cdot}32}.\quad \vdash : (\gamma +_{\mathrm{c}} \nu) -_{\mathrm{c}} \nu \in
+                \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.} \mathrm{sm}\pldescf\gamma = (\gamma +_{\mathrm{c}} \nu)
+                -_{\mathrm{c}} \nu
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}119{\cdot}11{\cdot}31 \mathrel{.} {\ast}103{\cdot}22 \mathrel{.}
+                {\ast}100{\cdot}52{\cdot}42]
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·22; star-100, *100·52, *100·42 -->
+    </p>
+    <!-- Original: *119·33 -->
+    <p>
+        <md xml:id="star-119-33">
+            {\ast}\mathbf{119{\cdot}33}.\quad \vdash : \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta \in
+            \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.} (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)
+            +_{\mathrm{c}} \mathrm{Nc}\descf\beta = \mathrm{Nc}\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{N}_0\mathrm{c}\descf\gamma
+                = \mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.} \alpha
+                \mathrel{\mathrm{sm}} (\gamma + \beta) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}20{\cdot}18 \mathrel{.} {\ast}118{\cdot}01 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp}\,(1) \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}}
+                \mathrm{Nc}\descf\beta = \mathrm{N}_0\mathrm{c}\descf\xi \mathrel{.} \equiv_{\xi} \mathrel{.}
+                \mathrm{Nc}\descf\gamma +_{\mathrm{c}} \mathrm{Nc}\descf\beta = \mathrm{N}_0\mathrm{c}\descf\xi \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}3 \mathrel{.} {\ast}100{\cdot}35] &amp; \qquad\qquad \equiv_{\xi} \mathrel{.} \xi
+                \mathrel{\mathrm{sm}} (\gamma + \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}103{\cdot}42] &amp; \qquad\qquad \equiv_{\xi} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\xi
+                = \mathrm{Nc}\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}103{\cdot}2{\cdot}34 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \exists !\, \mathrm{Nc}\descf\alpha \mathrel{.} \supset \mathrel{.} (\exists \xi) \mathrel{.}
+                \mathrm{N}_0\mathrm{c}\descf\xi = \mathrm{Nc}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [(2) \mathrel{.} {\ast}10{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} (\mathrm{Nc}\descf\alpha
+                -_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\beta = \mathrm{Nc}\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}42 \mathrel{.} {\ast}103{\cdot}34{\cdot}2 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \exists !\, \{(\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}}
+                \mathrm{Nc}\descf\beta\} \mathrel{.} \supset \mathrel{.} (\exists \xi) \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\xi
+                = (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [(2) \mathrel{.} {\ast}10{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} (\mathrm{Nc}\descf\alpha
+                -_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\beta = \mathrm{Nc}\descf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck over the "p" of "Hp (1)" on the page. -->
+        <!-- XREF: *20·18, *10·1 (Volume I, not in this book); star-118, *118·01; star-110, *110·3, *110·42; star-100, *100·35; star-103, *103·42, *103·2, *103·34 -->
+    </p>
+    <!-- Original: *119·34 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-34">
+                &amp; {\ast}\mathbf{119{\cdot}34}.\quad \vdash : \gamma -_{\mathrm{c}} \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+                \supset \mathrel{.} (\gamma -_{\mathrm{c}} \nu) +_{\mathrm{c}} \nu = \mathrm{sm}\pldescf\gamma
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}119{\cdot}11{\cdot}33 \mathrel{.} {\ast}103{\cdot}2 \mathrel{.} {\ast}100{\cdot}51
+                \mathrel{.} {\ast}118{\cdot}01]
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·2; star-100, *100·51; star-118, *118·01 -->
+    </p>
+    <!-- Original: *119·35 -->
+    <p>
+        <md xml:id="star-119-35">
+            {\ast}\mathbf{119{\cdot}35}.\quad \vdash : \gamma -_{\mathrm{c}} \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+            \supset \mathrel{.} \alpha +_{\mathrm{c}} \gamma = (\alpha +_{\mathrm{c}} \nu) +_{\mathrm{c}} (\gamma -_{\mathrm{c}} \nu)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}51{\cdot}56 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (\alpha +_{\mathrm{c}} \nu) +_{\mathrm{c}} (\gamma -_{\mathrm{c}} \nu) = \alpha +_{\mathrm{c}}
+                \{(\gamma -_{\mathrm{c}} \nu) +_{\mathrm{c}} \nu\}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}34] &amp; \qquad\qquad = \alpha +_{\mathrm{c}} \mathrm{sm}\pldescf\gamma
+            </mrow>
+            <mrow>
+                [{\ast}118{\cdot}24 \mathrel{.} {\ast}119{\cdot}11] &amp; \qquad\qquad = \alpha +_{\mathrm{c}} \gamma :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·51, *110·56; star-118, *118·24 -->
+    </p>
+    <!-- Original: *119·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-41">
+                &amp; {\ast}\mathbf{119{\cdot}41}.\quad \vdash :\mathrel{.} \delta \in \mathrm{Nc}\descf\beta -_{\mathrm{c}}
+                \mathrm{Nc}\descf\gamma \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \xi \in (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta)
+                -_{\mathrm{c}} \mathrm{Nc}\descf\gamma \mathrel{.} \equiv \mathrel{.} \{(\alpha + \delta) + \gamma\}
+                \mathrel{\mathrm{sm}} (\xi + \gamma)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}12 \mathrel{.} {\ast}110{\cdot}3 \mathrel{.} \supset \vdash : \xi \in
+                (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta) -_{\mathrm{c}} \mathrm{Nc}\descf\gamma
+                \mathrel{.} \equiv \mathrel{.} (\alpha + \beta) \mathrel{\mathrm{sm}} (\xi + \gamma) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \equiv \mathrel{.}
+                \beta \mathrel{\mathrm{sm}} (\delta + \gamma) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}110{\cdot}15{\cdot}53 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·3, *110·15, *110·53 -->
+    </p>
+    <!-- page 198 (PDF 234) -->
+    <!-- Original: *119·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-42">
+                &amp; {\ast}\mathbf{119{\cdot}42}.\quad \vdash :\mathrel{.} \mathrm{Nc}\descf\beta -_{\mathrm{c}} \mathrm{Nc}\descf\gamma
+                \in \mathrm{N}_0\mathrm{C} \mathrel{.} \eta \in \mathrm{Nc}\descf\alpha +_{\mathrm{c}} (\mathrm{Nc}\descf\beta
+                -_{\mathrm{c}} \mathrm{Nc}\descf\gamma) \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \xi \in (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta)
+                -_{\mathrm{c}} \mathrm{Nc}\descf\gamma \mathrel{.} \equiv \mathrel{.} (\eta + \gamma) \mathrel{\mathrm{sm}}
+                (\xi + \gamma)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}01 \mathrel{.} {\ast}110{\cdot}3 \mathrel{.} {\ast}103{\cdot}2 \mathrel{.}
+                {\ast}100{\cdot}31 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{N}_0\mathrm{c}\descf\delta
+                = \mathrm{Nc}\descf\beta -_{\mathrm{c}} \mathrm{Nc}\descf\gamma \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \eta \in \mathrm{Nc}\descf\alpha +_{\mathrm{c}} (\mathrm{Nc}\descf\beta
+                -_{\mathrm{c}} \mathrm{Nc}\descf\gamma) \mathrel{.} \equiv \mathrel{.} \eta \mathrel{\mathrm{sm}}
+                (\alpha + \delta) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}41 \mathrel{.} (1) \mathrel{.} {\ast}103{\cdot}12 \mathrel{.}
+                {\ast}110{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-118, *118·01; star-110, *110·3, *110·15; star-103, *103·2, *103·12; star-100, *100·31 -->
+    </p>
+    <p>
+        Note that if <m>\gamma</m> be an infinite class, it does not follow from
+        <m>(\eta + \gamma) \mathrel{\mathrm{sm}} (\xi + \gamma)</m>
+        that <m>\eta \mathrel{\mathrm{sm}} \xi</m>. This will be proved, however, when <m>\gamma</m> is an inductive class
+        (cf. <m>{\ast}120{\cdot}41</m><!-- XREF: star-120, *120·41 -->).
+    </p>
+    <!-- Original: *119·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-43">
+                &amp; {\ast}\mathbf{119{\cdot}43}.\quad \vdash : \mathrm{Nc}\descf\beta -_{\mathrm{c}} \mathrm{Nc}\descf\gamma
+                \in \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{Nc}\descf\alpha +_{\mathrm{c}} (\mathrm{Nc}\descf\beta
+                -_{\mathrm{c}} \mathrm{Nc}\descf\gamma) \subset (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta)
+                -_{\mathrm{c}} \mathrm{Nc}\descf\gamma
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}42 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \eta
+                \in \mathrm{Nc}\descf\alpha +_{\mathrm{c}} (\mathrm{Nc}\descf\beta -_{\mathrm{c}} \mathrm{Nc}\descf\gamma)
+                \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \eta \in (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta)
+                -_{\mathrm{c}} \mathrm{Nc}\descf\gamma \mathrel{.} \equiv \mathrel{.} (\eta + \gamma) \mathrel{\mathrm{sm}}
+                (\eta + \gamma) :
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}3] &amp; \qquad\qquad \supset : \eta \in (\mathrm{Nc}\descf\alpha +_{\mathrm{c}}
+                \mathrm{Nc}\descf\beta) -_{\mathrm{c}} \mathrm{Nc}\descf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}22{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In line (1) the α of "Nc‘α" is damaged in the print; read as α. -->
+        <!-- XREF: *73·3, *22·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *119·44 -->
+    <p>
+        <md xml:id="star-119-44">
+            {\ast}\mathbf{119{\cdot}44}.\quad \vdash : \mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi) \subset
+            (\mu +_{\mathrm{c}} \nu) -_{\mathrm{c}} \varpi
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}11{\cdot}43 \mathrel{.} {\ast}103{\cdot}2 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \nu -_{\mathrm{c}} \varpi \in \mathrm{N}_0\mathrm{C} \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C}
+                \mathrel{.} \supset \mathrel{.} \mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi) \subset (\mu +_{\mathrm{c}} \nu)
+                -_{\mathrm{c}} \varpi \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}4{\cdot}42 \mathrel{.} {\ast}119{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : {\sim}\{\nu -_{\mathrm{c}} \varpi \in \mathrm{N}_0\mathrm{C} \mathrel{.} \mu \in
+                \mathrm{N}_0\mathrm{C}\} \mathrel{.} \supset \mathrel{.} \mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi)
+                = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}12] &amp; \qquad\qquad \supset \mathrel{.} \mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi)
+                \subset (\mu +_{\mathrm{c}} \nu) -_{\mathrm{c}} \varpi \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·2; star-110, *110·4, *110·42; *24·12 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *119·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-45">
+                &amp; {\ast}\mathbf{119{\cdot}45}.\quad \vdash : (\mu +_{\mathrm{c}} \nu) -_{\mathrm{c}} \varpi \in \mathrm{NC}
+                \mathrel{.} \exists !\, \{\mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi)\} \mathrel{.} \supset \mathrel{.}
+                \mu +_{\mathrm{c}} (\nu -_{\mathrm{c}} \varpi) = (\mu +_{\mathrm{c}} \nu) -_{\mathrm{c}} \varpi
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}119{\cdot}44 \mathrel{.} {\ast}100{\cdot}33{\cdot}321 \mathrel{.} {\ast}110{\cdot}42]
+            </mrow>
+        </md>
+        <!-- After "⊃" the page shows a broken dot, two specks side by side on the line; read as a single dot. -->
+        <!-- XREF: star-100, *100·33, *100·321; star-110, *110·42 -->
+    </p>
+    <!-- Original: *119·51 -->
+    <p>
+        <md xml:id="star-119-51">
+            {\ast}\mathbf{119{\cdot}51}.\quad \vdash : \mathrm{sm}_{\delta, \gamma}\pldescf(\mathrm{Nc}\descf\alpha -_{\mathrm{c}}
+            \mathrm{Nc}\descf\beta)_{\gamma} = (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\delta} \cap
+            \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}12 \mathrel{.} \supset \vdash : \eta \in (\mathrm{Nc}\descf\alpha
+                -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\gamma} \mathrel{.} \zeta \mathrel{\mathrm{sm}_{\delta, \gamma}} \eta
+                \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \eta + \beta \mathrel{.} \zeta
+                \mathrel{\mathrm{sm}_{\delta, \gamma}} \eta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}15] &amp; \qquad\qquad \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} \zeta + \beta
+                \mathrel{.} \zeta \mathrel{\mathrm{sm}_{\delta, \gamma}} \eta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}12] &amp; \qquad\qquad \equiv \mathrel{.} \zeta \in (\mathrm{Nc}\descf\alpha -_{\mathrm{c}}
+                \mathrm{Nc}\descf\beta)_{\delta} \mathrel{.} \zeta \mathrel{\mathrm{sm}_{\delta, \gamma}} \eta :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1 \mathrel{.} {\ast}33{\cdot}13] &amp; \supset \vdash \mathrel{.}
+                \mathrm{sm}_{\delta, \gamma}\pldescf(\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\gamma}
+                = (\mathrm{Nc}\descf\alpha -_{\mathrm{c}} \mathrm{Nc}\descf\beta)_{\delta} \cap
+                \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·15; *37·1, *33·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *119·52 -->
+    <p>
+        <md xml:id="star-119-52">
+            {\ast}\mathbf{119{\cdot}52}.\quad \vdash : \mathrm{sm}_{\delta, \gamma}\pldescf(\mu -_{\mathrm{c}} \nu)_{\gamma}
+            = (\mu -_{\mathrm{c}} \nu)_{\delta} \cap \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma}
+            \qquad [{\ast}119{\cdot}51{\cdot}11]
+        </md>
+    </p>
+    <p>
+        The difficulty in respect to types, which arises from the fact that
+        <m>\mathrm{sm}_{\delta, \gamma}\pldescf(\mu -_{\mathrm{c}} \nu)_{\gamma}</m> and
+        <m>(\mu -_{\mathrm{c}} \nu)_{\delta}</m> have not been proved to be identical, does not
+        exist when <m>\nu</m> is an <q>inductive number</q>; cf.
+        <m>{\ast}120{\cdot}413</m><!-- XREF: star-120, *120·413 -->.
+    </p>
+    <!-- Original: *119·53 -->
+    <p>
+        <md xml:id="star-119-53">
+            {\ast}\mathbf{119{\cdot}53}.\quad \vdash :\mathrel{.} t\descf\delta = \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma}
+            \mathrel{.} \supset : \mathrm{sm}_{\delta, \gamma}\pldescf(\mu -_{\mathrm{c}} \nu)_{\gamma}
+            = (\mu -_{\mathrm{c}} \nu)_{\delta} \qquad [{\ast}119{\cdot}52 \mathrel{.} ({\ast}65{\cdot}01)]
+        </md>
+        <!-- XREF: *65·01 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *119·531 -->
+    <p>
+        <md xml:id="star-119-531">
+            {\ast}\mathbf{119{\cdot}531}\quad \vdash : t\descf\delta = \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma}
+            \mathrel{.} (\mu -_{\mathrm{c}} \nu)_{\delta} \in \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}_{\gamma, \delta}\pldescf(\mu -_{\mathrm{c}} \nu)_{\delta} \in \mathrm{N}_0\mathrm{C}
+        </md>
+        <!-- The page prints no full stop after the number "*119·531". -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}65{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\mu -_{\mathrm{c}} \nu)_{\delta} \subset \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}43 \mathrel{.} {\ast}103{\cdot}22 \mathrel{.} ({\ast}65{\cdot}1)] &amp; \qquad\qquad \supset
+                \mathrel{.} \exists !\, \mathrm{sm}_{\gamma, \delta}\pldescf(\mu -_{\mathrm{c}} \nu)_{\delta} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}52 \mathrel{.} {\ast}103{\cdot}34] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{sm}_{\gamma, \delta}\pldescf(\mu -_{\mathrm{c}} \nu)_{\delta} \in \mathrm{N}_0\mathrm{C} : \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *65·13, *37·43, *65·1 (Volume I, not in this book); star-103, *103·22, *103·34; star-100, *100·52 -->
+    </p>
+    <!-- page 199 (PDF 235) -->
+    <!-- Original: *119·532 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-532">
+                &amp; {\ast}\mathbf{119{\cdot}532}.\quad \vdash : t\descf\delta = \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma}
+                \mathrel{.} (\mu -_{\mathrm{c}} \nu)_{\delta} \in \mathrm{N}_0\mathrm{C} \mathrel{.} (\mu -_{\mathrm{c}} \nu)_{\gamma}
+                \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{sm}_{\gamma, \delta}\pldescf(\mu -_{\mathrm{c}} \nu)_{\delta}
+                = (\mu -_{\mathrm{c}} \nu)_{\gamma}
+            </mrow>
+        </md>
+        <!-- The comma in the first "sm_{δ,γ}" is not visible on the page (a gap only); supplied as elsewhere. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}52{\cdot}531 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \exists !\, (\mu -_{\mathrm{c}} \nu)_{\gamma} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}52{\cdot}531 \mathrel{.} {\ast}100{\cdot}34] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{sm}_{\gamma, \delta}\pldescf(\mu -_{\mathrm{c}} \nu)_{\delta} = (\mu -_{\mathrm{c}} \nu)_{\gamma} :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-100, *100·34 -->
+    </p>
+    <!-- Original: *119·54 -->
+    <p>
+        <md xml:id="star-119-54">
+            {\ast}\mathbf{119{\cdot}54}.\quad \mathrm{SM}\,(\delta, \gamma) \mathrel{.} = : t\descf\delta
+            = \mathrm{D}\descf\mathrm{sm}_{\delta, \gamma} \mathrel{.} \vee \mathrel{.} t\descf\gamma
+            = \mathrm{D}\descf\mathrm{sm}_{\gamma, \delta} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *119·541 -->
+    <p>
+        <md>
+            <mrow xml:id="star-119-541">
+                &amp; {\ast}\mathbf{119{\cdot}541}.\quad \vdash : \mathrm{SM}\,(\delta, \gamma) \mathrel{.}
+                (\mu -_{\mathrm{c}} \nu)_{\gamma} \in \mathrm{N}_0\mathrm{C} \mathrel{.} (\mu -_{\mathrm{c}} \nu)_{\delta}
+                \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{sm}_{\delta, \gamma}\pldescf(\mu -_{\mathrm{c}} \nu)_{\gamma}
+                = (\mu -_{\mathrm{c}} \nu)_{\delta} \qquad [{\ast}119{\cdot}53{\cdot}532]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *119·61 -->
+    <p>
+        <md xml:id="star-119-61">
+            {\ast}\mathbf{119{\cdot}61}.\quad \vdash : \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \exists !\,
+            \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.} \supset \mathrel{.} \mu -_{\mathrm{c}} \nu
+            = \mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}} \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \eta \in \mu -_{\mathrm{c}} \nu \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf\eta +_{\mathrm{c}} \nu = \mu
+                \mathrel{.} \exists !\, \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}16 \mathrel{.} {\ast}118{\cdot}201 \mathrel{.} {\ast}37{\cdot}29] &amp; \qquad\qquad \equiv
+                \mathrel{.} (\mathrm{Nc}\descf\eta +_{\mathrm{c}} \nu)_{\xi} = \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}1] &amp; \qquad\qquad \equiv \mathrel{.} \eta \in \mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}}
+                \nu :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck under the "≡" of the second line on the page. -->
+        <!-- XREF: star-103, *103·16; star-118, *118·201; *37·29 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *119·62 -->
+    <p>
+        <md xml:id="star-119-62">
+            {\ast}\mathbf{119{\cdot}62}.\quad \vdash : \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \exists !\,
+            \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.} \supset \mathrel{.} \mu -_{\mathrm{c}} \nu
+            = \mu -_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \eta \in \mu -_{\mathrm{c}} \nu \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf\eta +_{\mathrm{c}} \nu = \mu
+                \mathrel{.} \exists !\, \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}25] &amp; \qquad\qquad \equiv \mathrel{.} \mathrm{Nc}\descf\eta +_{\mathrm{c}}
+                \mathrm{sm}_{\xi}\pldescf\nu = \mu \mathrel{.} \exists !\, \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}1] &amp; \qquad\qquad \equiv \mathrel{.} \eta \in \mu -_{\mathrm{c}}
+                \mathrm{sm}_{\xi}\pldescf\nu :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·25 -->
+    </p>
+    <!-- Original: *119·63 -->
+    <p>
+        <md xml:id="star-119-63">
+            {\ast}\mathbf{119{\cdot}63}.\quad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \exists !\,
+            \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.} \supset \mathrel{.} \mu -_{\mathrm{c}} \nu
+            = \mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists !\,
+                \mu -_{\mathrm{c}} \nu \mathrel{.} \supset \mathrel{.} \mu \geqslant \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}118{\cdot}13] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}61{\cdot}62] &amp; \qquad\qquad \supset \mathrel{.} \mu -_{\mathrm{c}} \nu
+                = \mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}11 \mathrel{.} {\ast}103{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}}
+                \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}61{\cdot}62] &amp; \qquad\qquad \supset \mathrel{.} \mu -_{\mathrm{c}} \nu
+                = \mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-118, *118·13; star-103, *103·13 -->
+    </p>
+    <!-- Original: *119·64 -->
+    <p>
+        <md xml:id="star-119-64">
+            {\ast}\mathbf{119{\cdot}64}.\quad \vdash :\mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.}
+            \supset : \mu \geqslant \nu \mathrel{.} \equiv \mathrel{.} \exists !\, (\mu -_{\mathrm{c}} \nu)_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}24 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mu \geqslant \nu \mathrel{.} \supset \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \exists !\,
+                \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}61] &amp; \qquad\qquad \supset \mathrel{.} (\mu -_{\mathrm{c}} \nu)_{\xi}
+                = (\mathrm{sm}_{\xi}\pldescf\mu -_{\mathrm{c}} \nu)_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}24{\cdot}244 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \mu \geqslant \nu \mathrel{.} \supset \mathrel{.} \mathrm{sm}_{\xi}\pldescf\mu \geqslant \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}119{\cdot}27] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, (\mathrm{sm}_{\xi}\pldescf\mu
+                -_{\mathrm{c}} \nu)_{\xi} \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, (\mu -_{\mathrm{c}} \nu)_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}119{\cdot}26 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck after the label (2) on the page. -->
+        <!-- XREF: star-117, *117·24, *117·244 -->
+    </p>
+
 </chapter>
