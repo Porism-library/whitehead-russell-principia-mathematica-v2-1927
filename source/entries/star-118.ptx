@@ -2,7 +2,1177 @@
 <!-- Original: *118. Arithmetical substitution and uniform formal numbers -->
 <chapter xml:id="star-118" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Arithmetical substitution and uniform formal numbers</title>
+    <!-- page 187 (PDF 223) -->
+    <!-- The heading is printed "*118. ARITHMETICAL SUBSTITUTION AND UNIFORM FORMAL NUMBERS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-118-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: sm_ξ is \mathrm{sm}_{\xi}; (μ +_c ν)_ξ is (\mu +_{\mathrm{c}} \nu)_{\xi}, as in the prefatory -->
+    <!-- statement; "≠" (printed as ‡) is \neq; "∼ε" is \mathrel{\sim\in}.  Convention names IT, IIT, AT are -->
+    <!-- upright text, links to the prefatory statement in prose. -->
+
+    <paragraphs xml:id="star-118-summary">
+        <title>Summary of <m>{\ast}118</m></title>
+        <p>
+            A difficulty arises respecting substitution in arithmetic. For if <m>\mu</m> is a
+            formal number and its occurrence in <m>f\mu</m> is arithmetical, then by
+            <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> <m>\mu</m> is
+            always to be taken in an existential type. Hence we can only substitute a
+            real variable <m>\xi</m> for <m>\mu</m> under the hypothesis <m>\exists !\, \xi</m>, and we can only substitute
+            another formal number <m>\sigma</m> for <m>\mu</m> provided that the equation <m>\mu = \sigma</m>, which
+            justifies the substitution, is arithmetical, <em>i.e.</em> provided that in this equation
+            the type of <m>\mu</m> is such that <m>\exists !\, \mu</m>.
+            <!-- A speck stands after the full stop ("∃ ! μ. ."); not transcribed. -->
+        </p>
+        <p>
+            The result is that the application of
+            <m>{\ast}20{\cdot}18</m><!-- XREF: Volume I, *20·18, not in this book --> is apt to lead to fallacies
+            owing to the different meanings which a formal number may possess in
+            different occurrences. Hitherto we have considered each case in detail, <em>e.g.</em>
+            note on <xref ref="star-110-61" text="custom"><m>{\ast}110{\cdot}61</m></xref>, and proof of
+            <xref ref="star-110-56" text="custom"><m>{\ast}110{\cdot}56</m></xref>.
+        </p>
+        <p>
+            The condition for the safe application of
+            <m>{\ast}20{\cdot}18</m><!-- XREF: Volume I, *20·18, not in this book --> is given in
+            <xref ref="star-118-01" text="custom"><m>{\ast}118{\cdot}01</m></xref>, namely
+            <md>
+                {\ast}\mathbf{118{\cdot}01}.\quad \vdash :\mathrel{.} \exists !\, \mu \mathrel{.} \mu = \sigma
+                \mathrel{.} \supset : f\mu \mathrel{.} \equiv \mathrel{.} f\sigma \qquad [{\ast}20{\cdot}18]
+            </md>
+            <!-- XREF: *20·18 (Volume I, not in this book) -->
+        </p>
+        <p>
+            This question is more fully discussed in the
+            <xref ref="prefatory-statement" text="custom">prefatory statement</xref> of this
+            volume. The first reference to
+            <xref ref="star-118-01" text="custom"><m>{\ast}118{\cdot}01</m></xref> is in
+            <m>{\ast}120{\cdot}222</m><!-- XREF: star-120, *120·222 -->. Another way of
+            evading the difficulty is to work with formal numbers which, together with
+            all their components, are of the same type. This leads to the consideration of
+            Uniform Formal Numbers, which with the exception of
+            <xref ref="star-118-01" text="custom"><m>{\ast}118{\cdot}01</m></xref> occupies the
+            rest of the number.
+        </p>
+        <p>
+            The <em>dominant type</em> of a formal number as used in any context is the type
+            of the formal number itself in that context, and the <em>subordinate types</em> of the
+            formal number are the dominant types of its component formal numbers.
+        </p>
+        <p>
+            When the dominant types of some of the formal numbers are not expressly
+            indicated by an explicit notation (cf. <m>{\ast}65</m><!-- XREF: Volume I, *65, not in this book -->), the rules according to which the
+            dominant types thus left ambiguous are to be related, so far as they are
+            related, including the rules governing the relation of subordinate types, if left
+            ambiguous, to dominant types, are given by conventions
+            <xref ref="prefatory-statement-conv-it" text="custom">IT</xref>,
+            <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref>, and
+            <xref ref="prefatory-statement-conv-at" text="custom">AT</xref> of
+            the <xref ref="prefatory-statement" text="custom">prefatory statement</xref> in this volume.
+        </p>
+        <p>
+            We have now to consider an important special case which arises when
+            types are explicitly indicated by the use of
+            <m>{\ast}65{\cdot}01{\cdot}03</m><!-- XREF: Volume I, *65·01, *65·03, not in this book -->. A formal number,
+            whose subordinate types are the same as its dominant type, is called <em>uniform</em>;
+            and if some of its subordinate types are the same as its dominant type, it is
+            called <em>partially uniform</em>. A formal number can only be partially uniform, or
+            at least so designated as to be necessarily partially uniform, when the dominant
+            type and those subordinate types identical with it are expressly indicated by
+            <!-- page 188 (PDF 224) -->
+            <m>{\ast}65{\cdot}01{\cdot}03</m><!-- XREF: Volume I, *65·01, *65·03, not in this book -->. For otherwise the conventions
+            <xref ref="prefatory-statement-conv-it" text="custom">IT</xref>,
+            <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref>, and perhaps also
+            <xref ref="prefatory-statement-conv-at" text="custom">AT</xref>,
+            apply; and these do not secure uniformity, and may perhaps in some contexts
+            be inconsistent with it.
+        </p>
+        <p>
+            Common sense in its consideration of arithmetic habitually disregards the
+            possibility of a formal number representing <m>\Lambda</m>. In other words, it always
+            applies conventions <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> and
+            <xref ref="prefatory-statement-conv-at" text="custom">AT</xref>. But also, owing to its disregard of types,
+            it assumes that the formal numbers are all uniform. The assumption which
+            is really essential to this common sense reasoning, so far as the form of its
+            arithmetical conclusions are concerned, is the assumption that none of the
+            numerical symbols represent <m>\Lambda</m>. This assumption is secured here, when no
+            types are expressly indicated, by
+            <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> and
+            <xref ref="prefatory-statement-conv-at" text="custom">AT</xref>. We have now to consider
+            the effect on arithmetical operations of the other assumption, that the formal
+            numbers are uniform, or partially uniform. There is no difficulty arising from
+            any change of convention for symbolism. since, as stated above, partial or
+            complete uniformity is secured by express indication of type. Accordingly
+            conventions <xref ref="prefatory-statement-conv-it" text="custom">IT</xref>,
+            <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> continue, as always, to apply when the types of formal
+            numbers are left ambiguous.
+            <!-- "symbolism. since": the page prints a full stop and a lower-case "since" (checked at 900 dpi). -->
+        </p>
+        <p>
+            Convention <xref ref="prefatory-statement-conv-at" text="custom">AT</xref> will not be applied either in
+            <m>{\ast}118</m> or <xref ref="star-119" text="custom"><m>{\ast}119</m></xref> or
+            <xref ref="star-120" text="custom"><m>{\ast}120</m></xref>: in
+            <m>{\ast}118</m> the fact is entirely unimportant since the dominant types of equational
+            occurrences are always indicated, so that no case arises when it could apply.
+        </p>
+        <p>
+            Apart from its intrinsic interest and its bearing on substitution, the
+            arithmetic of uniform formal numbers is necessary for
+            <xref ref="star-120" text="custom"><m>{\ast}120</m></xref>, where the
+            fundamental arithmetical properties of inductive numbers are investigated.
+        </p>
+        <p>
+            The propositions of this number are proved by the use of the results of
+            <xref ref="star-117" text="custom"><m>{\ast}117</m></xref>. The basis of the reasoning is
+            <md>
+                {\ast}\mathbf{118{\cdot}13}.\quad \vdash :\mathrel{.} \mu \leqslant \nu \mathrel{.} \supset :
+                \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu
+            </md>
+        </p>
+        <p>
+            In <xref ref="star-118-2" text="custom"><m>{\ast}118{\cdot}2</m></xref><xref ref="star-118-3" text="custom"><m>{\cdot}3</m></xref><xref ref="star-118-4" text="custom"><m>{\cdot}4</m></xref>
+            the meaning of the symbolism for dominant types is stated,
+            namely
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}2}.\quad \vdash \mathrel{.} (\mu +_{\mathrm{c}} \nu)_{\xi} = \hat{\eta}\,
+                    \{(\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                    \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \eta \mathrel{\mathrm{sm}_{\xi}} (\alpha + \beta)\}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}3}.\quad \vdash \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi} = \hat{\eta}\,
+                    \{(\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                    \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \eta \mathrel{\mathrm{sm}_{\xi}} (\alpha \times \beta)\}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}4}.\quad \vdash \mathrel{.} (\mu^{\nu})_{\xi} = \hat{\eta}\,
+                    \{(\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                    \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \eta \mathrel{\mathrm{sm}_{\xi}} (\alpha \mathbin{\mathrm{exp}} \beta)\}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The important propositions which are finally reached for addition are
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}23}.\quad \vdash : \mu, \nu \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+                    (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}24}.\quad \vdash : \nu \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+                    (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}241}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+                    (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \nu)_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}25}.\quad \vdash \mathrel{.} (\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi)_{\xi}
+                    = \{(\mu +_{\mathrm{c}} \nu)_{\xi} +_{\mathrm{c}} \varpi\}_{\xi}
+                    = \{\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)_{\xi}\}_{\xi}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The important propositions for multiplication are
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}33}.\quad \vdash : \mu, \nu \in \mathrm{NC} - \iota\descf 0 \mathrel{.}
+                    \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi}
+                    = (\mathrm{sm}_{\xi}\pldescf\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}34}.\quad \vdash : \nu \in \mathrm{NC} \mathrel{.} \mu \neq 0 \mathrel{.}
+                    \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi} = (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+                </mrow>
+                <!-- page 189 (PDF 225) -->
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}341}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \nu \neq 0 \mathrel{.}
+                    \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi} = (\mathrm{sm}_{\xi}\pldescf\mu \times_{\mathrm{c}} \nu)_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}35}.\quad \vdash : \varpi \neq 0 \mathrel{.} \supset \mathrel{.}
+                    (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \varpi)_{\xi}
+                    = \{(\mu \times_{\mathrm{c}} \nu)_{\xi} \times_{\mathrm{c}} \varpi\}_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}351}.\quad \vdash : \mu \neq 0 \mathrel{.} \supset \mathrel{.}
+                    (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \varpi)_{\xi}
+                    = \{\mu \times_{\mathrm{c}} (\nu \times_{\mathrm{c}} \varpi)_{\xi}\}_{\xi}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The important propositions for exponentiation are
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}43}.\quad \vdash : \mu, \nu \in \mathrm{NC} - \iota\descf 0 \mathrel{.}
+                    \mu \neq 1 \mathrel{.} \supset \mathrel{.} (\mu^{\nu})_{\xi}
+                    = \{(\mathrm{sm}_{\xi}\pldescf\mu)^{\mathrm{sm}_{\xi}\pldescf\nu}\}_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}44}.\quad \vdash : \nu \in \mathrm{NC} \mathrel{.} \mu \neq 0 \mathrel{.}
+                    \mu \neq 1 \mathrel{.} \supset \mathrel{.} (\mu^{\nu})_{\xi} = (\mu^{\mathrm{sm}_{\xi}\pldescf\nu})_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}441}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \nu \neq 0 \mathrel{.}
+                    \supset \mathrel{.} (\mu^{\nu})_{\xi} = \{(\mathrm{sm}_{\xi}\pldescf\mu)^{\nu}\}_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}45}.\quad \vdash : \mu \neq 0 \mathrel{.} \mu \neq 1 \mathrel{.}
+                    \supset \mathrel{.} (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi}
+                    = \{\mu^{(\nu \times_{\mathrm{c}} \varpi)_{\xi}}\}_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}451}.\quad \vdash : \varpi \neq 0 \mathrel{.} \supset \mathrel{.}
+                    (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi} = [\{(\mu^{\nu})_{\xi}\}^{\varpi}]_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}46}.\quad \vdash : \mu \neq 0 \mathrel{.} \mu \neq 1 \mathrel{.}
+                    \supset \mathrel{.} (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi}
+                    = \{\mu^{(\nu +_{\mathrm{c}} \varpi)_{\xi}}\}_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}461}.\quad \vdash \mathrel{.} (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi}
+                    = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi}
+                </mrow>
+            </md>
+            <!-- The page shows "*118 461", the point not visible; it is supplied. -->
+            with two analogous propositions
+            <xref ref="star-118-462" text="custom"><m>{\ast}118{\cdot}462</m></xref><xref ref="star-118-463" text="custom"><m>{\cdot}463</m></xref>,
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}47}.\quad \vdash : \varpi \neq 0 \mathrel{.} \supset \mathrel{.}
+                    \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi} = [\{(\mu \times_{\mathrm{c}} \nu)_{\xi}\}^{\varpi}]_{\xi}
+                </mrow>
+                <mrow>
+                    &amp; {\ast}\mathbf{118{\cdot}471}.\quad \vdash :\mathrel{.} \mu \neq 0 \mathrel{.} \nu \neq 0 \mathrel{.}
+                    \vee \mathrel{.} \varpi = 0 \mathrel{.} \vee \mathrel{.} \sim(\mu, \nu, \varpi \in \mathrm{N}_0\mathrm{C}) : \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi}
+                    = \{(\mu^{\varpi})_{\xi} \times_{\mathrm{c}} (\nu^{\varpi})_{\xi}\}_{\xi}
+                </mrow>
+            </md>
+            <!-- The page shows "*118 47", the point not visible; it is supplied. -->
+            with two analogous propositions
+            <xref ref="star-118-472" text="custom"><m>{\ast}118{\cdot}472</m></xref><xref ref="star-118-473" text="custom"><m>{\cdot}473</m></xref>.
+        </p>
+        <p>
+            It is thus seen that, apart from some exceptional cases connected with 0
+            and 1, in all arithmetical operations uniform, or partially uniform, formal
+            numbers can replace those constructed in obedience to convention
+            <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref>.
+        </p>
+    </paragraphs>
+
+    <!-- A short broken rule separates the summary from the propositions. -->
+    <!-- Original: *118·01 -->
     <p>
-        Not yet transcribed (printed pages 187-193).
+        <md xml:id="star-118-01">
+            {\ast}\mathbf{118{\cdot}01}.\quad \vdash :\mathrel{.} \exists !\, \mu \mathrel{.} \mu = \sigma
+            \mathrel{.} \supset : f\mu \mathrel{.} \equiv \mathrel{.} f\sigma \qquad [{\ast}20{\cdot}18]
+        </md>
+        <!-- XREF: *20·18 (Volume I, not in this book) -->
+    </p>
+    <p>
+        As far as the symbolism is concerned, this proposition with the omission
+        of <m>\exists !\, \mu</m> from the hypothesis is a transcript of
+        <m>{\ast}20{\cdot}18</m><!-- XREF: Volume I, *20·18, not in this book -->. But if <m>\mu</m> or <m>\sigma</m> (not excluding
+        both) is a formal number, <m>\exists !\, \mu</m> is required in case the occurrence of
+        <m>\mu</m> in <m>f\mu</m> is arithmetical. In fact this proposition embodies the three fundamental
+        propositions of the Principle of Arithmetical Substitution arrived at
+        in the <xref ref="prefatory-statement" text="custom">Prefatory Explanations on Types</xref>. Its necessity arises from the convention
+        <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> which is explained there.
+        <!-- The page shows "*20 18", the point not visible; it is supplied. -->
+    </p>
+    <!-- Original: *118·11 -->
+    <p>
+        <md xml:id="star-118-11">
+            {\ast}\mathbf{118{\cdot}11}.\quad \vdash : \exists !\, \mathrm{Nc}\,(\xi)\descf\beta \mathrel{.}
+            \alpha \subset \beta \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{Nc}\,(\xi)\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}31 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \gamma \in \mathrm{Nc}\,(\xi)\descf\beta \mathrel{.} \supset \mathrel{.} \gamma \mathrel{\mathrm{sm}_{\xi}} \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} (\exists R) \mathrel{.} R \in 1\,(\xi) \to 1 \mathrel{.}
+                \gamma = \mathrm{D}\descf R \mathrel{.} \beta = \convdom\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}55] &amp; \qquad\qquad \supset \mathrel{.} (\exists R) \mathrel{.} R \in 1\,(\xi) \to 1 \mathrel{.}
+                \alpha \subset \convdom\descf R \mathrel{.} R\pldescf\alpha = R\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}12] &amp; \qquad\qquad \supset \mathrel{.} (\exists R) \mathrel{.} R\pldescf\alpha
+                \mathrel{\mathrm{sm}_{\xi}} \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}31] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, \mathrm{Nc}\,(\xi)\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-100, *100·31; *73·1, *22·55, *73·12 (Volume I, not in this book) -->
+    </p>
+    <!-- page 190 (PDF 226) -->
+    <!-- Original: *118·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-12">
+                &amp; {\ast}\mathbf{118{\cdot}12}.\quad \vdash :\mathrel{.} \mathrm{Nc}\descf\alpha \leqslant \mathrm{Nc}\descf\beta
+                \mathrel{.} \supset : \exists !\, \mathrm{Nc}\,(\xi)\descf\beta \mathrel{.} \supset \mathrel{.}
+                \exists !\, \mathrm{Nc}\,(\xi)\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}117{\cdot}32{\cdot}107 \mathrel{.} {\ast}100{\cdot}511]
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·32, *117·107; star-100, *100·511 -->
+    </p>
+    <!-- Original: *118·13 -->
+    <p>
+        <md xml:id="star-118-13">
+            {\ast}\mathbf{118{\cdot}13}.\quad \vdash :\mathrel{.} \mu \leqslant \nu \mathrel{.} \supset :
+            \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu
+            \qquad [{\ast}117{\cdot}32]
+        </md>
+        <!-- XREF: star-117, *117·32 -->
+    </p>
+    <!-- Original: *118·2 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-2">
+                &amp; {\ast}\mathbf{118{\cdot}2}.\quad \vdash \mathrel{.} (\mu +_{\mathrm{c}} \nu)_{\xi} = \hat{\eta}\,
+                \{(\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \eta \mathrel{\mathrm{sm}_{\xi}} (\alpha + \beta)\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}65{\cdot}01{\cdot}03) \mathrel{.} {\ast}110{\cdot}2]
+            </mrow>
+        </md>
+        <!-- XREF: *65·01, *65·03 (Volume I, not in this book); star-110, *110·2 -->
+    </p>
+    <!-- Original: *118·201 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-201">
+                &amp; {\ast}\mathbf{118{\cdot}201}.\quad \vdash : \exists !\, (\mu +_{\mathrm{c}} \nu) \mathrel{.} \supset \mathrel{.}
+                \mathrm{sm}_{\xi}\pldescf(\mu +_{\mathrm{c}} \nu) = (\mu +_{\mathrm{c}} \nu)_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}110{\cdot}44.\ \text{Note change in enunciation}]
+            </mrow>
+        </md>
+        <!-- The page shows "*118 201", the point not visible; it is supplied. -->
+        <!-- XREF: star-110, *110·44 -->
+    </p>
+    <!-- Original: *118·21 -->
+    <p>
+        <md xml:id="star-118-21">
+            {\ast}\mathbf{118{\cdot}21}.\quad \vdash : \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \supset \mathrel{.}
+            \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} {\ast}118{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}6] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mu +_{\mathrm{c}} \nu \geqslant \mu \mathrel{.}
+                \mu +_{\mathrm{c}} \nu \geqslant \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}118{\cdot}13{\cdot}201 \mathrel{.} (\mathrm{IIT})] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·4; star-117, *117·6 -->
+    </p>
+    <p>
+        Here the reference (IIT) is to the convention
+        <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> explained in the
+        <xref ref="prefatory-statement" text="custom">prefatory statement</xref>.
+    </p>
+    <!-- Original: *118·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-22">
+                &amp; {\ast}\mathbf{118{\cdot}22}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{NC} \mathrel{.} \supset :
+                \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \equiv \mathrel{.}
+                \exists !\, (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \exists !\, (\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \mathrel{.}
+                \equiv \mathrel{.} \exists !\, (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \nu)_{\xi}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}21 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \equiv \mathrel{.} \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi}
+                \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}25{\cdot}4] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.}
+                \exists !\, (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}21 \mathrel{.} {\ast}103{\cdot}43 \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.}
+                \equiv \mathrel{.} \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \exists !\, \mathrm{sm}\pldescf\mu
+                \cap t_0\descf\mu \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}43 \mathrel{.} {\ast}110{\cdot}25{\cdot}4] &amp; \qquad \equiv \mathrel{.}
+                \exists !\, (\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \quad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi}
+                \mathrel{.} \equiv \mathrel{.} \exists !\, (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \nu)_{\xi} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "∃ ! sm‘‘μ ∩ t₀‘μ": the page prints sm without the subscript ξ here, and t with a subscript 0 (600 dpi). -->
+        <!-- XREF: star-110, *110·25, *110·4; star-103, *103·43 -->
+    </p>
+    <!-- Original: *118·23 -->
+    <p>
+        <md xml:id="star-118-23">
+            {\ast}\mathbf{118{\cdot}23}.\quad \vdash : \mu, \nu \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+            (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}21 \mathrel{.} {\ast}110{\cdot}4{\cdot}25 \mathrel{.} \supset \vdash :
+                \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \supset \mathrel{.} (\mu +_{\mathrm{c}} \nu)_{\xi}
+                = (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \sim\exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \supset \mathrel{.} (\mu +_{\mathrm{c}} \nu)_{\xi}
+                = (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·4, *110·25 -->
+    </p>
+    <!-- Original: *118·24 -->
+    <p>
+        <md xml:id="star-118-24">
+            {\ast}\mathbf{118{\cdot}24}.\quad \vdash : \nu \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+            (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}21 \mathrel{.} {\ast}110{\cdot}4{\cdot}25 \mathrel{.} {\ast}103{\cdot}43 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \vdash : \exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \supset \mathrel{.}
+                (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \supset \vdash : \mu \mathrel{\sim\in} \mathrm{NC} \mathrel{.}
+                \supset \mathrel{.} (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mu \in \mathrm{NC}
+                \mathrel{.} \sim\exists !\, (\mu +_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \supset \mathrel{.} (\mu +_{\mathrm{c}} \nu)_{\xi}
+                = (\mu +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·4, *110·25; star-103, *103·43 -->
+    </p>
+    <!-- Original: *118·241 -->
+    <p>
+        <md xml:id="star-118-241">
+            {\ast}\mathbf{118{\cdot}241}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \supset \mathrel{.}
+            (\mu +_{\mathrm{c}} \nu)_{\xi} = (\mathrm{sm}_{\xi}\pldescf\mu +_{\mathrm{c}} \nu)_{\xi}
+            \qquad [{\ast}118{\cdot}24 \mathrel{.} {\ast}110{\cdot}51]
+        </md>
+        <!-- XREF: star-110, *110·51 -->
+    </p>
+    <!-- page 191 (PDF 227) -->
+    <!-- Original: *118·25 -->
+    <p>
+        <md xml:id="star-118-25">
+            {\ast}\mathbf{118{\cdot}25}.\quad \vdash \mathrel{.} (\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi)_{\xi}
+            = \{(\mu +_{\mathrm{c}} \nu)_{\xi} +_{\mathrm{c}} \varpi\}_{\xi}
+            = \{\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)_{\xi}\}_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}42 \mathrel{.} {\ast}118{\cdot}241{\cdot}201 \mathrel{.} (\mathrm{IIT})
+                \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.}
+                (\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi)_{\xi} = \{(\mu +_{\mathrm{c}} \nu)_{\xi} +_{\mathrm{c}} \varpi\}_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \supset \vdash : \sim(\mu, \nu \in \mathrm{N}_0\mathrm{C})
+                \mathrel{.} \supset \mathrel{.} \mu +_{\mathrm{c}} \nu = \Lambda \mathrel{.} (\mu +_{\mathrm{c}} \nu)_{\xi} = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}4] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                (\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi)_{\xi} = \{(\mu +_{\mathrm{c}} \nu)_{\xi} +_{\mathrm{c}} \varpi\}_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.}
+                (\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi)_{\xi} = \{(\mu +_{\mathrm{c}} \nu)_{\xi} +_{\mathrm{c}} \varpi\}_{\xi} \tag{3}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \quad \vdash \mathrel{.} (\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} \varpi)_{\xi}
+                = \{\mu +_{\mathrm{c}} (\nu +_{\mathrm{c}} \varpi)_{\xi}\}_{\xi} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page shows "*118 241·201", the point after 118 not visible; it is supplied. -->
+        <!-- XREF: star-110, *110·42, *110·4 -->
+    </p>
+    <!-- Original: *118·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-3">
+                &amp; {\ast}\mathbf{118{\cdot}3}.\quad \vdash \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi} = \hat{\eta}\,
+                \{(\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \eta \mathrel{\mathrm{sm}_{\xi}} (\alpha \times \beta)\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}65{\cdot}01{\cdot}03) \mathrel{.} {\ast}113{\cdot}2]
+            </mrow>
+        </md>
+        <!-- XREF: *65·01, *65·03 (Volume I, not in this book); star-113, *113·2 -->
+    </p>
+    <!-- Original: *118·301 -->
+    <p>
+        <md xml:id="star-118-301">
+            {\ast}\mathbf{118{\cdot}301}.\quad \vdash : \exists !\, (\mu \times_{\mathrm{c}} \nu) \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}_{\xi}\pldescf(\mu \times_{\mathrm{c}} \nu) = (\mu \times_{\mathrm{c}} \nu)_{\xi}
+            \qquad [\text{Proof as in } {\ast}118{\cdot}201]
+        </md>
+    </p>
+    <!-- Original: *118·31 -->
+    <p>
+        <md xml:id="star-118-31">
+            {\ast}\mathbf{118{\cdot}31}.\quad \vdash : \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \nu \neq 0
+            \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}101{\cdot}15{\cdot}12 \mathrel{.} \qquad \supset \vdash : \mu = 0 \mathrel{.} \supset \mathrel{.}
+                \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} {\ast}118{\cdot}3 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \mu \neq 0 \mathrel{.} \supset \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{C} - \iota\descf 0 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}62] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \times_{\mathrm{c}} \nu \geqslant \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}118{\cdot}13{\cdot}301 \mathrel{.} (\mathrm{IIT})] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page shows "[*118·13 301.(IIT)]", the point before 301 not visible; it is supplied. -->
+        <!-- XREF: star-101, *101·15, *101·12; star-113, *113·203; star-117, *117·62 -->
+    </p>
+    <!-- Original: *118·311 -->
+    <p>
+        <md xml:id="star-118-311">
+            {\ast}\mathbf{118{\cdot}311}.\quad \vdash : \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \mu \neq 0
+            \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu
+            \qquad [{\ast}118{\cdot}31 \mathrel{.} {\ast}113{\cdot}27]
+        </md>
+        <!-- The page shows "*118 311", the point not visible; it is supplied. -->
+        <!-- XREF: star-113, *113·27 -->
+    </p>
+    <!-- Original: *118·32 -->
+    <p>
+        <md xml:id="star-118-32">
+            {\ast}\mathbf{118{\cdot}32}.\quad \vdash :\mathrel{.} \nu \in \mathrm{NC} \mathrel{.} \mu \neq 0 \mathrel{.} \supset :
+            \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \equiv \mathrel{.}
+            \exists !\, (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} \supset \vdash : \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi}
+                \mathrel{.} \supset \mathrel{.} \mu \in \mathrm{NC} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} \supset \vdash : \exists !\,
+                (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \mathrel{.} \supset \mathrel{.} \mu \in \mathrm{NC} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} {\ast}118{\cdot}311 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} \mathrel{.}
+                \supset \mathrel{.} \exists !\, \mu \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}43] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, \mathrm{sm}\pldescf\mu \cap t_0\descf\mu
+                \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}113{\cdot}26 \mathrel{.} {\ast}103{\cdot}43] &amp; \qquad\qquad \supset \mathrel{.}
+                \exists !\, (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} {\ast}103{\cdot}43 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \exists !\, (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+                \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}\pldescf\mu \cap t_0\descf\mu \mathrel{.}
+                \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [(2) \mathrel{.} {\ast}113{\cdot}26 \mathrel{.} {\ast}103{\cdot}43] &amp; \qquad\qquad \supset \mathrel{.}
+                \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·203, *113·26; star-103, *103·43 -->
+    </p>
+    <!-- Original: *118·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-33">
+                &amp; {\ast}\mathbf{118{\cdot}33}.\quad \vdash : \mu, \nu \in \mathrm{NC} - \iota\descf 0 \mathrel{.}
+                \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi}
+                = (\mathrm{sm}_{\xi}\pldescf\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}23\text{, using } {\ast}118{\cdot}31{\cdot}311
+                \mathrel{.} {\ast}113{\cdot}203{\cdot}26]
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·203, *113·26 -->
+    </p>
+    <!-- Original: *118·34 -->
+    <p>
+        <md xml:id="star-118-34">
+            {\ast}\mathbf{118{\cdot}34}.\quad \vdash : \nu \in \mathrm{NC} \mathrel{.} \mu \neq 0 \mathrel{.}
+            \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi} = (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}311 \mathrel{.} {\ast}113{\cdot}203{\cdot}26 \mathrel{.} {\ast}103{\cdot}43
+                \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \vdash : \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \mu \neq 0
+                \mathrel{.} \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi}
+                = (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \sim\exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} \mathrel{.} \supset \mathrel{.}
+                \sim\exists !\, (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}51] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi}
+                = (\mu \times_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·203, *113·26; star-103, *103·43; *24·51 (Volume I, not in this book) -->
+    </p>
+    <!-- page 192 (PDF 228) -->
+    <!-- Original: *118·341 -->
+    <p>
+        <md xml:id="star-118-341">
+            {\ast}\mathbf{118{\cdot}341}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \nu \neq 0 \mathrel{.}
+            \supset \mathrel{.} (\mu \times_{\mathrm{c}} \nu)_{\xi} = (\mathrm{sm}_{\xi}\pldescf\mu \times_{\mathrm{c}} \nu)_{\xi}
+            \qquad [{\ast}118{\cdot}34 \mathrel{.} {\ast}113{\cdot}27]
+        </md>
+        <!-- XREF: star-113, *113·27 -->
+    </p>
+    <!-- Original: *118·35 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-35">
+                &amp; {\ast}\mathbf{118{\cdot}35}.\quad \vdash : \varpi \neq 0 \mathrel{.} \supset \mathrel{.}
+                (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \varpi)_{\xi}
+                = \{(\mu \times_{\mathrm{c}} \nu)_{\xi} \times_{\mathrm{c}} \varpi\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof similar to } {\ast}118{\cdot}25\text{, using } {\ast}118{\cdot}341{\cdot}301
+                \mathrel{.} {\ast}113{\cdot}203{\cdot}23]
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·203, *113·23 -->
+    </p>
+    <!-- Original: *118·351 -->
+    <p>
+        <md xml:id="star-118-351">
+            {\ast}\mathbf{118{\cdot}351}.\quad \vdash : \mu \neq 0 \mathrel{.} \supset \mathrel{.}
+            (\mu \times_{\mathrm{c}} \nu \times_{\mathrm{c}} \varpi)_{\xi}
+            = \{\mu \times_{\mathrm{c}} (\nu \times_{\mathrm{c}} \varpi)_{\xi}\}_{\xi}
+            \qquad [{\ast}118{\cdot}35 \mathrel{.} {\ast}113{\cdot}27]
+        </md>
+        <!-- The last subscript, after the closing brace, is printed faint and thin, and at 1200 dpi its shape -->
+        <!-- could be ζ as well as a worn ξ; read as ξ, as in the summary (PDF 225).  Listed in the notes. -->
+        <!-- XREF: star-113, *113·27 -->
+    </p>
+    <!-- Original: *118·352 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-352">
+                &amp; {\ast}\mathbf{118{\cdot}352}.\quad \vdash : \mu \neq 0 \mathrel{.} \varpi \neq 0 \mathrel{.} \supset \mathrel{.}
+                \{\mu \times_{\mathrm{c}} (\nu \times_{\mathrm{c}} \varpi)_{\xi}\}_{\xi}
+                = \{(\mu \times_{\mathrm{c}} \nu)_{\xi} \times_{\mathrm{c}} \varpi\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}118{\cdot}35{\cdot}351]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *118·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-4">
+                &amp; {\ast}\mathbf{118{\cdot}4}.\quad \vdash \mathrel{.} (\mu^{\nu})_{\xi} = \hat{\eta}\,
+                \{(\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \eta \mathrel{\mathrm{sm}_{\xi}} (\alpha \mathbin{\mathrm{exp}} \beta)\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}65{\cdot}01{\cdot}03) \mathrel{.} {\ast}116{\cdot}2]
+            </mrow>
+        </md>
+        <!-- The page shows "(*65·01 03)", the second point not visible; it is supplied. -->
+        <!-- XREF: *65·01, *65·03 (Volume I, not in this book); star-116, *116·2 -->
+    </p>
+    <!-- Original: *118·401 -->
+    <p>
+        <md xml:id="star-118-401">
+            {\ast}\mathbf{118{\cdot}401}.\quad \vdash : \exists !\, \mu^{\nu} \mathrel{.} \supset \mathrel{.}
+            \mathrm{sm}_{\xi}\pldescf\mu^{\nu} = (\mu^{\nu})_{\xi}
+            \qquad [\text{Proof as in } {\ast}118{\cdot}201]
+        </md>
+    </p>
+    <!-- Original: *118·402 -->
+    <p>
+        <md xml:id="star-118-402">
+            {\ast}\mathbf{118{\cdot}402}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \mu \neq 0 \mathrel{.}
+            \mu \neq 1 \mathrel{.} \supset : \exists !\, (\mu^{\nu})_{\xi} \mathrel{.} \supset \mathrel{.}
+            \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}103{\cdot}2 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                (\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \alpha \mathrel{\sim\in} 0 \cup 1 :
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}651] &amp; \qquad\qquad \supset : (\exists \alpha, \beta) \mathrel{.}
+                \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\mathrm{N}_0\mathrm{c}\descf\alpha)^{\mathrm{N}_0\mathrm{c}\descf\beta}
+                \geqslant \mathrm{N}_0\mathrm{c}\descf\alpha \times_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}118{\cdot}13{\cdot}301{\cdot}401 \mathrel{.} (\mathrm{IIT})] &amp; \supset : \exists !\, (\mu^{\nu})_{\xi}
+                \mathrel{.} \supset \mathrel{.} \exists !\, (\mu \times_{\mathrm{c}} \nu)_{\xi} :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·2; star-117, *117·651 -->
+    </p>
+    <!-- Original: *118·41 -->
+    <p>
+        <md xml:id="star-118-41">
+            {\ast}\mathbf{118{\cdot}41}.\quad \vdash : \exists !\, (\mu^{\nu})_{\xi} \mathrel{.} \nu \neq 0 \mathrel{.} \supset \mathrel{.}
+            \exists !\, \mathrm{sm}_{\xi}\pldescf\mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}402{\cdot}31 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \mu \neq 1 \mathrel{.} \mu \neq 0 \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}101{\cdot}12{\cdot}15{\cdot}241{\cdot}28 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mu = 0 \mathrel{.} \vee \mathrel{.} \mu = 1 : \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-101, *101·12, *101·15, *101·241, *101·28 -->
+    </p>
+    <!-- Original: *118·411 -->
+    <p>
+        <md xml:id="star-118-411">
+            {\ast}\mathbf{118{\cdot}411}.\quad \vdash : \exists !\, (\mu^{\nu})_{\xi} \mathrel{.} \mu \neq 0 \mathrel{.} \mu \neq 1
+            \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\nu \qquad [{\ast}118{\cdot}402{\cdot}311]
+        </md>
+    </p>
+    <!-- Original: *118·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-42">
+                &amp; {\ast}\mathbf{118{\cdot}42}.\quad \vdash :\mathrel{.} \nu \in \mathrm{NC} \mathrel{.} \mu \neq 0 \mathrel{.}
+                \mu \neq 1 \mathrel{.} \supset : \exists !\, (\mu^{\nu})_{\xi} \mathrel{.} \equiv \mathrel{.}
+                \exists !\, (\mu^{\mathrm{sm}_{\xi}\pldescf\nu})_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}32\text{, using } {\ast}116{\cdot}203{\cdot}26
+                \mathrel{.} {\ast}118{\cdot}411]
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·203, *116·26 -->
+    </p>
+    <!-- Original: *118·421 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-421">
+                &amp; {\ast}\mathbf{118{\cdot}421}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC} \mathrel{.} \nu \neq 0 \mathrel{.}
+                \supset : \exists !\, (\mu^{\nu})_{\xi} \mathrel{.} \equiv \mathrel{.}
+                \exists !\, \{(\mathrm{sm}_{\xi}\pldescf\mu)^{\nu}\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}32\text{, using } {\ast}116{\cdot}203{\cdot}26
+                \mathrel{.} {\ast}118{\cdot}41]
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·203, *116·26 -->
+    </p>
+    <!-- Original: *118·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-43">
+                &amp; {\ast}\mathbf{118{\cdot}43}.\quad \vdash : \mu, \nu \in \mathrm{NC} - \iota\descf 0 \mathrel{.}
+                \mu \neq 1 \mathrel{.} \supset \mathrel{.} (\mu^{\nu})_{\xi}
+                = \{(\mathrm{sm}_{\xi}\pldescf\mu)^{\mathrm{sm}_{\xi}\pldescf\nu}\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}23\text{, using } {\ast}118{\cdot}41{\cdot}411
+                \mathrel{.} {\ast}116{\cdot}203{\cdot}26]
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·203, *116·26 -->
+    </p>
+    <!-- Original: *118·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-44">
+                &amp; {\ast}\mathbf{118{\cdot}44}.\quad \vdash : \nu \in \mathrm{NC} \mathrel{.} \mu \neq 0 \mathrel{.}
+                \mu \neq 1 \mathrel{.} \supset \mathrel{.} (\mu^{\nu})_{\xi} = (\mu^{\mathrm{sm}_{\xi}\pldescf\nu})_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}34\text{, using } {\ast}116{\cdot}203{\cdot}26
+                \mathrel{.} {\ast}118{\cdot}411{\cdot}42]
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·203, *116·26 -->
+    </p>
+    <!-- Original: *118·441 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-441">
+                &amp; {\ast}\mathbf{118{\cdot}441}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \nu \neq 0 \mathrel{.}
+                \supset \mathrel{.} (\mu^{\nu})_{\xi} = \{(\mathrm{sm}_{\xi}\pldescf\mu)^{\nu}\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}34\text{, using } {\ast}116{\cdot}203{\cdot}26
+                \mathrel{.} {\ast}118{\cdot}41{\cdot}421]
+            </mrow>
+        </md>
+        <!-- The assertion sign is broken in the print (it looks like "h" with a dot); read as ⊢. -->
+        <!-- XREF: star-116, *116·203, *116·26 -->
+    </p>
+    <!-- Original: *118·45 -->
+    <p>
+        <md xml:id="star-118-45">
+            {\ast}\mathbf{118{\cdot}45}.\quad \vdash : \mu \neq 0 \mathrel{.} \mu \neq 1 \mathrel{.} \supset \mathrel{.}
+            (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi} = \{\mu^{(\nu \times_{\mathrm{c}} \varpi)_{\xi}}\}_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}23 \mathrel{.} {\ast}118{\cdot}44{\cdot}301 \mathrel{.} (\mathrm{IIT}) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \nu, \varpi \in \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.}
+                (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi} = \{\mu^{(\nu \times_{\mathrm{c}} \varpi)_{\xi}}\}_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} \supset \vdash : \sim(\nu, \varpi \in \mathrm{N}_0\mathrm{C})
+                \mathrel{.} \supset \mathrel{.} \nu \times_{\mathrm{c}} \varpi = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}116{\cdot}203] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi} = \{\mu^{(\nu \times_{\mathrm{c}} \varpi)_{\xi}}\}_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·23, *113·203; star-116, *116·203 -->
+    </p>
+    <!-- page 193 (PDF 229) -->
+    <!-- Original: *118·451 -->
+    <p>
+        <md xml:id="star-118-451">
+            {\ast}\mathbf{118{\cdot}451}.\quad \vdash : \varpi \neq 0 \mathrel{.} \supset \mathrel{.}
+            (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi} = [\{(\mu^{\nu})_{\xi}\}^{\varpi}]_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}63 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \mu \in \mathrm{NC}
+                \mathrel{.} \supset \mathrel{.} (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi} = \{(\mu^{\nu})^{\varpi}\}_{\xi}
+            </mrow>
+            <mrow>
+                [{\ast}116{\cdot}23 \mathrel{.} {\ast}118{\cdot}441{\cdot}401 \mathrel{.} (\mathrm{IIT})] &amp; \qquad\qquad\qquad\qquad
+                = [\{(\mu^{\nu})_{\xi}\}^{\varpi}]_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}204 \mathrel{.} \supset \vdash : \mu \mathrel{\sim\in} \mathrm{NC} \mathrel{.}
+                \supset \mathrel{.} (\mu^{\nu \times_{\mathrm{c}} \varpi})_{\xi} = [\{(\mu^{\nu})_{\xi}\}^{\varpi}]_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·63, *116·23, *116·204 -->
+    </p>
+    <!-- Original: *118·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-46">
+                &amp; {\ast}\mathbf{118{\cdot}46}.\quad \vdash : \mu \neq 0 \mathrel{.} \mu \neq 1 \mathrel{.} \supset \mathrel{.}
+                (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi} = \{\mu^{(\nu +_{\mathrm{c}} \varpi)_{\xi}}\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}45\text{, using } {\ast}118{\cdot}44{\cdot}201
+                \mathrel{.} {\ast}116{\cdot}203 \mathrel{.} {\ast}110{\cdot}4{\cdot}42]
+            </mrow>
+        </md>
+        <!-- The page shows "*118 45" in the bracket, the point not visible; it is supplied. -->
+        <!-- XREF: star-116, *116·203; star-110, *110·4, *110·42 -->
+    </p>
+    <!-- Original: *118·461 -->
+    <p>
+        <md xml:id="star-118-461">
+            {\ast}\mathbf{118{\cdot}461}.\quad \vdash \mathrel{.} (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi}
+            = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}52 \mathrel{.} \supset \vdash : \mu \neq 0 \mathrel{.} \supset \mathrel{.}
+                (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi} = (\mu^{\nu} \times_{\mathrm{c}} \mu^{\varpi})_{\xi}
+            </mrow>
+            <mrow>
+                [{\ast}116{\cdot}35{\cdot}23 \mathrel{.} {\ast}118{\cdot}33{\cdot}401 \mathrel{.} (\mathrm{IIT})] &amp; \qquad
+                = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} {\ast}116{\cdot}203 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \sim(\nu, \varpi \in \mathrm{N}_0\mathrm{C}) \mathrel{.} \supset \mathrel{.}
+                (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi} = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}311 \mathrel{.} {\ast}113{\cdot}601 \mathrel{.} {\ast}110{\cdot}62 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \nu, \varpi \in \mathrm{N}_0\mathrm{C} - \iota\descf 0 \mathrel{.} \mu = 0 \mathrel{.} \supset \mathrel{.}
+                (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi} = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}311{\cdot}301 \mathrel{.} {\ast}110{\cdot}6 \mathrel{.} {\ast}113{\cdot}601 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \nu \in \mathrm{N}_0\mathrm{C} - \iota\descf 0 \mathrel{.} \varpi = 0 \mathrel{.} \mu = 0 \mathrel{.}
+                \supset \mathrel{.} (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi}
+                = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi} \tag{4}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \vdash : \varpi \in \mathrm{N}_0\mathrm{C} - \iota\descf 0 \mathrel{.} \nu = 0 \mathrel{.}
+                \mu = 0 \mathrel{.} \supset \mathrel{.} (\mu^{\nu \times\ \varpi})_{\xi}
+                = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}301 \mathrel{.} {\ast}113{\cdot}621 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \nu = 0 \mathrel{.} \varpi = 0 \mathrel{.} \mu = 0 \mathrel{.} \supset \mathrel{.}
+                (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi} = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} (6) \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Before line (3) the page shows "*113 601", the point not visible; it is supplied. -->
+        <!-- Line (5): the exponent is printed "ν× ϖ", a plain × with no subscript and a gap after it, where the -->
+        <!-- other lines have ν +_c ϖ (checked at 1200 dpi); kept as printed. -->
+        <!-- XREF: star-116, *116·52, *116·35, *116·23, *116·203, *116·311, *116·301; star-110, *110·4, *110·62, *110·6; star-113, *113·203, *113·601, *113·621 -->
+    </p>
+    <!-- Original: *118·462 -->
+    <p>
+        <md xml:id="star-118-462">
+            {\ast}\mathbf{118{\cdot}462}.\quad \vdash \mathrel{.} (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi}
+            = \{\mu^{\nu} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi}
+            \qquad [\text{Proof as in } {\ast}118{\cdot}461\text{, using } {\ast}118{\cdot}34]
+        </md>
+    </p>
+    <!-- Original: *118·463 -->
+    <p>
+        <md xml:id="star-118-463">
+            {\ast}\mathbf{118{\cdot}463}.\quad \vdash \mathrel{.} (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi}
+            = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} \mu^{\varpi}\}_{\xi}
+            \qquad [\text{Proof as in } {\ast}118{\cdot}461\text{, using } {\ast}118{\cdot}341]
+        </md>
+    </p>
+    <!-- Original: *118·47 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-47">
+                &amp; {\ast}\mathbf{118{\cdot}47}.\quad \vdash : \varpi \neq 0 \mathrel{.} \supset \mathrel{.}
+                \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi} = [\{(\mu \times_{\mathrm{c}} \nu)_{\xi}\}^{\varpi}]_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}45\text{, using } {\ast}118{\cdot}441]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *118·471 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-471">
+                &amp; {\ast}\mathbf{118{\cdot}471}.\quad \vdash :\mathrel{.} \mu \neq 0 \mathrel{.} \nu \neq 0 \mathrel{.}
+                \vee \mathrel{.} \varpi = 0 \mathrel{.} \vee \mathrel{.} \sim(\mu, \nu, \varpi \in \mathrm{N}_0\mathrm{C}) : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi}
+                = \{(\mu^{\varpi})_{\xi} \times_{\mathrm{c}} (\nu^{\varpi})_{\xi}\}_{\xi}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}55 \mathrel{.} \supset \vdash : \mu \neq 0 \mathrel{.} \nu \neq 0 \mathrel{.}
+                \supset \mathrel{.} \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi}
+                = \{\mu^{\varpi} \times_{\mathrm{c}} \nu^{\varpi}\}_{\xi}
+            </mrow>
+            <mrow>
+                [{\ast}116{\cdot}35{\cdot}23 \mathrel{.} {\ast}118{\cdot}33{\cdot}401 \mathrel{.} (\mathrm{IIT})] &amp; \qquad\qquad
+                = \{(\mu^{\varpi})_{\xi} \times_{\mathrm{c}} (\nu^{\varpi})_{\xi}\}_{\xi} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} {\ast}113{\cdot}203 \mathrel{.} {\ast}116{\cdot}203 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \sim(\mu, \nu, \varpi \in \mathrm{N}_0\mathrm{C}) \mathrel{.} \supset \mathrel{.}
+                \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi}
+                = \{(\mu^{\varpi})_{\xi} \times_{\mathrm{c}} (\nu^{\varpi})_{\xi}\}_{\xi} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}301 \mathrel{.} {\ast}113{\cdot}621 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \varpi = 0 \mathrel{.} \supset \mathrel{.}
+                \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi}
+                = \{(\mu^{\varpi})_{\xi} \times_{\mathrm{c}} (\nu^{\varpi})_{\xi}\}_{\xi} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·55, *116·35, *116·23, *116·203, *116·301; star-110, *110·4; star-113, *113·203, *113·621 -->
+    </p>
+    <!-- Original: *118·472 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-472">
+                &amp; {\ast}\mathbf{118{\cdot}472}\quad \vdash :\mathrel{.} \mu \neq 0 \mathrel{.} \vee \mathrel{.} \varpi = 0 \mathrel{.}
+                \vee \mathrel{.} \sim(\mu, \nu, \varpi \in \mathrm{N}_0\mathrm{C}) : \supset \mathrel{.}
+                \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi} = \{\mu^{\varpi} \times_{\mathrm{c}} (\nu^{\varpi})_{\xi}\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}471\text{, using } {\ast}118{\cdot}34]
+            </mrow>
+        </md>
+        <!-- The number is printed with no full stop after it ("*118·472  ⊢ :."); kept. -->
+    </p>
+    <!-- Original: *118·473 -->
+    <p>
+        <md>
+            <mrow xml:id="star-118-473">
+                &amp; {\ast}\mathbf{118{\cdot}473}.\quad \vdash :\mathrel{.} \nu \neq 0 \mathrel{.} \vee \mathrel{.} \varpi = 0 \mathrel{.}
+                \vee \mathrel{.} \sim(\mu, \nu, \varpi \in \mathrm{N}_0\mathrm{C}) : \supset \mathrel{.}
+                \{(\mu \times_{\mathrm{c}} \nu)^{\varpi}\}_{\xi} = \{(\mu^{\varpi})_{\xi} \times_{\mathrm{c}} \nu^{\varpi}\}_{\xi}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}118{\cdot}471\text{, using } {\ast}118{\cdot}341]
+            </mrow>
+        </md>
     </p>
 </chapter>
