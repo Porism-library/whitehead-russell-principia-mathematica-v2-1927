@@ -2,7 +2,893 @@
 <!-- Original: *160. The sum of two relations -->
 <chapter xml:id="star-160" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The sum of two relations</title>
+    <!-- page 341 (PDF 377) -->
+    <!-- The heading is printed "*160. THE SUM OF TWO RELATIONS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-160-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: the sign of the sum of two relations (a plus whose upright stroke ends in an arrow-head) is -->
+    <!-- \relsum, and the same sign with a double comma beneath it is \ddrelsum (both added to main.ptx); the -->
+    <!-- dotted cup and cap (relations) are \dot{\cup}, \dot{\cap}, the plain ones (classes) \cup, \cap; the -->
+    <!-- dotted inclusion of relations is \dot{\subset}; the dotted existence sign is \dot{\exists}; the -->
+    <!-- limited-domain sign is \upharpoonright and the field-limiting sign of *36 (in *160.5, .52) \fieldlim; -->
+    <!-- "smor" with a bar over it is \overline{\mathrm{smor}}; S;P is S{;}P; the dotted s is \dot{s}. -->
+
+    <paragraphs xml:id="star-160-summary">
+        <title>Summary of <m>{\ast}160</m></title>
+        <p>
+            In this number, we introduce the definition
+            <md>
+                P \relsum Q = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q \quad \mathrm{Df},
+            </md>
+            which was explained in the introduction to <xref ref="part4-section-b" text="custom">this section</xref>. Although the
+            propositions of this and other numbers in this Part do not require that <m>P</m> and
+            <m>Q</m> should be such as to generate series, yet the reader will find it convenient
+            to imagine them to be such, since the important applications of the ideas of
+            this Part are to series. Thus we may regard the sum of <m>P</m> and <m>Q</m> as a relation which
+            holds between <m>x</m> and <m>y</m> when either <m>x</m> precedes <m>y</m> in the <m>P</m>-series, or <m>x</m> precedes
+            <m>y</m> in the <m>Q</m>-series, or <m>x</m> belongs to the <m>P</m>-series and <m>y</m> belongs to the <m>Q</m>-series.
+        </p>
+        <p>
+            The most important propositions of this number are:
+            <md>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}14}.\quad \vdash \mathrel{.} C\descf(P \relsum Q) = C\descf P \cup C\descf Q
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}21}.\quad \vdash \mathrel{.} P \relsum \dot{\Lambda} = P
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}22}.\quad \vdash \mathrel{.} \dot{\Lambda} \relsum Q = Q
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}31}.\quad \vdash \mathrel{.} (P \relsum Q) \relsum R = P \relsum (Q \relsum R)
+                </mrow>
+            </md>
+            which is the associative law, and
+            <md>
+                {\ast}\mathbf{160{\cdot}4}.\quad \vdash \mathrel{.} (P \mathbin{\dot{\cup}} Q) \relsum R
+                = (P \relsum R) \mathbin{\dot{\cup}} (Q \relsum R)
+            </md>
+            which is the distributive law for logical and arithmetical addition;
+            <md>
+                {\ast}\mathbf{160{\cdot}44}.\quad \vdash : C\descf P \subset \convdom\descf S \mathrel{.} C\descf Q \subset
+                \convdom\descf S \mathrel{.} \supset \mathrel{.} S{;}(P \relsum Q) = S{;}P \relsum S{;}Q
+            </md>
+            which is also a kind of distributive law;
+            <md>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}47}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf P' \cap C\descf Q'
+                    = \Lambda \mathrel{.} S \in P \mathrel{\overline{\mathrm{smor}}} P' \mathrel{.} T \in Q
+                    \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad S \mathbin{\dot{\cup}} T \in (P \relsum Q) \mathrel{\overline{\mathrm{smor}}} (P' \relsum Q')
+                </mrow>
+            </md>
+            whence
+            <md>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}48}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf P' \cap C\descf Q'
+                    = \Lambda \mathrel{.} P \mathrel{\mathrm{smor}} P' \mathrel{.} Q \mathrel{\mathrm{smor}} Q' \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad P \relsum Q \mathrel{\mathrm{smor}} P' \relsum Q'
+                </mrow>
+            </md>
+            <!-- A speck under the first sum sign of the second line of *160.48 (PDF 377) is not transcribed. -->
+            whence it follows that if <m>P</m> and <m>Q</m> are mutually exclusive, the relation-number
+            of their sum depends only upon the relation-numbers of <m>P</m> and <m>Q</m>;
+            <md>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}5}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+                    (P \relsum Q) \fieldlim C\descf P = P \mathrel{.} (P \relsum Q) \fieldlim C\descf Q = Q
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{160{\cdot}52}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf P \cap C\descf R
+                    = \Lambda \mathrel{.} P \relsum Q = P \relsum R \mathrel{.} \supset \mathrel{.} Q = R
+                </mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *160·01 -->
     <p>
-        Not yet transcribed (printed pages 341-346).
+        <md xml:id="star-160-01">
+            {\ast}\mathbf{160{\cdot}01}.\quad P \relsum Q = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q
+            \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *160·1 -->
+    <p>
+        <md xml:id="star-160-1">
+            {\ast}\mathbf{160{\cdot}1}.\quad \vdash \mathrel{.} P \relsum Q = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P
+            \uparrow C\descf Q \qquad [({\ast}160{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *160·11 -->
+    <p>
+        <md xml:id="star-160-11">
+            {\ast}\mathbf{160{\cdot}11}.\quad \vdash :\mathrel{.} x (P \relsum Q) y \mathrel{.} \equiv : x P y \mathrel{.} \vee
+            \mathrel{.} x Q y \mathrel{.} \vee \mathrel{.} x \in C\descf P \mathrel{.} y \in C\descf Q \qquad [{\ast}160{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *160·111 -->
+    <p>
+        <md xml:id="star-160-111">
+            {\ast}\mathbf{160{\cdot}111}.\quad \vdash :\mathrel{.} x (P \relsum Q) y \mathrel{.} \equiv : x P y \mathrel{.} \vee
+            \mathrel{.} x Q y \mathrel{.} \vee \mathrel{.} x F P \mathrel{.} y F Q \qquad [{\ast}160{\cdot}11 \mathrel{.}
+            {\ast}33{\cdot}51]
+        </md>
+        <!-- XREF: *33·51 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 342 (PDF 378) -->
+    <!-- Original: *160·12 -->
+    <p>
+        <md xml:id="star-160-12">
+            {\ast}\mathbf{160{\cdot}12}.\quad \vdash : \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf(P \relsum Q)
+            = C\descf P \cup \mathrm{D}\descf Q \qquad [{\ast}33{\cdot}26 \mathrel{.} {\ast}35{\cdot}85 \mathrel{.}
+            {\ast}160{\cdot}1]
+        </md>
+        <!-- XREF: *33·26, *35·85 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·13 -->
+    <p>
+        <md xml:id="star-160-13">
+            {\ast}\mathbf{160{\cdot}13}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.} \convdom\descf(P \relsum Q)
+            = \convdom\descf P \cup C\descf Q
+        </md>
+    </p>
+    <!-- Original: *160·14 -->
+    <p>
+        <md xml:id="star-160-14">
+            {\ast}\mathbf{160{\cdot}14}.\quad \vdash \mathrel{.} C\descf(P \relsum Q) = C\descf P \cup C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}262 \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                C\descf(P \relsum Q) = C\descf P \cup C\descf Q \cup C\descf(C\descf P \uparrow C\descf Q) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}85{\cdot}86{\cdot}88 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                C\descf(C\descf P \uparrow C\descf Q) \subset C\descf P \cup C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In step (2) a faint speck after the first P (PDF 378) is not a prime: C'(C'P ↑ C'Q). -->
+        <!-- XREF: *33·262, *35·85·86·88 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition is constantly used. The following propositions
+        (<xref ref="star-160-15" text="custom"><m>{\ast}160{\cdot}15</m></xref><mdash/><xref ref="star-160-161" text="custom"><m>{\cdot}161</m></xref>) are not used, but are inserted to show that <m>P \relsum Q</m> has the
+        kind of structure that we should expect of a sum.
+    </p>
+    <!-- Original: *160·15 -->
+    <p>
+        <md xml:id="star-160-15">
+            {\ast}\mathbf{160{\cdot}15}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+            \overrightarrow{B}\descf(P \relsum Q) = \overrightarrow{B}\descf P - C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}12{\cdot}13 \mathrel{.} \supset \vdash : \dot{\exists} !\, P \mathrel{.}
+                \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.} \overrightarrow{B}\descf(P \relsum Q) = (C\descf P \cup
+                \mathrm{D}\descf Q) - (\convdom\descf P \cup C\descf Q)
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}101 \mathrel{.} {\ast}33{\cdot}161] &amp; \qquad\qquad\qquad\qquad = \overrightarrow{B}\descf P
+                - C\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash : Q = \dot{\Lambda} \mathrel{.} \supset
+                \mathrel{.} P \relsum Q = P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad \supset \mathrel{.} \overrightarrow{B}\descf(P \relsum Q) =
+                \overrightarrow{B}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}241] &amp; \qquad\qquad\qquad\qquad = \overrightarrow{B}\descf P - C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·101, *33·161, *30·37, *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·151 -->
+    <p>
+        <md xml:id="star-160-151">
+            {\ast}\mathbf{160{\cdot}151}.\quad \vdash : \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.}
+            \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \relsum Q) = \overrightarrow{B}\descf\breve{Q} - C\descf P
+        </md>
+    </p>
+    <!-- Original: *160·16 -->
+    <p>
+        <md xml:id="star-160-16">
+            {\ast}\mathbf{160{\cdot}16}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \overrightarrow{B}\descf P \cap C\descf Q
+            = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{B}\descf(P \relsum Q) = \overrightarrow{B}\descf P
+            \qquad [{\ast}160{\cdot}15]
+        </md>
+    </p>
+    <!-- Original: *160·161 -->
+    <p>
+        <md xml:id="star-160-161">
+            {\ast}\mathbf{160{\cdot}161}.\quad \vdash : \dot{\exists} !\, Q \mathrel{.} \overrightarrow{B}\descf\breve{Q} \cap
+            C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \relsum Q) =
+            \overrightarrow{B}\descf\breve{Q}
+        </md>
+    </p>
+    <!-- Original: *160·2 -->
+    <p>
+        <md xml:id="star-160-2">
+            {\ast}\mathbf{160{\cdot}2}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf(P \relsum Q) = \breve{Q} \relsum \breve{P}
+            \qquad [{\ast}31{\cdot}15 \mathrel{.} {\ast}35{\cdot}84]
+        </md>
+        <!-- XREF: *31·15, *35·84 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·21 -->
+    <p>
+        <md xml:id="star-160-21">
+            {\ast}\mathbf{160{\cdot}21}.\quad \vdash \mathrel{.} P \relsum \dot{\Lambda} = P
+            \qquad [{\ast}35{\cdot}88 \mathrel{.} {\ast}25{\cdot}24]
+        </md>
+        <!-- XREF: *35·88, *25·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·22 -->
+    <p>
+        <md xml:id="star-160-22">
+            {\ast}\mathbf{160{\cdot}22}.\quad \vdash \mathrel{.} \dot{\Lambda} \relsum Q = Q
+        </md>
+    </p>
+    <!-- Original: *160·3 -->
+    <p>
+        <md xml:id="star-160-3">
+            {\ast}\mathbf{160{\cdot}3}.\quad \vdash \mathrel{.} (P \relsum Q) \relsum R = P \mathbin{\dot{\cup}} Q
+            \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q \mathbin{\dot{\cup}} C\descf P \uparrow
+            C\descf R \mathbin{\dot{\cup}} C\descf Q \uparrow C\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}14{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad \vdash \mathrel{.} (P \relsum Q) \relsum R = (P \relsum Q) \mathbin{\dot{\cup}} R
+                \mathbin{\dot{\cup}} (C\descf P \cup C\descf Q) \uparrow C\descf R
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1 \mathrel{.} {\ast}35{\cdot}41{\cdot}82] &amp; = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}}
+                C\descf P \uparrow C\descf Q \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}} C\descf P \uparrow C\descf R
+                \mathbin{\dot{\cup}} C\descf Q \uparrow C\descf R \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·41·82 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·31 -->
+    <p>
+        <md xml:id="star-160-31">
+            {\ast}\mathbf{160{\cdot}31}.\quad \vdash \mathrel{.} (P \relsum Q) \relsum R = P \relsum (Q \relsum R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}14{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} P \relsum (Q \relsum R) = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} R
+                \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf R
+                \mathbin{\dot{\cup}} C\descf Q \uparrow C\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}160{\cdot}3 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+
+    <!-- page 343 (PDF 379) -->
+    <!-- Original: *160·32 -->
+    <p>
+        <md xml:id="star-160-32">
+            {\ast}\mathbf{160{\cdot}32}.\quad P \relsum Q \relsum R = (P \relsum Q) \relsum R \quad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        This definition serves merely for the avoidance of brackets.
+    </p>
+    <!-- Original: *160·33 -->
+    <p>
+        <md xml:id="star-160-33">
+            {\ast}\mathbf{160{\cdot}33}.\quad \vdash : P \mathrel{\dot{\subset}} Q \mathrel{.} \supset \mathrel{.} P \relsum R
+            \mathrel{\dot{\subset}} Q \relsum R \qquad [{\ast}33{\cdot}265 \mathrel{.} {\ast}160{\cdot}1]
+        </md>
+        <!-- XREF: *33·265 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·34 -->
+    <p>
+        <md xml:id="star-160-34">
+            {\ast}\mathbf{160{\cdot}34}.\quad \vdash : R \mathrel{\dot{\subset}} S \mathrel{.} \supset \mathrel{.} Q \relsum R
+            \mathrel{\dot{\subset}} Q \relsum S \qquad [{\ast}33{\cdot}265 \mathrel{.} {\ast}160{\cdot}1]
+        </md>
+        <!-- XREF: *33·265 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·35 -->
+    <p>
+        <md xml:id="star-160-35">
+            {\ast}\mathbf{160{\cdot}35}.\quad \vdash : P \mathrel{\dot{\subset}} Q \mathrel{.} R \mathrel{\dot{\subset}} S
+            \mathrel{.} \supset \mathrel{.} P \relsum Q \mathrel{\dot{\subset}} R \relsum S \qquad
+            [{\ast}160{\cdot}33{\cdot}34]
+        </md>
+    </p>
+    <!-- Original: *160·4 -->
+    <p>
+        <md xml:id="star-160-4">
+            {\ast}\mathbf{160{\cdot}4}.\quad \vdash \mathrel{.} (P \mathbin{\dot{\cup}} Q) \relsum R
+            = (P \relsum R) \mathbin{\dot{\cup}} (Q \relsum R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} (P \mathbin{\dot{\cup}} Q)
+                \relsum R = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}} C\descf(P \mathbin{\dot{\cup}}
+                Q) \uparrow C\descf R
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}262 \mathrel{.} {\ast}23{\cdot}56] &amp; \qquad\qquad = P \mathbin{\dot{\cup}} R
+                \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}} (C\descf P \cup C\descf Q) \uparrow C\descf R
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}41{\cdot}82] &amp; \qquad\qquad = P \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}} Q
+                \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}} C\descf P \uparrow C\descf R \mathbin{\dot{\cup}} C\descf Q \uparrow
+                C\descf R
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad = (P \relsum R) \mathbin{\dot{\cup}} (Q \relsum R) \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the last reference the point of "*160·1" is worn away (PDF 379); read as *160·1. -->
+        <!-- XREF: *33·262, *23·56, *35·41·82 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·401 -->
+    <p>
+        <md xml:id="star-160-401">
+            {\ast}\mathbf{160{\cdot}401}.\quad \vdash \mathrel{.} P \relsum (Q \mathbin{\dot{\cup}} R)
+            = (P \relsum Q) \mathbin{\dot{\cup}} (P \relsum R)
+        </md>
+    </p>
+    <p>
+        The above two propositions state the distributive law for logical and
+        arithmetical addition. The three following propositions give the generalized
+        form of this law, when <m>\dot{s}\descf\lambda</m> replaces <m>P \mathbin{\dot{\cup}} Q</m>; these propositions are not
+        subsequently used but are inserted for the sake of their intrinsic interest.
+    </p>
+    <!-- Original: *160·41 -->
+    <p>
+        <md xml:id="star-160-41">
+            {\ast}\mathbf{160{\cdot}41}.\quad \vdash : \exists !\, \lambda \mathrel{.} \supset \mathrel{.} \dot{s}\descf\lambda
+            \relsum R = \dot{s}\descf{\relsum}R\pldescf\lambda = \dot{s}\descf(\lambda \ddrelsum R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} x (\dot{s}\descf{\relsum}R
+                \pldescf\lambda) y \mathrel{.} \equiv : (\exists P) \mathrel{.} P \in \lambda \mathrel{.} x (P \relsum R) y :
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}11] &amp; \qquad\qquad \equiv : (\exists P) : P \in \lambda : x P y \mathrel{.} \vee \mathrel{.}
+                x R y \mathrel{.} \vee \mathrel{.} x \in C\descf P \mathrel{.} y \in C\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}42] &amp; \qquad\qquad \equiv : (\exists P) \mathrel{.} P \in \lambda \mathrel{.} x P y
+                \mathrel{.} \vee \mathrel{.} (\exists P) \mathrel{.} P \in \lambda \mathrel{.} x R y \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists P) \mathrel{.} P \in \lambda \mathrel{.} x \in C\descf P \mathrel{.}
+                y \in C\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}11 \mathrel{.} {\ast}10{\cdot}35 \mathrel{.} {\ast}41{\cdot}45] &amp; \equiv : x
+                (\dot{s}\descf\lambda) y \mathrel{.} \vee \mathrel{.} \exists !\, \lambda \mathrel{.} x R y \mathrel{.} \vee
+                \mathrel{.} x \in C\descf\dot{s}\descf\lambda \mathrel{.} y \in C\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} x
+                (\dot{s}\descf{\relsum}R\pldescf\lambda) \mathrel{.} \equiv : x (\dot{s}\descf\lambda) y \mathrel{.} \vee
+                \mathrel{.} x R y \mathrel{.} \vee \mathrel{.} x \in C\descf\dot{s}\descf\lambda \mathrel{.} y \in C\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}11] &amp; \qquad\qquad\qquad\qquad \equiv : x (\dot{s}\descf\lambda \relsum R) y :: \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed (PDF 379): no y after the bracket in "x(ṡ‘⤉R“λ) . ≡" in the line after (1). -->
+        <!-- XREF: *41·11, *10·42, *10·35, *41·45 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·411 -->
+    <p>
+        <md xml:id="star-160-411">
+            {\ast}\mathbf{160{\cdot}411}.\quad \vdash : \exists !\, \lambda \mathrel{.} \supset \mathrel{.} P \relsum
+            \dot{s}\descf\lambda = \dot{s}\descf P{\relsum}\pldescf\lambda \qquad [\text{Proof as in }
+            {\ast}160{\cdot}41]
+        </md>
+    </p>
+    <!-- Original: *160·412 -->
+    <p>
+        <md xml:id="star-160-412">
+            {\ast}\mathbf{160{\cdot}412}.\quad \vdash : \exists !\, \lambda \mathrel{.} \exists !\, \mu \mathrel{.} \supset
+            \mathrel{.} \dot{s}\descf\lambda \relsum \dot{s}\descf\mu = \dot{s}\descf s\descf\lambda \ddrelsum
+            \pldescf\mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}411 \mathrel{.} \supset \vdash : \exists !\, \mu \mathrel{.} \supset
+                \mathrel{.} \dot{s}\descf\lambda \relsum \dot{s}\descf\mu = \dot{s}\descf(\dot{s}\descf\lambda){\relsum}
+                \pldescf\mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}41 \mathrel{.} \quad \supset \vdash : \exists !\, \lambda \mathrel{.}
+                \supset \mathrel{.} (\dot{s}\descf\lambda){\relsum}\pldescf\mu = \dot{s}\pldescf\lambda \ddrelsum
+                \pldescf\mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash : \exists !\, \lambda \mathrel{.}
+                \exists !\, \mu \mathrel{.} \supset \mathrel{.} \dot{s}\descf\lambda \relsum \dot{s}\descf\mu =
+                \dot{s}\descf\dot{s}\pldescf\lambda \ddrelsum \pldescf\mu
+            </mrow>
+            <mrow>
+                [{\ast}42{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = \dot{s}\descf s\descf\lambda
+                \ddrelsum \pldescf\mu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *42·12 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 344 (PDF 380) -->
+    <p>
+        The following propositions lead up to <xref ref="star-160-44" text="custom"><m>{\ast}160{\cdot}44</m></xref>, which is frequently used.
+    </p>
+    <!-- Original: *160·42 -->
+    <p>
+        <md xml:id="star-160-42">
+            {\ast}\mathbf{160{\cdot}42}.\quad \vdash \mathrel{.} (P \relsum Q) \mathbin{|} S = P \mathbin{|} S \mathbin{\dot{\cup}}
+            Q \mathbin{|} S \mathbin{\dot{\cup}} C\descf P \uparrow \breve{S}\pldescf C\descf Q
+        </md>
+        <!-- The relative-product bar after (P ⤉ Q) is broken in the print here and in the Dem. after Q (PDF 380). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} (P \relsum Q) \mathbin{|} S =
+                P \mathbin{|} S \mathbin{\dot{\cup}} Q \mathbin{|} S \mathbin{\dot{\cup}} (C\descf P \uparrow C\descf Q)
+                \mathbin{|} S
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}8] &amp; \qquad\qquad\qquad\qquad = P \mathbin{|} S \mathbin{\dot{\cup}} Q \mathbin{|} S
+                \mathbin{\dot{\cup}} C\descf P \uparrow \breve{S}\pldescf C\descf Q \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·8 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·421 -->
+    <p>
+        <md xml:id="star-160-421">
+            {\ast}\mathbf{160{\cdot}421}.\quad \vdash \mathrel{.} S \mathbin{|} (P \relsum Q) = S \mathbin{|} P \mathbin{\dot{\cup}}
+            S \mathbin{|} Q \mathbin{\dot{\cup}} S\pldescf C\descf P \uparrow C\descf Q
+        </md>
+    </p>
+    <!-- Original: *160·43 -->
+    <p>
+        <md xml:id="star-160-43">
+            {\ast}\mathbf{160{\cdot}43}.\quad \vdash \mathrel{.} S{;}(P \relsum Q) = S{;}P \mathbin{\dot{\cup}} S{;}Q
+            \mathbin{\dot{\cup}} S\pldescf C\descf P \uparrow S\pldescf C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} {\ast}160{\cdot}421 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} S{;}(P \relsum Q) \quad = (S \mathbin{|} P \mathbin{\dot{\cup}} S \mathbin{|} Q
+                \mathbin{\dot{\cup}} S\pldescf C\descf P \uparrow C\descf Q) \mathbin{|} \breve{S}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1 \mathrel{.} {\ast}37{\cdot}8] &amp; = S{;}P \mathbin{\dot{\cup}} S{;}Q \mathbin{\dot{\cup}}
+                S\pldescf C\descf P \uparrow S\pldescf C\descf Q \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·1; *37·8 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·44 -->
+    <p>
+        <md xml:id="star-160-44">
+            {\ast}\mathbf{160{\cdot}44}.\quad \vdash : C\descf P \subset \convdom\descf S \mathrel{.} C\descf Q \subset
+            \convdom\descf S \mathrel{.} \supset \mathrel{.} S{;}(P \relsum Q) = S{;}P \relsum S{;}Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}43 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} S{;}(P \relsum Q) = S{;}P \mathbin{\dot{\cup}} S{;}Q
+                \mathbin{\dot{\cup}} (C\descf S{;}P) \uparrow (C\descf S{;}Q)
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad\qquad = S{;}P \relsum S{;}Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22 -->
+    </p>
+    <!-- Original: *160·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-160-45">
+                {\ast}\mathbf{160{\cdot}45}.\quad \vdash : S \upharpoonright (C\descf P' \cup C\descf Q') \in 1 \to 1 \mathrel{.}
+                S \upharpoonright C\descf P' \in P \mathrel{\overline{\mathrm{smor}}} P' \mathrel{.} S \upharpoonright C\descf Q'
+                \in Q \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad S \upharpoonright C\descf(P' \relsum Q') \in (P \relsum Q) \mathrel{\overline{\mathrm{smor}}}
+                (P' \relsum Q')
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\descf P' \subset \convdom\descf S \mathrel{.} C\descf Q' \subset \convdom\descf S \mathrel{.} P = S{;}P'
+                \mathrel{.} Q = S{;}Q' \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}44] &amp; \qquad\qquad \supset \mathrel{.} P \relsum Q = S{;}(P' \relsum Q') \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} C\descf(P' \relsum Q') \subset \convdom\descf S \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} S \upharpoonright C\descf(P' \relsum Q') \in 1 \to 1 \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·22 -->
+    </p>
+    <!-- Original: *160·451 -->
+    <p>
+        <md>
+            <mrow xml:id="star-160-451">
+                {\ast}\mathbf{160{\cdot}451}.\quad \vdash : S \upharpoonright C\descf P' \in P \mathrel{\overline{\mathrm{smor}}} P'
+                \mathrel{.} S \upharpoonright C\descf Q' \in Q \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.}
+                S\pldescf(C\descf P' - C\descf Q') \cap C\descf Q = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad \supset \mathrel{.} S \upharpoonright C\descf(P' \relsum Q') \in (P \relsum Q)
+                \mathrel{\overline{\mathrm{smor}}} (P' \relsum Q')
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf Q = S\pldescf C\descf Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}381 \mathrel{.} {\ast}37{\cdot}421] &amp; \qquad \supset \mathrel{.} S\pldescf(C\descf P' -
+                C\descf Q') \cap S\pldescf C\descf Q' = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}74{\cdot}823] &amp; \qquad \supset \mathrel{.} S \upharpoonright (C\descf P' \cup C\descf Q') \in 1 \to 1
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}160{\cdot}45 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·22; star-150, *150·22; *71·381, *37·421, *74·823 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·452 -->
+    <p>
+        <md>
+            <mrow xml:id="star-160-452">
+                {\ast}\mathbf{160{\cdot}452}.\quad \vdash : S \upharpoonright C\descf P' \in P \mathrel{\overline{\mathrm{smor}}} P'
+                \mathrel{.} S \upharpoonright C\descf Q' \in Q \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} C\descf P \cap
+                C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad S \upharpoonright C\descf(P' \relsum Q') \in (P \relsum Q) \mathrel{\overline{\mathrm{smor}}}
+                (P' \relsum Q')
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf P = S\pldescf C\descf P' \mathrel{.} C\descf Q =
+                S\pldescf C\descf Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad \supset \mathrel{.} S\pldescf C\descf P' \cap S\pldescf C\descf Q' = \Lambda
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}74{\cdot}833] &amp; \qquad \supset \mathrel{.} S \upharpoonright C\descf(P' \relsum Q') \in 1 \to 1
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}160{\cdot}45 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·22; star-150, *150·22; *74·833 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 345 (PDF 381) -->
+    <!-- Original: *160·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-160-46">
+                {\ast}\mathbf{160{\cdot}46}.\quad \vdash : C\descf P = \convdom\descf S \mathrel{.} C\descf Q = \convdom\descf T
+                \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad (S \mathbin{\dot{\cup}} T){;}(P \relsum Q) = S{;}P \relsum T{;}Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}44 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (S \mathbin{\dot{\cup}} T){;}(P \relsum Q) = (S \mathbin{\dot{\cup}} T){;}P \relsum (S \mathbin{\dot{\cup}}
+                T){;}Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}32] &amp; \qquad = \{(S \mathbin{\dot{\cup}} T) \upharpoonright C\descf P\}{;}P \relsum
+                \{(S \mathbin{\dot{\cup}} T) \upharpoonright C\descf Q\}{;}Q
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}644 \mathrel{.} \mathrm{Hp}] &amp; \qquad = (S \upharpoonright C\descf P){;}P \relsum
+                (T \upharpoonright C\descf Q){;}Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}32] &amp; \qquad = S{;}P \relsum T{;}Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·32; *35·644 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·47 -->
+    <p>
+        <md>
+            <mrow xml:id="star-160-47">
+                {\ast}\mathbf{160{\cdot}47}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf P' \cap C\descf Q'
+                = \Lambda \mathrel{.} S \in P \mathrel{\overline{\mathrm{smor}}} P' \mathrel{.} T \in Q
+                \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad S \mathbin{\dot{\cup}} T \in (P \relsum Q) \mathrel{\overline{\mathrm{smor}}} (P' \relsum Q')
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11{\cdot}131 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \mathrm{D}\descf S = C\descf P \mathrel{.} \mathrm{D}\descf T = C\descf Q \mathrel{.}
+                \convdom\descf S = C\descf P' \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \convdom\descf T = C\descf Q' \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{D}\descf S \cap \mathrm{D}\descf T = \Lambda
+                \mathrel{.} \convdom\descf S \cap \convdom\descf T = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}11 \mathrel{.} {\ast}71{\cdot}242] &amp; \qquad\qquad \supset \mathrel{.} S \mathbin{\dot{\cup}} T
+                \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} C\descf(P' \relsum Q') = \convdom\descf S \cup \convdom\descf T
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}261] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = \convdom\descf(S \mathbin{\dot{\cup}} T)
+                \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}46 \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} P \relsum Q = (S \mathbin{\dot{\cup}} T){;}(P' \relsum Q') \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11·131, *151·11; *71·242, *33·261 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·48 -->
+    <p>
+        <md>
+            <mrow xml:id="star-160-48">
+                {\ast}\mathbf{160{\cdot}48}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf P' \cap C\descf Q'
+                = \Lambda \mathrel{.} P \mathrel{\mathrm{smor}} P' \mathrel{.} Q \mathrel{\mathrm{smor}} Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad P \relsum Q \mathrel{\mathrm{smor}} P' \relsum Q' \qquad [{\ast}160{\cdot}47 \mathrel{.}
+                {\ast}151{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·12 -->
+    </p>
+    <!-- Original: *160·5 -->
+    <p>
+        <md xml:id="star-160-5">
+            {\ast}\mathbf{160{\cdot}5}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+            (P \relsum Q) \fieldlim C\descf P = P \mathrel{.} (P \relsum Q) \fieldlim C\descf Q = Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} {\ast}36{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (P \relsum Q) \fieldlim C\descf P = P \fieldlim C\descf P \mathbin{\dot{\cup}} (C\descf P
+                \uparrow C\descf Q) \fieldlim C\descf P \mathbin{\dot{\cup}} Q \fieldlim C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}36{\cdot}29{\cdot}33] &amp; \qquad = P \mathbin{\dot{\cup}} \{(C\descf P \uparrow C\descf Q)
+                \mathbin{\dot{\cap}} (C\descf P \uparrow C\descf P)\} \mathbin{\dot{\cup}} Q \fieldlim C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}36{\cdot}31 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} Q \fieldlim C\descf P = \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}834{\cdot}88 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \{(C\descf P \uparrow C\descf Q) \mathbin{\dot{\cap}} (C\descf P \uparrow C\descf P)\} =
+                \dot{\Lambda} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} (P \relsum Q) \fieldlim C\descf P = P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \text{Similarly} \qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (P \relsum Q) \fieldlim
+                C\descf Q = Q \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In "[*36·29·33]" the second point is worn away (PDF 381); read as *36·29·33. -->
+        <!-- XREF: *36·23, *36·29·33, *36·31, *35·834·88 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *160·51 -->
+    <p>
+        <md xml:id="star-160-51">
+            {\ast}\mathbf{160{\cdot}51}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+            (P \relsum Q)^2 = P^2 \mathbin{\dot{\cup}} Q^2 \mathbin{\dot{\cup}} \mathrm{D}\descf P \uparrow C\descf Q
+            \mathbin{\dot{\cup}} C\descf P \uparrow \convdom\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}73 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (P \mathbin{\dot{\cup}} Q)^2 = P^2 \mathbin{\dot{\cup}} Q^2 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}895 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (C\descf P \uparrow C\descf Q)^2 = \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}62 \mathrel{.} \quad \supset \vdash \mathrel{.} (P \relsum Q)^2 =
+                (P \mathbin{\dot{\cup}} Q)^2 \mathbin{\dot{\cup}} (C\descf P \uparrow C\descf Q)^2
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathbin{\dot{\cup}} (P \mathbin{\dot{\cup}} Q) \mathbin{|} (C\descf P \uparrow
+                C\descf Q) \mathbin{\dot{\cup}} (C\descf P \uparrow C\descf Q) \mathbin{|} (P \mathbin{\dot{\cup}} Q)
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} (2)] &amp; \qquad = P^2 \mathbin{\dot{\cup}} Q^2 \mathbin{\dot{\cup}} (P \mathbin{\dot{\cup}} Q)
+                \mathbin{|} (C\descf P \uparrow C\descf Q) \mathbin{\dot{\cup}} (C\descf P \uparrow C\descf Q) \mathbin{|}
+                (P \mathbin{\dot{\cup}} Q) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}81 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (P \mathbin{\dot{\cup}} Q) \mathbin{|} (C\descf P \uparrow C\descf Q) = \mathrm{D}\descf P \uparrow
+                C\descf Q \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}8 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} (C\descf P \uparrow C\descf Q) \mathbin{|} (P \mathbin{\dot{\cup}} Q) = C\descf P \uparrow
+                \convdom\descf Q \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *34·73, *35·895, *34·62, *37·81, *37·8 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 346 (PDF 382) -->
+    <p>
+        The above proposition is useful in proving that, if <m>C\descf P \cap C\descf Q = \Lambda</m>, <m>P \relsum Q</m> is
+        transitive when <m>P</m> and <m>Q</m> are transitive (cf. <m>{\ast}201{\cdot}4</m><!-- XREF: star-201, *201·4 -->).
+    </p>
+    <!-- Original: *160·52 -->
+    <p>
+        <md xml:id="star-160-52">
+            {\ast}\mathbf{160{\cdot}52}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf P \cap C\descf R
+            = \Lambda \mathrel{.} P \relsum Q = P \relsum R \mathrel{.} \supset \mathrel{.} Q = R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (P \relsum Q) \fieldlim (- C\descf P) = (P \relsum Q) \fieldlim C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (P \relsum Q) \fieldlim (- C\descf P) = (P \relsum R) \fieldlim
+                C\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}5] &amp; \qquad\qquad \supset \mathrel{.} (P \relsum Q) \fieldlim (- C\descf P) = Q \mathrel{.}
+                (P \relsum R) \fieldlim (- C\descf P) = R \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} Q = R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed (PDF 382): the second line begins "(P ⤉ Q)", where "(P ⤉ R)" might be expected. -->
+    </p>
+    <p>
+        The above proposition is used in dealing with the series of segments of
+        a series (<m>{\ast}213{\cdot}561</m><!-- XREF: star-213, *213·561 -->).
     </p>
 </chapter>
