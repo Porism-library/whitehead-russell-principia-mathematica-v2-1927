@@ -2,7 +2,1711 @@
 <!-- Original: *124. Reflexive classes and cardinals -->
 <chapter xml:id="star-124" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Reflexive classes and cardinals</title>
+    <!-- page 270 (PDF 306) -->
+    <!-- The heading is printed "*124. REFLEXIVE CLASSES AND CARDINALS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-124-NNN (*124·01 is star-124-01, *124·1 is star-124-1); -->
+    <!-- PreTeXt numbers none of them.  Proof steps (1), (2), ... are hand tags.  References inside the -->
+    <!-- mathematics cannot be links; a display that cites propositions outside this entry is followed by an -->
+    <!-- XREF comment listing them.  Notation: ‘ is \descf, “ is \pldescf, the converse domain is \convdom, -->
+    <!-- the arrowed B‘R of *93 is \overrightarrow{B}, the dotted sum of relations is \dot{\cup}, the limiting -->
+    <!-- sign of I↾(σ − ρ) is \upharpoonright, "∼ε" is \mathrel{\sim\in}, ε_Δ is \epsilon_{\Delta} (star-115). -->
+
+    <paragraphs xml:id="star-124-summary">
+        <title>Summary of <m>{\ast}124</m></title>
+        <p>
+            In this number, we have to take up the second definition of infinity
+            mentioned in the introduction to this Section. A class which is infinite
+            according to this definition we propose to call a<!-- a speck follows "a" -->
+            reflexive class, because a class which is of this kind is capable of
+            <em>reflexion</em> into a part of itself. A class is called <em>reflexive</em>
+            when there is a one-one relation which correlates the class with a proper part
+            of itself. (A <em>proper part</em> is a part not the whole.) A reflexive cardinal
+            is the homogeneous cardinal of a reflexive class.
+        </p>
+        <p>
+            We prove easily that reflexive classes are not inductive
+            (<xref ref="star-124-271" text="custom"><m>{\ast}124{\cdot}271</m></xref>), that
+            reflexive cardinals are such as are greater than or equal to <m>\aleph_0</m>
+            (<xref ref="star-124-23" text="custom"><m>{\ast}124{\cdot}23</m></xref>), and such as
+            are unchanged by adding 1 (excepting <m>\Lambda</m>)
+            (<xref ref="star-124-25" text="custom"><m>{\ast}124{\cdot}25</m></xref>). To prove
+            that classes which are not inductive must be reflexive has not hitherto been found
+            possible without assuming the multiplicative axiom. We do not need, however, to
+            assume the axiom generally, but only as applied to products of <m>\aleph_0</m>
+            factors. With this assumption, the result follows by a series of propositions
+            explained below. Thus if a product of <m>\aleph_0</m> factors, no one of which is
+            zero, is never zero, then the two definitions of the finite and the infinite
+            coincide (<xref ref="star-124-56" text="custom"><m>{\ast}124{\cdot}56</m></xref>).
+        </p>
+        <p>
+            We will call a cardinal <m>\nu</m> a <q>multiplicative cardinal</q> if a product
+            of <m>\nu</m> factors none of which is zero is never zero. Thus all inductive
+            cardinals are multiplicative cardinals; and the assumption needed for identifying
+            the two definitions of finite and infinite is that <m>\aleph_0</m> should be a
+            multiplicative cardinal.
+        </p>
+        <p>
+            For a reflexive class we use the notation <q>Cls refl,</q> and for a reflexive
+            cardinal we use <q>NC refl.</q> We define a reflexive cardinal as the
+            <em>homogeneous</em> cardinal of a reflexive class, <em>i.e.</em> we put
+            <md>
+                \mathrm{NC}\,\mathrm{refl} = \mathrm{N}_0\mathrm{c}\pldescf\mathrm{Cls}\,\mathrm{refl} \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            The only effect of this is to exclude <m>\Lambda</m> from reflexive cardinals,
+            which is convenient. We then need (on the analogy of
+            <m>{\ast}110{\cdot}03{\cdot}04</m><!-- XREF: star-110, *110·03·04 -->) a definition
+            of what is meant when an ambiguous symbol such as <m>\mathrm{Nc}\descf\alpha</m> is
+            said to be reflexive, and we therefore put
+            <md>
+                \mathrm{Nc}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} = \mathrel{.}
+                \mathrm{N}_0\mathrm{c}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            For the class of multiplicative cardinals we use the notation <q>NC mult.</q>
+            Thus we put
+            <md>
+                \mathrm{NC}\,\mathrm{mult} = \mathrm{NC} \cap \hat{\alpha}\,\{\kappa \in \alpha \cap
+                \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathrel{.} \supset_{\kappa} \mathrel{.}
+                \exists !\, \epsilon_{\Delta}\descf\kappa\} \quad \mathrm{Df},
+            </md>
+            whence it follows that if <m>\alpha \in \mathrm{NC}\,\mathrm{mult}</m>, a product of
+            <m>\alpha</m> factors, none of which is zero, will never be zero.
+        </p>
+        <!-- page 271 (PDF 307) -->
+        <p>
+            We begin, in this number, with the more obvious properties of Cls refl, proving
+            that a Cls refl is one which contains sub-classes of <m>\aleph_0</m> terms
+            (<xref ref="star-124-15" text="custom"><m>{\ast}124{\cdot}15</m></xref>), that it is
+            one whose number is unchanged when a single term is taken away
+            (<xref ref="star-124-17" text="custom"><m>{\ast}124{\cdot}17</m></xref>), and that it
+            remains reflexive if any inductive class is<!-- a speck before "taken" --> taken away
+            from it (<xref ref="star-124-182" text="custom"><m>{\ast}124{\cdot}182</m></xref>).
+        </p>
+        <p>
+            We then give corresponding propositions concerning NC refl
+            (<xref ref="star-124-23" text="custom"><m>{\ast}124{\cdot}23</m></xref><xref ref="star-124-25" text="custom"><m>{\cdot}25</m></xref><xref ref="star-124-252" text="custom"><m>{\cdot}252</m></xref>), proving, in addition
+            to propositions already mentioned, that a reflexive cardinal is greater than every
+            inductive cardinal
+            (<xref ref="star-124-26" text="custom"><m>{\ast}124{\cdot}26</m></xref>), and that a
+            class which is neither inductive nor reflexive (if there be such) is one which
+            neither contains nor is contained in any progression
+            (<xref ref="star-124-34" text="custom"><m>{\ast}124{\cdot}34</m></xref>). On such
+            classes, see the remarks at the end of this number.
+        </p>
+        <p>
+            We then
+            (<xref ref="star-124-4" text="custom"><m>{\ast}124{\cdot}4</m></xref><xref ref="star-124-41" text="custom"><m>{\cdot}41</m></xref>)
+            give a proposition merely embodying the definition of NC mult, and show that all
+            inductive cardinals are multiplicative, which follows immediately from
+            <m>{\ast}120{\cdot}62</m><!-- XREF: star-120, *120·62 -->.
+        </p>
+        <p>
+            The following series of propositions
+            (<xref ref="star-124-51" text="custom"><m>{\ast}124{\cdot}51</m></xref> ff.) are
+            concerned with the proof that, if <m>\aleph_0</m> is a multiplicative cardinal,
+            then the two definitions of finite and infinite coalesce. The proof, which is
+            somewhat complicated, proceeds as follows.
+        </p>
+        <p>
+            To begin with, we know that if <m>\rho</m> is a class which is not inductive, it
+            contains classes having <m>\nu</m> terms, if <m>\nu</m> is any inductive cardinal.
+            Thus we have
+            <md>
+                \exists !\, 0 \cap \mathrm{Cl}\descf\rho, \ \exists !\, 1 \cap \mathrm{Cl}\descf\rho, \ \ldots \
+                \exists !\, \nu \cap \mathrm{Cl}\descf\rho, \ \ldots .
+            </md>
+            The classes of classes <m>0 \cap \mathrm{Cl}\descf\rho</m>,
+            <m>1 \cap \mathrm{Cl}\descf\rho</m>, <m>\ldots</m> <m>\nu \cap \mathrm{Cl}\descf\rho</m>,
+            <m>\ldots</m> thus form a progression, which is contained in
+            <m>\mathrm{Cl}\descf\mathrm{Cl}\descf\rho</m>. Hence
+            (<xref ref="star-124-511" text="custom"><m>{\ast}124{\cdot}511</m></xref>)
+            <md>
+                \vdash : \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}.
+            </md>
+            So far, the multiplicative axiom is not required.
+        </p>
+        <p>
+            The above progression of classes of classes is
+            <md>
+                (\cap \mathrm{Cl}\descf\rho)\pldescf\mathrm{NC}\,\mathrm{induct}.
+            </md>
+            If <m>P</m> is a selective relation for this class of classes, <m>\mathrm{D}\descf P</m>
+            is a progression contained in <m>\mathrm{Cl}\descf\rho</m>. Hence
+            <md>
+                {\ast}\mathbf{124{\cdot}513}.\quad \vdash : \exists !\, \epsilon_{\Delta}\descf(\cap \mathrm{Cl}\descf\rho)\pldescf
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+            </md>
+            whence
+            <md>
+                {\ast}\mathbf{124{\cdot}514}.\quad \vdash :\mathrel{.} \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} \supset :
+                \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+            </md>
+        </p>
+        <p>
+            To prove the next step, namely
+            <md>
+                \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} \exists !\, \aleph_0 \cap
+                \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \mathrel{.} \supset \mathrel{.} \exists !\, \aleph_0 \cap
+                \mathrm{Cl}\descf\rho,
+            </md>
+            we make a fresh start. We have, by hypothesis, a progression <m>R</m> whose domain
+            is contained in <m>\mathrm{Cl}\descf\rho</m>; hence
+            <m>s\descf\mathrm{D}\descf R \subset \rho</m>. Thus it will suffice to prove
+            <md>
+                \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} R \in \mathrm{Prog} \mathrel{.}
+                \mathrm{D}\descf R \subset \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.}
+                \exists !\, \aleph_0 \cap s\descf\mathrm{D}\descf R,
+            </md>
+            where the conditions of significance require that <m>\mathrm{D}\descf R</m> should
+            consist of classes.
+        </p>
+        <!-- page 272 (PDF 308) -->
+        <p>
+            For this purpose, we prove that no member of <m>\mathrm{D}\descf R</m> can be the
+            last that has new members which have not occurred before. The proof proceeds by
+            showing that if this were not so, <m>s\descf\mathrm{D}\descf R</m> would be an
+            inductive class, and therefore, by
+            <m>{\ast}120{\cdot}75</m><!-- XREF: star-120, *120·75 -->, <m>\mathrm{D}\descf R</m>
+            would be an inductive class. Hence
+            (<xref ref="star-124-534" text="custom"><m>{\ast}124{\cdot}534</m></xref>) the members
+            of <m>\mathrm{D}\descf R</m> which introduce new terms form an <m>\aleph_0</m>, by
+            <m>{\ast}123{\cdot}19</m><!-- XREF: star-123, *123·19 -->; and so therefore do the
+            classes of new terms which they introduce
+            (<xref ref="star-124-535" text="custom"><m>{\ast}124{\cdot}535</m></xref>). Hence
+            (<xref ref="star-124-536" text="custom"><m>{\ast}124{\cdot}536</m></xref>) a selection
+            from these classes of new terms, which is a sub-class of
+            <m>s\descf\mathrm{D}\descf R</m>, is also an <m>\aleph_0</m>, and therefore
+            (<xref ref="star-124-54" text="custom"><m>{\ast}124{\cdot}54</m></xref>) there is a
+            progression contained in <m>s\descf\mathrm{D}\descf R</m> if the selection in
+            question exists. This completes the proof.
+        </p>
+        <p>
+            In virtue of <xref ref="star-124-511" text="custom"><m>{\ast}124{\cdot}511</m></xref>
+            and <m>{\ast}120{\cdot}74</m><!-- XREF: star-120, *120·74 -->, we have, without the
+            multiplicative axiom,
+            <md>
+                {\ast}\mathbf{124{\cdot}6}.\quad \vdash : \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct}
+                \mathrel{.} \equiv \mathrel{.} \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+            </md>
+        </p>
+        <p>
+            Hence if it could be shown that <m>\mathrm{Cl}\descf\rho</m> cannot be reflexive
+            unless <m>\rho</m> is reflexive, a double application of this would enable us, by
+            means of <xref ref="star-124-6" text="custom"><m>{\ast}124{\cdot}6</m></xref>, to
+            identify the two definitions of the finite without the multiplicative axiom.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule is printed here, between the summary and the propositions. -->
+    <!-- Original: *124·01 -->
+    <!-- Printed "*124 01", the raised point not visible. -->
     <p>
-        Not yet transcribed (printed pages 270-280).
+        <md xml:id="star-124-01">
+            {\ast}\mathbf{124{\cdot}01}.\quad \mathrm{Cls}\,\mathrm{refl} = \hat{\rho}\,\{(\exists R) \mathrel{.}
+            R \in 1 \rightarrow 1 \mathrel{.} \convdom\descf R \subset \mathrm{D}\descf R \mathrel{.}
+            \exists !\, \overrightarrow{B}\descf R \mathrel{.} \rho = \mathrm{D}\descf R\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        An equivalent definition would be
+        <md>
+            \mathrm{Cls}\,\mathrm{refl} = \mathrm{D}\pldescf\{(1 \rightarrow 1) \cap \convdom\descf B
+            - \mathrm{Cnv}\pldescf\convdom\descf B\} \quad \mathrm{Df}.
+        </md>
+    </p>
+    <!-- Original: *124·02 -->
+    <p>
+        <md xml:id="star-124-02">
+            {\ast}\mathbf{124{\cdot}02}.\quad \mathrm{NC}\,\mathrm{refl} = \mathrm{N}_0\mathrm{c}\pldescf\mathrm{Cls}\,\mathrm{refl}
+            \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *124·021 -->
+    <p>
+        <md xml:id="star-124-021">
+            {\ast}\mathbf{124{\cdot}021}.\quad \mathrm{Nc}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} = \mathrel{.}
+            \mathrm{N}_0\mathrm{c}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *124·03 -->
+    <p>
+        <md xml:id="star-124-03">
+            {\ast}\mathbf{124{\cdot}03}.\quad \mathrm{NC}\,\mathrm{mult} = \mathrm{NC} \cap \hat{\alpha}\,\{\kappa \in \alpha
+            \cap \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathrel{.} \supset_{\kappa} \mathrel{.}
+            \exists !\, \epsilon_{\Delta}\descf\kappa\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *124·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-1">
+                &amp; {\ast}\mathbf{124{\cdot}1}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+                (\exists R) \mathrel{.} R \in 1 \rightarrow 1 \mathrel{.} \convdom\descf R \subset \mathrm{D}\descf R
+                \mathrel{.} \exists !\, \overrightarrow{B}\descf R \mathrel{.} \rho = \mathrm{D}\descf R
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}124{\cdot}01)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *124·11 -->
+    <p>
+        <md xml:id="star-124-11">
+            {\ast}\mathbf{124{\cdot}11}.\quad \vdash : R \in 1 \rightarrow 1 \mathrel{.} \convdom\descf R \subset
+            \mathrm{D}\descf R \mathrel{.} \exists !\, \overrightarrow{B}\descf R \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf R \in \mathrm{Cls}\,\mathrm{refl} \qquad [{\ast}124{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *124·12 -->
+    <!-- Printed "[*123·12 . *124 1]", the raised point of the second number not visible. -->
+    <p>
+        <md xml:id="star-124-12">
+            {\ast}\mathbf{124{\cdot}12}.\quad \vdash \mathrel{.} \aleph_0 \subset \mathrm{Cls}\,\mathrm{refl}
+            \qquad [{\ast}123{\cdot}12 \mathrel{.} {\ast}124{\cdot}1]
+        </md>
+        <!-- XREF: star-123, *123·12 -->
+    </p>
+    <!-- Original: *124·13 -->
+    <p>
+        <md xml:id="star-124-13">
+            {\ast}\mathbf{124{\cdot}13}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.}
+            \exists !\, \aleph_0 \cap \mathrm{Cl}\descf\rho
+            \qquad [{\ast}124{\cdot}1 \mathrel{.} {\ast}123{\cdot}192]
+        </md>
+        <!-- XREF: star-123, *123·192 -->
+    </p>
+    <!-- Original: *124·14 -->
+    <p>
+        <md xml:id="star-124-14">
+            {\ast}\mathbf{124{\cdot}14}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.}
+            \rho \cup \sigma \in \mathrm{Cls}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}242 \mathrel{.} {\ast}50{\cdot}5{\cdot}52 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : R \in 1 \rightarrow 1 \mathrel{.} \convdom\descf R \subset \mathrm{D}\descf R \mathrel{.}
+                \exists !\, \overrightarrow{B}\descf R \mathrel{.} \mathrm{D}\descf R = \rho \mathrel{.}
+                S = I \upharpoonright (\sigma - \rho) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R \mathbin{\dot{\cup}} S \in 1 \rightarrow 1 \mathrel{.}
+                \mathrm{D}\descf(R \mathbin{\dot{\cup}} S) = \mathrm{D}\descf R \cup \sigma \mathrel{.}
+                \convdom\descf(R \mathbin{\dot{\cup}} S) = \convdom\descf R \cup (\sigma - \rho) \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp} \mathrel{.} {\ast}93{\cdot}101] &amp; \qquad \supset \mathrel{.} R \mathbin{\dot{\cup}} S \in
+                1 \rightarrow 1 \mathrel{.} \mathrm{D}\descf(R \mathbin{\dot{\cup}} S) = \rho \cup \sigma \mathrel{.}
+                \overrightarrow{B}\descf(R \mathbin{\dot{\cup}} S) = \overrightarrow{B}\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp} \mathrel{.} {\ast}13{\cdot}12] &amp; \qquad \supset \mathrel{.} R \mathbin{\dot{\cup}} S \in
+                1 \rightarrow 1 \mathrel{.} \mathrm{D}\descf(R \mathbin{\dot{\cup}} S) = \rho \cup \sigma \mathrel{.}
+                \exists !\, \overrightarrow{B}\descf(R \mathbin{\dot{\cup}} S) \mathrel{.}
+                <!-- the final dot is faint and printed high, like a comma turned -->
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}11] &amp; \qquad \supset \mathrel{.} \rho \cup \sigma \in \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}124{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·242, *50·5·52, *93·101, *13·12 (Volume I, not in this book) -->
+    </p>
+    <!-- page 273 (PDF 309) -->
+    <!-- Original: *124·141 -->
+    <p>
+        <md xml:id="star-124-141">
+            {\ast}\mathbf{124{\cdot}141}.\quad \vdash : \exists !\, \mathrm{Cl}\descf\rho \cap \mathrm{Cls}\,\mathrm{refl}
+            \mathrel{.} \supset \mathrel{.} \rho \in \mathrm{Cls}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}14 \mathrel{.} \supset \vdash : \mu \in \mathrm{Cls}\,\mathrm{refl}
+                \mathrel{.} \supset \mathrel{.} \mu \cup (\rho - \mu) \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}411] &amp; \quad \supset \vdash : \mu \subset \rho \mathrel{.} \mu \in \mathrm{Cls}\,\mathrm{refl}
+                \mathrel{.} \supset \mathrel{.} \rho \in \mathrm{Cls}\,\mathrm{refl} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *24·411 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·15 -->
+    <p>
+        <md xml:id="star-124-15">
+            {\ast}\mathbf{124{\cdot}15}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            \exists !\, \aleph_0 \cap \mathrm{Cl}\descf\rho
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}12 \mathrel{.} \supset \vdash : \exists !\, \aleph_0 \cap
+                \mathrm{Cl}\descf\rho \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{Cls}\,\mathrm{refl} \cap
+                \mathrm{Cl}\descf\rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}141] &amp; \qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \rho \in
+                \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}124{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *124·151 -->
+    <p>
+        <md xml:id="star-124-151">
+            {\ast}\mathbf{124{\cdot}151}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Nc}\descf\rho \geqslant \aleph_0 \qquad [{\ast}124{\cdot}15 \mathrel{.} {\ast}117{\cdot}22]
+        </md>
+        <!-- XREF: star-117, *117·22 -->
+    </p>
+    <!-- Original: *124·16 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-16">
+                &amp; {\ast}\mathbf{124{\cdot}16}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+                (\exists \sigma) \mathrel{.} \sigma \subset \rho \mathrel{.} \exists !\, \rho - \sigma \mathrel{.}
+                \rho \mathrel{\mathrm{sm}} \sigma \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} \exists !\, \mathrm{Nc}\descf\rho \cap
+                \mathrm{Cl}\descf\rho - \iota\descf\rho
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}73{\cdot}1 \mathrel{.} \supset \vdash : (\exists \sigma) \mathrel{.} \sigma \subset
+                \rho \mathrel{.} \exists !\, \rho - \sigma \mathrel{.} \rho \mathrel{\mathrm{sm}} \sigma \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A raised dot is printed before "(∃R, σ)" at the start of this line; not transcribed. -->
+                &amp; \qquad\qquad (\exists R, \sigma) \mathrel{.} \sigma \subset \rho \mathrel{.} \exists !\, \rho - \sigma
+                \mathrel{.} R \in 1 \rightarrow 1 \mathrel{.} \mathrm{D}\descf R = \rho \mathrel{.} \convdom\descf R = \sigma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad \equiv \mathrel{.} (\exists R) \mathrel{.} \convdom\descf R \subset \rho
+                \mathrel{.} \exists !\, \rho - \convdom\descf R \mathrel{.} R \in 1 \rightarrow 1 \mathrel{.}
+                \mathrm{D}\descf R = \rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193] &amp; \qquad \equiv \mathrel{.} (\exists R) \mathrel{.} \convdom\descf R \subset
+                \mathrm{D}\descf R \mathrel{.} \exists !\, \mathrm{D}\descf R - \convdom\descf R \mathrel{.}
+                R \in 1 \rightarrow 1 \mathrel{.} \mathrm{D}\descf R = \rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}101 \mathrel{.} {\ast}124{\cdot}1] &amp; \qquad \equiv \mathrel{.} \rho \in
+                \mathrm{Cls}\,\mathrm{refl} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·1, *13·195, *13·193, *93·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·17 -->
+    <p>
+        <md xml:id="star-124-17">
+            {\ast}\mathbf{124{\cdot}17}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            (\exists x) \mathrel{.} x \in \rho \mathrel{.} \rho - \iota\descf x \mathrel{\mathrm{sm}} \rho
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}16 \mathrel{.} \supset \vdash : (\exists x) \mathrel{.} x \in \rho
+                \mathrel{.} \rho - \iota\descf x \mathrel{\mathrm{sm}} \rho \mathrel{.} \supset \mathrel{.} \rho \in
+                \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}17{\cdot}192{\cdot}311 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : R \in 1 \rightarrow 1 \mathrel{.} \convdom\descf R \subset \mathrm{D}\descf R \mathrel{.}
+                x \in \overrightarrow{B}\descf R \mathrel{.} \supset \mathrel{.} \overleftarrow{R}_{\ast}\descf x
+                \mathrel{\mathrm{sm}} \overleftarrow{R}_{\ast}\descf x - \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}73{\cdot}7] &amp; \qquad \supset \mathrel{.} (\mathrm{D}\descf R - \overleftarrow{R}_{\ast}\descf x)
+                \cup \overleftarrow{R}_{\ast}\descf x \mathrel{\mathrm{sm}} (\mathrm{D}\descf R -
+                \overleftarrow{R}_{\ast}\descf x) \cup (\overleftarrow{R}_{\ast}\descf x - \iota\descf x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}411{\cdot}412] &amp; \qquad \supset \mathrel{.} \mathrm{D}\descf R \mathrel{\mathrm{sm}}
+                \mathrm{D}\descf R - \iota\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}124{\cdot}1 \mathrel{.} \supset \vdash : \rho \in
+                \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.} (\exists x) \mathrel{.} x \in \rho \mathrel{.}
+                \rho \mathrel{\mathrm{sm}} \rho - \iota\descf x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·17·192·311; *73·7, *24·411·412 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·18 -->
+    <!-- The full stop after the number is printed broken, like a comma ("*124·18、"). -->
+    <p>
+        <md xml:id="star-124-18">
+            {\ast}\mathbf{124{\cdot}18}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \rho \mathrel{\mathrm{sm}}
+            \sigma \mathrel{.} \supset \mathrel{.} \sigma \in \mathrm{Cls}\,\mathrm{refl}
+            \qquad [{\ast}124{\cdot}151 \mathrel{.} {\ast}100{\cdot}321]
+        </md>
+        <!-- XREF: star-100, *100·321 -->
+    </p>
+    <!-- Original: *124·181 -->
+    <p>
+        <md xml:id="star-124-181">
+            {\ast}\mathbf{124{\cdot}181}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.}
+            \rho - \iota\descf x \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \rho - \iota\descf x \mathrel{\mathrm{sm}} \rho
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}17{\cdot}18 \mathrel{.} {\ast}73{\cdot}72 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} x \in \rho \mathrel{.} \supset \mathrel{.}
+                \rho - \iota\descf x \mathrel{\mathrm{sm}} \rho \mathrel{.} \rho - \iota\descf x \in \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}51{\cdot}222 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *73·72, *51·222 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·182 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-182">
+                &amp; {\ast}\mathbf{124{\cdot}182}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \sigma \in
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \rho - \sigma \in \mathrm{Cls}\,\mathrm{refl}
+                \mathrel{.} \rho - \sigma \mathrel{\mathrm{sm}} \rho
+                <!-- Printed "ρ −.σ sm ρ", with a dot after the minus sign; not transcribed. -->
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}124{\cdot}181 \mathrel{.} {\ast}120{\cdot}26]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·26 -->
+    </p>
+    <!-- Original: *124·2 -->
+    <p>
+        <md xml:id="star-124-2">
+            {\ast}\mathbf{124{\cdot}2}.\quad \vdash : \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            (\exists \rho) \mathrel{.} \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\rho
+            \qquad [({\ast}124{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *124·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-21">
+                &amp; {\ast}\mathbf{124{\cdot}21}.\quad \vdash : \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists R) \mathrel{.} R \in 1 \rightarrow 1 \mathrel{.} \convdom\descf R \subset
+                \mathrm{D}\descf R \mathrel{.} \exists !\, \overrightarrow{B}\descf R \mathrel{.} \mu =
+                \mathrm{N}_0\mathrm{c}\descf\mathrm{D}\descf R \qquad [{\ast}124{\cdot}2{\cdot}1]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 274 (PDF 310) -->
+    <!-- Original: *124·23 -->
+    <p>
+        <md xml:id="star-124-23">
+            {\ast}\mathbf{124{\cdot}23}.\quad \vdash : \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            \mu \geqslant \aleph_0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}241 \mathrel{.} \supset \vdash : \mu \geqslant \aleph_0 \mathrel{.}
+                \equiv \mathrel{.} (\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \aleph_0 = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \exists !\, \mathrm{Cl}\descf\alpha \cap
+                \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}36{\cdot}322 \mathrel{.} {\ast}103{\cdot}26] &amp; \qquad \equiv \mathrel{.}
+                (\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \beta \in \aleph_0
+                \mathrel{.} \exists !\, \mathrm{Cl}\descf\alpha \cap \aleph_0 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}35] &amp; \qquad \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \mu =
+                \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \exists !\, \mathrm{Cl}\descf\alpha \cap \aleph_0 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}15] &amp; \qquad \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \mu =
+                \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \alpha \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}2] &amp; \qquad \equiv \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl} : \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·241; star-123, *123·36·322; star-103, *103·26; *10·35 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·231 -->
+    <p>
+        <md xml:id="star-124-231">
+            {\ast}\mathbf{124{\cdot}231}.\quad \vdash : \exists !\, \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            \exists !\, \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.} \exists !\, \aleph_0
+            \qquad [{\ast}124{\cdot}2{\cdot}12{\cdot}13]
+        </md>
+    </p>
+    <!-- Original: *124·232 -->
+    <p>
+        <md xml:id="star-124-232">
+            {\ast}\mathbf{124{\cdot}232}.\quad \vdash : \exists !\, \mathrm{NC}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.}
+            \mathrm{Infin}\,\mathrm{ax} \qquad [{\ast}124{\cdot}231 \mathrel{.} {\ast}123{\cdot}18]
+        </md>
+        <!-- XREF: star-123, *123·18 -->
+    </p>
+    <!-- Original: *124·24 -->
+    <p>
+        <md xml:id="star-124-24">
+            {\ast}\mathbf{124{\cdot}24}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv :
+            \mu \in \mathrm{N}_0\mathrm{C} : (\exists \nu) \mathrel{.} \mu = \aleph_0 +_{\mathrm{c}} \nu \mathrel{.}
+            \nu \in \mathrm{NC}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}23 \mathrel{.} {\ast}117{\cdot}31 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv : \mu, \aleph_0 \in
+                \mathrm{N}_0\mathrm{C} : (\exists \nu) \mathrel{.} \nu \in \mathrm{NC} \mathrel{.} \mu = \aleph_0
+                +_{\mathrm{c}} \nu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \supset \vdash : \mu = \aleph_0 +_{\mathrm{c}} \nu
+                \mathrel{.} \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \supset \mathrel{.} \aleph_0 \in
+                \mathrm{N}_0\mathrm{C} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·31; star-110, *110·4 -->
+    </p>
+    <!-- Original: *124·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-25">
+                &amp; {\ast}\mathbf{124{\cdot}25}.\quad \vdash : \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+                \mu \in \mathrm{N}_0\mathrm{C} \mathrel{.} \mu = \mu +_{\mathrm{c}} 1 \mathrel{.} \equiv \mathrel{.}
+                \exists !\, \mu \mathrel{.} \mu = \mu +_{\mathrm{c}} 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}124{\cdot}17{\cdot}2]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *124·251 -->
+    <p>
+        <md xml:id="star-124-251">
+            {\ast}\mathbf{124{\cdot}251}.\quad \vdash : \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.}
+            \mu = \mu +_{\mathrm{c}} 1 \qquad [{\ast}124{\cdot}25]
+        </md>
+    </p>
+    <!-- Original: *124·252 -->
+    <p>
+        <md xml:id="star-124-252">
+            {\ast}\mathbf{124{\cdot}252}.\quad \vdash : \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \nu \in
+            \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \mu = \mu +_{\mathrm{c}} \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}251 \mathrel{.} \supset \vdash : \mu \in \mathrm{NC}\,\mathrm{refl}
+                \mathrel{.} \mu = \mu +_{\mathrm{c}} \nu \mathrel{.} \supset \mathrel{.} \mu = \mu +_{\mathrm{c}} \nu
+                +_{\mathrm{c}} 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}120{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·11 -->
+    </p>
+    <!-- Original: *124·253 -->
+    <p>
+        <md xml:id="star-124-253">
+            {\ast}\mathbf{124{\cdot}253}.\quad \vdash : \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.}
+            \mu = \mu +_{\mathrm{c}} \aleph_0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists \nu) \mathrel{.} \mu = \aleph_0 +_{\mathrm{c}} \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}421] &amp; \qquad \supset \mathrel{.} (\exists \nu) \mathrel{.} \mu = \aleph_0
+                +_{\mathrm{c}} \aleph_0 +_{\mathrm{c}} \nu \mathrel{.} \mu = \aleph_0 +_{\mathrm{c}} \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}13] &amp; \qquad \supset \mathrel{.} \mu = \aleph_0 +_{\mathrm{c}} \mu : \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·421; *13·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·26 -->
+    <p>
+        <md xml:id="star-124-26">
+            {\ast}\mathbf{124{\cdot}26}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \supset :
+            \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\nu} \mathrel{.} \mu \gt \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}231 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \exists !\, \aleph_0 :
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}43] &amp; \qquad \supset : \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \supset_{\nu} \mathrel{.} \aleph_0 \gt \nu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}124{\cdot}23 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·43 -->
+    </p>
+    <!-- Original: *124·27 -->
+    <p>
+        <md xml:id="star-124-27">
+            {\ast}\mathbf{124{\cdot}27}.\quad \vdash \mathrel{.} \mathrm{NC}\,\mathrm{refl} \cap \mathrm{NC}\,\mathrm{induct}
+            = \Lambda \qquad [{\ast}124{\cdot}26 \mathrel{.} {\ast}117{\cdot}42]
+        </md>
+        <!-- XREF: star-117, *117·42 -->
+    </p>
+    <!-- Original: *124·271 -->
+    <p>
+        <md xml:id="star-124-271">
+            {\ast}\mathbf{124{\cdot}271}.\quad \vdash \mathrel{.} \mathrm{Cls}\,\mathrm{refl} \cap \mathrm{Cls}\,\mathrm{induct}
+            = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}2 \mathrel{.} \supset \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl}
+                \mathrel{.} \supset \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}27] &amp; \qquad \supset \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\rho \mathrel{\sim\in}
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}21] &amp; \qquad \supset \mathrel{.} \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct}
+                : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·21 -->
+    </p>
+    <!-- page 275 (PDF 311) -->
+    <!-- Original: *124·28 -->
+    <p>
+        <md xml:id="star-124-28">
+            {\ast}\mathbf{124{\cdot}28}.\quad \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            \mathrm{N}_0\mathrm{c}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Nc}\descf\rho \in \mathrm{NC}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}4{\cdot}2 \mathrel{.} ({\ast}124{\cdot}021) \mathrel{.} \supset \vdash :
+                \mathrm{Nc}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+                \mathrm{N}_0\mathrm{c}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}2] &amp; \qquad \equiv \mathrel{.} (\exists \sigma) \mathrel{.} \sigma \in
+                \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\rho = \mathrm{N}_0\mathrm{c}\descf\sigma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}14] &amp; \qquad \equiv \mathrel{.} (\exists \sigma) \mathrel{.} \sigma \in
+                \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \rho \mathrel{\mathrm{sm}} \sigma \mathrel{.} \rho \in t\descf\sigma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}18 \mathrel{.} {\ast}73{\cdot}3 \mathrel{.} {\ast}63{\cdot}103] &amp; \qquad \equiv \mathrel{.}
+                \rho \in \mathrm{Cls}\,\mathrm{refl} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·14; *4·2, *73·3, *63·103 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·29 -->
+    <p>
+        <md xml:id="star-124-29">
+            {\ast}\mathbf{124{\cdot}29}.\quad \vdash \mathrel{.} s\descf\mathrm{NC}\,\mathrm{refl} = \mathrm{Cls}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}11 \mathrel{.} \supset \vdash : \rho \in s\descf\mathrm{NC}\,\mathrm{refl}
+                \mathrel{.} \equiv \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \rho \in \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}26] &amp; \qquad \equiv \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl}
+                \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\rho \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A dot is printed in the margin before "[*13·195]"; not transcribed. -->
+                [{\ast}13{\cdot}195] &amp; \qquad \equiv \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\rho \in \mathrm{NC}\,\mathrm{refl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}28] &amp; \qquad \equiv \mathrel{.} \rho \in \mathrm{Cls}\,\mathrm{refl} : \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·26; *40·11, *13·195 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-3">
+                &amp; {\ast}\mathbf{124{\cdot}3}.\quad \vdash :: \exists !\, \aleph_0 \mathrel{.} \supset :\mathrel{.} \mu \lt \aleph_0
+                \mathrel{.} \vee \mathrel{.} \mu \geqslant \aleph_0 : \equiv \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{induct}
+                \cup \mathrm{NC}\,\mathrm{refl}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad [{\ast}123{\cdot}45 \mathrel{.} {\ast}124{\cdot}23]
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·45 -->
+    </p>
+    <!-- Original: *124·31 -->
+    <p>
+        <md xml:id="star-124-31">
+            {\ast}\mathbf{124{\cdot}31}.\quad \vdash : \exists !\, \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \mathrm{spec}\descf\aleph_0 = \mathrm{NC}\,\mathrm{induct} \cup \mathrm{NC}\,\mathrm{refl}
+            \qquad [{\ast}124{\cdot}3 \mathrel{.} {\ast}120{\cdot}431]
+        </md>
+        <!-- XREF: star-120, *120·431 -->
+    </p>
+    <p>
+        In virtue of the above proposition, if there are any numbers which are neither
+        inductive nor reflexive, they are such as are neither greater than, less than, nor
+        equal to <m>\aleph_0</m>. (The existence of <m>\aleph_0</m> in a suitable type can be
+        deduced from the existence of numbers which are neither inductive nor reflexive; cf.
+        <xref ref="star-124-6" text="custom"><m>{\ast}124{\cdot}6</m></xref>.) Two further
+        propositions
+        (<xref ref="star-124-33" text="custom"><m>{\ast}124{\cdot}33</m></xref><xref ref="star-124-34" text="custom"><m>{\cdot}34</m></xref>)
+        are given below on non-inductive non-reflexive classes and cardinals. The subject is
+        resumed in the remarks at the end of the number.
+    </p>
+    <!-- Original: *124·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-33">
+                &amp; {\ast}\mathbf{124{\cdot}33}.\quad \vdash :\mathrel{.} \exists !\, \aleph_0 \mathrel{.} \supset : \mu \in
+                \mathrm{NC} - \mathrm{NC}\,\mathrm{induct} - \mathrm{NC}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mu \in \mathrm{NC} \mathrel{.} \sim(\mu \lt \aleph_0) \mathrel{.}
+                \sim(\mu \geqslant \aleph_0) \qquad [{\ast}124{\cdot}3 \mathrel{.} \mathrm{Transp}]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *124·34 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-34">
+                &amp; {\ast}\mathbf{124{\cdot}34}.\quad \vdash :: \exists !\, \aleph_0 \mathrel{.} \supset :\mathrel{.} \alpha
+                \mathrel{\sim\in} (\mathrm{Cls}\,\mathrm{induct} \cup \mathrm{Cls}\,\mathrm{refl}) \mathrel{.} \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \sim(\exists \gamma) : \gamma \in \aleph_0 : \alpha \subset
+                \gamma \mathrel{.} \vee \mathrel{.} \gamma \subset \alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}21 \mathrel{.} {\ast}124{\cdot}28 \mathrel{.} \supset \vdash : \alpha
+                \mathrel{\sim\in} (\mathrm{Cls}\,\mathrm{induct} \cup \mathrm{Cls}\,\mathrm{refl}) \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{\sim\in}
+                (\mathrm{NC}\,\mathrm{induct} \cup \mathrm{NC}\,\mathrm{refl}) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}36 \mathrel{.} {\ast}103{\cdot}26 \mathrel{.} \supset \vdash : \beta
+                \in \aleph_0 \mathrel{.} \supset \mathrel{.} \aleph_0 = \mathrm{N}_0\mathrm{c}\descf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}124{\cdot}31 \mathrel{.} \supset \vdash :: \beta
+                \in \aleph_0 \mathrel{.} \supset :\mathrel{.} \alpha \mathrel{\sim\in} (\mathrm{Cls}\,\mathrm{induct} \cup
+                \mathrm{Cls}\,\mathrm{refl}) \mathrel{.} \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{\sim\in}
+                \mathrm{spec}\descf\mathrm{N}_0\mathrm{c}\descf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}432] &amp; \qquad \equiv : \sim(\mathrm{N}_0\mathrm{c}\descf\alpha \leqslant
+                \mathrm{N}_0\mathrm{c}\descf\beta) \mathrel{.} \sim(\mathrm{N}_0\mathrm{c}\descf\alpha \geqslant
+                \mathrm{N}_0\mathrm{c}\descf\beta) :
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}107{\cdot}22] &amp; \qquad \equiv : \sim(\mathrm{Nc}\descf\alpha \leqslant
+                \mathrm{Nc}\descf\beta) : \sim(\exists \gamma) \mathrel{.} \gamma \in \mathrm{Nc}\descf\beta \mathrel{.}
+                \gamma \subset \alpha :
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}322] &amp; \qquad \equiv : \sim(\mathrm{Nc}\descf\alpha \leqslant \aleph_0) :
+                \sim(\exists \gamma) \mathrel{.} \gamma \in \aleph_0 \mathrel{.} \gamma \subset \alpha :
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}47] &amp; \qquad \equiv : \sim(\exists \gamma) \mathrel{.} \gamma \in \aleph_0 \mathrel{.}
+                \alpha \subset \gamma : \sim(\exists \gamma) \mathrel{.} \gamma \in \aleph_0 \mathrel{.} \gamma \subset
+                \alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}10{\cdot}11{\cdot}21 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·21, *120·432; star-123, *123·36, *123·322, *123·47; star-103, *103·26; star-117, *117·107·22; *10·11·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-4">
+                &amp; {\ast}\mathbf{124{\cdot}4}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} \equiv :
+                \mu \in \mathrm{NC} : \kappa \in \mu \cap \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} \mathrel{.}
+                \supset_{\kappa} \mathrel{.} \exists !\, \epsilon_{\Delta}\descf\kappa
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}124{\cdot}03)]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 276 (PDF 312) -->
+    <!-- Original: *124·41 -->
+    <p>
+        <md xml:id="star-124-41">
+            {\ast}\mathbf{124{\cdot}41}.\quad \vdash \mathrel{.} \mathrm{NC}\,\mathrm{induct} \subset \mathrm{NC}\,\mathrm{mult}
+            \qquad [{\ast}120{\cdot}62 \mathrel{.} {\ast}124{\cdot}4]
+        </md>
+        <!-- XREF: star-120, *120·62 -->
+    </p>
+    <p>
+        The following propositions give the proof of
+        <xref ref="star-124-56" text="custom"><m>{\ast}124{\cdot}56</m></xref>, which identifies
+        the two definitions of the finite, on the assumption that <m>\aleph_0</m> is a
+        multiplicative cardinal.
+        (<xref ref="star-124-513" text="custom"><m>{\ast}124{\cdot}513</m></xref>, however, is
+        only used in proving <xref ref="star-124-514" text="custom"><m>{\ast}124{\cdot}514</m></xref>,
+        and <xref ref="star-124-514" text="custom"><m>{\ast}124{\cdot}514</m></xref> is not used
+        in the proof. It is retained as marking a stage in the argument, although the actual
+        propositions subsequently used are not it, but the lemmas which lead to it.)
+    </p>
+    <!-- Original: *124·51 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-51">
+                &amp; {\ast}\mathbf{124{\cdot}51}.\quad \vdash : \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+                Q = (\cap \mathrm{Cl}\descf\rho) \mathbin{|} N \mathbin{|} \mathrm{Cnv}\descf(\cap \mathrm{Cl}\descf\rho)
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad Q \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf Q \subset
+                \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \mathrel{.} \mathrm{D}\descf Q =
+                (\cap \mathrm{Cl}\descf\rho)\pldescf\mathrm{NC}\,\mathrm{induct}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <m>N</m> here has the meaning defined in
+        <m>{\ast}123{\cdot}02</m><!-- XREF: star-123, *123·02 -->.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}61{\cdot}21 \mathrel{.} {\ast}123{\cdot}25 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} N \in \mathrm{Prog} \tag{1}
+            </mrow>
+            <mrow>
+                <!-- The comma of "μ, ν" here is printed like a semicolon. -->
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}491 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \mu, \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\mu, \nu} \mathrel{.}
+                \exists !\, \mu \cap \mathrm{Cl}\descf\rho \mathrel{.} \exists !\, \nu \cap \mathrm{Cl}\descf\rho :
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}5] &amp; \qquad \supset : \mu, \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \mu \cap \mathrm{Cl}\descf\rho = \nu \cap \mathrm{Cl}\descf\rho \mathrel{.} \supset_{\mu, \nu} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \exists !\, \mu \cap \nu \cap \mathrm{Cl}\descf\rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}43] &amp; \qquad\qquad\qquad\qquad\qquad \supset_{\mu, \nu} \mathrel{.} \mu = \nu
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}55] &amp; \qquad \supset : (\cap \mathrm{Cl}\descf\rho) \upharpoonright
+                \mathrm{NC}\,\mathrm{induct} \in 1 \rightarrow 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}123{\cdot}32 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} Q \in \mathrm{Prog} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}43 \mathrel{.} \qquad \supset \vdash : \alpha \in \mathrm{D}\descf Q
+                \mathrel{.} \supset \mathrel{.} \alpha \subset \mathrm{Cl}\descf\rho \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}37{\cdot}32{\cdot}321 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·61·21, *120·491; star-123, *123·25, *123·32; star-100, *100·43; *22·5, *71·55, *22·43, *37·32·321 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·511 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-511">
+                &amp; {\ast}\mathbf{124{\cdot}511}.\quad \vdash : \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.}
+                (\cap \mathrm{Cl}\descf\rho)\pldescf\mathrm{NC}\,\mathrm{induct} \in \aleph_0 \cap
+                \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}124{\cdot}51{\cdot}15 \mathrel{.} {\ast}120{\cdot}491 \mathrel{.} {\ast}100{\cdot}43]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·491; star-100, *100·43 -->
+    </p>
+    <!-- Original: *124·512 -->
+    <!-- Printed "*124 512", the raised point not visible. -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-512">
+                &amp; {\ast}\mathbf{124{\cdot}512}.\quad \vdash : P \in \epsilon_{\Delta}\descf(\cap \mathrm{Cl}\descf\rho)\pldescf
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{D}\descf P \in \aleph_0 \cap \mathrm{Cl}\descf\mathrm{Cl}\descf\rho
+                \mathrel{.} \mathrm{D}\descf P \subset \mathrm{Cls}\,\mathrm{induct}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}11 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset_{\nu} \mathrel{.}
+                \exists !\, \nu \cap \mathrm{Cl}\descf\rho \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}16 \mathrel{.} (1) \mathrel{.} {\ast}124{\cdot}511 \mathrel{.}
+                {\ast}120{\cdot}491 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P \in
+                \mathrm{Nc}\descf(\cap \mathrm{Cl}\descf\rho)\pldescf\mathrm{NC}\,\mathrm{induct} \mathrel{.} \rho
+                \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}511] &amp; \qquad \supset \mathrel{.} \mathrm{D}\descf P \in \aleph_0 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}21 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \alpha \in \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.} (\exists \nu) \mathrel{.} \nu \in
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \alpha \in \nu \cap \mathrm{Cl}\descf\rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}5 \mathrel{.} {\ast}120{\cdot}2] &amp; \qquad\qquad \supset \mathrel{.} \alpha \in
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \alpha \in \mathrm{Cl}\descf\rho \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-115, *115·16; star-120, *120·491, *120·2; *83·11, *83·21, *10·5 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·513 -->
+    <p>
+        <md xml:id="star-124-513">
+            {\ast}\mathbf{124{\cdot}513}.\quad \vdash : \exists !\, \epsilon_{\Delta}\descf(\cap \mathrm{Cl}\descf\rho)\pldescf
+            \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+            \qquad [{\ast}124{\cdot}512{\cdot}15]
+        </md>
+    </p>
+    <!-- Original: *124·514 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-514">
+                &amp; {\ast}\mathbf{124{\cdot}514}.\quad \vdash :\mathrel{.} \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.}
+                \supset : \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad [{\ast}124{\cdot}511{\cdot}513{\cdot}4]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following propositions are concerned in proving that, if <m>\aleph_0</m> is a
+        multiplicative cardinal, then a class such as <m>\mathrm{D}\descf P</m> in
+        <xref ref="star-124-512" text="custom"><m>{\ast}124{\cdot}512</m></xref> must be such
+        <!-- page 277 (PDF 313) -->
+        that a progression is contained in <m>s\descf\mathrm{D}\descf P</m>. The characteristics
+        of <m>\mathrm{D}\descf P</m> which are used in the proof are
+        <m>\mathrm{D}\descf P \in \aleph_0 \mathrel{.} \mathrm{D}\descf P \subset \mathrm{Cls}\,\mathrm{induct}</m>.
+        Since <m>\mathrm{D}\descf P \in \aleph_0</m>, we have
+        <m>(\exists R) \mathrel{.} R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf P = \mathrm{D}\descf R</m>.
+        Hence the hypothesis with which the following series of propositions is concerned is
+        <md>
+            R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset \mathrm{Cls}\,\mathrm{induct},
+        </md>
+        but the earlier propositions do not need the full hypothesis.
+    </p>
+    <p>
+        In what follows, note that if <m>\gamma \in \mathrm{D}\descf R</m>,
+        <m>\gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma</m> is the class of those
+        terms which occur in <m>\gamma</m> and have never occurred before in any earlier member
+        of <m>\mathrm{D}\descf R</m>. We prove that, with our hypothesis, members of
+        <m>\mathrm{D}\descf R</m> for which this class of new terms is not null form a class
+        which has no last member, and therefore form a progression.
+    </p>
+    <!-- Original: *124·52 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-52">
+                &amp; {\ast}\mathbf{124{\cdot}52}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} \sigma =
+                \hat{\beta}\,\{(\exists \gamma) \mathrel{.} \gamma \in \mathrm{D}\descf R \mathrel{.} \beta = \gamma -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma \mathrel{.} \exists !\, \beta\} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \sigma \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl} : \gamma, \delta \in
+                \mathrm{D}\descf R \mathrel{.} \gamma \neq \delta \mathrel{.} \supset \mathrel{.} (\gamma -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma) \cap (\delta -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\delta) = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}20{\cdot}33 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \beta \in \sigma \mathrel{.} \supset_{\beta} \mathrel{.} \exists !\, \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}21 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \gamma, \delta \in \mathrm{D}\descf R \mathrel{.} \gamma \neq \delta \mathrel{.} \supset : \gamma
+                R_{\mathrm{po}} \delta \mathrel{.} \vee \mathrel{.} \delta R_{\mathrm{po}} \gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}13 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \gamma R_{\mathrm{po}} \delta \mathrel{.} \supset : \gamma \subset
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\delta :
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}3] &amp; \qquad\qquad\qquad \supset : (\gamma -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma) \cap (\delta -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\delta) = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \delta R_{\mathrm{po}} \gamma
+                \mathrel{.} \supset : (\gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma) \cap (\delta -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\delta) = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \gamma, \delta \in \mathrm{D}\descf R \mathrel{.} \gamma \neq \delta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma) \cap
+                (\delta - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\delta) = \Lambda \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}20{\cdot}33 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \beta, \beta' \in \sigma \mathrel{.} \beta \neq \beta' \mathrel{.} \supset \mathrel{.} \beta \cap \beta'
+                = \Lambda \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (6) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·21; *20·33, *40·13, *24·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·521 -->
+    <p>
+        <md xml:id="star-124-521">
+            {\ast}\mathbf{124{\cdot}521}.\quad \vdash : \mathrm{Hp}\,{\ast}124{\cdot}52 \mathrel{.} \pi =
+            \hat{\gamma}\,\{\gamma \in \mathrm{D}\descf R \mathrel{.} \exists !\, \gamma -
+            s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma\} \mathrel{.} \supset \mathrel{.} \sigma
+            \mathrel{\mathrm{sm}} \pi
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}52 \mathrel{.} {\ast}24{\cdot}57 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \gamma, \delta \in \pi \mathrel{.} \gamma \neq \delta \mathrel{.}
+                \supset \mathrel{.} \gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma \neq \delta -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\delta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} S =
+                \hat{\beta}\hat{\gamma}\,\{\gamma \in \mathrm{D}\descf R \mathrel{.} \beta = \gamma -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma \mathrel{.} \exists !\, \beta\} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad S \in 1 \rightarrow 1 \mathrel{.} \mathrm{D}\descf S = \sigma \mathrel{.}
+                \convdom\descf S = \pi :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *24·57 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·53 -->
+    <p>
+        <md xml:id="star-124-53">
+            {\ast}\mathbf{124{\cdot}53}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+            s\descf\mathrm{D}\descf R \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct}
+            \qquad [{\ast}120{\cdot}75 \mathrel{.} {\ast}122{\cdot}37]
+        </md>
+        <!-- XREF: star-120, *120·75; star-122, *122·37 -->
+    </p>
+    <!-- Original: *124·531 -->
+    <p>
+        <md xml:id="star-124-531">
+            {\ast}\mathbf{124{\cdot}531}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset
+            \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} s\descf\overrightarrow{R}_{\ast}\descf\gamma
+            \in \mathrm{Cls}\,\mathrm{induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}38 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{R}_{\ast}\descf\gamma \in \mathrm{Cls}\,\mathrm{induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}120{\cdot}75 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·38; star-120, *120·75 -->
+    </p>
+    <!-- Original: *124·532 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-532">
+                &amp; {\ast}\mathbf{124{\cdot}532}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \exists !\, s\descf\mathrm{D}\descf R -
+                s\descf\overrightarrow{R}_{\ast}\descf\gamma
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}124{\cdot}53{\cdot}531 \mathrel{.} {\ast}120{\cdot}481 \mathrel{.} \mathrm{Transp}]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·481 -->
+    </p>
+    <!-- page 278 (PDF 314) -->
+    <!-- Original: *124·533 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-533">
+                &amp; {\ast}\mathbf{124{\cdot}533}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \gamma \in \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\exists \beta) \mathrel{.} \gamma R_{\mathrm{po}} \beta \mathrel{.}
+                \exists !\, \beta - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\beta
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}532 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists \beta) \mathrel{.} \beta \in \mathrm{D}\descf R \mathrel{.} \exists !\, \beta -
+                s\descf\overrightarrow{R}_{\ast}\descf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}13 \mathrel{.} \quad \supset \vdash : \beta R_{\ast} \gamma \mathrel{.}
+                \supset \mathrel{.} \beta \subset s\descf\overrightarrow{R}_{\ast}\descf\gamma :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \quad \supset \vdash : \exists !\, \beta - s\descf\overrightarrow{R}_{\ast}\descf\gamma
+                \mathrel{.} \supset \mathrel{.} \sim(\beta R_{\ast} \gamma) :
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}21] &amp; \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \beta \in \mathrm{D}\descf R
+                \mathrel{.} \exists !\, \beta - s\descf\overrightarrow{R}_{\ast}\descf\gamma \mathrel{.} \supset \mathrel{.}
+                \gamma R_{\mathrm{po}} \beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (\exists \beta) \mathrel{.} \gamma R_{\mathrm{po}}
+                \beta \mathrel{.} \exists !\, \beta - s\descf\overrightarrow{R}_{\ast}\descf\gamma :
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}23] &amp; \supset : \mathrm{E}!\, \min (R_{\mathrm{po}})\descf\hat{\beta}\,\{\gamma
+                R_{\mathrm{po}} \beta \mathrel{.} \exists !\, \beta - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\beta\} :
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}111] &amp; \supset : (\exists \beta) : \gamma R_{\mathrm{po}} \beta \mathrel{.} \exists !\,
+                \beta - s\descf\overrightarrow{R}_{\ast}\descf\gamma : \delta R_{\mathrm{po}} \beta \mathrel{.}
+                \supset_{\delta} \mathrel{.} \delta \subset s\descf\overrightarrow{R}_{\ast}\descf\gamma :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}151] &amp; \supset : (\exists \beta) \mathrel{.} \gamma R_{\mathrm{po}} \beta \mathrel{.}
+                \exists !\, \beta - s\descf\overrightarrow{R}_{\ast}\descf\gamma \mathrel{.}
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\beta \subset s\descf\overrightarrow{R}_{\ast}\descf\gamma :
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}81] &amp; \supset : (\exists \beta) \mathrel{.} \gamma R_{\mathrm{po}} \beta \mathrel{.}
+                \exists !\, \beta - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\beta :\mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·21, *122·23; *40·13, *93·111, *40·151, *22·81 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·534 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-534">
+                &amp; {\ast}\mathbf{124{\cdot}534}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \pi = \hat{\gamma}\,\{\gamma \in \mathrm{D}\descf R \mathrel{.} \exists !\,
+                \gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma\} \mathrel{.} \supset \mathrel{.} \pi \in \aleph_0
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}533 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \exists !\, \pi \mathrel{.} \pi \subset R_{\mathrm{po}}\pldescf\pi \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}123{\cdot}19 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·19 -->
+    </p>
+    <!-- Original: *124·535 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-535">
+                &amp; {\ast}\mathbf{124{\cdot}535}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \sigma = \hat{\beta}\,\{(\exists \gamma) \mathrel{.} \gamma \in \mathrm{D}\descf R
+                \mathrel{.} \beta = \gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma \mathrel{.} \exists !\,
+                \beta\} \mathrel{.} \supset \mathrel{.} \sigma \in \aleph_0
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}124{\cdot}534{\cdot}521 \mathrel{.} {\ast}123{\cdot}321]
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·321 -->
+    </p>
+    <!-- Original: *124·536 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-536">
+                &amp; {\ast}\mathbf{124{\cdot}536}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \sigma = \hat{\beta}\,\{(\exists \gamma) \mathrel{.} \gamma \in \mathrm{D}\descf R
+                \mathrel{.} \beta = \gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma \mathrel{.} \exists !\,
+                \beta\} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad S \in \epsilon_{\Delta}\descf\sigma \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\descf S \in \aleph_0 \mathrel{.} \mathrm{D}\descf S \subset s\descf\mathrm{D}\descf R
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}16 \mathrel{.} {\ast}124{\cdot}52{\cdot}535 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf S \in \aleph_0 \tag{1}
+                <!-- A speck is printed before the tag "(1)"; not transcribed. -->
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}83{\cdot}21 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mathrm{D}\descf S \subset s\descf\sigma :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}11] &amp; \supset : x \in \mathrm{D}\descf S \mathrel{.} \supset \mathrel{.} (\exists \beta,
+                \gamma) \mathrel{.} \gamma \in \mathrm{D}\descf R \mathrel{.} \beta = \gamma -
+                s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma \mathrel{.} \exists !\, \beta \mathrel{.} x \in \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad \supset \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \in \mathrm{D}\descf R
+                \mathrel{.} x \in \gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}43] &amp; \qquad \supset \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \in \mathrm{D}\descf R
+                \mathrel{.} x \in \gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}11] &amp; \qquad \supset \mathrel{.} x \in s\descf\mathrm{D}\descf R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-115, *115·16; *83·21, *40·11, *13·195, *22·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·54 -->
+    <p>
+        <md xml:id="star-124-54">
+            {\ast}\mathbf{124{\cdot}54}.\quad \vdash : \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} R \in \mathrm{Prog}
+            \mathrel{.} \mathrm{D}\descf R \subset \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \exists !\,
+            \aleph_0 \cap \mathrm{Cl}\descf s\descf\mathrm{D}\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}52{\cdot}535{\cdot}4 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \sigma = \hat{\beta}\,\{(\exists \gamma) \mathrel{.}
+                \gamma \in \mathrm{D}\descf R \mathrel{.} \beta = \gamma - s\descf\overrightarrow{R}_{\mathrm{po}}\descf\gamma
+                \mathrel{.} \exists !\, \beta\} \mathrel{.} \supset \mathrel{.} \exists !\, \epsilon_{\Delta}\descf\sigma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}536] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, \aleph_0 \cap
+                \mathrm{Cl}\descf s\descf\mathrm{D}\descf R :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- page 279 (PDF 315) -->
+    <!-- Original: *124·541 -->
+    <p>
+        <md>
+            <mrow xml:id="star-124-541">
+                &amp; {\ast}\mathbf{124{\cdot}541}.\quad \vdash : \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} P \in
+                \epsilon_{\Delta}\descf(\cap \mathrm{Cl}\descf\rho)\pldescf\mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \exists !\, \aleph_0 \cap \mathrm{Cl}\descf s\descf\mathrm{D}\descf P
+                \mathrel{.} s\descf\mathrm{D}\descf P \subset \rho
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}512 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\descf P \in \aleph_0 \mathrel{.} \mathrm{D}\descf P \subset \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}1] &amp; \qquad \supset \mathrel{.} (\exists R) \mathrel{.} \mathrm{D}\descf P =
+                \mathrm{D}\descf R \mathrel{.} R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R \subset
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}54] &amp; \qquad \supset \mathrel{.} (\exists R) \mathrel{.} \mathrm{D}\descf P =
+                \mathrm{D}\descf R \mathrel{.} \exists !\, \aleph_0 \cap \mathrm{Cl}\descf s\descf\mathrm{D}\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193 \mathrel{.} {\ast}10{\cdot}35] &amp; \qquad \supset \mathrel{.} \exists !\, \aleph_0
+                \cap \mathrm{Cl}\descf s\descf\mathrm{D}\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}512 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\descf P \in \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}60{\cdot}2] &amp; \qquad \supset \mathrel{.} \mathrm{D}\descf P \subset \mathrm{Cl}\descf\rho \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}60{\cdot}52] &amp; \qquad \supset \mathrel{.} s\descf\mathrm{D}\descf P \subset \rho \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-123, *123·1; *13·193, *10·35, *60·2, *60·52 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·55 -->
+    <p>
+        <md xml:id="star-124-55">
+            {\ast}\mathbf{124{\cdot}55}.\quad \vdash : \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} \rho \mathrel{\sim\in}
+            \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \exists !\, \aleph_0 \cap \mathrm{Cl}\descf\rho
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}511{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \exists !\, \epsilon_{\Delta}\descf(\cap \mathrm{Cl}\descf\rho)\pldescf\mathrm{NC}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}541 \mathrel{.} {\ast}60{\cdot}4] &amp; \qquad \supset \mathrel{.} \exists !\, \aleph_0 \cap
+                \mathrm{Cl}\descf\rho : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *60·4 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *124·56 -->
+    <p>
+        <md xml:id="star-124-56">
+            {\ast}\mathbf{124{\cdot}56}.\quad \vdash : \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} \supset \mathrel{.}
+            -\mathrm{Cls}\,\mathrm{induct} = \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \mathrm{N}_0\mathrm{C} -
+            \mathrm{NC}\,\mathrm{induct} = \mathrm{NC}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}55{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} -\mathrm{Cls}\,\mathrm{induct} \subset \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}271 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \mathrm{Cls}\,\mathrm{refl} \subset -\mathrm{Cls}\,\mathrm{induct} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : -\mathrm{Cls}\,\mathrm{induct} = \mathrm{Cls}\,\mathrm{refl} : \tag{3}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}21 \mathrel{.} {\ast}124{\cdot}28] &amp; \qquad \supset : \mathrm{N}_0\mathrm{c}\descf\rho
+                \mathrel{\sim\in} \mathrm{NC}\,\mathrm{induct} \mathrel{.} \equiv \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\rho
+                \in \mathrm{NC}\,\mathrm{refl} :
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}2 \mathrel{.} {\ast}124{\cdot}2] &amp; \qquad \supset : \alpha \in \mathrm{N}_0\mathrm{C} -
+                \mathrm{NC}\,\mathrm{induct} \mathrel{.} \equiv \mathrel{.} \alpha \in \mathrm{NC}\,\mathrm{refl} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·21; star-103, *103·2 -->
+    </p>
+    <p>
+        The above proposition identifies the two definitions of the finite, on the hypothesis
+        <m>\aleph_0 \in \mathrm{NC}\,\mathrm{mult}</m>.
+    </p>
+    <!-- Original: *124·57 -->
+    <p>
+        <md xml:id="star-124-57">
+            {\ast}\mathbf{124{\cdot}57}.\quad \vdash : \mu \in \mathrm{N}_0\mathrm{C} - \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+            \supset \mathrel{.} 2^{2^{\mu}} \in \mathrm{NC}\,\mathrm{refl} \qquad [{\ast}124{\cdot}511 \mathrel{.} {\ast}116{\cdot}72]
+        </md>
+        <!-- XREF: star-116, *116·72 -->
+    </p>
+    <!-- Original: *124·58 -->
+    <p>
+        <md xml:id="star-124-58">
+            {\ast}\mathbf{124{\cdot}58}.\quad \vdash :\mathrel{.} 2^{\mu} \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \supset_{\mu}
+            \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl} : \supset \mathrel{.} \mathrm{N}_0\mathrm{C} -
+            \mathrm{NC}\,\mathrm{induct} = \mathrm{NC}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}57 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mu \in \mathrm{N}_0\mathrm{C} - \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} 2^{\mu} \in
+                \mathrm{NC}\,\mathrm{refl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \in
+                \mathrm{NC}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}124{\cdot}2{\cdot}27 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The above proposition gives another hypothesis which would enable us to identify the
+        two definitions of the finite if it could be proved, namely
+        <md>
+            2^{\mu} \in \mathrm{NC}\,\mathrm{refl} \mathrel{.} \supset_{\mu} \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{refl},
+        </md>
+        or, what comes to the same thing,
+        <md>
+            \mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.} \rho \in \mathrm{Cls}\,\mathrm{refl}.
+        </md>
+    </p>
+    <!-- page 280 (PDF 316) -->
+    <!-- Original: *124·6 -->
+    <p>
+        <md xml:id="star-124-6">
+            {\ast}\mathbf{124{\cdot}6}.\quad \vdash : \rho \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}511 \mathrel{.} \supset \vdash : \rho \mathrel{\sim\in}
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in
+                \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}74 \mathrel{.} \quad \supset \vdash : \rho \in \mathrm{Cls}\,\mathrm{induct}
+                \mathrel{.} \supset \mathrel{.} \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}124{\cdot}271] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mathrm{Cl}\descf\mathrm{Cl}\descf\rho
+                \mathrel{\sim\in} \mathrm{Cls}\,\mathrm{refl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·74 -->
+    </p>
+    <!-- Original: *124·61 -->
+    <!-- The left edge of the lines below is cut off in the scan: the star of "*124·61", the assertion signs -->
+    <!-- at the start of proof lines (1) and (2) and of the last line, and the opening bracket of "[(1)]" are -->
+    <!-- partly lost; they are supplied. -->
+    <p>
+        <md xml:id="star-124-61">
+            {\ast}\mathbf{124{\cdot}61}.\quad \vdash :\mathrel{.} \aleph_0 \in \mathrm{NC}\,\mathrm{mult} \mathrel{.} \supset :
+            \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \equiv \mathrel{.} \mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+            \mathrel{.} \equiv \mathrel{.} \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                <!-- The second "Cl" is printed with a damaged C, like "Gl". -->
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}6{\cdot}271 \mathrel{.} \supset \vdash : \rho \in \mathrm{Cls}\,\mathrm{refl}
+                \mathrel{.} \supset \mathrel{.} \mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in \mathrm{Cls}\,\mathrm{refl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}124{\cdot}6{\cdot}56 \mathrel{.} \quad \supset \vdash :\mathrel{.} \aleph_0 \in
+                \mathrm{NC}\,\mathrm{mult} \mathrel{.} \supset : \mathrm{Cl}\descf\mathrm{Cl}\descf\rho \in
+                \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \supset \mathrel{.} \rho \in \mathrm{Cls}\,\mathrm{refl} \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{Cl}\descf\rho \in
+                \mathrm{Cls}\,\mathrm{refl} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p xml:id="star-124-remarks">
+        The following properties of cardinals which are neither inductive nor reflexive
+        (supposing there are such) are easily proved. Let us put
+        <md>
+            <mrow>
+                \mathrm{NC}\,\mathrm{med} \amp = \mathrm{N}_0\mathrm{C} - \mathrm{NC}\,\mathrm{induct} - \mathrm{NC}\,\mathrm{refl}
+                \amp \mathrm{Df},
+            </mrow>
+            <mrow>
+                \mathrm{Cls}\,\mathrm{med} \amp = -\mathrm{Cls}\,\mathrm{induct} - \mathrm{Cls}\,\mathrm{refl} \amp \mathrm{Df},
+            </mrow>
+        </md>
+        where <q>med</q> stands for <q>mediate.</q> Then
+        <md>
+            \mu \in \mathrm{NC}\,\mathrm{med} \mathrel{.} \supset \mathrel{.} \mu +_{\mathrm{c}} 1 \in \mathrm{NC}\,\mathrm{med}
+            \mathrel{.} \mu -_{\mathrm{c}} 1 \in \mathrm{NC}\,\mathrm{med} \mathrel{.} \mu \neq \mu +_{\mathrm{c}} 1 \mathrel{.}
+            \mu \neq \mu -_{\mathrm{c}} 1.
+        </md>
+        Hence mediate cardinals have no maximum or minimum.
+        <md>
+            <mrow>
+                \mu, \nu \in \mathrm{NC}\,\mathrm{med} \mathrel{.} \supset \mathrel{.} \mu +_{\mathrm{c}} \nu \in
+                \mathrm{NC}\,\mathrm{med},
+            </mrow>
+            <mrow>
+                \mu \in \mathrm{NC}\,\mathrm{med} \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{med} \cup \mathrm{NC}\,\mathrm{induct}
+                - \iota\descf 0 \mathrel{.} \supset \mathrel{.} \mu \times_{\mathrm{c}} \nu \in \mathrm{NC}\,\mathrm{med},
+            </mrow>
+        </md>
+        whence
+        <md>
+            <mrow>
+                \mu \in \mathrm{NC}\,\mathrm{med} \mathrel{.} \supset \mathrel{.} \mu^2, \mu^3, \ldots \in \mathrm{NC}\,\mathrm{med},
+            </mrow>
+            <mrow>
+                \mu^{\nu} \in \mathrm{NC}\,\mathrm{med} \mathrel{.} \supset : \mu \in \mathrm{NC}\,\mathrm{med} \mathrel{.}
+                \vee \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{med},
+            </mrow>
+            <mrow>
+                \mu \in \mathrm{NC}\,\mathrm{med} \mathrel{.} \supset \mathrel{.} 2^{2^{\mu}} \in \mathrm{NC}\,\mathrm{refl},
+            </mrow>
+        </md>
+        whence
+        <md>
+            \exists !\, \mathrm{NC}\,\mathrm{med} \mathrel{.} \supset \mathrel{.} (\exists \nu) \mathrel{.} \nu \in
+            \mathrm{NC}\,\mathrm{med} \mathrel{.} 2^{\nu} \in \mathrm{NC}\,\mathrm{refl},
+        </md>
+        since we have either <m>\mu \in \mathrm{NC}\,\mathrm{med} \mathrel{.} 2^{\mu} \in \mathrm{NC}\,\mathrm{refl}</m>
+        or <m>2^{\mu} \in \mathrm{NC}\,\mathrm{med} \mathrel{.} 2^{2^{\mu}} \in \mathrm{NC}\,\mathrm{refl}</m>.
     </p>
 </chapter>
