@@ -25,6 +25,7 @@
             \newcommand{\intoc}{\mathrel{\dashv}}
             \newcommand{\intco}{\mathrel{\vdash}}
             \newcommand{\intoo}{\mathrel{-}}
+            \newcommand{\rsemi}{\mathbin{;}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
