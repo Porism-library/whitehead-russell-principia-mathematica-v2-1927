@@ -444,8 +444,9 @@
     <!-- Original: *206·142 -->
     <p>
         <md xml:id="star-206-142">
-            {\ast}\mathbf{206{\cdot}142}.\quad \vdash : \exists !\, \alpha \cap C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \subset \breve{P}\pldescf\alpha \quad [{\ast}40{\cdot}61 \mathrel{.} {\ast}206{\cdot}141]
+            {\ast}\mathbf{206{\cdot}142}.\quad \vdash : \exists !\, \alpha \cap C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \subset \breve{P}\pldescf\alpha \quad [{\ast}40{\cdot}61 \mathrel{.} {\ast}206{\cdot}141\}
         </md>
+        <!-- The reference bracket is closed by a brace on the page (misprint); kept as printed. -->
         <!-- XREF: *40·61 (Volume I, not in this book) -->
     </p>
     <!-- Original: *206·143 -->
@@ -1678,8 +1679,8 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
-        <!-- "Dem" is printed here without its point; supplied. -->
+        <em>Dem</em>
+        <!-- "Dem" is printed here without its point (misprint); kept as printed. -->
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}206{\cdot}13 \mathrel{.} \qquad \supset \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{1}
@@ -1999,8 +2000,9 @@
     <p>
         <em>Dem.</em>
         <md>
+            <!-- The page prints "seq_P'γ" here without the arrow (the next line has it); probably a misprint, kept as printed. -->
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}206{\cdot}14 \mathrel{.} \supset \vdash : \gamma \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{prec}}_P\descf\gamma = \overrightarrow{B}\descf\breve{P} \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\gamma = \overrightarrow{B}\descf P \mathrel{.}
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}14 \mathrel{.} \supset \vdash : \gamma \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{prec}}_P\descf\gamma = \overrightarrow{B}\descf\breve{P} \mathrel{.} \mathrm{seq}_P\descf\gamma = \overrightarrow{B}\descf P \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}93{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{prec}}_P\descf\gamma \cap \overrightarrow{\mathrm{seq}}_P\descf\gamma = \Lambda \mathrel{.}
