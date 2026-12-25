@@ -2,7 +2,1662 @@
 <!-- Original: *150. Internal transformation of a relation -->
 <chapter xml:id="star-150" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Internal transformation of a relation</title>
+    <!-- page 298 (PDF 334) -->
+    <!-- The heading is printed "*150. INTERNAL TRANSFORMATION OF A RELATION", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-150-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: the semicolon of S;Q is \semicol; S† is S{\dagger}; the sign ♀ of *38 is \fsign, with a -->
+    <!-- double comma beneath (α ♀,, y) \fsigndd and with a dot and a comma beneath (Q ♀., y, *150·03) \fsignsc; -->
+    <!-- the arrow with a dot and a comma beneath (Q ↓., ‘x) is \dnsc.  R‘y is R\descf y, R“α is R\pldescf\alpha, -->
+    <!-- the triple inverted comma is \trdescf.  The converse domain is \convdom; limitation of converse domain -->
+    <!-- (S↾β) is \upharpoonright, of domain (α↿P) \upharpoonleft, of field (Q⥏β) \fieldlim; the relative -->
+    <!-- product is \mid; dotted signs are \dot{...}. -->
+
+    <paragraphs xml:id="star-150-summary">
+        <title>Summary of <m>{\ast}150</m></title>
+        <p>
+            In this number we introduce two notations which have uses in regard to
+            relations closely analogous to the uses of <m>R\pldescf\alpha</m> and <m>R_{\epsilon}</m> in regard to classes.
+            These two notations are defined as follows:
+            <md>
+                <mrow>
+                    S\semicol Q = S \mid Q \mid \breve{S} \quad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    S{\dagger}Q = S \mid Q \mid \breve{S} \quad \mathrm{Df}.
+                </mrow>
+            </md>
+            We then have
+            <md>
+                \vdash \mathrel{.} S{\dagger}Q = S\semicol Q = S \mid Q \mid \breve{S} = (S \parallel \breve{S})\descf Q.
+            </md>
+            <m>S{\dagger}Q</m> is merely an alternative to <m>S\semicol Q</m>, just as <m>R_{\epsilon}\descf\alpha</m> is an alternative to <m>R\pldescf\alpha</m>.
+            Also <m>S{\dagger} = S \parallel \breve{S}</m>, in virtue of <m>{\ast}38{\cdot}01</m><!-- XREF: *38·01, Volume I, not in this book -->
+            and <m>{\ast}43{\cdot}01</m><!-- XREF: *43·01, Volume I, not in this book -->.
+        </p>
+        <p>
+            The uses of <m>S\semicol Q</m> occur chiefly when <m>S</m> is a one-one relation and <m>C\descf Q \subset \convdom\descf S</m>.
+            This case is illustrated in the figure in
+            <xref ref="part4-section-a" text="custom">the introduction to this section</xref><!-- XREF: part4-section-a, the figure on page 295 (PDF 331) -->. Here
+            if <m>Q</m> relates <m>x</m> and <m>y</m>, <m>S\semicol Q</m> relates <m>S\descf x</m> and <m>S\descf y</m>. Thus given a class <m>\alpha</m> similar to
+            <m>C\descf Q</m>, if <m>S</m> is the correlating relation, <m>S\semicol Q</m> has <m>\alpha</m> for its field, and has, in very
+            many respects, properties analogous to those of <m>Q</m>.
+        </p>
+        <p>
+            <m>S\semicol Q</m> is important for many special values of <m>S</m>. For example, let <m>Q</m> be a
+            relation between relations; then <m>C\semicol Q</m> will be the corresponding relation of the
+            fields of these relations. If <m>Q</m> be any relation, <m>{\downarrow}\, x\semicol Q</m> will be the corresponding
+            relation between ordered couples of which <m>x</m> is the relatum; <em>i.e.</em> if <m>yQz</m>, the
+            relation <m>{\downarrow}\, x\semicol Q</m> will hold between <m>y \downarrow x</m> and <m>z \downarrow x</m>. If <m>Q</m> is a relation between
+            classes, and we have <m>\beta Q\gamma</m>, then the relation <m>\alpha \dot{\cup}\semicol Q</m> will hold between <m>\alpha \dot{\cup} \beta</m>
+            and <m>\alpha \dot{\cup} \gamma</m>. In short, whenever <m>S</m> is a one-many relation, and therefore gives
+            rise to a descriptive function, then <m>S\semicol Q</m> is the relation which holds between
+            <m>S\descf y</m> and <m>S\descf z</m> whenever <m>Q</m> holds between <m>y</m> and <m>z</m>.
+            <!-- A speck over the x of the first "↓ x;Q", and one in the right margin below this paragraph. -->
+        </p>
+        <p>
+            We introduce one other new notation in this number, corresponding to
+            <m>\alpha \fsigndd y</m> in <m>{\ast}38</m><!-- XREF: *38, Volume I, not in this book -->. This notation is thus defined:
+            <md>
+                Q \fsignsc y = \fsign y \semicol Q \quad \mathrm{Df}.
+            </md>
+            The purpose of this notation is to enable us to proceed to <m>Q \fsignsc \semicol P</m> and other
+            similar notations; or, otherwise stated, to enable us to treat <m>\fsign y \semicol Q</m> as a function
+            of <m>y</m> rather than of <m>Q</m>. Take for example the case of <m>x \downarrow \semicol Q</m>. We may wish to
+            consider various relations <m>x \downarrow \semicol Q</m>, <m>y \downarrow \semicol Q</m>, where we are to have (say) <m>xPy</m>. To
+            express the relation of <m>x \downarrow \semicol Q</m> to <m>y \downarrow \semicol Q</m> resulting from <m>xPy</m>, we need the above
+            notation. By its help, we have
+            <md>
+                x \downarrow \semicol Q = Q \dnsc \descf x \mathrel{.} y \downarrow \semicol Q = Q \dnsc \descf y.
+            </md>
+            Hence
+            <md>
+                xPy \mathrel{.} \equiv \mathrel{.} (Q \dnsc \descf x)\, (Q \dnsc \semicol P)\, (Q \dnsc \descf y).
+            </md>
+            <!-- page 299 (PDF 335) -->
+            Thus <m>Q \dnsc \semicol P</m> is the relation between <m>x \downarrow \semicol Q</m> and <m>y \downarrow \semicol Q</m> corresponding to the
+            relation <m>P</m> between <m>x</m> and <m>y</m>. <m>Q \dnsc \semicol P</m> plays the same part in relation-arithmetic
+            as is played by <m>\alpha \dnarr \pldescf\beta</m> in cardinal arithmetic.
+        </p>
+        <p>
+            The notations of this number are capable of occasional uses in cardinal
+            arithmetic<fn><em>E.g.</em> in <m>{\ast}116{\cdot}53</m><!-- XREF: star-116, *116·53 --> and following propositions, where the notation <m>S{\dagger}</m> was introduced by a
+            temporary definition.</fn>, but their chief utility is in relation-arithmetic, in which they
+            are fundamental.
+        </p>
+        <p>
+            In order to minimize the use of brackets, we put
+            <md>
+                <mrow>
+                    R\descf S\semicol Q = R\descf(S\semicol Q) \quad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    R\semicol S\semicol Q = R\semicol(S\semicol Q) \quad \mathrm{Df}.
+                </mrow>
+            </md>
+            <!-- A speck above the second line of this display, and one over the S of "S;Q" in the next line. -->
+        </p>
+        <p>
+            As an immediate result of the definition of <m>S\semicol Q</m>, we have
+            <md>
+                {\ast}\mathbf{150{\cdot}11}.\quad \vdash : x\, (S\semicol Q)\, y \mathrel{.} \equiv \mathrel{.} (\exists z, w) \mathrel{.} xSz \mathrel{.} ySw \mathrel{.} zQw
+            </md>
+            We have also
+            <md>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}12}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf S\semicol Q = S\semicol\breve{Q}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}13}.\quad \vdash \mathrel{.} R\semicol S\semicol Q = (R \mid S)\semicol Q
+                </mrow>
+            </md>
+            <!-- A speck to the right of the line of *150·13. -->
+        </p>
+        <p>
+            This proposition, which is the analogue of <m>(P \mid Q)\pldescf\gamma = P\pldescf Q\pldescf\gamma</m>
+            (<m>{\ast}37{\cdot}33</m><!-- XREF: *37·33, Volume I, not in this book -->),
+            is very often used. We have also
+            <md>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}3}.\quad \vdash \mathrel{.} S\semicol(Q \dot{\cup} R) = S\semicol Q \dot{\cup} S\semicol R
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}42}.\quad \vdash \mathrel{.} S\semicol\dot{\Lambda} = \dot{\Lambda}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The remaining propositions of this number (with a few exceptions) may
+            be thus classified:
+        </p>
+        <p>
+            (1) Propositions concerning the domain, converse domain, and field of
+            <m>S\semicol Q</m> (<xref ref="star-150-2" text="custom"><m>{\ast}150{\cdot}2</m></xref><mdash/><xref ref="star-150-23" text="custom"><m>{\cdot}23</m></xref>).
+            Owing to the fact that the chief applications of this
+            subject are to cases where <m>Q</m> and <m>S\semicol Q</m> are serial, the <em>field</em> of <m>S\semicol Q</m> is more
+            important than its domain or converse domain. Thus the chief propositions
+            here are
+            <md>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}22}.\quad \vdash : C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.} C\descf S\semicol Q = S\pldescf C\descf Q
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}23}.\quad \vdash : C\descf Q = \convdom\descf S \mathrel{.} \supset \mathrel{.} C\descf S\semicol Q = \mathrm{D}\descf S
+                </mrow>
+            </md>
+            <!-- The point of "*150·22" is not printed (the page shows "*150 22"). -->
+        </p>
+        <p>
+            The hypothesis <m>C\descf Q \subset \convdom\descf S</m> is verified in almost all applications of <m>S\semicol Q</m>.
+            When it is not verified, the part of <m>C\descf Q</m> not contained in <m>\convdom\descf S</m> is irrelevant to
+            the value of <m>S\semicol Q</m>. The hypothesis <m>C\descf Q = \convdom\descf S</m> is very often verified in practice,
+            since it is verified when <m>S</m> is a correlator of <m>S\semicol Q</m> and <m>Q</m>.
+        </p>
+        <p>
+            (2) Propositions concerning relations with limited domains, converse
+            domains, or fields (<xref ref="star-150-32" text="custom"><m>{\ast}150{\cdot}32</m></xref><mdash/><xref ref="star-150-38" text="custom"><m>{\cdot}38</m></xref>).
+            Broadly speaking, a limitation on the
+            <em>field</em> of <m>Q</m> is equivalent to a limitation on the <em>converse domain</em> of <m>S</m>, and both
+            are equivalent to a corresponding limitation on the field of <m>S\semicol Q</m> provided
+            <!-- page 300 (PDF 336) -->
+            <m>S \in \mathrm{Cls} \to 1</m>. The limitations that occur in practice are limitations on the
+            converse domain of <m>S</m>, with consequent limitations on the fields of <m>Q</m> and <m>S\semicol Q</m>.
+        </p>
+        <p>
+            The chief propositions on this subject are
+            <md>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}32}.\quad \vdash \mathrel{.} (S \upharpoonright C\descf Q)\semicol Q = S\semicol Q
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}35}.\quad \vdash :\mathrel{.} y \in C\descf Q \mathrel{.} \supset_y \mathrel{.} R\descf y = S\descf y : \supset \mathrel{.} R\semicol Q = S\semicol Q
+                </mrow>
+            </md>
+            (This follows from <xref ref="star-150-32" text="custom"><m>{\ast}150{\cdot}32</m></xref>
+            and <m>{\ast}35{\cdot}71</m><!-- XREF: *35·71, Volume I, not in this book -->.)
+            <md>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}36}.\quad \vdash \mathrel{.} (S \upharpoonright \beta)\semicol Q = S\semicol(Q \fieldlim \beta)
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}37}.\quad \vdash : S \in \mathrm{Cls} \to 1 \mathrel{.} \supset \mathrel{.} S\semicol(Q \fieldlim \beta) = (S\semicol Q) \fieldlim S\pldescf\beta
+                    = (S \upharpoonright \beta)\semicol Q = \{(S\pldescf\beta) \upharpoonleft S\}\semicol Q
+                </mrow>
+            </md>
+            <!-- The point of "*150·36" is not printed (the page shows "*150 36"). -->
+        </p>
+        <p>
+            (3) Propositions on <m>S\semicol Q</m> when <m>S</m> is one-many or many-one
+            (<xref ref="star-150-4" text="custom"><m>{\ast}150{\cdot}4</m></xref><mdash/><xref ref="star-150-56" text="custom"><m>{\cdot}56</m></xref>).
+            We have
+            <md>
+                {\ast}\mathbf{150{\cdot}4}.\quad \vdash :\mathrel{.} S \in 1 \to \mathrm{Cls} \mathrel{.} \supset : x\, (S\semicol Q)\, y \mathrel{.} \equiv \mathrel{.}
+                (\exists z, w) \mathrel{.} x = S\descf z \mathrel{.} y = S\descf w \mathrel{.} zQw
+            </md>
+            This proposition is used constantly. Only slightly less useful is
+            <md>
+                {\ast}\mathbf{150{\cdot}41}.\quad \vdash :\mathrel{.} S \in \mathrm{Cls} \to 1 \mathrel{.} \supset : x\, (S\semicol Q)\, y \mathrel{.} \equiv \mathrel{.}
+                (\breve{S}\descf x)\, Q\, (\breve{S}\descf y)
+            </md>
+            <!-- A speck under the S of "on S;Q" in (3). -->
+            The remaining propositions of this set are chiefly applications of
+            <xref ref="star-150-4" text="custom"><m>{\ast}150{\cdot}4</m></xref><xref ref="star-150-41" text="custom"><m>{\cdot}41</m></xref>
+            to special cases.
+        </p>
+        <p>
+            (4) A few propositions on <m>Q \fsignsc y</m>
+            (<xref ref="star-150-6" text="custom"><m>{\ast}150{\cdot}6</m></xref><mdash/><xref ref="star-150-62" text="custom"><m>{\cdot}62</m></xref>).
+            These are immediate consequences of the definition.
+        </p>
+        <p>
+            (5) A set of propositions on couples and matters connected with them
+            (<xref ref="star-150-7" text="custom"><m>{\ast}150{\cdot}7</m></xref><mdash/><xref ref="star-150-75" text="custom"><m>{\cdot}75</m></xref>).
+            The chief of these is
+            <md>
+                {\ast}\mathbf{150{\cdot}71}.\quad \vdash : S \in 1 \to \mathrm{Cls} \mathrel{.} z, w \in \convdom\descf S \mathrel{.} \supset \mathrel{.}
+                S\semicol(z \downarrow w) = (S\descf z) \downarrow (S\descf w)
+            </md>
+            This proposition is very often used in relation-arithmetic. Useful also is
+            <md>
+                {\ast}\mathbf{150{\cdot}73}.\quad \vdash \mathrel{.} S\semicol(\alpha \uparrow \beta) = S\pldescf\alpha \uparrow S\pldescf\beta
+            </md>
+        </p>
+        <p>
+            (6) We next have four propositions
+            (<xref ref="star-150-8" text="custom"><m>{\ast}150{\cdot}8</m></xref><mdash/><xref ref="star-150-83" text="custom"><m>{\cdot}83</m></xref>)
+            on <m>S\semicol P</m> when <m>P</m> is a
+            power of <m>Q</m>. These belong with the propositions of <m>{\ast}92</m><!-- XREF: *92, Volume I, not in this book -->; they are useful in
+            the ordinal theory of finite and infinite. We have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{150{\cdot}82{\cdot}83}.\quad \vdash :\mathrel{.} S \in \mathrm{Cls} \to 1 : \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \vee \mathrel{.}
+                    \convdom\descf Q \subset \convdom\descf S : \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad \mathrm{Pot}\descf S\semicol Q = S{\dagger}\pldescf\mathrm{Pot}\descf Q \mathrel{.} (S\semicol Q)_{\mathrm{po}} = S\semicol Q_{\mathrm{po}}
+                </mrow>
+            </md>
+            <!-- A speck in the right margin beside "We have". -->
+        </p>
+        <p>
+            It follows that, in the hypothesis supposed, if <m>S</m> is a correlator of <m>P</m> and <m>Q</m>,
+            it is also a correlator of <m>P_{\mathrm{po}}</m> and <m>Q_{\mathrm{po}}</m>.
+        </p>
+        <p>
+            (7) Propositions concerning the relation <m>S{\dagger}</m>
+            (<xref ref="star-150-14" text="custom"><m>{\ast}150{\cdot}14</m></xref><mdash/><xref ref="star-150-171" text="custom"><m>{\cdot}171</m></xref>
+            and <xref ref="star-150-9" text="custom"><m>{\ast}150{\cdot}9</m></xref><mdash/><xref ref="star-150-94" text="custom"><m>{\cdot}94</m></xref>).
+            These have uses analogous to those of propositions concerning <m>S_{\epsilon}</m>. The
+            most important are
+            <md>
+                {\ast}\mathbf{150{\cdot}14}.\quad \vdash \mathrel{.} R{\dagger} \mid S{\dagger} = (R \mid S){\dagger}
+            </md>
+            (This follows immediately from <xref ref="star-150-13" text="custom"><m>{\ast}150{\cdot}13</m></xref>, above.)
+            <md>
+                {\ast}\mathbf{150{\cdot}141}.\quad \vdash \mathrel{.} S{\dagger} = S \parallel \breve{S}
+            </md>
+            (This follows immediately from the definition.)
+            <!-- page 301 (PDF 337) -->
+            <md>
+                {\ast}\mathbf{150{\cdot}16}.\quad \vdash \mathrel{.} \dot{s}\descf R{\dagger}\pldescf\lambda = R{\dagger}\, (\dot{s}\descf\lambda) = R\semicol\dot{s}\descf\lambda
+            </md>
+            <!-- "R† (ṡ‘λ)": the page prints no inverted comma after R† here (zoomed); kept as printed. -->
+            This proposition is analogous to <m>s\descf R\trdescf\kappa = R\pldescf s\descf\kappa</m>
+            (<m>{\ast}40{\cdot}38</m><!-- XREF: *40·38, Volume I, not in this book -->), <em>i.e.</em> to
+            <md>
+                s\descf R_{\epsilon}\pldescf\kappa = R_{\epsilon}\descf s\descf\kappa = R\pldescf s\descf\kappa,
+            </md>
+            as appears on substituting <m>\dot{s}</m> and <m>R{\dagger}</m> for <m>s</m> and <m>R_{\epsilon}</m> in this variant of
+            <m>{\ast}40{\cdot}38</m><!-- XREF: *40·38, Volume I, not in this book -->.
+        </p>
+        <p>
+            The remaining propositions are mainly of the nature of lemmas, to be used
+            once or twice each in relation-arithmetic.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *150·01 -->
     <p>
-        Not yet transcribed (printed pages 298-309).
+        <md xml:id="star-150-01">
+            {\ast}\mathbf{150{\cdot}01}.\quad S\semicol Q = S \mid Q \mid \breve{S} \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *150·02 -->
+    <p>
+        <md xml:id="star-150-02">
+            {\ast}\mathbf{150{\cdot}02}.\quad S{\dagger}Q = S \mid Q \mid \breve{S} \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *150·03 -->
+    <p>
+        <md xml:id="star-150-03">
+            {\ast}\mathbf{150{\cdot}03}.\quad Q \fsignsc y = \fsign y \semicol Q \quad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        Here, as in <m>{\ast}38</m><!-- XREF: *38, Volume I, not in this book -->, <q><m>\fsign</m></q> stands for any sign which, when placed between
+        two letters, defines a descriptive function of the arguments represented by
+        those letters. Thus for example <q><m>\fsign</m></q> may represent any of the following:
+        <md>
+            \cap,\ \cup,\ \dot{\cap},\ \dot{\cup},\ \mid,\ \upharpoonleft,\ \upharpoonright,\ \fieldlim,\ \uparrow,\ \downarrow.
+        </md>
+        <!-- A speck to the right of this display. -->
+    </p>
+    <p>
+        The two following definitions serve merely for the avoidance of brackets.
+    </p>
+    <!-- Original: *150·04 -->
+    <p>
+        <md xml:id="star-150-04">
+            {\ast}\mathbf{150{\cdot}04}.\quad R\descf S\semicol Q = R\descf(S\semicol Q) \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *150·05 -->
+    <p>
+        <md xml:id="star-150-05">
+            {\ast}\mathbf{150{\cdot}05}.\quad R\semicol S\semicol Q = R\semicol(S\semicol Q) \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *150·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-1">
+                {\ast}\mathbf{150{\cdot}1}.\quad \vdash \mathrel{.} S\semicol Q = S \mid Q \mid \breve{S} = (S \parallel \breve{S})\descf Q
+                = S{\dagger}Q = S{\dagger}\descf Q
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}43{\cdot}112 \mathrel{.} {\ast}38{\cdot}11 \mathrel{.} ({\ast}150{\cdot}01{\cdot}02)]
+            </mrow>
+        </md>
+        <!-- XREF: *43·112, *38·11, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·11 -->
+    <p>
+        <md xml:id="star-150-11">
+            {\ast}\mathbf{150{\cdot}11}.\quad \vdash : x\, (S\semicol Q)\, y \mathrel{.} \equiv \mathrel{.} (\exists z, w) \mathrel{.} xSz \mathrel{.} ySw \mathrel{.} zQw
+            \qquad [{\ast}34{\cdot}1 \mathrel{.} {\ast}31{\cdot}11]
+        </md>
+        <!-- XREF: *34·1, *31·11, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·12 -->
+    <p>
+        <md xml:id="star-150-12">
+            {\ast}\mathbf{150{\cdot}12}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf S\semicol Q = S\semicol\breve{Q}
+            \qquad [{\ast}34{\cdot}2 \mathrel{.} {\ast}31{\cdot}33]
+        </md>
+        <!-- XREF: *34·2, *31·33, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·13 -->
+    <p>
+        <md xml:id="star-150-13">
+            {\ast}\mathbf{150{\cdot}13}.\quad \vdash \mathrel{.} R\semicol S\semicol Q = (R \mid S)\semicol Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} ({\ast}150{\cdot}05) \mathrel{.} \supset \vdash \mathrel{.} R\semicol S\semicol Q = R\semicol(S \mid Q \mid \breve{S})
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp;\qquad\qquad = R \mid S \mid Q \mid \breve{S} \mid \breve{R}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}2] &amp;\qquad\qquad = R \mid S \mid Q \mid \mathrm{Cnv}\descf(R \mid S)
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp;\qquad\qquad = (R \mid S)\semicol Q \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The point of "*34·2" is broken (the page shows "*34 2"). -->
+        <!-- XREF: *34·2, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·131 -->
+    <p>
+        <md xml:id="star-150-131">
+            {\ast}\mathbf{150{\cdot}131}.\quad \vdash \mathrel{.} (R\semicol S)\semicol Q = R\semicol(S \mid \breve{R})\semicol Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} R\semicol(S \mid \breve{R})\semicol Q = (R \mid S \mid \breve{R})\semicol Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp;\qquad\qquad = (R\semicol S)\semicol Q \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Observe that we do not have <m>(R\semicol S)\semicol Q = R\semicol(S\semicol Q)</m>.
+    </p>
+    <!-- Original: *150·14 -->
+    <p>
+        <md xml:id="star-150-14">
+            {\ast}\mathbf{150{\cdot}14}.\quad \vdash \mathrel{.} R{\dagger} \mid S{\dagger} = (R \mid S){\dagger}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}150{\cdot}1{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} R{\dagger}\descf S{\dagger}\descf Q = (R \mid S){\dagger}\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} {\ast}34{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *34·42, Volume I, not in this book -->
+    </p>
+    <p>
+        This proposition is the relational analogue of <m>{\ast}37{\cdot}34</m><!-- XREF: *37·34, Volume I, not in this book -->.
+    </p>
+    <!-- page 302 (PDF 338) -->
+    <!-- Original: *150·141 -->
+    <p>
+        <md xml:id="star-150-141">
+            {\ast}\mathbf{150{\cdot}141}.\quad \vdash \mathrel{.} S{\dagger} = S \parallel \breve{S} \qquad [{\ast}150{\cdot}1 \mathrel{.} {\ast}30{\cdot}41]
+        </md>
+        <!-- XREF: *30·41, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·15 -->
+    <p>
+        <md xml:id="star-150-15">
+            {\ast}\mathbf{150{\cdot}15}.\quad \vdash \mathrel{.} S{\dagger} \in 1 \to \mathrm{Cls} \qquad [{\ast}72{\cdot}14]
+        </md>
+        <!-- XREF: *72·14, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·151 -->
+    <p>
+        <md xml:id="star-150-151">
+            {\ast}\mathbf{150{\cdot}151}.\quad \vdash :\mathrel{.} (x) \mathrel{.} \mathrm{E}\,!\, S\descf x : S \in \mathrm{Cls} \to 1 : \supset \mathrel{.} S{\dagger} \in 1 \to 1
+            \qquad [{\ast}74{\cdot}772 \mathrel{.} {\ast}150{\cdot}141]
+        </md>
+        <!-- XREF: *74·772, Volume I, not in this book -->
+    </p>
+    <p>
+        The following proposition is used in the theory of double ordinal similarity
+        (<m>{\ast}164{\cdot}13</m><!-- XREF: star-164, *164·13 -->).
+    </p>
+    <!-- Original: *150·152 -->
+    <p>
+        <md xml:id="star-150-152">
+            {\ast}\mathbf{150{\cdot}152}.\quad \vdash : S \upharpoonright s\descf C\pldescf\lambda \in \mathrm{Cls} \to 1 \mathrel{.} s\descf C\pldescf\lambda \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            (S{\dagger}) \upharpoonright \lambda \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}74{\cdot}775 \frac{S, S}{Q, R} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                \vdash : S \upharpoonright s\descf C\pldescf\lambda \in \mathrm{Cls} \to 1 \mathrel{.} s\descf\mathrm{D}\pldescf\lambda \subset \convdom\descf S \mathrel{.}
+                s\descf\convdom\pldescf\lambda \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad (S \parallel \breve{S}) \upharpoonright \lambda \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} {\ast}40{\cdot}57 \mathrel{.} {\ast}150{\cdot}141 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *74·775, *40·57, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·153 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-153">
+                {\ast}\mathbf{150{\cdot}153}.\quad \vdash :\mathrel{.} S \upharpoonright s\descf C\pldescf\lambda \in \mathrm{Cls} \to 1 \mathrel{.} s\descf C\pldescf\lambda \subset \convdom\descf S \mathrel{.}
+                Q, R \in \lambda \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad S\semicol Q = S\semicol R \mathrel{.} \supset \mathrel{.} Q = R
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}152 \mathrel{.} {\ast}71{\cdot}55 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                S{\dagger}\descf Q = S{\dagger}\descf R \mathrel{.} \supset \mathrel{.} Q = R :
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp;\qquad\qquad \supset : S\semicol Q = S\semicol R \mathrel{.} \supset \mathrel{.} Q = R :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·55, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition is used in dealing with relations of relations of
+        couples (<m>{\ast}165{\cdot}23</m><!-- XREF: star-165, *165·23 -->).
+    </p>
+    <!-- Original: *150·16 -->
+    <p>
+        <md xml:id="star-150-16">
+            {\ast}\mathbf{150{\cdot}16}.\quad \vdash \mathrel{.} \dot{s}\descf R{\dagger}\pldescf\lambda = R{\dagger}(\dot{s}\descf\lambda) = R\semicol\dot{s}\descf\lambda
+            \qquad \left[{\ast}43{\cdot}43 \frac{\breve{R}}{S} \mathrel{.} {\ast}150{\cdot}141{\cdot}1\right]
+        </md>
+        <!-- "R†(ṡ‘λ)": no inverted comma after R† here either, as in the summary; kept as printed. -->
+        <!-- XREF: *43·43, Volume I, not in this book -->
+    </p>
+    <p>
+        The following proposition is a lemma for <xref ref="star-150-171" text="custom"><m>{\ast}150{\cdot}171</m></xref>.
+    </p>
+    <!-- Original: *150·17 -->
+    <p>
+        <md xml:id="star-150-17">
+            {\ast}\mathbf{150{\cdot}17}.\quad \vdash \mathrel{.} (R \upharpoonright \lambda){\dagger} = R{\dagger} \mid {\fieldlim}\,\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} (R \upharpoonright \lambda){\dagger}\descf P = (R \upharpoonright \lambda) \mid P \mid (\lambda \upharpoonleft \breve{R})
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}354] &amp;\qquad\qquad = R \mid \lambda \upharpoonleft P \upharpoonright \lambda \mid \breve{R}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1 \mathrel{.} {\ast}36{\cdot}11] &amp;\qquad\qquad = R{\dagger}(P \fieldlim \lambda)
+            </mrow>
+            <mrow>
+                [{\ast}38{\cdot}11] &amp;\qquad\qquad = R{\dagger}\descf {\fieldlim}\,\lambda\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} {\ast}34{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "R†(P⥏λ)": no inverted comma after R† on the third line; kept as printed. -->
+        <!-- XREF: *35·354, *36·11, *38·11, *34·42, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·171 -->
+    <p>
+        <md xml:id="star-150-171">
+            {\ast}\mathbf{150{\cdot}171}.\quad \vdash : s\descf C\pldescf C\descf Q \subset \lambda \mathrel{.} \supset \mathrel{.} (R \upharpoonright \lambda){\dagger}\semicol Q = R{\dagger}\semicol Q \mathrel{.}
+            {\fieldlim}\,\lambda\semicol Q = Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}17{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} (R \upharpoonright \lambda){\dagger}\semicol Q = R{\dagger}\semicol {\fieldlim}\,\lambda\semicol Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}11 \mathrel{.} \quad \supset \vdash : M\, ({\fieldlim}\,\lambda\semicol Q)\, N \mathrel{.} \equiv \mathrel{.} (\exists S, T) \mathrel{.}
+                M = S \fieldlim \lambda \mathrel{.} N = T \fieldlim \lambda \mathrel{.} SQT \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}33{\cdot}17 \mathrel{.} \quad \supset \vdash : SQT \mathrel{.} \supset \mathrel{.} S, T \in C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}62] &amp;\qquad\qquad \supset \mathrel{.} C\descf S, C\descf T \in C\pldescf C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}13] &amp;\qquad\qquad \supset \mathrel{.} C\descf S \subset s\descf C\pldescf C\descf Q \mathrel{.} C\descf T \subset s\descf C\pldescf C\descf Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (3) \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : SQT \mathrel{.} \supset \mathrel{.} C\descf S \subset \lambda \mathrel{.} C\descf T \subset \lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}36{\cdot}25] &amp;\qquad\qquad \supset \mathrel{.} S \fieldlim \lambda = S \mathrel{.} T \fieldlim \lambda = T \tag{4}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M\, ({\fieldlim}\,\lambda\semicol Q)\, N \mathrel{.} \equiv \mathrel{.}
+                (\exists S, T) \mathrel{.} M = S \mathrel{.} N = T \mathrel{.} SQT \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp;\qquad\qquad \equiv \mathrel{.} MQT :
+            </mrow>
+            <mrow>
+                [{\ast}21{\cdot}43] &amp;\qquad\qquad \supset : {\fieldlim}\,\lambda\semicol Q = Q \tag{5}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "≡ . MQT": the page prints T, not N, in the line marked [*13·22]; kept as printed. -->
+        <!-- XREF: *33·17, *37·62, *40·13, *36·25, *13·22, *21·43, Volume I, not in this book -->
+    </p>
+    <!-- page 303 (PDF 339) -->
+    <p>
+        The above proposition is required in the theory of double ordinal
+        similarity. It is used in proving <m>{\ast}164{\cdot}141</m><!-- XREF: star-164, *164·141 -->, which is used in
+        <m>{\ast}164{\cdot}18</m><!-- XREF: star-164, *164·18 -->, which
+        is a fundamental proposition in the theory of double ordinal similarity.
+    </p>
+    <p>
+        The following propositions, on the domain, converse domain and field of
+        <m>S\semicol Q</m>, are much used, especially
+        <xref ref="star-150-202" text="custom"><m>{\ast}150{\cdot}202</m></xref><xref ref="star-150-22" text="custom"><m>{\cdot}22</m></xref><xref ref="star-150-23" text="custom"><m>{\cdot}23</m></xref>.
+        <xref ref="star-150-201" text="custom"><m>{\ast}150{\cdot}201</m></xref> is hardly ever used,
+        but is inserted in order that the general case may not remain unconsidered.
+    </p>
+    <!-- Original: *150·2 -->
+    <p>
+        <md xml:id="star-150-2">
+            {\ast}\mathbf{150{\cdot}2}.\quad \vdash \mathrel{.} \mathrm{D}\descf S\semicol Q = S\pldescf Q\pldescf\convdom\descf S \mathrel{.}
+            \convdom\descf S\semicol Q = S\pldescf\breve{Q}\pldescf\convdom\descf S \qquad [{\ast}37{\cdot}32 \mathrel{.} {\ast}150{\cdot}1]
+        </md>
+        <!-- XREF: *37·32, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·201 -->
+    <p>
+        <md xml:id="star-150-201">
+            {\ast}\mathbf{150{\cdot}201}.\quad \vdash \mathrel{.} C\descf S\semicol Q = S\pldescf(Q \dot{\cup} \breve{Q})\pldescf\convdom\descf S
+            = \mathrm{D}\descf S\semicol(Q \dot{\cup} \breve{Q})
+        </md>
+        <!-- A speck under the first "=" of this line. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}2 \mathrel{.} {\ast}37{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} C\descf S\semicol Q
+                = S\pldescf(Q\pldescf\convdom\descf S \cup \breve{Q}\pldescf\convdom\descf S)
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}221] &amp;\qquad\qquad = S\pldescf(Q \dot{\cup} \breve{Q})\pldescf\convdom\descf S
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}2] &amp;\qquad\qquad = \mathrm{D}\descf S\semicol(Q \dot{\cup} \breve{Q}) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·22, *37·221, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·202 -->
+    <p>
+        <md xml:id="star-150-202">
+            {\ast}\mathbf{150{\cdot}202}.\quad \vdash \mathrel{.} \mathrm{D}\descf S\semicol Q \subset S\pldescf\mathrm{D}\descf Q \mathrel{.}
+            \convdom\descf S\semicol Q \subset S\pldescf\convdom\descf Q \mathrel{.} C\descf S\semicol Q \subset S\pldescf C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}37{\cdot}15{\cdot}16 \mathrel{.} \supset \vdash \mathrel{.} Q\pldescf\convdom\descf S \subset \mathrm{D}\descf Q \mathrel{.}
+                \breve{Q}\pldescf\convdom\descf S \subset \convdom\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}2 \mathrel{.} {\ast}150{\cdot}2] &amp; \supset \vdash \mathrel{.} \mathrm{D}\descf S\semicol Q \subset S\pldescf\mathrm{D}\descf Q \mathrel{.}
+                \convdom\descf S\semicol Q \subset S\pldescf\convdom\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}22] &amp; \supset \vdash \mathrel{.} C\descf S\semicol Q \subset S\pldescf C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·15, *37·16, *37·2, *37·22, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·203 -->
+    <p>
+        <md xml:id="star-150-203">
+            {\ast}\mathbf{150{\cdot}203}.\quad \vdash \mathrel{.} C\descf S\semicol Q \subset \mathrm{D}\descf S
+            \qquad [{\ast}150{\cdot}202 \mathrel{.} {\ast}37{\cdot}15]
+        </md>
+        <!-- XREF: *37·15, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·21 -->
+    <p>
+        <md xml:id="star-150-21">
+            {\ast}\mathbf{150{\cdot}21}.\quad \vdash : \convdom\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf S\semicol Q = S\pldescf\mathrm{D}\descf Q = \mathrm{D}\descf(S \mid Q)
+            \qquad [{\ast}150{\cdot}2 \mathrel{.} {\ast}37{\cdot}27{\cdot}32]
+        </md>
+        <!-- XREF: *37·27, *37·32, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·211 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-211">
+                {\ast}\mathbf{150{\cdot}211}.\quad \vdash : \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+                \convdom\descf S\semicol Q = S\pldescf\convdom\descf Q = \mathrm{D}\descf(S \mid \breve{Q})
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}150{\cdot}2 \mathrel{.} {\ast}37{\cdot}271{\cdot}32]
+            </mrow>
+        </md>
+        <!-- XREF: *37·271, *37·32, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·22 -->
+    <p>
+        <md xml:id="star-150-22">
+            {\ast}\mathbf{150{\cdot}22}.\quad \vdash : C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.} C\descf S\semicol Q = S\pldescf C\descf Q
+            \qquad [{\ast}150{\cdot}21{\cdot}211 \mathrel{.} {\ast}37{\cdot}22]
+        </md>
+        <!-- XREF: *37·22, Volume I, not in this book -->
+    </p>
+    <p>
+        In practice, when <m>S\semicol Q</m> is used, we almost always have <m>C\descf Q \subset \convdom\descf S</m>. For the
+        use of <m>S\semicol Q</m> is to obtain a relation analogous to <m>Q</m> and having a different field;
+        now <m>S\semicol Q</m> is analogous to <m>Q \fieldlim \convdom\descf S</m>, for the part of <m>C\descf Q</m> which lies outside <m>\convdom\descf S</m> is
+        unaffected by <m>S</m>. Hence if we have, to start with, a relation <m>Q</m> whose field is
+        <em>not</em> contained in <m>\convdom\descf S</m>, we shall usually find it profitable to limit the field to
+        <m>\convdom\descf S</m>, and consider the transformed relation rather as <m>S\semicol(Q \fieldlim \convdom\descf S)</m> than as <m>S\semicol Q</m>.
+        Thus the hypothesis <m>C\descf Q \subset \convdom\descf S</m> will be verified in almost all useful applications
+        of the notion of <m>S\semicol Q</m>.
+        <!-- A speck under the e of "useful". -->
+    </p>
+    <!-- Original: *150·23 -->
+    <p>
+        <md xml:id="star-150-23">
+            {\ast}\mathbf{150{\cdot}23}.\quad \vdash : C\descf Q = \convdom\descf S \mathrel{.} \supset \mathrel{.} C\descf S\semicol Q = \mathrm{D}\descf S
+            \qquad [{\ast}150{\cdot}22 \mathrel{.} {\ast}37{\cdot}25]
+        </md>
+        <!-- XREF: *37·25, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·24 -->
+    <p>
+        <md xml:id="star-150-24">
+            {\ast}\mathbf{150{\cdot}24}.\quad \vdash :\mathrel{.} C\descf Q \subset \convdom\descf S \mathrel{.} \supset : \dot{\exists}\,!\, S\semicol Q \mathrel{.} \equiv \mathrel{.} \dot{\exists}\,!\, Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}37{\cdot}43 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \exists\,!\, C\descf S\semicol Q \mathrel{.} \equiv \mathrel{.} \exists\,!\, C\descf Q :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}24] &amp;\qquad\qquad \supset : \dot{\exists}\,!\, S\semicol Q \mathrel{.} \equiv \mathrel{.} \dot{\exists}\,!\, Q :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·43, *33·24, Volume I, not in this book -->
+    </p>
+    <!-- page 304 (PDF 340) -->
+    <!-- Original: *150·25 -->
+    <p>
+        <md xml:id="star-150-25">
+            {\ast}\mathbf{150{\cdot}25}.\quad \vdash :\mathrel{.} (y) \mathrel{.} \mathrm{E}\,!\, S\descf y \mathrel{.} \supset : \dot{\exists}\,!\, S\semicol Q \mathrel{.} \equiv \mathrel{.} \dot{\exists}\,!\, Q
+            \qquad [{\ast}150{\cdot}24 \mathrel{.} {\ast}33{\cdot}431]
+        </md>
+        <!-- XREF: *33·431, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·3 -->
+    <p>
+        <md xml:id="star-150-3">
+            {\ast}\mathbf{150{\cdot}3}.\quad \vdash \mathrel{.} S\semicol(Q \dot{\cup} R) = S\semicol Q \dot{\cup} S\semicol R
+            \qquad [{\ast}34{\cdot}25{\cdot}26 \mathrel{.} {\ast}150{\cdot}1]
+        </md>
+        <!-- XREF: *34·25, *34·26, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·301 -->
+    <p>
+        <md xml:id="star-150-301">
+            {\ast}\mathbf{150{\cdot}301}.\quad \vdash \mathrel{.} S\semicol(Q \dot{\cap} R) \mathrel{\dot{\subset}} (S\semicol Q) \dot{\cap} (S\semicol R)
+            \qquad [{\ast}34{\cdot}23{\cdot}24 \mathrel{.} {\ast}150{\cdot}1]
+        </md>
+        <!-- XREF: *34·23, *34·24, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·31 -->
+    <p>
+        <md xml:id="star-150-31">
+            {\ast}\mathbf{150{\cdot}31}.\quad \vdash : P \mathrel{\dot{\subset}} Q \mathrel{.} R \mathrel{\dot{\subset}} S \mathrel{.} \supset \mathrel{.} R\semicol P \mathrel{\dot{\subset}} S\semicol Q
+            \qquad [{\ast}34{\cdot}34 \mathrel{.} {\ast}150{\cdot}1]
+        </md>
+        <!-- XREF: *34·34, Volume I, not in this book -->
+    </p>
+    <p>
+        The following propositions are frequently useful when we have to deal with
+        correlators of the form <m>S \upharpoonright C\descf Q</m>, which often happens.
+    </p>
+    <!-- Original: *150·32 -->
+    <p>
+        <md xml:id="star-150-32">
+            {\ast}\mathbf{150{\cdot}32}.\quad \vdash \mathrel{.} (S \upharpoonright C\descf Q)\semicol Q = S\semicol Q
+            \qquad \left[{\ast}43{\cdot}5 \frac{S, \breve{S}, C\descf Q, C\descf Q}{Q, R, \alpha, \beta} \mathrel{.} {\ast}150{\cdot}141\right]
+        </md>
+        <!-- The points of "*150·32" and of "*43·5" are not printed on this line (the page shows "*150 32", "*43 5"). -->
+        <!-- XREF: *43·5, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·33 -->
+    <p>
+        <md xml:id="star-150-33">
+            {\ast}\mathbf{150{\cdot}33}.\quad \vdash : C\descf Q \subset \beta \mathrel{.} \supset \mathrel{.} (S \upharpoonright \beta)\semicol Q = S\semicol Q
+            \qquad \left[{\ast}43{\cdot}5 \frac{S, \breve{S}}{Q, R} \mathrel{.} {\ast}150{\cdot}141\right]
+        </md>
+        <!-- XREF: *43·5, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·34 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-34">
+                {\ast}\mathbf{150{\cdot}34}.\quad \vdash : \mathrm{D}\descf Q \subset \alpha \mathrel{.} \convdom\descf Q \subset \beta \mathrel{.} \supset \mathrel{.}
+                S \upharpoonright \alpha \mid Q \mid \beta \upharpoonleft \breve{S} = S\semicol \alpha \upharpoonleft Q \upharpoonright \beta = S\semicol Q
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}43{\cdot}5 \mathrel{.} {\ast}35{\cdot}354 \mathrel{.} {\ast}150{\cdot}141{\cdot}1]
+            </mrow>
+        </md>
+        <!-- The point of "*150·34" is not printed (the page shows "*150 34"). -->
+        <!-- XREF: *43·5, *35·354, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·35 -->
+    <p>
+        <md xml:id="star-150-35">
+            {\ast}\mathbf{150{\cdot}35}.\quad \vdash :\mathrel{.} y \in C\descf Q \mathrel{.} \supset_y \mathrel{.} R\descf y = S\descf y : \supset \mathrel{.} R\semicol Q = S\semicol Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}35{\cdot}71 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} R \upharpoonright C\descf Q = S \upharpoonright C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}27{\cdot}28 \mathrel{.} {\ast}150{\cdot}1] &amp;\quad \supset \mathrel{.} (R \upharpoonright C\descf Q)\semicol Q = (S \upharpoonright C\descf Q)\semicol Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}32] &amp;\quad \supset \mathrel{.} R\semicol Q = S\semicol Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·71, *34·27, *34·28, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition, which is the analogue of <m>{\ast}37{\cdot}69</m><!-- XREF: *37·69, Volume I, not in this book -->, is much used in
+        relation-arithmetic.
+    </p>
+    <p>
+        The following proposition is much used after we reach the theory of well-ordered
+        series, but not before (except in <xref ref="star-150-37" text="custom"><m>{\ast}150{\cdot}37</m></xref>).
+    </p>
+    <!-- Original: *150·36 -->
+    <p>
+        <md xml:id="star-150-36">
+            {\ast}\mathbf{150{\cdot}36}.\quad \vdash \mathrel{.} (S \upharpoonright \beta)\semicol Q = S\semicol(Q \fieldlim \beta)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}11 \mathrel{.} {\ast}35{\cdot}101 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash : x\, \{(S \upharpoonright \beta)\semicol Q\}\, w \mathrel{.} \equiv \mathrel{.} (\exists y, z) \mathrel{.} xSy \mathrel{.} y \in \beta \mathrel{.} yQz \mathrel{.} z \in \beta \mathrel{.} wSz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}36{\cdot}13] &amp;\qquad\qquad \equiv \mathrel{.} (\exists y, z) \mathrel{.} xSy \mathrel{.} y\, (Q \fieldlim \beta)\, z \mathrel{.} wSz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}11] &amp;\qquad\qquad \equiv \mathrel{.} x\, \{S\semicol(Q \fieldlim \beta)\}\, w : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·101, *36·13, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·361 -->
+    <p>
+        <md xml:id="star-150-361">
+            {\ast}\mathbf{150{\cdot}361}.\quad \vdash \mathrel{.} (\alpha \upharpoonleft S)\semicol Q = (S\semicol Q) \fieldlim \alpha
+            \qquad [\text{Proof as in } {\ast}150{\cdot}36]
+        </md>
+    </p>
+    <!-- Original: *150·37 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-37">
+                {\ast}\mathbf{150{\cdot}37}.\quad \vdash : S \in \mathrm{Cls} \to 1 \mathrel{.} \supset \mathrel{.} S\semicol(Q \fieldlim \beta) = (S\semicol Q) \fieldlim S\pldescf\beta
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad = (S \upharpoonright \beta)\semicol Q = \{(S\pldescf\beta) \upharpoonleft S\}\semicol Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}74{\cdot}141 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (S \upharpoonright \beta)\semicol Q = \{(S\pldescf\beta) \upharpoonleft S\}\semicol Q \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}36{\cdot}361 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *74·141, Volume I, not in this book -->
+        <!-- A speck to the left of the last line of this proof. -->
+    </p>
+    <p>
+        The above proposition is not used until we reach the theory of series.
+    </p>
+    <!-- page 305 (PDF 341) -->
+    <!-- Original: *150·38 -->
+    <p>
+        <md xml:id="star-150-38">
+            {\ast}\mathbf{150{\cdot}38}.\quad \vdash : S \in 1 \to 1 \mathrel{.} \supset \mathrel{.} S\semicol\breve{S}\semicol Q = Q \fieldlim \mathrm{D}\descf S
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \qquad\qquad \supset \vdash \mathrel{.} S\semicol\breve{S}\semicol Q = S \mid \breve{S} \mid Q \mid S \mid \breve{S} \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} {\ast}72{\cdot}59{\cdot}591 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} S\semicol\breve{S}\semicol Q
+                = (\mathrm{D}\descf S) \upharpoonleft Q \upharpoonright \mathrm{D}\descf S
+            </mrow>
+            <mrow>
+                [{\ast}36{\cdot}11] &amp;\qquad\qquad = Q \fieldlim \mathrm{D}\descf S : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *72·59, *72·591, *36·11, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition is used in dealing with the correlation of series
+        (<m>{\ast}208{\cdot}2</m><!-- XREF: *208·2, Volume III, not in this book -->).
+    </p>
+    <!-- Original: *150·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-4">
+                {\ast}\mathbf{150{\cdot}4}.\quad \vdash :\mathrel{.} S \in 1 \to \mathrm{Cls} \mathrel{.} \supset : x\, (S\semicol Q)\, y \mathrel{.} \equiv \mathrel{.}
+                (\exists z, w) \mathrel{.} x = S\descf z \mathrel{.} y = S\descf w \mathrel{.} zQw
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}150{\cdot}11 \mathrel{.} {\ast}71{\cdot}36]
+            </mrow>
+        </md>
+        <!-- XREF: *71·36, Volume I, not in this book -->
+    </p>
+    <p>
+        This proposition is fundamental in the theory of <m>S\semicol Q</m>, because in most of
+        the uses of this notion <m>S</m> is one-many. The proposition states that when <m>S</m> is
+        one-many, <m>S\semicol Q</m> is the relation between the <m>S</m>'s of terms related by <m>Q</m>. Thus
+        if <m>S</m> is the relation of wife to husband, and <m>Q</m> is the relation of brother to
+        brother, <m>S\semicol Q</m> is the relation between wives of brothers. If <m>Q</m> is a relation
+        between relations, <m>C\semicol P</m> will be the corresponding relation of their fields;
+        and so on.
+    </p>
+    <!-- Original: *150·41 -->
+    <p>
+        <md xml:id="star-150-41">
+            {\ast}\mathbf{150{\cdot}41}.\quad \vdash :\mathrel{.} S \in \mathrm{Cls} \to 1 \mathrel{.} \supset : x\, (S\semicol Q)\, y \mathrel{.} \equiv \mathrel{.}
+            (\breve{S}\descf x)\, Q\, (\breve{S}\descf y) \qquad [{\ast}150{\cdot}11 \mathrel{.} {\ast}71{\cdot}331]
+        </md>
+        <!-- XREF: *71·331, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·42 -->
+    <p>
+        <md xml:id="star-150-42">
+            {\ast}\mathbf{150{\cdot}42}.\quad \vdash \mathrel{.} S\semicol\dot{\Lambda} = \dot{\Lambda} \qquad [{\ast}150{\cdot}1 \mathrel{.} {\ast}34{\cdot}32]
+        </md>
+        <!-- XREF: *34·32, Volume I, not in this book -->
+    </p>
+    <p>
+        The following propositions, down to <xref ref="star-150-56" text="custom"><m>{\ast}150{\cdot}56</m></xref>, are, with the exception of
+        <xref ref="star-150-52" text="custom"><m>{\ast}150{\cdot}52</m></xref><mdash/><xref ref="star-150-535" text="custom"><m>{\cdot}535</m></xref>,
+        all illustrations of
+        <xref ref="star-150-4" text="custom"><m>{\ast}150{\cdot}4</m></xref><xref ref="star-150-41" text="custom"><m>{\cdot}41</m></xref>.
+        <!-- The point of "*150·52" is not printed here (the page shows "*150 52"). -->
+    </p>
+    <!-- Original: *150·5 -->
+    <p>
+        <md xml:id="star-150-5">
+            {\ast}\mathbf{150{\cdot}5}.\quad \vdash : \alpha\, (\overrightarrow{R}\semicol P)\, \beta \mathrel{.} \equiv \mathrel{.} (\exists x, y) \mathrel{.}
+            \alpha = \overrightarrow{R}\descf x \mathrel{.} \beta = \overrightarrow{R}\descf y \mathrel{.} xPy
+        </md>
+    </p>
+    <!-- Original: *150·51 -->
+    <p>
+        <md xml:id="star-150-51">
+            {\ast}\mathbf{150{\cdot}51}.\quad \vdash : \alpha\, (\mathrm{D}\semicol R)\, \beta \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.}
+            \alpha = \mathrm{D}\descf P \mathrel{.} \beta = \mathrm{D}\descf Q \mathrel{.} PRQ
+        </md>
+    </p>
+    <!-- Original: *150·511 -->
+    <p>
+        <md xml:id="star-150-511">
+            {\ast}\mathbf{150{\cdot}511}.\quad \vdash : \alpha\, (\convdom\semicol R)\, \beta \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.}
+            \alpha = \convdom\descf P \mathrel{.} \beta = \convdom\descf Q \mathrel{.} PRQ
+        </md>
+    </p>
+    <!-- Original: *150·512 -->
+    <p>
+        <md xml:id="star-150-512">
+            {\ast}\mathbf{150{\cdot}512}.\quad \vdash : \alpha\, (C\semicol R)\, \beta \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.}
+            \alpha = C\descf R \mathrel{.} \beta = C\descf Q \mathrel{.} PRQ
+        </md>
+        <!-- "α = C‘R": the page prints R, where *150·51 and *150·511 have P (zoomed at 600 dpi); kept as printed. -->
+    </p>
+    <!-- Original: *150·52 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-52">
+                {\ast}\mathbf{150{\cdot}52}.\quad \vdash : x\, (F\semicol R)\, y \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.}
+                x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} PRQ
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}150{\cdot}11 \mathrel{.} {\ast}33{\cdot}51]
+            </mrow>
+        </md>
+        <!-- XREF: *33·51, Volume I, not in this book -->
+    </p>
+    <p>
+        <m>F\semicol R</m> is a relation which plays a great part in relation-arithmetic.
+    </p>
+    <!-- Original: *150·53 -->
+    <p>
+        <md xml:id="star-150-53">
+            {\ast}\mathbf{150{\cdot}53}.\quad \vdash \mathrel{.} I\semicol P = P \qquad [{\ast}50{\cdot}4]
+        </md>
+        <!-- XREF: *50·4, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·531 -->
+    <p>
+        <md xml:id="star-150-531">
+            {\ast}\mathbf{150{\cdot}531}.\quad \vdash \mathrel{.} P\semicol I = P \mid \breve{P} \qquad [{\ast}50{\cdot}4]
+        </md>
+        <!-- The point of "*50·4" is broken here and in *150·532 (the page shows "*50 4"). -->
+        <!-- XREF: *50·4, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·532 -->
+    <p>
+        <md xml:id="star-150-532">
+            {\ast}\mathbf{150{\cdot}532}.\quad \vdash \mathrel{.} P\semicol I\semicol Q = P\semicol Q \qquad [{\ast}150{\cdot}13 \mathrel{.} {\ast}50{\cdot}4]
+        </md>
+        <!-- XREF: *50·4, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·534 -->
+    <p>
+        <md xml:id="star-150-534">
+            {\ast}\mathbf{150{\cdot}534}.\quad \vdash \mathrel{.} (I \upharpoonright C\descf P)\semicol P = P \qquad [{\ast}150{\cdot}53{\cdot}32]
+        </md>
+        <!-- A speck over the 3 of "·32". -->
+    </p>
+    <!-- Original: *150·535 -->
+    <p>
+        <md xml:id="star-150-535">
+            {\ast}\mathbf{150{\cdot}535}.\quad \vdash : C\descf P \subset \alpha \mathrel{.} \supset \mathrel{.} (I \upharpoonright \alpha)\semicol P = P \qquad [{\ast}150{\cdot}53{\cdot}33]
+        </md>
+    </p>
+    <!-- Original: *150·54 -->
+    <p>
+        <md xml:id="star-150-54">
+            {\ast}\mathbf{150{\cdot}54}.\quad \vdash : \alpha\, (\iota\semicol R)\, \beta \mathrel{.} \equiv \mathrel{.} (\breve{\iota}\descf\alpha)\, R\, (\breve{\iota}\descf\beta)
+        </md>
+    </p>
+    <!-- Original: *150·541 -->
+    <p>
+        <md xml:id="star-150-541">
+            {\ast}\mathbf{150{\cdot}541}.\quad \vdash : x\, (\breve{\iota}\semicol R)\, y \mathrel{.} \equiv \mathrel{.} (\iota\descf x)\, R\, (\iota\descf y)
+        </md>
+    </p>
+    <!-- Original: *150·55 -->
+    <p>
+        <md xml:id="star-150-55">
+            {\ast}\mathbf{150{\cdot}55}.\quad \vdash : Q\, ({\downarrow}\, z\semicol P)\, R \mathrel{.} \equiv \mathrel{.} (\exists u, v) \mathrel{.}
+            Q = u \downarrow z \mathrel{.} R = v \downarrow z \mathrel{.} uPv
+        </md>
+    </p>
+    <!-- page 306 (PDF 342) -->
+    <!-- Original: *150·56 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-56">
+                {\ast}\mathbf{150{\cdot}56}.\quad \vdash : M\, (S{\dagger}\semicol Q)\, N \mathrel{.} \equiv \mathrel{.} (\exists X, Y) \mathrel{.} XQY \mathrel{.} M = S\semicol X \mathrel{.} N = S\semicol Y
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}150{\cdot}4{\cdot}15{\cdot}1]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *150·6 -->
+    <p>
+        <md xml:id="star-150-6">
+            {\ast}\mathbf{150{\cdot}6}.\quad \vdash \mathrel{.} P \fsignsc y = \fsign y \semicol P \qquad [({\ast}150{\cdot}03)]
+        </md>
+        <!-- The point of "*150·6" is not printed (the page shows "*150 6"). -->
+    </p>
+    <!-- Original: *150·601 -->
+    <p>
+        <md xml:id="star-150-601">
+            {\ast}\mathbf{150{\cdot}601}.\quad \vdash \mathrel{.} P \fsignsc \in 1 \to \mathrm{Cls} \qquad [{\ast}150{\cdot}6 \mathrel{.} {\ast}14{\cdot}21 \mathrel{.} {\ast}71{\cdot}166]
+        </md>
+        <!-- XREF: *14·21, *71·166, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·61 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-61">
+                {\ast}\mathbf{150{\cdot}61}.\quad \vdash : z\, (P \fsignsc y)\, w \mathrel{.} \equiv \mathrel{.} (\exists u, v) \mathrel{.} z = u \fsign y \mathrel{.} w = v \fsign y \mathrel{.} uPv
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}150{\cdot}11 \mathrel{.} {\ast}38{\cdot}101 \mathrel{.} {\ast}150{\cdot}6]
+            </mrow>
+        </md>
+        <!-- XREF: *38·101, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·62 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-62">
+                {\ast}\mathbf{150{\cdot}62}.\quad \vdash : R\, (P \fsignsc \semicol Q)\, S \mathrel{.} \equiv \mathrel{.} (\exists z, w) \mathrel{.} R = \fsign z \semicol P \mathrel{.} S = \fsign w \semicol P \mathrel{.} zQw
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}150{\cdot}4{\cdot}601{\cdot}6]
+            </mrow>
+        </md>
+        <!-- The last point of the citation is not printed (the page shows "*150·4·601 6"). -->
+    </p>
+    <p>
+        Relations of the form <m>P \fsignsc \semicol Q</m> are frequently useful in relation-arithmetic,
+        especially in the particular case of <m>P \dnsc \semicol Q</m>, which takes the place taken by
+        <m>\alpha \dnarr \pldescf\beta</m> in cardinal arithmetic. Relations of the form <m>P \dnsc \semicol Q</m> will be considered
+        in <xref ref="star-165" text="custom"><m>{\ast}165</m></xref>.
+    </p>
+    <p>
+        The following propositions are chiefly concerned with correlations of
+        couples. They are of great utility in relation-arithmetic.
+        <xref ref="star-150-71" text="custom"><m>{\ast}150{\cdot}71</m></xref>, in
+        particular, is fundamental.
+        <!-- A speck below "relation-arithmetic" in this paragraph. -->
+    </p>
+    <!-- Original: *150·7 -->
+    <p>
+        <md xml:id="star-150-7">
+            {\ast}\mathbf{150{\cdot}7}.\quad \vdash \mathrel{.} S\semicol(z \downarrow w) = \overrightarrow{S}\descf z \uparrow \overrightarrow{S}\descf w \qquad [{\ast}55{\cdot}6]
+        </md>
+        <!-- XREF: *55·6, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·71 -->
+    <p>
+        <md xml:id="star-150-71">
+            {\ast}\mathbf{150{\cdot}71}.\quad \vdash : S \in 1 \to \mathrm{Cls} \mathrel{.} z, w \in \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            S\semicol(z \downarrow w) = (S\descf z) \downarrow (S\descf w) \qquad [{\ast}55{\cdot}61]
+        </md>
+        <!-- XREF: *55·61, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·72 -->
+    <p>
+        <md xml:id="star-150-72">
+            {\ast}\mathbf{150{\cdot}72}.\quad \vdash : z \neq w \mathrel{.} S = x \downarrow z \dot{\cup} y \downarrow w \mathrel{.} \supset \mathrel{.} S\semicol(z \downarrow w) = x \downarrow y
+            \qquad [{\ast}55{\cdot}62{\cdot}61]
+        </md>
+        <!-- "≠" is printed as "=" with a stroke. -->
+        <!-- XREF: *55·62, *55·61, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·73 -->
+    <p>
+        <md xml:id="star-150-73">
+            {\ast}\mathbf{150{\cdot}73}.\quad \vdash \mathrel{.} S\semicol(\alpha \uparrow \beta) = S\pldescf\alpha \uparrow S\pldescf\beta
+            \qquad \left[{\ast}37{\cdot}82 \frac{S, \breve{S}}{R, S}\right]
+        </md>
+        <!-- The point of "*150·73" is not printed (the page shows "*150 73"). -->
+        <!-- XREF: *37·82, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·74 -->
+    <p>
+        <md xml:id="star-150-74">
+            {\ast}\mathbf{150{\cdot}74}.\quad \vdash \mathrel{.} (S \dot{\cup} T)\semicol Q = S\semicol Q \dot{\cup} T\semicol Q \dot{\cup} S \mid Q \mid \breve{T} \dot{\cup} T \mid Q \mid \breve{S}
+            \qquad [{\ast}150{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *150·75 -->
+    <p>
+        <md xml:id="star-150-75">
+            {\ast}\mathbf{150{\cdot}75}.\quad \vdash : {\sim}(yQy) \mathrel{.} \supset \mathrel{.} (S \dot{\cup} x \downarrow y)\semicol Q = S\semicol Q \dot{\cup}
+            S\pldescf\overrightarrow{Q}\descf y \uparrow \iota\descf x \dot{\cup} \iota\descf x \uparrow S\pldescf\overleftarrow{Q}\descf y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (x \downarrow y)\semicol Q = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}74] &amp;\qquad\qquad \supset \mathrel{.} (S \dot{\cup} x \downarrow y)\semicol Q = S\semicol Q \dot{\cup} S \mid Q \mid y \downarrow x \dot{\cup} x \downarrow y \mid Q \mid \breve{S}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}57{\cdot}571] &amp;\qquad\qquad = S\semicol Q \dot{\cup} S\pldescf\overrightarrow{Q}\descf y \uparrow \iota\descf x \dot{\cup} \iota\descf x \uparrow S\pldescf\overleftarrow{Q}\descf y
+                : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·57, *55·571, Volume I, not in this book -->
+    </p>
+    <p>
+        The four following propositions belong to the subject of <m>{\ast}92</m><!-- XREF: *92, Volume I, not in this book -->, but could
+        not be given in that number owing to the fact that they involve the notations
+        of <m>{\ast}150</m>. They are required for proving that, if <m>S</m> is a correlator of <m>P</m> and <m>Q</m>,
+        it is also a correlator of <m>P_{\mathrm{po}}</m> and <m>Q_{\mathrm{po}}</m>
+        (<m>{\ast}151{\cdot}45</m><!-- XREF: star-151, *151·45 -->), and for one of the fundamental
+        propositions in the ordinal theory of progressions
+        (<m>{\ast}263{\cdot}17</m><!-- XREF: *263·17, Volume III, not in this book -->).
+    </p>
+    <!-- Original: *150·8 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-8">
+                {\ast}\mathbf{150{\cdot}8}.\quad \vdash :\mathrel{.} S \in \mathrm{Cls} \to 1 : \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \vee \mathrel{.}
+                \convdom\descf Q \subset \convdom\descf S : P \in \mathrm{Pot}\descf Q : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad S\semicol P \in \mathrm{Pot}\descf(S\semicol Q) \mathrel{.} (S\semicol P) \mid (S\semicol Q) = S\semicol(P \mid Q)
+            </mrow>
+        </md>
+        <!-- The point of "*150·8" is not printed (the page shows "*150 8"). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}91{\cdot}351 \mathrel{.} &amp; \supset \vdash \mathrel{.} S\semicol Q \in \mathrm{Pot}\descf(S\semicol Q) \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} &amp; \supset \vdash \mathrel{.} (S\semicol P) \mid (S\semicol Q) = S \mid P \mid \breve{S} \mid S \mid Q \mid \breve{S} \tag{2}
+            </mrow>
+            <!-- page 307 (PDF 343) -->
+            <mrow>
+                \vdash \mathrel{.} (2) \mathrel{.} {\ast}71{\cdot}191 \mathrel{.} &amp; \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (S\semicol P) \mid (S\semicol Q)
+                = S \mid P \mid I \upharpoonright \convdom\descf S \mid Q \mid \breve{S} \tag{3}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}50{\cdot}63 \mathrel{.} &amp; \supset \vdash : \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+                I \upharpoonright \convdom\descf S \mid Q = Q \tag{4}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}50{\cdot}62 \mathrel{.} {\ast}91{\cdot}271 \mathrel{.} &amp; \supset \vdash : P \in \mathrm{Pot}\descf Q \mathrel{.}
+                \convdom\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.} P \mid I \upharpoonright \convdom\descf S = P \tag{5}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} &amp; \supset \vdash : \mathrm{Hp} \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} \supset \mathrel{.}
+                (S\semicol P) \mid (S\semicol Q) = S \mid P \mid Q \mid \breve{S}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp; \qquad\qquad\qquad\qquad = S\semicol(P \mid Q) \tag{6}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}91{\cdot}282 \mathrel{.} &amp; \supset \vdash : S\semicol P \in \mathrm{Pot}\descf S\semicol Q \mathrel{.} \supset \mathrel{.}
+                (S\semicol P) \mid (S\semicol Q) \in \mathrm{Pot}\descf S\semicol Q \tag{7}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} &amp; \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} \supset :
+                S\semicol P \in \mathrm{Pot}\descf S\semicol Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad S\semicol(P \mid Q) \in \mathrm{Pot}\descf S\semicol Q \tag{8}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} (8) \mathrel{.} {\ast}91{\cdot}373 \frac{S\semicol P \in \mathrm{Pot}\descf S\semicol Q}{\phi P} \mathrel{.} \supset &amp;
+            </mrow>
+            <mrow>
+                \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : P \in \mathrm{Pot}\descf Q \mathrel{.} \supset_P \mathrel{.} S\semicol P \in \mathrm{Pot}\descf(S\semicol Q) &amp; \tag{9}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (6) \mathrel{.} (9) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop} &amp;
+            </mrow>
+        </md>
+        <!-- XREF: *91·351, *71·191, *50·63, *50·62, *91·271, *91·282, *91·373, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·81 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-81">
+                {\ast}\mathbf{150{\cdot}81}.\quad \vdash :\mathrel{.} S \in \mathrm{Cls} \to 1 : \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \vee \mathrel{.}
+                \convdom\descf Q \subset \convdom\descf S : T \in \mathrm{Pot}\descf S\semicol Q : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad (\exists P) \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} T = S\semicol P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}91{\cdot}351 \mathrel{.} \supset \vdash \mathrel{.} (\exists P) \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} S\semicol Q = S\semicol P \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}8 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} T = S\semicol P \mathrel{.} \supset \mathrel{.}
+                T \mid (S\semicol Q) = S\semicol(P \mid Q) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}282] &amp;\qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists R) \mathrel{.} R \in \mathrm{Pot}\descf Q \mathrel{.} T \mid (S\semicol Q) = S\semicol R \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (2) \mathrel{.} {\ast}10{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (\exists P) \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} T = S\semicol P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad\qquad (\exists R) \mathrel{.} R \in \mathrm{Pot}\descf Q \mathrel{.} T \mid (S\semicol Q) = S\semicol R \tag{3}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} {\ast}91{\cdot}171
+                \frac{S\semicol Q,\ T,\ (\exists P) \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} T = S\semicol P}{R,\ S,\ \phi T} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash : \mathrm{Hp} \mathrel{.} T \in \mathrm{Pot}\descf S\semicol Q \mathrel{.} \supset \mathrel{.} (\exists P) \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} T = S\semicol P
+                : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·351, *91·282, *10·23, *91·171, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·82 -->
+    <p>
+        <md xml:id="star-150-82">
+            {\ast}\mathbf{150{\cdot}82}.\quad \vdash :\mathrel{.} S \in \mathrm{Cls} \to 1 : \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \vee \mathrel{.}
+            \convdom\descf Q \subset \convdom\descf S : \supset \mathrel{.} \mathrm{Pot}\descf S\semicol Q = S{\dagger}\pldescf\mathrm{Pot}\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}8{\cdot}81 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Pot}\descf S\semicol Q = \hat{T}\, \{(\exists P) \mathrel{.} P \in \mathrm{Pot}\descf Q \mathrel{.} T = S\semicol P\}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp;\qquad\qquad = S{\dagger}\pldescf\mathrm{Pot}\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *150·83 -->
+    <p>
+        <md xml:id="star-150-83">
+            {\ast}\mathbf{150{\cdot}83}.\quad \vdash :\mathrel{.} S \in \mathrm{Cls} \to 1 : \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \vee \mathrel{.}
+            \convdom\descf Q \subset \convdom\descf S : \supset \mathrel{.} (S\semicol Q)_{\mathrm{po}} = S\semicol Q_{\mathrm{po}}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}82 \mathrel{.} ({\ast}91{\cdot}05) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (S\semicol Q)_{\mathrm{po}} = \dot{s}\descf S{\dagger}\pldescf\mathrm{Pot}\descf Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}16 \mathrel{.} ({\ast}91{\cdot}05)] &amp;\qquad\qquad = S\semicol Q_{\mathrm{po}} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·05, Volume I, not in this book -->
+    </p>
+    <p>
+        The following propositions, down to <xref ref="star-150-94" text="custom"><m>{\ast}150{\cdot}94</m></xref> inclusive, resume the subject
+        of the relation <m>S{\dagger}</m>, which has already been treated in
+        <xref ref="star-150-14" text="custom"><m>{\ast}150{\cdot}14</m></xref><mdash/><xref ref="star-150-171" text="custom"><m>{\cdot}171</m></xref>.
+    </p>
+    <!-- Original: *150·9 -->
+    <p>
+        <md xml:id="star-150-9">
+            {\ast}\mathbf{150{\cdot}9}.\quad \vdash \mathrel{.} (I{\dagger})\semicol Q = Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}56 \mathrel{.} \supset \vdash : M\, (I{\dagger}\semicol Q)\, N \mathrel{.} \equiv \mathrel{.} (\exists X, Y) \mathrel{.} XQY \mathrel{.}
+                M = I\semicol X \mathrel{.} N = I\semicol Y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}53] &amp;\qquad\qquad \equiv \mathrel{.} (\exists X, Y) \mathrel{.} XQY \mathrel{.} M = X \mathrel{.} N = Y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp;\qquad\qquad \equiv \mathrel{.} MQY : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "≡ . MQY": the page prints Y, not N, on the last line (zoomed at 600 dpi); kept as printed. -->
+        <!-- XREF: *13·22, Volume I, not in this book -->
+    </p>
+    <!-- page 308 (PDF 344) -->
+    <p>
+        The following propositions lead up to
+        <xref ref="star-150-931" text="custom"><m>{\ast}150{\cdot}931</m></xref><xref ref="star-150-94" text="custom"><m>{\cdot}94</m></xref>,
+        which are used in the
+        theory of double ordinal similarity (<m>{\ast}164{\cdot}3{\cdot}21</m><!-- XREF: star-164, *164·3 and *164·21 -->).
+    </p>
+    <!-- Original: *150·91 -->
+    <p>
+        <md xml:id="star-150-91">
+            {\ast}\mathbf{150{\cdot}91}.\quad \vdash : s\descf C\pldescf C\descf Q \subset \alpha \mathrel{.} \supset \mathrel{.} (I \upharpoonright \alpha){\dagger}\semicol Q = Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}535 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : X \in C\descf Q \mathrel{.} \supset \mathrel{.}
+                (I \upharpoonright \alpha)\semicol X = X \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}56 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad M\, \{(I \upharpoonright \alpha){\dagger}\semicol Q\}\, N \mathrel{.} \equiv \mathrel{.} (\exists X, Y) \mathrel{.} XQY \mathrel{.} M = X \mathrel{.} N = Y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp;\qquad\qquad\qquad\qquad \equiv \mathrel{.} MQN :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·22, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·92 -->
+    <p>
+        <md xml:id="star-150-92">
+            {\ast}\mathbf{150{\cdot}92}.\quad \vdash : S \in \mathrm{Cls} \to 1 \mathrel{.} s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            \breve{S}{\dagger}\semicol S{\dagger}\semicol Q = Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}13{\cdot}14 \mathrel{.} \quad \supset \vdash \mathrel{.} \breve{S}{\dagger}\semicol S{\dagger}\semicol Q = (\breve{S} \mid S){\dagger}\semicol Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} {\ast}71{\cdot}191 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \breve{S}{\dagger}\semicol S{\dagger}\semicol Q
+                = (I \upharpoonright \convdom\descf S){\dagger}\semicol Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}91] &amp;\qquad\qquad\qquad\qquad = Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·191, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·921 -->
+    <p>
+        <md xml:id="star-150-921">
+            {\ast}\mathbf{150{\cdot}921}.\quad \vdash : S \in 1 \to \mathrm{Cls} \mathrel{.} s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.} \supset \mathrel{.}
+            S{\dagger}\semicol\breve{S}{\dagger}\semicol P = P
+        </md>
+    </p>
+    <!-- Original: *150·93 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-93">
+                {\ast}\mathbf{150{\cdot}93}.\quad \vdash :\mathrel{.} S \in 1 \to 1 \mathrel{.} s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.}
+                s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad P = S{\dagger}\semicol Q \mathrel{.} \equiv \mathrel{.} Q = \breve{S}{\dagger}\semicol P \qquad [{\ast}150{\cdot}92{\cdot}921]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *150·931 -->
+    <p>
+        <md xml:id="star-150-931">
+            {\ast}\mathbf{150{\cdot}931}.\quad \vdash : s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            C\pldescf C\descf S{\dagger}\semicol Q = S\ \pldescf C\pldescf C\descf Q
+        </md>
+        <!-- "S ‘‘C‘‘C‘Q": the page prints a gap between S and the double inverted comma and no subscript -->
+        <!-- there (zoomed at 600 dpi); line (2) of the proof has S_ε‘‘C‘‘C‘Q.  Kept as printed; see the notes. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \quad \supset \vdash \mathrel{.} C\descf S{\dagger}\semicol Q = S{\dagger}\pldescf C\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}22{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M \in C\descf Q \mathrel{.} \supset \mathrel{.}
+                C\descf S{\dagger}\descf M = S\pldescf C\descf M :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}68{\cdot}11] &amp;\qquad\qquad \supset : C\pldescf S{\dagger}\pldescf C\descf Q = S_{\epsilon}\pldescf C\pldescf C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·68, *37·11, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·932 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-932">
+                {\ast}\mathbf{150{\cdot}932}.\quad \vdash : s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+                s\descf C\pldescf C\descf S{\dagger}\semicol Q = S\pldescf s\descf C\pldescf C\descf Q
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}150{\cdot}931 \mathrel{.} {\ast}37{\cdot}11 \mathrel{.} {\ast}40{\cdot}38]
+            </mrow>
+        </md>
+        <!-- XREF: *37·11, *40·38, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·933 -->
+    <p>
+        <md xml:id="star-150-933">
+            {\ast}\mathbf{150{\cdot}933}.\quad \vdash : s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            s\descf C\pldescf C\descf S{\dagger}\semicol Q \subset \mathrm{D}\descf S \qquad [{\ast}150{\cdot}932 \mathrel{.} {\ast}37{\cdot}15]
+        </md>
+        <!-- XREF: *37·15, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·94 -->
+    <p>
+        <md>
+            <mrow xml:id="star-150-94">
+                {\ast}\mathbf{150{\cdot}94}.\quad \vdash :\mathrel{.} S \in 1 \to 1 \mathrel{.} \supset : s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.}
+                P = S{\dagger}\semicol Q \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.} Q = \breve{S}{\dagger}\semicol P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}150{\cdot}933 \mathrel{.} \quad \supset \vdash : s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} P = S{\dagger}\semicol Q \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.} s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} P = S{\dagger}\semicol Q \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}150{\cdot}933 \frac{\breve{S}}{S} \mathrel{.} \supset \vdash : s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.} Q = \breve{S}{\dagger}\semicol P \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.} s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} Q = \breve{S}{\dagger}\semicol P \tag{2}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}150{\cdot}93 \mathrel{.} {\ast}5{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                \vdash :\mathrel{.} S \in 1 \to 1 \mathrel{.} \supset : s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.} s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.}
+                P = S{\dagger}\semicol Q \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad s\descf C\pldescf C\descf P \subset \mathrm{D}\descf S \mathrel{.} s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} Q = \breve{S}{\dagger}\semicol P \tag{3}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *5·32, Volume I, not in this book -->
+        <!-- A speck to the right of the last line of this proof. -->
+    </p>
+    <p>
+        The above proposition is the analogue of <m>{\ast}74{\cdot}61</m><!-- XREF: *74·61, Volume I, not in this book -->, which (with a few trivial
+        transformations) may be written
+        <md>
+            \vdash :\mathrel{.} S \in 1 \to 1 \mathrel{.} \supset : s\descf\lambda \subset \convdom\descf S \mathrel{.} \kappa = S_{\epsilon}\pldescf\lambda \mathrel{.} \equiv \mathrel{.}
+            s\descf\kappa \subset \mathrm{D}\descf S \mathrel{.} \lambda = (\breve{S})_{\epsilon}\pldescf\kappa.
+        </md>
+    </p>
+    <!-- page 309 (PDF 345) -->
+    <p>
+        In obtaining ordinal analogues of such propositions, <m>S_{\epsilon}</m> will be replaced by
+        <m>S{\dagger}</m>, and the two inverted commas will be replaced by the semi-colon; a class
+        of classes <m>\kappa</m> will be replaced, in most of its occurrences, by a relation of
+        relations <m>P</m>, but will sometimes be replaced by <m>C\pldescf C\descf P</m>.
+    </p>
+    <p>
+        The above proposition (<xref ref="star-150-94" text="custom"><m>{\ast}150{\cdot}94</m></xref>) is used in proving that the converse of a
+        double correlator of <m>P</m> and <m>Q</m> is a double correlator of <m>Q</m> and <m>P</m>
+        (<m>{\ast}164{\cdot}21</m><!-- XREF: star-164, *164·21 -->).
+        The corresponding cardinal proposition (<m>{\ast}111{\cdot}131</m><!-- XREF: star-111, *111·131 -->)
+        uses <m>{\ast}74{\cdot}6</m><!-- XREF: *74·6, Volume I, not in this book -->, which is
+        practically the same proposition as <m>{\ast}74{\cdot}61</m><!-- XREF: *74·61, Volume I, not in this book -->,
+        which is the analogue of <xref ref="star-150-94" text="custom"><m>{\ast}150{\cdot}94</m></xref>.
+    </p>
+    <!-- Original: *150·95 -->
+    <p>
+        <md xml:id="star-150-95">
+            {\ast}\mathbf{150{\cdot}95}.\quad \vdash : C\descf R \subset \mathrm{Cl}\descf\alpha \mathrel{.} \supset \mathrel{.} (S \upharpoonright \alpha)_{\epsilon}\semicol R = S\semicol R
+        </md>
+        <!-- "= S;R": the page shows no subscript ε on this S (zoomed at 600 dpi), though line (1) of the proof -->
+        <!-- ends "= S_ε‘β"; kept as printed; see the notes. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}37{\cdot}421 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \beta \in C\descf R \mathrel{.} \supset \mathrel{.}
+                (S \upharpoonright \alpha)\pldescf\beta = S\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}11] &amp;\qquad\qquad\qquad\qquad \supset \mathrel{.} (S \upharpoonright \alpha)_{\epsilon}\descf\beta = S_{\epsilon}\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}35 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·421, *37·11, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition is used in the theory of <q>first differences</q>
+        (<m>{\ast}170{\cdot}41</m><!-- XREF: star-170, *170·41 -->).
+    </p>
+    <!-- Original: *150·96 -->
+    <p>
+        <md xml:id="star-150-96">
+            {\ast}\mathbf{150{\cdot}96}.\quad \vdash : \convdom\descf\dot{s}\descf\lambda \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\semicol(T \parallel \breve{S}) \upharpoonright \lambda = T_{\epsilon} \upharpoonright \mathrm{D}\pldescf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}51 \mathrel{.} \supset \vdash : \alpha\, \{\mathrm{D}\semicol(T \parallel \breve{S}) \upharpoonright \lambda\}\, \beta \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad (\exists M, N) \mathrel{.} N \in \lambda \mathrel{.} M = T \mid N \mid \breve{S} \mathrel{.} \alpha = \mathrm{D}\descf M \mathrel{.} \beta = \mathrm{D}\descf N \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}41{\cdot}13 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : N \in \lambda \mathrel{.} \supset \mathrel{.} \convdom\descf N \subset \convdom\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}321] &amp;\qquad\qquad \supset \mathrel{.} \mathrm{D}\descf(N \mid \breve{S}) = \mathrm{D}\descf N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}32] &amp;\qquad\qquad \supset \mathrel{.} \mathrm{D}\descf(T \mid N \mid \breve{S}) = T\pldescf\mathrm{D}\descf N \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}37{\cdot}6 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \alpha\, \{\mathrm{D}\semicol(T \parallel \breve{S}) \upharpoonright \lambda\}\, \beta \mathrel{.} \equiv \mathrel{.}
+                \beta \in \mathrm{D}\pldescf\lambda \mathrel{.} \alpha = T\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}101] &amp;\qquad\qquad \equiv \mathrel{.} \alpha\, (T_{\epsilon} \upharpoonright \mathrm{D}\pldescf\lambda)\, \beta :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *41·13, *37·321, *37·32, *37·6, *37·101, Volume I, not in this book -->
+    </p>
+    <!-- Original: *150·961 -->
+    <p>
+        <md xml:id="star-150-961">
+            {\ast}\mathbf{150{\cdot}961}.\quad \vdash \mathrel{.} \dot{s}\semicol(U \parallel \breve{W})_{\epsilon} \upharpoonright \lambda = (U \parallel \breve{W}) \upharpoonright \dot{s}\pldescf\lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}150{\cdot}4 \mathrel{.} \supset \vdash : R\, \{\dot{s}\semicol(U \parallel \breve{W})_{\epsilon} \upharpoonright \lambda\}\, S \mathrel{.} \equiv \mathrel{.}
+                (\exists \beta) \mathrel{.} \beta \in \lambda \mathrel{.} S = \dot{s}\descf\beta \mathrel{.} R = \dot{s}\descf(U \parallel \breve{W})\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}43{\cdot}43] &amp;\qquad\qquad \equiv \mathrel{.} (\exists \beta) \mathrel{.} \beta \in \lambda \mathrel{.} S = \dot{s}\descf\beta \mathrel{.}
+                R = (U \parallel \breve{W})\descf\dot{s}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193 \mathrel{.} {\ast}37{\cdot}6] &amp;\qquad\qquad = \mathrel{.} S \in \dot{s}\pldescf\lambda \mathrel{.} R = (U \parallel \breve{W})\descf S : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The last line begins with a two-bar "=" where the lines above have "≡" (zoomed at 600 dpi); kept as printed. -->
+        <!-- XREF: *43·43, *13·193, *37·6, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition is used in the theory of ordinal exponentiation
+        (<m>{\ast}176{\cdot}21</m><!-- XREF: star-176, *176·21 -->).
     </p>
 </chapter>
