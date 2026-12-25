@@ -1,0 +1,25 @@
+entry: part3-section-a
+decisions:
+  - pdf_page: 43
+    pdf_pages: [43, 45, 46]
+    where: "every \\sim in the entry (displays on PDF 43, inline and displays on PDF 43, 45, 46)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints a plain tilde ~ (negation, as in '~(∃γ)' and 'Λ ~ε NC^α(α)'); \\sim is its standard and only reading. The sign is unambiguous, so no new rule is needed to settle this entry (a maintainer may still add a conventions line for ~ if wanted)."
+  - pdf_page: 45
+    where: "paragraph 'Let us recur in illustration', 'This leads to' before the display N^1c‘Indiv = 1 . N^2c‘Indiv = 1 etc."
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "Zoomed at 300 dpi: the first letter is a c-shaped stroke with a small tick at the top, a t with broken type rather than a different sort. The reading 'to' is the only sensible one and does not change the sense, and the existing comment already records what the page shows, as the standing rule for faint or broken marks asks."
+  - pdf_page: 48
+    where: "the two quoted displays “⊢ . α ∈ Nc‘α” and “∃ ! Nc‘α.”"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The quotation marks are printed around displayed formulas. A q element cannot stand inside md, and turning the displays into inline mathematics in a centred paragraph would set displays inline against the page. The text characters inside the display, with the explaining comment, are the faithful choice."
+summary: "Three findings, all rejected on the page: the ~ is a plain negation tilde (\\sim), the broken 't' of 'to' on PDF 45 is already kept as 'to' with a comment, and the quotation marks around the two displays on PDF 48 cannot be q inside md. The transcription is unchanged."
