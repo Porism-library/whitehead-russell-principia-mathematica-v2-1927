@@ -1,0 +1,38 @@
+entry: star-206
+decisions:
+  - pdf_page: 596
+    where: "Summary, after (*206·174): 'whose predecessors are identical', and 'are the members' below"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the e of 'are' is broken type and looks like a c; the word is certainly 'are' and nothing in the sense depends on it, so the transcription stays as it is"
+  - pdf_page: 598
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "the sign is the tilde ~ of negation, as in ~(zPy) and ~(prec_P‘γ = seq_P‘γ); {\\sim} is the right transcription and is used the same way in 45 entries of the book. conventions.md does not name it, and a maintainer may want to add the rule, but nothing here needs to change"
+  - pdf_page: 599
+    where: "*206·142, reference bracket at the end of the line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "the page closes '[*40·61 . *206·141' with a brace; the transcription had silently set ']'. Now kept as printed (\\}) with a comment noting the misprint"
+  - pdf_page: 608
+    where: "*206·551, 'Dem' heading"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "'Dem' is printed without its point; the transcription had supplied it. Now kept as printed, and the comment says so"
+  - pdf_page: 610
+    where: "*206·732, Dem., first line"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: added
+    note: "at 300 dpi the page shows 'seq_P‘γ = →B‘P' with no arrow over seq; the transcription had added one. Arrow removed, with a comment noting that it is probably a misprint (the next line has →seq)"
+summary: "Five findings settled on the scan: three silent corrections of the page undone (an arrow added over seq in *206·732, a closing brace in *206·142 turned into a bracket, a missing point after 'Dem' in *206·551), each misprint now kept as printed with a comment. The damaged 'are' on page 596 and the tilde for negation (\\sim) were already right."
