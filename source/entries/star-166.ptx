@@ -2,7 +2,943 @@
 <!-- Original: *166. The product of two relations -->
 <chapter xml:id="star-166" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The product of two relations</title>
+    <!-- page 384 (PDF 420) -->
+    <!-- The heading is printed "*166. THE PRODUCT OF TWO RELATIONS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-166-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- \ddown is the arrow with ditto marks beneath (P ↓„ ;Q), \relsum the sum of two relations -->
+    <!-- of *160, \plusrarr and \pluslarr the addition of a term of *161, as in the entries before. -->
+
+    <paragraphs xml:id="star-166-summary">
+        <title>Summary of <m>{\ast}166</m></title>
+        <p>
+            The product <m>Q \times P</m> is defined as <m>\Sigma\descf P \ddown \rsemi Q</m>. This is a relation which has
+            for its field all the couples that can be formed by choosing the referent in
+            <m>C\descf P</m> and the relatum in <m>C\descf Q</m>. These couples are arranged by <m>Q \times P</m> on the
+            following principle: If the relatum of the one couple has the relation <m>Q</m> to
+            the relatum of the other, we put the one before the other, and if the relata
+            of the two couples are equal while the referent of the one has the relation <m>P</m>
+            to the referent of the other, we put the one before the other. Thus in
+            advancing from any term <m>x \downarrow y</m> in the field of <m>Q \times P</m>, we first keep <m>y</m> fixed and
+            alter <m>x</m> into later terms as long as possible; then we alter <m>y</m> into a later term,
+            move <m>x</m> back to the beginning, and so on. Thus with a given <m>y</m>, we get
+            a series which is like <m>P</m>, and this series is wholly followed or wholly preceded
+            by the series with the referent <m>y'</m>, where <m>y'</m> follows or precedes <m>y</m>.
+        </p>
+        <p>
+            The propositions of this number are for the most part immediate consequences
+            of those of <xref ref="star-165" text="custom"><m>{\ast}165</m></xref>. The most important of them are:
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}12}.\quad \vdash \mathrel{.} C\descf(P \times Q) = C\descf P \times C\descf Q
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}13}.\quad \vdash :\mathrel{.} P \times Q = \dot{\Lambda} \mathrel{.} \equiv : P = \dot{\Lambda} \mathrel{.} \vee \mathrel{.} Q = \dot{\Lambda}
+            </md>
+        </p>
+        <p>
+            Hence it follows that an ordinal product of a finite number of factors
+            vanishes when, and only when, one of its factors vanishes.
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}16}.\quad \vdash \mathrel{.} \overrightarrow{B}\descf(P \times Q) = \overrightarrow{B}\descf P \times \overrightarrow{B}\descf Q \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \times Q) = \overrightarrow{B}\descf\breve{P} \times \overrightarrow{B}\descf\breve{Q}
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}23}.\quad \vdash : P \mathrel{\mathrm{smor}} P' \mathrel{.} Q \mathrel{\mathrm{smor}} Q' \mathrel{.} \supset \mathrel{.} Q \times P \mathrel{\mathrm{smor}} Q' \times P'
+            </md>
+        </p>
+        <p>
+            This proposition shows that the relation-number of a product <m>Q \times P</m>
+            depends only upon the relation-numbers of its factors.
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{166{\cdot}24}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : R \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.}
+                    C\descf R \subset \mathrm{Nr}\descf P \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Sigma\descf R \mathrel{\mathrm{smor}} Q \times P
+                </mrow>
+            </md>
+        </p>
+        <p>
+            This proposition connects addition and multiplication (cf. note to
+            <xref ref="star-166-24" text="custom"><m>{\ast}166{\cdot}24</m></xref>,
+            below).
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}42}.\quad \vdash \mathrel{.} (P \times Q) \times R \mathrel{\mathrm{smor}} P \times (Q \times R)
+            </md>
+        </p>
+        <p>
+            This is the associative law. The distributive law has two forms:
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}44}.\quad \vdash \mathrel{.} \Sigma\descf \times P \rsemi Q = (\Sigma\descf Q) \times P
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}45}.\quad \vdash \mathrel{.} (Q \relsum R) \times P = (Q \times P) \relsum (R \times P)
+            </md>
+        </p>
+        <p>
+            We do not have in general (cf. note before
+            <xref ref="star-166-44" text="custom"><m>{\ast}166{\cdot}44</m></xref>, below)
+            <md>
+                P \times (Q \relsum R) = (P \times Q) \relsum (P \times R).
+            </md>
+        </p>
+        <!-- page 385 (PDF 421) -->
+        <p>
+            We have also a distributive law for the addition of a single term, <em>i.e.</em>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}53}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.} (Q \plusrarr y) \times P = (Q \times P) \relsum (P \ddown y)
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{166{\cdot}531}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.} (y \pluslarr Q) \times P = (P \ddown y) \relsum (Q \times P)
+            </md>
+        </p>
+        <p>
+            Here again the law does not hold in general for <m>P \times (Q \plusrarr y)</m> or
+            <m>P \times (y \pluslarr Q)</m>.
+        </p>
+    </paragraphs>
+
+    <!-- A rule is printed here, between the summary and the propositions. -->
+    <!-- Original: *166·01 -->
     <p>
-        Not yet transcribed (printed pages 384-390).
+        <md xml:id="star-166-01">
+            {\ast}\mathbf{166{\cdot}01}.\quad Q \times P = \Sigma\descf P \ddown \rsemi Q \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *166·1 -->
+    <p>
+        <md xml:id="star-166-1">
+            {\ast}\mathbf{166{\cdot}1}.\quad \vdash \mathrel{.} Q \times P = \Sigma\descf P \ddown \rsemi Q \quad [({\ast}166{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *166·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-11">
+                &amp; {\ast}\mathbf{166{\cdot}11}.\quad \vdash :\mathrel{.} M \, (Q \times P) \, N \mathrel{.} \equiv : (\exists x, y, z, w) : x, y \in C\descf P \mathrel{.}
+                z, w \in C\descf Q : z Q w \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad z = w \mathrel{.} x P y : M = x \downarrow z \mathrel{.} N = y \downarrow w
+                \quad [{\ast}165{\cdot}17 \mathrel{.} {\ast}166{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *165·17 (star-165, *165·17) -->
+    </p>
+    <!-- Original: *166·111 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-111">
+                &amp; {\ast}\mathbf{166{\cdot}111}.\quad \vdash :\mathrel{.} M \, (P \times Q) \, N \mathrel{.} \equiv : (\exists x, y, z, w) : x, y \in C\descf P \mathrel{.}
+                z, w \in C\descf Q : x P y \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad x = y \mathrel{.} z Q w : M = z \downarrow x \mathrel{.} N = w \downarrow y
+                \quad [{\ast}165{\cdot}17 \mathrel{.} {\ast}166{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *165·17 (star-165, *165·17) -->
+    </p>
+    <!-- Original: *166·112 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-112">
+                &amp; {\ast}\mathbf{166{\cdot}112}.\quad \vdash :\mathrel{.} (x \downarrow z) \, (Q \times P) \, (y \downarrow w) \mathrel{.} \equiv : x, y \in C\descf P \mathrel{.}
+                z, w \in C\descf Q : z Q w \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad z = w \mathrel{.} x P y
+                \quad [{\ast}166{\cdot}11 \mathrel{.} {\ast}55{\cdot}202 \mathrel{.} {\ast}13{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: *55·202, *13·22 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·113 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-113">
+                &amp; {\ast}\mathbf{166{\cdot}113}.\quad \vdash :: x, y \in C\descf P \mathrel{.} z, w \in C\descf Q \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (x \downarrow z) \, (Q \times P) \, (y \downarrow w) \mathrel{.} \equiv : z Q w \mathrel{.} \vee \mathrel{.} z = w \mathrel{.} x P y
+                \quad [{\ast}166{\cdot}112]
+            </mrow>
+        </md>
+        <!-- A speck is printed above the "=" of "z = w" in the second line; not transcribed. -->
+    </p>
+    <!-- Original: *166·12 -->
+    <p>
+        <md xml:id="star-166-12">
+            {\ast}\mathbf{166{\cdot}12}.\quad \vdash \mathrel{.} C\descf(P \times Q) = C\descf P \times C\descf Q
+            \qquad [{\ast}165{\cdot}16 \mathrel{.} {\ast}166{\cdot}1]
+        </md>
+        <!-- XREF: *165·16 (star-165, *165·16) -->
+    </p>
+    <!-- Original: *166·13 -->
+    <p>
+        <md xml:id="star-166-13">
+            {\ast}\mathbf{166{\cdot}13}.\quad \vdash :\mathrel{.} P \times Q = \dot{\Lambda} \mathrel{.} \equiv : P = \dot{\Lambda} \mathrel{.} \vee \mathrel{.} Q = \dot{\Lambda}
+            \quad [{\ast}166{\cdot}12 \mathrel{.} {\ast}113{\cdot}114 \mathrel{.} {\ast}33{\cdot}241]
+        </md>
+        <!-- XREF: *113·114 (star-113, *113·114); *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·14 -->
+    <p>
+        <md xml:id="star-166-14">
+            {\ast}\mathbf{166{\cdot}14}.\quad \vdash : \dot{\exists}!\, P \times Q \mathrel{.} \equiv \mathrel{.} \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q
+            \qquad [{\ast}166{\cdot}13]
+        </md>
+    </p>
+    <!-- Original: *166·15 -->
+    <p>
+        <md xml:id="star-166-15">
+            {\ast}\mathbf{166{\cdot}15}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf(P \times Q) = \breve{P} \times \breve{Q}
+            \qquad [{\ast}165{\cdot}19 \mathrel{.} {\ast}162{\cdot}2]
+        </md>
+        <!-- XREF: *165·19 (star-165, *165·19); *162·2 (star-162, *162·2) -->
+    </p>
+    <!-- Original: *166·16 -->
+    <p>
+        <md xml:id="star-166-16">
+            {\ast}\mathbf{166{\cdot}16}.\quad \vdash \mathrel{.} \overrightarrow{B}\descf(P \times Q) = \overrightarrow{B}\descf P \times \overrightarrow{B}\descf Q \mathrel{.}
+            \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \times Q) = \overrightarrow{B}\descf\breve{P} \times \overrightarrow{B}\descf\breve{Q}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}111 \mathrel{.} {\ast}93{\cdot}103 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} M \in \overrightarrow{B}\descf(P \times Q) \mathrel{.} \equiv : (\exists x, z) : x \in C\descf P \mathrel{.} z \in C\descf Q \mathrel{.} M = z \downarrow x :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad {\sim}(\exists y) \mathrel{.} y P x : {\sim}(\exists w) \mathrel{.} w Q z :
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}103] &amp; \qquad\qquad\qquad \equiv : (\exists x, z) \mathrel{.} x \in \overrightarrow{B}\descf P \mathrel{.} y \in \overrightarrow{B}\descf Q \mathrel{.} M = z \downarrow x :
+            </mrow>
+            <mrow>
+                [{\ast}113{\cdot}101] &amp; \qquad\qquad\qquad \equiv : M \in \overrightarrow{B}\descf P \times \overrightarrow{B}\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}166{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \times Q) = \overrightarrow{B}\descf\breve{P} \times \overrightarrow{B}\descf\breve{Q} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed: "y ∈ B‘Q" in the line headed [*93·103], where the bound variable is z (zoomed at 600 dpi). -->
+        <!-- XREF: *93·103 (Volume I, not in this book); *113·101 (star-113, *113·101) -->
+    </p>
+    <p>
+        The above proposition is used in the ordinal theory of progressions
+        (<m>{\ast}263{\cdot}62{\cdot}65</m><!-- XREF: Volume III, *263·62·65, not in this book -->).
+    </p>
+    <!-- Original: *166·2 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-2">
+                &amp; {\ast}\mathbf{166{\cdot}2}.\quad \vdash : R \upharpoonright C\descf P' \in P \mathbin{\overline{\mathrm{smor}}} P' \mathrel{.} \supset \mathrel{.}
+                (R|) \upharpoonright C\descf(Q \times P') \in (Q \times P) \mathbin{\overline{\mathrm{smor}}} (Q \times P')
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}36 \mathrel{.} {\ast}166{\cdot}1 \mathrel{.} {\ast}164{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: *165·36 (star-165, *165·36); *164·14 (star-164, *164·14) -->
+    </p>
+
+    <!-- page 386 (PDF 422) -->
+    <!-- Original: *166·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-21">
+                &amp; {\ast}\mathbf{166{\cdot}21}.\quad \vdash : S \upharpoonright C\descf Q' \in Q \mathbin{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+                (|\breve{S}) \upharpoonright C\descf(Q' \times P) \in (Q \times P) \mathbin{\overline{\mathrm{smor}}} (Q' \times P)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}361 \mathrel{.} {\ast}166{\cdot}1 \mathrel{.} {\ast}164{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: *165·361 (star-165, *165·361); *164·14 (star-164, *164·14) -->
+    </p>
+    <!-- Original: *166·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-22">
+                &amp; {\ast}\mathbf{166{\cdot}22}.\quad \vdash : R \upharpoonright C\descf P' \in P \mathbin{\overline{\mathrm{smor}}} P' \mathrel{.}
+                S \upharpoonright C\descf Q' \in Q \mathbin{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                (R \parallel \breve{S}) \upharpoonright C\descf(Q' \times P') \in (Q \times P) \mathbin{\overline{\mathrm{smor}}} (Q' \times P')
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}362 \mathrel{.} {\ast}166{\cdot}1 \mathrel{.} {\ast}164{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: *165·362 (star-165, *165·362); *164·14 (star-164, *164·14) -->
+    </p>
+    <p>
+        This proposition gives the correlator for the product when correlators are
+        given for the factors.
+    </p>
+    <!-- Original: *166·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-23">
+                &amp; {\ast}\mathbf{166{\cdot}23}.\quad \vdash : P \mathrel{\mathrm{smor}} P' \mathrel{.} Q \mathrel{\mathrm{smor}} Q' \mathrel{.} \supset \mathrel{.} Q \times P \mathrel{\mathrm{smor}} Q' \times P'
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}166{\cdot}22 \mathrel{.} {\ast}151{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: *151·12 (star-151, *151·12) -->
+    </p>
+    <p>
+        This proposition enables us to use <m>Q \times P</m> to define the product of the
+        relation-numbers of <m>Q</m> and <m>P</m>, for it shows that the relation-number of <m>Q \times P</m>
+        is determinate when the relation-numbers of <m>Q</m> and <m>P</m> are given. We shall
+        therefore (in <xref ref="part4-section-d" text="custom">Section D</xref> of this part) define the product of two
+        relation-numbers <m>\nu</m> and <m>\mu</m> as the relation-number of <m>Q \times P</m> when <m>\mathrm{N}_0\mathrm{r}\descf Q = \nu</m> and
+        <m>\mathrm{N}_0\mathrm{r}\descf P = \mu</m>.
+    </p>
+    <!-- Original: *166·24 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-24">
+                &amp; {\ast}\mathbf{166{\cdot}24}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : R \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.}
+                C\descf R \subset \mathrm{Nr}\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \Sigma\descf R \mathrel{\mathrm{smor}} Q \times P
+                \quad [{\ast}165{\cdot}38 \mathrel{.} {\ast}164{\cdot}151 \mathrel{.} {\ast}166{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *165·38 (star-165, *165·38); *164·151 (star-164, *164·151) -->
+    </p>
+    <p>
+        This proposition exhibits the connection of addition and multiplication.
+        If we put <m>\mathrm{Nr}\descf P = \mu</m> and <m>\mathrm{Nr}\descf Q = \nu</m>, then <m>\Sigma\descf R</m> in the above proposition is the
+        sum of <m>\nu</m> relations of which each is a <m>\mu</m>. In virtue of the above proposition,
+        it follows that (if the multiplicative axiom is assumed) <m>\mathrm{Nr}\descf\Sigma\descf R = \nu \times \mu</m>. In
+        other words, assuming the multiplicative axiom, the sum of <m>\nu</m> series (or other
+        relations), each of which has <m>\mu</m> terms, has <m>\nu \times \mu</m> terms.
+    </p>
+    <!-- Original: *166·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-3">
+                &amp; {\ast}\mathbf{166{\cdot}3}.\quad \vdash : \exists!\, C\descf(P \times Q) \cap C\descf(P' \times Q') \mathrel{.} \equiv \mathrel{.}
+                \exists!\, C\descf P \cap C\descf P' \mathrel{.} \exists!\, C\descf Q \cap C\descf Q'
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}166{\cdot}12 \mathrel{.} {\ast}113{\cdot}19]
+            </mrow>
+        </md>
+        <!-- XREF: *113·19 (star-113, *113·19) -->
+    </p>
+    <p>
+        The analogous proposition
+        <md>
+            <mrow>
+                &amp; \dot{\exists}!\, (P \times Q) \mathbin{\dot{\cap}} (P' \times Q') \mathrel{.} \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \dot{\exists}!\, (P \mathbin{\dot{\cap}} P') \mathrel{.} \exists!\, C\descf Q \cap C\descf Q' \mathrel{.} \vee \mathrel{.}
+                \dot{\exists}!\, (Q \mathbin{\dot{\cap}} Q') \mathrel{.} \exists!\, C\descf P \cap C\descf P'
+            </mrow>
+        </md>
+        is only true in general if <m>P \mathrel{\dot{\subset}} J \mathrel{.} P' \mathrel{\dot{\subset}} J</m>
+    </p>
+    <!-- Original: *166·31 -->
+    <p>
+        <md xml:id="star-166-31">
+            {\ast}\mathbf{166{\cdot}31}.\quad \vdash \mathrel{.} \dot{s}\descf C\descf(Q \times P) = C\descf P \uparrow C\descf Q
+            \quad [{\ast}113{\cdot}115 \mathrel{.} {\ast}166{\cdot}12]
+        </md>
+        <!-- XREF: *113·115 (star-113, *113·115) -->
+    </p>
+    <!-- Original: *166·311 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-311">
+                &amp; {\ast}\mathbf{166{\cdot}311}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.} s\descf\mathrm{D}\pldescf C\descf(Q \times P) = C\descf P :
+                \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} s\descf\convdom\pldescf C\descf(Q \times P) = C\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}113{\cdot}116 \mathrel{.} {\ast}166{\cdot}12 \mathrel{.} {\ast}33{\cdot}24]
+            </mrow>
+        </md>
+        <!-- XREF: *113·116 (star-113, *113·116); *33·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·312 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-312">
+                &amp; {\ast}\mathbf{166{\cdot}312}.\quad \vdash \mathrel{.} s\descf\mathrm{D}\pldescf C\descf(Q \times P) \subset C\descf P \mathrel{.}
+                s\descf\convdom\pldescf C\descf(Q \times P) \subset C\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}113{\cdot}118 \mathrel{.} {\ast}166{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: *113·118 (star-113, *113·118) -->
+    </p>
+    <p>
+        The following propositions are lemmas for the associative law
+        (<xref ref="star-166-42" text="custom"><m>{\ast}166{\cdot}42</m></xref>).
+    </p>
+    <!-- Original: *166·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-4">
+                &amp; {\ast}\mathbf{166{\cdot}4}.\quad \vdash :\mathrel{.} M \, \{(P \times Q) \times R\} \, M' \mathrel{.} \equiv : (\exists x, y, z, x', y', z') :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x P x' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y Q y' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y = y' \mathrel{.} z R z' :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad M = z \downarrow (y \downarrow x) \mathrel{.} M' = z' \downarrow (y' \downarrow x')
+            </mrow>
+        </md>
+        <!-- "x, x'": the mark after the first x shows as a point without a tail; read as the comma of "y, y'", "z, z'". -->
+    </p>
+
+    <!-- page 387 (PDF 423) -->
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}116{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} M \, \{(P \times Q) \times R\} \, M' \mathrel{.} \equiv : (\exists N, N', z, z') :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad N, N' \in C\descf(P \times Q) \mathrel{.} z, z' \in C\descf R : N \, (P \times Q) \, N' \mathrel{.} \vee \mathrel{.} N = N' \mathrel{.} z R z' :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad M = z \downarrow N \mathrel{.} M' = z' \downarrow N' :
+            </mrow>
+            <mrow>
+                [{\ast}116{\cdot}12 \mathrel{.} {\ast}113{\cdot}101] &amp; \equiv : (\exists N, N', x, x', y, y', z, z') :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R \mathrel{.} N = y \downarrow x \mathrel{.} N' = y' \downarrow x' :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad N (P \times Q) N' \mathrel{.} \vee \mathrel{.} N = N' \mathrel{.} z R z' : M = z \downarrow N \mathrel{.} M' = z' \downarrow N' :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22 \mathrel{.} {\ast}116{\cdot}113] &amp; \equiv : (\exists x, x', y, y', z, z') : x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad x P x' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y Q y' \mathrel{.} \vee \mathrel{.} y \downarrow x = y' \downarrow x' \mathrel{.} z R z' :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad M = z \downarrow (y \downarrow x) \mathrel{.} M' = z' \downarrow (y' \downarrow x') :
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}202] &amp; \equiv : (\exists x, x', y, y', z, z') : x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad x P x' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y Q y' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y = y' \mathrel{.} z R z' :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad M = z \downarrow (y \downarrow x) \mathrel{.} M' = z' \downarrow (y' \downarrow x') :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed (zoomed at 600 dpi): "*116·111", "*116·12" and "*116·113", where the propositions used are *166·111, *166·12, *166·113. -->
+        <!-- XREF: *116·111, *116·12, *116·113 (as printed; probably star-166, *166·111, *166·12, *166·113); *113·101 (star-113, *113·101); *13·22, *55·202 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·401 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-401">
+                &amp; {\ast}\mathbf{166{\cdot}401}.\quad \vdash :\mathrel{.} N \, \{P \times (Q \times R)\} \, N' \mathrel{.} \equiv : (\exists x, x', y, y', z, z') :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x P x' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y Q y' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y = y' \mathrel{.} z R z' :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad N = (z \downarrow y) \downarrow x \mathrel{.} N' = (z' \downarrow y') \downarrow x'
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}166{\cdot}4]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *166·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-41">
+                &amp; {\ast}\mathbf{166{\cdot}41}.\quad \vdash : T = \hat{M}\hat{N} \{(\exists x, y, z) \mathrel{.} x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} z \in C\descf R \mathrel{.} M = z \downarrow (y \downarrow x) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad N = (z \downarrow y) \downarrow x\} \mathrel{.} \supset \mathrel{.} T \in \{(P \times Q) \times R\} \mathbin{\overline{\mathrm{smor}}} \{P \times (Q \times R)\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} M T N \mathrel{.} M' T N \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists x, x', y, y', z, z') : x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad M = z \downarrow (y \downarrow x) \mathrel{.} M' = z' \downarrow (y' \downarrow x') :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad N = (z \downarrow y) \downarrow x \mathrel{.} N = (z' \downarrow y') \downarrow x' :
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}202] &amp; \qquad\qquad \supset : (\exists x, x', y, y', z, z') \mathrel{.} M = z \downarrow (y \downarrow x) \mathrel{.} M' = z' \downarrow (y' \downarrow x') \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad x = x' \mathrel{.} y = y' \mathrel{.} z = z' :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp; \qquad\qquad \supset : M = M' \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \text{Similarly} \quad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M T N \mathrel{.} M T N' \mathrel{.} \supset \mathrel{.} N = N' \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} T \in 1 \to 1 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} {\ast}13{\cdot}19 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \convdom\descf T = \hat{N} \{(\exists x, y, z) \mathrel{.} x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} z \in C\descf R \mathrel{.} N = (z \downarrow y) \downarrow x\}
+            </mrow>
+            <mrow>
+                [{\ast}113{\cdot}101] &amp; \qquad = C\descf P \times (C\descf Q \times C\descf R)
+            </mrow>
+            <mrow>
+                [{\ast}166{\cdot}12] &amp; \qquad = C\descf\{P \times (Q \times R)\} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}401 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} M \, \{T \rsemi (P \times (Q \times R))\} \, M' \mathrel{.} \equiv : (\exists x, x', y, y', z, z', N, N') :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R \mathrel{.} N = (z \downarrow y) \downarrow x \mathrel{.} N' = (z' \downarrow y') \downarrow x' \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad M = z \downarrow (y \downarrow x) \mathrel{.} M' = z' \downarrow (y' \downarrow x') :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad x P x' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y Q y' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y = y' \mathrel{.} z R z' :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}19 \mathrel{.} {\ast}166{\cdot}4] &amp; \equiv : M \, \{(P \times Q) \times R\} \, M' \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *151·11 (star-151, *151·11); *113·101 (star-113, *113·101); *21·33, *55·202, *13·22, *13·19 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 388 (PDF 424) -->
+    <!-- Original: *166·42 -->
+    <p>
+        <md xml:id="star-166-42">
+            {\ast}\mathbf{166{\cdot}42}.\quad \vdash \mathrel{.} (P \times Q) \times R \mathrel{\mathrm{smor}} P \times (Q \times R)
+            \quad [{\ast}166{\cdot}41]
+        </md>
+    </p>
+    <p>
+        This is the associative law for the kind of multiplication concerned in this
+        number.
+    </p>
+    <!-- Original: *166·421 -->
+    <p>
+        <md xml:id="star-166-421">
+            {\ast}\mathbf{166{\cdot}421}.\quad P \times Q \times R = (P \times Q) \times R \quad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        This definition serves merely for the avoidance of brackets.
+    </p>
+    <p>
+        The two following propositions give the distributive law. In relation-arithmetic,
+        this is in general only true in one of its two forms, <em>i.e.</em> we have
+        <md>
+            <mrow>
+                &amp; (Q \relsum R) \times P = (Q \times P) \relsum (R \times P),
+            </mrow>
+            <mrow>
+                \text{but not} \qquad\qquad &amp; P \times (Q \relsum R) = (P \times Q) \relsum (P \times R).
+            </mrow>
+        </md>
+        The latter is true for finite series, but not for infinite series or (except in
+        exceptional cases) for relations which are not serial.
+    </p>
+    <!-- Original: *166·44 -->
+    <p>
+        <md xml:id="star-166-44">
+            {\ast}\mathbf{166{\cdot}44}.\quad \vdash \mathrel{.} \Sigma\descf \times P \rsemi Q = (\Sigma\descf Q) \times P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}1 \mathrel{.} {\ast}38{\cdot}11 \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                \Sigma\descf \times P \rsemi Q = \Sigma\descf\Sigma \rsemi (P \ddown)\dagger \rsemi Q
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}34{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \Sigma\descf P \ddown \rsemi \Sigma\descf Q
+            </mrow>
+            <mrow>
+                [{\ast}166{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\Sigma\descf Q) \times P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *150·1 (star-150, *150·1); *162·34·35 (star-162, *162·34, *162·35); *38·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·45 -->
+    <p>
+        <md xml:id="star-166-45">
+            {\ast}\mathbf{166{\cdot}45}.\quad \vdash \mathrel{.} (Q \relsum R) \times P = (Q \times P) \relsum (R \times P)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} (Q \times P) \relsum (R \times P) =
+                \Sigma\descf P \ddown \rsemi Q \relsum \Sigma\descf P \ddown \rsemi R
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}31] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \Sigma\descf(P \ddown \rsemi Q \relsum P \ddown \rsemi R)
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}36] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \Sigma\descf P \ddown \rsemi (Q \relsum R)
+            </mrow>
+            <mrow>
+                [{\ast}166{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = (Q \relsum R) \times P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·31, *162·36 (star-162, *162·31, *162·36) -->
+    </p>
+    <p>
+        The following propositions
+        (<xref ref="star-166-46" text="custom"><m>{\ast}166{\cdot}46</m></xref><mdash/><xref ref="star-166-472" text="custom"><m>{\cdot}472</m></xref>)
+        exhibit the failure of the
+        distributive law in the form <m>P \times (Q \relsum R) = (P \times Q) \relsum (P \times R)</m>, and give certain
+        results for special cases. They are not referred to except in this number.
+    </p>
+    <!-- Original: *166·46 -->
+    <p>
+        <md xml:id="star-166-46">
+            {\ast}\mathbf{166{\cdot}46}.\quad \vdash \mathrel{.} (P \mathbin{\dot{\cup}} Q) \ddown z = P \ddown z \mathbin{\dot{\cup}} Q \ddown z
+            \quad [{\ast}165{\cdot}01 \mathrel{.} {\ast}150{\cdot}3]
+        </md>
+        <!-- XREF: *165·01 (star-165, *165·01); *150·3 (star-150, *150·3) -->
+    </p>
+    <!-- Original: *166·461 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-461">
+                &amp; {\ast}\mathbf{166{\cdot}461}.\quad \vdash \mathrel{.} \dot{s}\descf C\descf(P \mathbin{\dot{\cup}} Q) \ddown \rsemi R =
+                \dot{s}\descf C\descf P \ddown \rsemi R \mathbin{\dot{\cup}} \dot{s}\descf C\descf Q \ddown \rsemi R
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}41{\cdot}6 \mathrel{.} {\ast}165{\cdot}12 \mathrel{.} {\ast}166{\cdot}46]
+            </mrow>
+        </md>
+        <!-- XREF: *165·12 (star-165, *165·12); *41·6 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·462 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-462">
+                &amp; {\ast}\mathbf{166{\cdot}462}.\quad \vdash \mathrel{.} F \rsemi (P \mathbin{\dot{\cup}} Q) \ddown \rsemi R =
+                F \rsemi P \ddown \rsemi R \mathbin{\dot{\cup}} F \rsemi Q \ddown \rsemi R \mathbin{\dot{\cup}} \hat{M}\hat{N} \{(\exists x, y, z, w) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad z R w : x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} \vee \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf P :
+                M = x \downarrow z \mathrel{.} N = y \downarrow w\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}161 \mathrel{.} \supset \vdash \mathrel{.} F \rsemi (P \mathbin{\dot{\cup}} Q) \ddown \rsemi R
+            </mrow>
+            <mrow>
+                &amp; \qquad = \hat{M}\hat{N} \{(\exists x, y, z, w) \mathrel{.} x, y \in C\descf P \cup C\descf Q \mathrel{.} z R w \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w\}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}34] &amp; \qquad = \hat{M}\hat{N} \{(\exists x, y, z, w) : x, y \in C\descf P \mathrel{.} \vee \mathrel{.} x, y \in C\descf Q \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} \vee \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf P : z R w \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w\}
+            </mrow>
+            <!-- page 389 (PDF 425) -->
+            <mrow>
+                [{\ast}11{\cdot}41 \mathrel{.} {\ast}165{\cdot}161] &amp; = F \rsemi P \ddown \rsemi R \mathbin{\dot{\cup}} F \rsemi Q \ddown \rsemi R \mathbin{\dot{\cup}} \hat{M}\hat{N} \{(\exists x, y, z, w) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} \vee \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf P :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad z R w \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w\} \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *165·161 (star-165, *165·161); *22·34, *11·41 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·463 -->
+    <p>
+        <md xml:id="star-166-463">
+            {\ast}\mathbf{166{\cdot}463}.\quad \vdash : C\descf P \subset C\descf Q \mathrel{.} \supset \mathrel{.} F \rsemi P \ddown \rsemi R \mathrel{\dot{\subset}} F \rsemi Q \ddown \rsemi R
+            \quad [{\ast}165{\cdot}161]
+        </md>
+        <!-- XREF: *165·161 (star-165, *165·161) -->
+    </p>
+    <!-- Original: *166·464 -->
+    <p>
+        <md xml:id="star-166-464">
+            {\ast}\mathbf{166{\cdot}464}.\quad \vdash : C\descf P \subset C\descf Q \mathrel{.} \supset \mathrel{.} F \rsemi (P \mathbin{\dot{\cup}} Q) \ddown \rsemi R = F \rsemi Q \ddown \rsemi R =
+            F \rsemi P \ddown \rsemi R \mathbin{\dot{\cup}} F \rsemi Q \ddown \rsemi R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}463 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} F \rsemi P \ddown \rsemi R \mathrel{\dot{\subset}} F \rsemi Q \ddown \rsemi R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}262 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf(P \mathbin{\dot{\cup}} Q) = C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}166{\cdot}463] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} F \rsemi (P \mathbin{\dot{\cup}} Q) \ddown \rsemi R = F \rsemi Q \ddown \rsemi R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·262 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·47 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-47">
+                &amp; {\ast}\mathbf{166{\cdot}47}.\quad \vdash \mathrel{.} R \times (P \mathbin{\dot{\cup}} Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} \hat{M}\hat{N} \{(\exists x, y, z, w) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} \vee \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf P : z R w \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}166{\cdot}461{\cdot}462{\cdot}1 \mathrel{.} {\ast}162{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162, *162·1) -->
+        <!-- A speck is printed below the line to the right of the reference; not transcribed. -->
+    </p>
+    <!-- Original: *166·471 -->
+    <p>
+        <md>
+            <mrow xml:id="star-166-471">
+                &amp; {\ast}\mathbf{166{\cdot}471}.\quad \vdash : C\descf P \subset C\descf Q \mathrel{.} \supset \mathrel{.} R \times (P \mathbin{\dot{\cup}} Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}166{\cdot}461{\cdot}464]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *166·472 -->
+    <p>
+        <md xml:id="star-166-472">
+            {\ast}\mathbf{166{\cdot}472}.\quad \vdash \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \downarrow C\descf Q)
+        </md>
+        <!-- As printed (zoomed at 600 dpi): "C‘P ↓ C‘Q" with a downward arrow, here and in line (2) of the proof; lines (1) and (3) have "C‘P ↑ C‘Q". -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}471 \mathrel{.} {\ast}35{\cdot}85 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \dot{\exists}!\, Q \mathrel{.} \supset : R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} R \times \{Q \mathbin{\dot{\cup}} (C\descf P \uparrow C\descf Q)\} :
+            </mrow>
+            <mrow>
+                &amp; [{\ast}166{\cdot}471 \mathrel{.} {\ast}35{\cdot}86]
+            </mrow>
+            <mrow>
+                &amp; \quad \supset : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \uparrow C\descf Q) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}21 \mathrel{.} {\ast}166{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : Q = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} P \relsum Q = P \mathrel{.} R \times Q = \dot{\Lambda} \mathrel{.} R \times (C\descf P \uparrow C\descf Q) = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; [{\ast}25{\cdot}24] \quad \supset \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \downarrow C\descf Q) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \text{Similarly}
+            </mrow>
+            <mrow>
+                &amp; \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \uparrow C\descf Q) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *160·21 (star-160, *160·21); *35·85, *35·86, *25·24 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following propositions are concerned with the distributive law for the
+        addition of a single term to a relation. This law, in the form in which it holds,
+        is given in <xref ref="star-166-53" text="custom"><m>{\ast}166{\cdot}53</m></xref><xref ref="star-166-531" text="custom"><m>{\cdot}531</m></xref>
+        (remembering <m>\mathrm{Nr}\descf P \ddown y = \mathrm{Nr}\descf P</m>).
+        <xref ref="star-166-54" text="custom"><m>{\ast}166{\cdot}54</m></xref><xref ref="star-166-541" text="custom"><m>{\cdot}541</m></xref>
+        exhibit the failure of the other form.
+    </p>
+    <!-- Original: *166·5 -->
+    <p>
+        <md xml:id="star-166-5">
+            {\ast}\mathbf{166{\cdot}5}.\quad \vdash \mathrel{.} (Q \mathbin{\dot{\cup}} R) \times P = (Q \times P) \mathbin{\dot{\cup}} (R \times P)
+        </md>
+        <!-- A speck is printed above, between ")" and "×"; not transcribed. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} (Q \mathbin{\dot{\cup}} R) \times P = \Sigma\descf P \ddown \rsemi (Q \mathbin{\dot{\cup}} R)
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}27] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \Sigma\descf P \ddown \rsemi Q \mathbin{\dot{\cup}} \Sigma\descf P \ddown \rsemi R
+            </mrow>
+            <mrow>
+                [{\ast}166{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (Q \times P) \mathbin{\dot{\cup}} (R \times P) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·27 (star-162, *162·27) -->
+    </p>
+
+    <!-- page 390 (PDF 426) -->
+    <!-- Original: *166·51 -->
+    <p>
+        <md xml:id="star-166-51">
+            {\ast}\mathbf{166{\cdot}51}.\quad \vdash \mathrel{.} (Q \plusrarr y) \times P = (Q \times P) \mathbin{\dot{\cup}} (C\descf Q \uparrow \iota\descf y) \times P
+            \quad [{\ast}166{\cdot}5 \mathrel{.} {\ast}161{\cdot}1]
+        </md>
+        <!-- XREF: *161·1 (star-161, *161·1) -->
+    </p>
+    <!-- Original: *166·511 -->
+    <p>
+        <md xml:id="star-166-511">
+            {\ast}\mathbf{166{\cdot}511}.\quad \vdash \mathrel{.} (y \pluslarr Q) \times P = (\iota\descf y \uparrow C\descf P) \times P \mathbin{\dot{\cup}} (Q \times P)
+        </md>
+    </p>
+    <!-- Original: *166·52 -->
+    <p>
+        <md xml:id="star-166-52">
+            {\ast}\mathbf{166{\cdot}52}.\quad \vdash \mathrel{.} P \ddown \rsemi (Q \plusrarr y) = P \ddown \rsemi Q \plusrarr P \ddown y
+            \qquad [{\ast}161{\cdot}4 \mathrel{.} {\ast}165{\cdot}2]
+        </md>
+        <!-- XREF: *161·4 (star-161, *161·4); *165·2 (star-165, *165·2) -->
+    </p>
+    <!-- Original: *166·521 -->
+    <p>
+        <md xml:id="star-166-521">
+            {\ast}\mathbf{166{\cdot}521}.\quad \vdash \mathrel{.} P \ddown \rsemi (y \pluslarr Q) = P \ddown y \pluslarr P \ddown \rsemi Q
+        </md>
+    </p>
+    <!-- Original: *166·53 -->
+    <p>
+        <md xml:id="star-166-53">
+            {\ast}\mathbf{166{\cdot}53}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.} (Q \plusrarr y) \times P = (Q \times P) \relsum (P \ddown y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}43 \mathrel{.} {\ast}165{\cdot}243 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \Sigma\descf(P \ddown \rsemi Q \plusrarr P \ddown y) = \Sigma\descf P \ddown \rsemi Q \relsum P \ddown y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}166{\cdot}52] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} \Sigma\descf P \ddown \rsemi (Q \plusrarr y) = \Sigma\descf P \ddown \rsemi Q \relsum P \ddown y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}166{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·43 (star-162, *162·43); *165·243 (star-165, *165·243) -->
+    </p>
+    <!-- Original: *166·531 -->
+    <p>
+        <md xml:id="star-166-531">
+            {\ast}\mathbf{166{\cdot}531}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.} (y \pluslarr Q) \times P = (P \ddown y) \relsum (Q \times P)
+        </md>
+    </p>
+    <!-- Original: *166·54 -->
+    <p>
+        <md xml:id="star-166-54">
+            {\ast}\mathbf{166{\cdot}54}.\quad \vdash \mathrel{.} Q \times (P \plusrarr x) = (Q \times P) \mathbin{\dot{\cup}} Q \times (C\descf P \uparrow \iota\descf x)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} Q \times (P \plusrarr x) = Q \times \{P \mathbin{\dot{\cup}} (C\descf P \uparrow \iota\descf x)\}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}85 \mathrel{.} {\ast}166{\cdot}471] &amp; \qquad\qquad\qquad\qquad\qquad\quad = (Q \times P) \mathbin{\dot{\cup}} Q \times (C\descf P \uparrow \iota\descf x) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck is printed to the right of "Dem."; not transcribed. -->
+        <!-- XREF: *161·1 (star-161, *161·1); *35·85 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *166·541 -->
+    <p>
+        <md xml:id="star-166-541">
+            {\ast}\mathbf{166{\cdot}541}.\quad \vdash \mathrel{.} Q \times (x \pluslarr P) = Q \times (\iota\descf x \uparrow C\descf P) \mathbin{\dot{\cup}} (Q \times P)
+        </md>
     </p>
 </chapter>
