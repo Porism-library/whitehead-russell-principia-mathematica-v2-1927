@@ -412,9 +412,10 @@
     </p>
     <p>
         <em>Dem.</em>
+        <!-- First line: a comma, not a dot, after *182·12; misprint kept as printed. -->
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}182{\cdot}12 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} {\ast}40{\cdot}4 \mathrel{.} \supset
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}12 , {\ast}162{\cdot}22 \mathrel{.} {\ast}40{\cdot}4 \mathrel{.} \supset
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} C\descf\Sigma\descf\hrdown\rsemi P =
