@@ -35,7 +35,7 @@
             </md>
         </p>
         <p>
-            In the first case, there is a cyclic road from <m>x</m> to <m>x</m>, and there are two
+            In the first case, there is a cyclic road from <m>x</m> to <m>x</m><!-- the second x is a broken sort on the page (left stroke missing, it looks like an a); the sense needs x -->, and there are two
             roads from <m>x</m> to <m>y</m>, one consisting of that part of the cycle which is required
             to reach <m>y</m>, the other consisting of this part together with the whole cycle
             required to travel from <m>y</m> back to <m>y</m>. Thus the class of terms which can be

@@ -1,0 +1,17 @@
+entry: star-121
+decisions:
+  - pdf_page: 262
+    where: "Summary, paragraph 'In the first case, ...': 'a cyclic road from x to x'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi the second letter is an italic x of broken type: its left stroke is missing, so it looks like an a. The sense (a cycle from x back to x, as the paragraph's last line repeats) needs x. Kept x and added a comment saying what the page shows."
+  - pdf_page: 262
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the usual Principia negation sign ∼ (e.g. '∼(yP_po y)' on PDF 262). \\sim is the right transcription for it and needs no new rule."
+summary: "Two findings. The doubtful 'x to a' on PDF 262 is a broken x: kept x and added a comment. The \\sim check is the ordinary negation sign, already transcribed correctly."
