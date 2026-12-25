@@ -2,7 +2,2019 @@
 <!-- Original: *206. Sequent points -->
 <chapter xml:id="star-206" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Sequent points</title>
+    <!-- page 559 (PDF 595) -->
+    <!-- The heading is printed "*206. SEQUENT POINTS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-206-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Signs: the class of sequents, "seq" with an arrow over it and suffix P, is -->
+    <!-- \overrightarrow{\mathrm{seq}}_P; the same with no arrow (the relation seq_P, or the -->
+    <!-- description seq_P‘α) is \mathrm{seq}_P; likewise min, max and prec, with and without the -->
+    <!-- arrow, exactly as printed in each place.  Arrows over relation letters are \overrightarrow -->
+    <!-- and \overleftarrow; the breve (converse) is \breve; the dotted inclusion is -->
+    <!-- \mathrel{\dot{\subset}}; the dotted minus (P ∸ P²) is \mathbin{\dot{-}}; the inverted commas -->
+    <!-- are \descf and \pldescf. -->
+
+    <paragraphs xml:id="star-206-summary">
+        <title>Summary of <m>{\ast}206</m></title>
+        <p>
+            A <q>sequent</q> of a class <m>\alpha</m> is a minimum of the terms that come after the
+            whole of <m>\alpha \cap C\descf P</m>; that is, we put
+            <md>
+                \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P).
+            </md>
+            Thus the sequents of <m>\alpha</m> are its immediate successors. If <m>\alpha</m> has a maximum,
+            the sequents are the immediate successors of the maximum; but if <m>\alpha</m> has no
+            maximum, there will be no one term of <m>\alpha</m> which is immediately succeeded by
+            a sequent of <m>\alpha</m>; in this case, if <m>\alpha</m> has a single sequent, the sequent is the
+            <q>upper limit</q> of <m>\alpha</m>. Whenever <m>P</m> is connected, and therefore whenever
+            <m>P</m> is serial, every class has one sequent or none with respect to <m>P</m>, by
+            <m>{\ast}205{\cdot}3</m><!-- XREF: star-205, *205·3 -->.
+        </p>
+        <!-- A speck over the i of "maximum" (third line of the paragraph above) is not a letter. -->
+        <p>
+            It will be seen that the sequents of <m>\alpha</m> are the same as the sequents
+            of <m>\alpha \cap C\descf P</m>, and therefore that <m>\overrightarrow{\mathrm{seq}}_P\descf\alpha</m> depends only upon <m>\alpha \cap C\descf P</m>: if <m>\alpha</m> has
+            terms not belonging to <m>C\descf P</m>, they are irrelevant.
+        </p>
+        <p>
+            For the immediate predecessors of a class <m>\alpha</m>, we put
+            <md>
+                \overrightarrow{\mathrm{prec}}_P\descf\alpha = \overrightarrow{\mathrm{max}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P).
+            </md>
+            We have <m>\mathrm{prec}_P = \mathrm{seq}\,(\breve{P})</m>, so that propositions about <m>\mathrm{prec}_P</m> result from those
+            about <m>\mathrm{seq}_P</m> by merely writing <m>\breve{P}</m> in place of <m>P</m>; they will therefore not be
+            given in what follows.
+        </p>
+        <p>
+            Among the elementary properties of <m>\mathrm{seq}_P</m> with which this number begins,
+            the following are the most important:
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}13}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </md>
+        </p>
+        <p>
+            This merely embodies the definition.
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}131}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cap C\descf P)
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}134}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,\{\alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)\}
+            </md>
+            <!-- A speck to the left of the first arrow over P‘x in this line is not a mark of the sign; -->
+            <!-- the same formula on PDF 598 prints a plain arrow. -->
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}14}.\quad \vdash : \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{B}\descf P
+            </md>
+        </p>
+        <p>
+            Thus if <m>P</m> has a first term, this is the sequent of the null class, or of any
+            other class which has no members in common with <m>C\descf P</m>.
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}16}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \in 0 \cup 1
+            </md>
+        </p>
+        <p>
+            This follows at once from <m>{\ast}205{\cdot}3</m><!-- XREF: star-205, *205·3 -->. It leads to
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}161}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \supset \mathrel{.} \mathrm{seq}_P \in 1 \to \mathrm{Cls}
+            </md>
+        </p>
+        <!-- page 560 (PDF 596) -->
+        <p>
+            Thus if <m>P</m> is a connected relation, no class has more than one sequent.
+            This is not in general the case with relations which are not connected, even
+            where the idea of sequents is quite naturally applicable. Take, <em>e.g.</em>, the
+            relation of descendant to ancestor, and let <m>\alpha</m> be the class of monarchs of
+            England. Then <m>\overrightarrow{\mathrm{seq}}_P\descf\alpha</m> will be such parents of monarchs as were not themselves
+            monarchs.
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{206{\cdot}171}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,\{\alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset (\alpha \cap C\descf P) \cup P\pldescf\alpha\}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            This proposition states that <m>x</m> is a sequent of <m>\alpha</m> if the whole of <m>\alpha \cap C\descf P</m>
+            precedes <m>x</m>, but every term that precedes <m>x</m> either belongs to <m>\alpha</m> or precedes
+            some term of <m>\alpha</m>. When <m>P</m> is a series and <m>\alpha</m> has no maximum, we have
+            <md>
+                \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,(\overrightarrow{P}\descf x = P\pldescf\alpha) \quad ({\ast}206{\cdot}174),
+            </md>
+            <!-- The reference "(*206·174)" inside this display is to star-206-174 in this entry. -->
+            <em>i.e.</em> the sequent of <m>\alpha</m>, if any, is a term whose predecessors are identical
+            with the predecessors of members of <m>\alpha</m>. This is the case of a <em>limit</em>
+            (cf. <xref ref="star-207" text="custom"><m>{\ast}207</m></xref>).
+        </p>
+        <p>
+            We have next a set of propositions
+            (<xref ref="star-206-211" text="custom"><m>{\ast}206{\cdot}211</m></xref><xref ref="star-206-28" text="custom"><m>{\cdot}28</m></xref>)
+            concerned with <m>\overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha</m>
+            and <m>\overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha</m>. When <m>P</m> is transitive and connected, and <m>\alpha</m> is an existent
+            class contained in <m>C\descf P</m> and having a sequent, we shall have
+            <md>
+                \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha = \alpha \cup P\pldescf\alpha \mathrel{.} \iota\descf\mathrm{seq}_P\descf\alpha \cup \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf\alpha.
+            </md>
+            That is, the predecessors of the sequent are the members of <m>\alpha</m> and the
+            predecessors of members, while the sequent and its successors are the
+            successors of the whole of <m>\alpha</m>. The various parts of this statement require
+            various parts of the hypothesis. Thus we have
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}211}.\quad \vdash : \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \alpha \cap C\descf P \subset \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}213}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha \subset (\alpha \cap C\descf P) \cup P\pldescf\alpha
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{206{\cdot}22}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha = (\alpha \cap C\descf P) \cup P\pldescf\alpha = \overrightarrow{\mathrm{max}}_P\descf\alpha \cup P\pldescf\alpha
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{206{\cdot}23}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad \iota\descf\mathrm{seq}_P\descf\alpha \cup \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P
+                </mrow>
+            </md>
+        </p>
+        <p>
+            If <m>P</m> is transitive, the value of <m>\overrightarrow{\mathrm{seq}}_P\descf\alpha</m> is unchanged if we add to <m>\alpha</m> any set of
+            terms contained in <m>P\pldescf\alpha</m> (<xref ref="star-206-24" text="custom"><m>{\ast}206{\cdot}24</m></xref>); thus in particular, <m>\overrightarrow{\mathrm{seq}}_P\descf(\alpha \cup P\pldescf\alpha) = \overrightarrow{\mathrm{seq}}_P\descf\alpha</m>
+            (<xref ref="star-206-25" text="custom"><m>{\ast}206{\cdot}25</m></xref>). Thus we can fill up any gaps in <m>\alpha</m>, and take the whole series up
+            to the end of <m>\alpha</m>, without altering the sequent.
+        </p>
+        <p>
+            We have next a set of propositions
+            (<xref ref="star-206-3" text="custom"><m>{\ast}206{\cdot}3</m></xref><mdash/><xref ref="star-206-38" text="custom"><m>{\cdot}38</m></xref>)
+            on the sequent of <m>P\pldescf\alpha</m>,
+            <em>i.e.</em> of the segment defined by <m>\alpha</m>. If <m>P</m> is a series, <m>\mathrm{seq}_P\descf P\pldescf\alpha</m> is the maximum
+            of <m>\alpha</m> if <m>\alpha</m> has a maximum, the sequent of <m>\alpha</m> if <m>\alpha</m> has a sequent but no maximum,
+            and non-existent if <m>\alpha</m> has neither a maximum nor a sequent
+            (<xref ref="star-206-35" text="custom"><m>{\ast}206{\cdot}35</m></xref><xref ref="star-206-331" text="custom"><m>{\cdot}331</m></xref><xref ref="star-206-36" text="custom"><m>{\cdot}36</m></xref>).
+        </p>
+        <!-- page 561 (PDF 597) -->
+        <p>
+            Our next set of propositions
+            (<xref ref="star-206-4" text="custom"><m>{\ast}206{\cdot}4</m></xref><mdash/><xref ref="star-206-52" text="custom"><m>{\cdot}52</m></xref>)
+            concerns the sequents of unit
+            classes, especially of <m>\iota\descf\mathrm{max}_P\descf\alpha</m>, and of classes of the form <m>\overrightarrow{P}\descf x</m>. We have
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}4}.\quad \vdash : P \mathrel{\dot{\subset}} J \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.} x \mathrel{\mathrm{seq}_P} \overrightarrow{P}\descf x
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}42}.\quad \vdash : x \in C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\iota\descf x = \overleftarrow{P \mathbin{\dot{-}} P^2}\descf x = \overrightarrow{\mathrm{min}}_P\descf\overleftarrow{P}\descf x
+            </md>
+        </p>
+        <p>
+            whence the three following propositions:
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}43}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{Rl}\descf J \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\iota\descf x = \overleftarrow{P_1}\descf x
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}45}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} x \in C\descf P \mathrel{.} \supset : \mathrm{E}!\,\mathrm{seq}_P\descf\iota\descf x \mathrel{.} \equiv \mathrel{.} x \in \mathrm{D}\descf P_1
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}46}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{\mathrm{max}}_P\descf\alpha
+            </md>
+        </p>
+        <p>
+            <!-- A speck before "From" is not a mark of the text. -->
+            From the above propositions it results that, when <m>P</m> is a series, any member
+            of <m>C\descf P</m> is the sequent of the class of its predecessors, <m>\breve{P}_1\descf x</m> is the sequent
+            of <m>\iota\descf x</m> if either exists, and the sequent of a class which has a maximum is the
+            immediate successor (if any) of the maximum, <em>i.e.</em>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}5}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\alpha \mathrel{(P \mathbin{\dot{-}} P^2)} \mathrm{seq}_P\descf\alpha
+            </md>
+            <!-- The point of the number is faint here ("*206 5"); it is *206·5, as on PDF 606. -->
+        </p>
+        <p>
+            We then have a set of propositions
+            (<xref ref="star-206-53" text="custom"><m>{\ast}206{\cdot}53</m></xref><mdash/><xref ref="star-206-57" text="custom"><m>{\cdot}57</m></xref>)
+            on the sequent of
+            <m>p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P)</m>, <em>i.e.</em> the sequent of the predecessors of the whole of <m>\alpha \cap C\descf P</m>.
+            These propositions are specially useful in connection with <q>Dedekindian</q>
+            series, <em>i.e.</em> series in which every class has either a maximum or a sequent
+            (<xref ref="star-214" text="custom"><m>{\ast}214</m></xref>). These propositions all require the full hypothesis that <m>P</m> is a series.
+            In this case, <m>\overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{\mathrm{min}}_P\descf\alpha</m>, <em>i.e.</em> the sequent (if any) of the
+            predecessors of the whole of <m>\alpha \cap C\descf P</m> is the minimum (if any) of <m>\alpha</m>. Moreover
+            by definition the maximum of <m>p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P)</m>, if any, is the precedent of <m>\alpha</m>.
+            Hence <m>\alpha</m> has either a minimum or a precedent if <m>p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P)</m> has either
+            a sequent or a maximum (<xref ref="star-206-54" text="custom"><m>{\ast}206{\cdot}54</m></xref>). Moreover the sequent and maximum
+            of <m>\alpha</m> are respectively (if they exist) the sequent and maximum of the predecessors
+            of all the successors of the whole of <m>\alpha \cap C\descf P</m> (<xref ref="star-206-551" text="custom"><m>{\ast}206{\cdot}551</m></xref>). Hence
+            we arrive at the conclusion that the assumption that every class of the form
+            <m>p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P)</m> has either a maximum or a sequent is equivalent both to the
+            assumption that every class has either a maximum or a sequent (<xref ref="star-206-56" text="custom"><m>{\ast}206{\cdot}56</m></xref>)
+            and to the assumption that every class has either a minimum or a precedent
+            (<xref ref="star-206-55" text="custom"><m>{\ast}206{\cdot}55</m></xref>). It follows that these two latter assumptions are equivalent
+            (<xref ref="star-206-57" text="custom"><m>{\ast}206{\cdot}57</m></xref>), <em>i.e.</em> that a series is Dedekindian when, and only when, its converse
+            is Dedekindian (<m>{\ast}214{\cdot}14</m><!-- XREF: star-214, *214·14 -->).
+        </p>
+        <!-- "i e." in "i e. the sequent (if any)" above is printed with a faint first point; read "i.e.". -->
+        <!-- Specks over the e of "predecessors" and of "sequent" in this paragraph are not accents. -->
+        <p>
+            We deal next
+            (<xref ref="star-206-6" text="custom"><m>{\ast}206{\cdot}6</m></xref><mdash/><xref ref="star-206-63" text="custom"><m>{\cdot}63</m></xref>)
+            with correlations, showing that if two
+            relations are correlated, the sequents of the correlates of any class are the
+            correlates of the sequents, <em>i.e.</em>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{206{\cdot}61}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = S\pldescf\overrightarrow{\mathrm{seq}}_Q\descf\breve{S}\pldescf\alpha
+            </md>
+        </p>
+        <!-- page 562 (PDF 598) -->
+        <p>
+            We end with a set of propositions
+            (<xref ref="star-206-7" text="custom"><m>{\ast}206{\cdot}7</m></xref><mdash/><xref ref="star-206-732" text="custom"><m>{\cdot}732</m></xref>)
+            showing that the
+            sequent of a class is unchanged if we remove from the class any term other
+            than its maximum (<xref ref="star-206-72" text="custom"><m>{\ast}206{\cdot}72</m></xref>); that if a class has terms in <m>C\descf P</m>, and has both
+            a precedent and a sequent, the precedent has the relation <m>P^2</m> to the sequent
+            (<xref ref="star-206-73" text="custom"><m>{\ast}206{\cdot}73</m></xref>), and that the precedent is not identical with the sequent (<xref ref="star-206-732" text="custom"><m>{\ast}206{\cdot}732</m></xref>).
+            These propositions are in the nature of lemmas, whose use is chiefly in the
+            theory of stretches (<xref ref="star-215" text="custom"><m>{\ast}215</m></xref>).
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *206·01 -->
     <p>
-        Not yet transcribed (printed pages 559-574).
+        <md xml:id="star-206-01">
+            {\ast}\mathbf{206{\cdot}01}.\quad \mathrm{seq}_P = \hat{x}\hat{\alpha}\,\{x \mathrel{\mathrm{min}_P} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)\} \quad \mathrm{Df}
+        </md>
     </p>
+    <!-- Original: *206·02 -->
+    <p>
+        <md xml:id="star-206-02">
+            {\ast}\mathbf{206{\cdot}02}.\quad \mathrm{prec}_P = \hat{x}\hat{\alpha}\,\{x \mathrel{\mathrm{max}_P} p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P)\} \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *206·1 -->
+    <p>
+        <md xml:id="star-206-1">
+            {\ast}\mathbf{206{\cdot}1}.\quad \vdash : x \mathrel{\mathrm{seq}_P} \alpha \mathrel{.} \equiv \mathrel{.} x \mathrel{\mathrm{min}_P} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \quad [({\ast}206{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *206·101 -->
+    <p>
+        <md xml:id="star-206-101">
+            {\ast}\mathbf{206{\cdot}101}.\quad \vdash \mathrel{.} \mathrm{prec}_P = \mathrm{seq}\,(\breve{P}) \qquad [{\ast}32{\cdot}241 \mathrel{.} {\ast}33{\cdot}22 \mathrel{.} {\ast}205{\cdot}102]
+        </md>
+        <!-- XREF: *32·241, *33·22 (Volume I, not in this book); *205·102 (star-205, *205·102) -->
+    </p>
+    <p>
+        We shall not enunciate any other propositions on <m>\mathrm{prec}_P</m> (unless for some
+        special reason), since the above proposition enables them to be immediately
+        deduced from the corresponding propositions on <m>\mathrm{seq}_P</m>.
+    </p>
+    <!-- Original: *206·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-11">
+                &amp; {\ast}\mathbf{206{\cdot}11}.\quad \vdash : x \mathrel{\mathrm{seq}_P} \alpha \mathrel{.} \equiv \mathrel{.} x \in p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P - \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}1 \mathrel{.} {\ast}205{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *205·1 (star-205, *205·1) -->
+    </p>
+    <p>
+        Observe that when <m>\alpha \cap C\descf P</m> is not null, <m>p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \subset C\descf P</m>, so that the
+        factor <m>C\descf P</m> on the right is unnecessary, but when <m>\alpha \cap C\descf P = \Lambda</m>, we have
+        <m>p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = \mathrm{V}</m>, so that the factor <m>C\descf P</m> becomes relevant. Owing to this
+        factor, the sequents of <m>\Lambda</m> are <m>\overrightarrow{B}\descf P</m>, so that if <m>B\descf P</m> exists, <m>B\descf P</m> is the sequent
+        of <m>\Lambda</m>.
+    </p>
+    <!-- Original: *206·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-12">
+                &amp; {\ast}\mathbf{206{\cdot}12}.\quad \vdash :: x \mathrel{\mathrm{seq}_P} \alpha \mathrel{.} \equiv :. y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} y P x : x \in C\descf P :.
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} y P z : \supset_z \mathrel{.} {\sim}(z P x) \quad [{\ast}206{\cdot}11 \mathrel{.} {\ast}40{\cdot}53 \mathrel{.} {\ast}37{\cdot}105]
+            </mrow>
+        </md>
+        <!-- XREF: *40·53, *37·105 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·13 -->
+    <p>
+        <md xml:id="star-206-13">
+            {\ast}\mathbf{206{\cdot}13}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \qquad [{\ast}206{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *206·131 -->
+    <p>
+        <md xml:id="star-206-131">
+            {\ast}\mathbf{206{\cdot}131}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cap C\descf P) \qquad [{\ast}206{\cdot}13 \mathrel{.} {\ast}22{\cdot}43{\cdot}621]
+        </md>
+        <!-- XREF: *22·43·621 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·132 -->
+    <p>
+        <md xml:id="star-206-132">
+            {\ast}\mathbf{206{\cdot}132}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P - \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \quad [{\ast}206{\cdot}11]
+        </md>
+    </p>
+    <!-- Original: *206·133 -->
+    <p>
+        <md xml:id="star-206-133">
+            {\ast}\mathbf{206{\cdot}133}.\quad \vdash : x \mathrel{\mathrm{seq}_P} \alpha \mathrel{.} \supset \mathrel{.} {\sim}(x P x) \quad [{\ast}205{\cdot}194 \mathrel{.} {\ast}206{\cdot}13]
+        </md>
+        <!-- XREF: *205·194 (star-205, *205·194) -->
+    </p>
+    <!-- Original: *206·134 -->
+    <p>
+        <md xml:id="star-206-134">
+            {\ast}\mathbf{206{\cdot}134}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,\{\alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}12 \mathrel{.} {\ast}32{\cdot}18 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,(\alpha \cap C\descf P \subset \overrightarrow{P}\descf x) \cap \hat{x}\,\{y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} y P z : \supset_z \mathrel{.} {\sim}(z P x)\}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}53] &amp; \quad = C\descf P \cap \hat{x}\,(\alpha \cap C\descf P \subset \overrightarrow{P}\descf x) \cap \hat{x}\,\{z \in p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.} \supset_z \mathrel{.} {\sim}(z P x)\}
+            </mrow>
+            <mrow>
+                [\mathrm{Transp} \mathrel{.} {\ast}32{\cdot}18] &amp;
+            </mrow>
+            <mrow>
+                &amp; \quad = C\descf P \cap \hat{x}\,(\alpha \cap C\descf P \subset \overrightarrow{P}\descf x) \cap \hat{x}\,\{\overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)\} \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *32·18, *40·53 (Volume I, not in this book) -->
+    </p>
+    <p>
+        This formula for <m>\overrightarrow{\mathrm{seq}}_P\descf\alpha</m> is usually more convenient than
+        <xref ref="star-206-13" text="custom"><m>{\ast}206{\cdot}13</m></xref><xref ref="star-206-132" text="custom"><m>{\cdot}132</m></xref>.
+    </p>
+    <!-- page 563 (PDF 599) -->
+    <!-- Original: *206·14 -->
+    <p>
+        <md xml:id="star-206-14">
+            {\ast}\mathbf{206{\cdot}14}.\quad \vdash : \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{B}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}13 \mathrel{.} {\ast}40{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf\mathrm{V}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}15 \mathrel{.} {\ast}24{\cdot}26] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}_P\descf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{B}\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·15, *205·12 (star-205, *205·15, *205·12); *40·2, *24·26 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·141 -->
+    <p>
+        <md xml:id="star-206-141">
+            {\ast}\mathbf{206{\cdot}141}.\quad \vdash : \exists !\, \alpha \cap C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) - \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}62 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \subset C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}132 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·62 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·142 -->
+    <p>
+        <md xml:id="star-206-142">
+            {\ast}\mathbf{206{\cdot}142}.\quad \vdash : \exists !\, \alpha \cap C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \subset \breve{P}\pldescf\alpha \quad [{\ast}40{\cdot}61 \mathrel{.} {\ast}206{\cdot}141\}
+        </md>
+        <!-- The reference bracket is closed by a brace on the page (misprint); kept as printed. -->
+        <!-- XREF: *40·61 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·143 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-143">
+                &amp; {\ast}\mathbf{206{\cdot}143}.\quad \vdash : \alpha \subset C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf\alpha \cap C\descf P - \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}132 \mathrel{.} {\ast}22{\cdot}621]
+            </mrow>
+        </md>
+        <!-- XREF: *22·621 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·144 -->
+    <p>
+        <md xml:id="star-206-144">
+            {\ast}\mathbf{206{\cdot}144}.\quad \vdash : \exists !\, \overrightarrow{\mathrm{seq}}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \quad [{\ast}206{\cdot}132]
+        </md>
+    </p>
+    <!-- Original: *206·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-15">
+                &amp; {\ast}\mathbf{206{\cdot}15}.\quad \vdash : \alpha \subset C\descf P \mathrel{.} \exists !\, \alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf\alpha - \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}141 \mathrel{.} {\ast}22{\cdot}621]
+            </mrow>
+        </md>
+        <!-- XREF: *22·621 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·16 -->
+    <p>
+        <md xml:id="star-206-16">
+            {\ast}\mathbf{206{\cdot}16}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \in 0 \cup 1 \qquad [{\ast}205{\cdot}3 \mathrel{.} {\ast}206{\cdot}13]
+        </md>
+        <!-- XREF: *205·3 (star-205, *205·3) -->
+    </p>
+    <!-- Original: *206·161 -->
+    <p>
+        <md xml:id="star-206-161">
+            {\ast}\mathbf{206{\cdot}161}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \supset \mathrel{.} \mathrm{seq}_P \in 1 \to \mathrm{Cls} \qquad [{\ast}206{\cdot}16 \mathrel{.} {\ast}71{\cdot}12]
+        </md>
+        <!-- XREF: *71·12 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Thus in a series, or in any connected relation, no class has more than one
+        sequent.
+    </p>
+    <!-- Specks over the e and the n of "sequent" above are not accents. -->
+    <!-- Original: *206·17 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-17">
+                &amp; {\ast}\mathbf{206{\cdot}17}.\quad \vdash :. x \mathrel{\mathrm{seq}_P} \alpha \mathrel{.} \equiv : y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} y P x : x \in C\descf P :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad y P x \mathrel{.} \supset_y \mathrel{.} (\exists z) \mathrel{.} z \in \alpha \cap C\descf P \mathrel{.} {\sim}(z P y)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}462 \mathrel{.} {\ast}206{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :. x \mathrel{\mathrm{seq}_P} \alpha \mathrel{.} \equiv : x \in p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}53] &amp; \qquad \equiv : y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} y P x : x \in C\descf P :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad y P x \mathrel{.} \supset_y \mathrel{.} (\exists z) \mathrel{.} z \in \alpha \cap C\descf P \mathrel{.} {\sim}(z P y) :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The point of "*37·462" is faint ("*37 462"); read as *37·462. -->
+        <!-- XREF: *37·462, *40·53 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following propositions give simplified formulae for <m>\overrightarrow{\mathrm{seq}}_P\descf\alpha</m> in various
+        special cases.
+    </p>
+    <!-- Original: *206·171 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-171">
+                &amp; {\ast}\mathbf{206{\cdot}171}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,\{\alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset (\alpha \cap C\descf P) \cup P\pldescf\alpha\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}134 \mathrel{.} {\ast}33{\cdot}152 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,\{\alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset C\descf P - p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}202{\cdot}503 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·152 (Volume I, not in this book); *202·503 (star-202, *202·503) -->
+    </p>
+    <!-- page 564 (PDF 600) -->
+    <!-- Original: *206·172 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-172">
+                &amp; {\ast}\mathbf{206{\cdot}172}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} P\pldescf\alpha \subset \alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,(\alpha \cap C\descf P = \overrightarrow{P}\descf x) \quad [{\ast}206{\cdot}171 \mathrel{.} {\ast}22{\cdot}62]
+            </mrow>
+        </md>
+        <!-- XREF: *22·62 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·173 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-173">
+                &amp; {\ast}\mathbf{206{\cdot}173}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \alpha \cap C\descf P \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,\{\alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset P\pldescf\alpha\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\quad [{\ast}206{\cdot}171 \mathrel{.} {\ast}22{\cdot}62]
+            </mrow>
+        </md>
+        <!-- XREF: *22·62 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·174 -->
+    <p>
+        <md xml:id="star-206-174">
+            {\ast}\mathbf{206{\cdot}174}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \alpha \cap C\descf P \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = C\descf P \cap \hat{x}\,(\overrightarrow{P}\descf x = P\pldescf\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}13{\cdot}12 \mathrel{.} {\ast}22{\cdot}42 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}265 \mathrel{.} \qquad \supset \vdash : \alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.} P\pldescf\alpha \subset P\pldescf\overrightarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}501] &amp; \qquad\qquad\qquad \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.} P\pldescf\alpha \subset \overrightarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [\mathrm{Fact}] &amp; \qquad\qquad\qquad\qquad\quad \supset : \alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.} P\pldescf\alpha = \overrightarrow{P}\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}206{\cdot}173 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·12, *22·42, *37·265 (Volume I, not in this book); *201·501 (star-201, *201·501) -->
+    </p>
+    <p>
+        <!-- A speck before "The propositions" is not a mark of the text. -->
+        The propositions
+        <xref ref="star-206-173" text="custom"><m>{\ast}206{\cdot}173</m></xref><xref ref="star-206-174" text="custom"><m>{\cdot}174</m></xref>
+        deal with <em>limits</em>. When a class <m>\alpha</m> has no
+        maximum, <em>i.e.</em> when <m>\alpha \cap C\descf P \subset P\pldescf\alpha</m>, its sequent (if any) is called its <em>limit</em>.
+        By the above propositions, the limit is a term <m>x</m> such that <m>\alpha \cap C\descf P</m> precedes
+        <m>x</m>, but every predecessor of <m>x</m> precedes some member of <m>\alpha \cap C\descf P</m> (<xref ref="star-206-173" text="custom"><m>{\ast}206{\cdot}173</m></xref>);
+        it is also a term <m>x</m> whose predecessors are identical with the predecessors of
+        <m>\alpha</m> (<xref ref="star-206-174" text="custom"><m>{\ast}206{\cdot}174</m></xref>). The subject of limits will be explicitly treated in <xref ref="star-207" text="custom"><m>{\ast}207</m></xref>.
+    </p>
+    <!-- Original: *206·18 -->
+    <p>
+        <md xml:id="star-206-18">
+            {\ast}\mathbf{206{\cdot}18}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \subset C\descf P \qquad\qquad [{\ast}206{\cdot}132]
+        </md>
+    </p>
+    <!-- Original: *206·181 -->
+    <p>
+        <md xml:id="star-206-181">
+            {\ast}\mathbf{206{\cdot}181}.\quad \vdash : \exists !\, \alpha \cap C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \subset \convdom\descf P \quad [{\ast}206{\cdot}142 \mathrel{.} {\ast}37{\cdot}16]
+        </md>
+        <!-- XREF: *37·16 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·2 -->
+    <p>
+        <md xml:id="star-206-2">
+            {\ast}\mathbf{206{\cdot}2}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \subset -\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}68 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash \mathrel{.} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) - \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \subset -(\alpha \cap C\descf P) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}132 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·68 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·21 -->
+    <p>
+        <md xml:id="star-206-21">
+            {\ast}\mathbf{206{\cdot}21}.\quad \vdash : P^2 \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha \subset -P\pldescf\alpha \qquad [{\ast}200{\cdot}53 \mathrel{.} {\ast}206{\cdot}132]
+        </md>
+        <!-- XREF: *200·53 (star-200, *200·53) -->
+    </p>
+    <!-- Original: *206·211 -->
+    <p>
+        <md xml:id="star-206-211">
+            {\ast}\mathbf{206{\cdot}211}.\quad \vdash : \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \alpha \cap C\descf P \subset \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}17 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} y P \mathrm{seq}_P\descf\alpha :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *206·212 -->
+    <p>
+        <md xml:id="star-206-212">
+            {\ast}\mathbf{206{\cdot}212}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} P\pldescf\alpha \subset \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}211 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P\pldescf\alpha \subset P\pldescf\overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}501] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \subset \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *201·501 (star-201, *201·501) -->
+    </p>
+    <!-- page 565 (PDF 601) -->
+    <!-- Original: *206·213 -->
+    <p>
+        <md xml:id="star-206-213">
+            {\ast}\mathbf{206{\cdot}213}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha \subset (\alpha \cap C\descf P) \cup P\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}17 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :. y P \mathrm{seq}_P\descf\alpha \mathrel{.} \supset_y : (\exists z) \mathrel{.} z \in (\alpha \cap C\descf P) \mathrel{.} {\sim}(z P y) :
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}103] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset_y : (\exists z) : z \in \alpha \cap C\descf P : y = z \mathrel{.} \vee \mathrel{.} y P z :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195 \mathrel{.} {\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset_y : y \in \alpha \cap C\descf P \mathrel{.} \vee \mathrel{.} y \in P\pldescf(\alpha \cap C\descf P) :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}265] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset_y : y \in (\alpha \cap C\descf P) \cup P\pldescf\alpha :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *202·103 (star-202, *202·103); *13·195, *37·1, *37·265 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-22">
+                &amp; {\ast}\mathbf{206{\cdot}22}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha = (\alpha \cap C\descf P) \cup P\pldescf\alpha = \overrightarrow{\mathrm{max}}_P\descf\alpha \cup P\pldescf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}206{\cdot}211{\cdot}212{\cdot}213 \mathrel{.} {\ast}205{\cdot}131]
+            </mrow>
+        </md>
+        <!-- XREF: *205·131 (star-205, *205·131) -->
+    </p>
+    <!-- Original: *206·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-23">
+                &amp; {\ast}\mathbf{206{\cdot}23}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \iota\descf\mathrm{seq}_P\descf\alpha \cup \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P
+            </mrow>
+        </md>
+        <!-- A speck under the number is not a mark of the text. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}22 \mathrel{.} {\ast}206{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \iota\descf\mathrm{seq}_P\descf\alpha \cup \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha = \iota\descf\mathrm{seq}_P\descf\alpha \cup \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}13 \mathrel{.} {\ast}53{\cdot}31] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cup \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P \cup \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}51 \mathrel{.} {\ast}37{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·22, *205·13 (star-205, *205·22, *205·13); *53·31, *37·16 (Volume I, not in this book); *201·51 (star-201, *201·51) -->
+    </p>
+    <!-- Original: *206·24 -->
+    <p>
+        <md xml:id="star-206-24">
+            {\ast}\mathbf{206{\cdot}24}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \beta \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cup \beta) = \overrightarrow{\mathrm{seq}}_P\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}56 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf\{(\alpha \cup \beta) \cap C\descf P\} = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks in the margin to the left of line (1) are not marks of the text. -->
+        <!-- XREF: *201·56 (star-201, *201·56) -->
+    </p>
+    <!-- Original: *206·25 -->
+    <p>
+        <md xml:id="star-206-25">
+            {\ast}\mathbf{206{\cdot}25}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cup P\pldescf\alpha) = \overrightarrow{\mathrm{seq}}_P\descf\alpha \quad [{\ast}206{\cdot}24]
+        </md>
+    </p>
+    <!-- Original: *206·26 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-26">
+                &amp; {\ast}\mathbf{206{\cdot}26}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \exists !\, \alpha \cap C\descf P \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = \iota\descf\mathrm{seq}_P\descf\alpha \cup \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha
+            </mrow>
+        </md>
+        <!-- A speck over the point of the number is not a mark of the text. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}62 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \subset C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}23 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·62 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·27 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-27">
+                &amp; {\ast}\mathbf{206{\cdot}27}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha = \overrightarrow{P}\descf\mathrm{max}_P\descf\alpha \cup \iota\descf\mathrm{max}_P\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \overleftarrow{P}\descf\mathrm{max}_P\descf\alpha = \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha \cup \iota\descf\mathrm{seq}_P\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}22 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha = \overrightarrow{\mathrm{max}}_P\descf\alpha \cup P\pldescf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \iota\descf\mathrm{max}_P\descf\alpha \cup \overrightarrow{P}\descf\mathrm{max}_P\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}65 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overleftarrow{P}\descf\mathrm{max}_P\descf\alpha = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}151{\cdot}161 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \exists !\,(\alpha \cap C\descf P) \tag{3}
+            </mrow>
+            <!-- page 566 (PDF 602) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}206{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = \iota\descf\mathrm{seq}_P\descf\alpha \cup \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overleftarrow{P}\descf\mathrm{max}_P\descf\alpha = \iota\descf\mathrm{seq}_P\descf\alpha \cup \overleftarrow{P}\descf\mathrm{seq}_P\descf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·22, *205·65, *205·151·161 (star-205, *205·22, *205·65, *205·151, *205·161) -->
+    </p>
+    <!-- Original: *206·28 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-28">
+                &amp; {\ast}\mathbf{206{\cdot}28}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad x \in C\descf P - \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} \equiv \mathrel{.} x = \mathrm{seq}_P\descf\alpha \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}174 \mathrel{.} {\ast}205{\cdot}6 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :. \mathrm{Hp} \mathrel{.} \supset : x = \mathrm{seq}_P\descf\alpha \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} x \in C\descf P \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}2] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} x \in C\descf P - \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \qquad \supset \vdash : x P y \mathrel{.} y \in \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} \supset \mathrel{.} x \in \overrightarrow{P}\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : P \mathrel{\dot{\subset}} J \mathrel{.} y \in \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} \supset \mathrel{.} {\sim}(x P y) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}13{\cdot}14 \mathrel{.} \qquad \supset \vdash : x \in C\descf P - \alpha \mathrel{.} y \in \alpha \mathrel{.} \supset \mathrel{.} x \neq y \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad x \in C\descf P - \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} y \in \alpha \cap C\descf P \mathrel{.} \supset \mathrel{.} y P x :
+            </mrow>
+            <mrow>
+                [{\ast}32{\cdot}18] &amp; \qquad\qquad \supset : x \in C\descf P - \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \cap C\descf P \subset \overrightarrow{P}\descf x \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}206{\cdot}171{\cdot}16 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad x \in C\descf P - \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} \supset \mathrel{.} x = \mathrm{seq}_P\descf\alpha \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}205{\cdot}123 \mathrel{.} \qquad \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad x \in C\descf P - \alpha \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\alpha \mathrel{.} \supset \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·6, *205·123 (star-205, *205·6, *205·123); *37·1, *13·14, *32·18 (Volume I, not in this book); *202·103 (star-202, *202·103) -->
+    </p>
+    <!-- Original: *206·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-3">
+                &amp; {\ast}\mathbf{206{\cdot}3}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \subset \alpha \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha = \alpha \quad [{\ast}206{\cdot}22]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *206·31 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-31">
+                &amp; {\ast}\mathbf{206{\cdot}31}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf\mathrm{seq}_P\descf P\pldescf\alpha = P\pldescf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}3 \mathrel{.} {\ast}201{\cdot}5]
+            </mrow>
+        </md>
+        <!-- XREF: *201·5 (star-201, *201·5) -->
+    </p>
+    <!-- Original: *206·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-32">
+                &amp; {\ast}\mathbf{206{\cdot}32}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{max}_P\descf\alpha = \mathrm{seq}_P\descf P\pldescf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}31 \mathrel{.} {\ast}205{\cdot}22 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \overrightarrow{P}\descf\mathrm{max}_P\descf\alpha = \overrightarrow{P}\descf\mathrm{seq}_P\descf P\pldescf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}194 \mathrel{.} {\ast}206{\cdot}133] &amp; \supset : {\sim}(\mathrm{seq}_P\descf P\pldescf\alpha \mathrel{P} \mathrm{max}_P\descf\alpha) \mathrel{.} {\sim}(\mathrm{max}_P\descf\alpha \mathrel{P} \mathrm{seq}_P\descf P\pldescf\alpha) :
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}103] &amp; \qquad\qquad \supset : \mathrm{max}_P\descf\alpha = \mathrm{seq}_P\descf P\pldescf\alpha :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·22, *205·194 (star-205, *205·22, *205·194); *202·103 (star-202, *202·103) -->
+    </p>
+    <p>
+        In the hypothesis of <xref ref="star-206-32" text="custom"><m>{\ast}206{\cdot}32</m></xref>, we have both <m>\mathrm{E}!\,\mathrm{max}_P\descf\alpha</m> and <m>\mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha</m>.
+        So long as <m>P</m> is not contained in diversity, these are both necessary. For
+        example, suppose we take
+        <md>
+            P = \alpha \uparrow (\alpha \cup \iota\descf x), \quad \text{where } x \mathrel{\sim\in} \alpha \mathrel{.} \exists !\, \alpha.
+        </md>
+        Then <m>P</m> is transitive and connected, but not contained in diversity. We have
+        <md>
+            \alpha \cup \iota\descf x = C\descf P \mathrel{.} P\pldescf(\alpha \cup \iota\descf x) = \alpha = \mathrm{D}\descf P.
+        </md>
+    </p>
+    <!-- page 567 (PDF 603) -->
+    <p>
+        Also
+        <md>
+            <mrow>
+                &amp; \mathrm{max}_P\descf(\alpha \cup \iota\descf x) = x,
+            </mrow>
+            <mrow>
+                &amp; \overrightarrow{\mathrm{seq}}_P\descf P\pldescf(\alpha \cup \iota\descf x) = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf\alpha = \overrightarrow{\mathrm{min}}_P\descf(\alpha \cup \iota\descf x) = \Lambda.
+            </mrow>
+        </md>
+        Thus in this case <m>\mathrm{max}_P\descf(\alpha \cup \iota\descf x)</m> exists, but <m>\mathrm{seq}_P\descf P\pldescf(\alpha \cup \iota\descf x)</m> does not exist.
+        When <m>P</m> is serial, <em>i.e.</em> when <m>P</m> is contained in diversity, in addition to being
+        transitive and connected, the existence of <m>\mathrm{max}_P\descf\alpha</m> involves that of <m>\mathrm{seq}_P\descf P\pldescf\alpha</m>,
+        and therefore the hypothesis <m>\mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha</m>, which appears in <xref ref="star-206-32" text="custom"><m>{\ast}206{\cdot}32</m></xref>, becomes
+        unnecessary.
+    </p>
+    <!-- Original: *206·33 -->
+    <p>
+        <md xml:id="star-206-33">
+            {\ast}\mathbf{206{\cdot}33}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha = \overrightarrow{\mathrm{seq}}_P\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}6 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \cap C\descf P \subset P\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}62 \mathrel{.} {\ast}37{\cdot}15] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\alpha \cup P\pldescf\alpha) \cap C\descf P = P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}25 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cup P\pldescf\alpha)
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}131] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf\{(\alpha \cup P\pldescf\alpha) \cap C\descf P\}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·6 (star-205, *205·6); *22·62, *37·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·331 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-331">
+                &amp; {\ast}\mathbf{206{\cdot}331}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{seq}_P\descf P\pldescf\alpha = \mathrm{seq}_P\descf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}33]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *206·34 -->
+    <p>
+        <md xml:id="star-206-34">
+            {\ast}\mathbf{206{\cdot}34}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha \subset \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}101 \mathrel{.} {\ast}37{\cdot}265 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :. y \in \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} \equiv : y \in \alpha \cap C\descf P : z \in \alpha \cap C\descf P \mathrel{.} \supset_z \mathrel{.} {\sim}(y P z) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash ::. \mathrm{Hp} \mathrel{.} \supset ::
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad y \in \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} \supset :. y \in \alpha \cap C\descf P :. z \in \alpha \cap C\descf P \mathrel{.} \supset_z : z = y \mathrel{.} \vee \mathrel{.} z P y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}13{\cdot}195 \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} \supset \vdash ::. \mathrm{Hp} \mathrel{.} \supset ::
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad y \in \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} \supset :. y \in \alpha \cap C\descf P :. z \in \alpha \cap C\descf P \mathrel{.} u P z \mathrel{.} \supset_{u,z} \mathrel{.} u P y :.
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1{\cdot}265] &amp; \qquad\qquad\qquad\qquad\quad \supset :. u \in P\pldescf\alpha \mathrel{.} \supset_u \mathrel{.} u P y :.
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}53] &amp; \qquad\qquad\qquad\qquad\quad \supset :. y \in p\descf\overleftarrow{P}\pldescf P\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \qquad \supset \vdash : y \in \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} v P y \mathrel{.} \supset \mathrel{.} v \in P\pldescf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}50{\cdot}24 \mathrel{.} \qquad\quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} {\sim}(v P v) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \qquad \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : y \in \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} v P y \mathrel{.} \supset \mathrel{.} (\exists w) \mathrel{.} w \in P\pldescf\alpha \mathrel{.} {\sim}(w P v) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}53] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} v \mathrel{\sim\in} p\descf\overleftarrow{P}\pldescf P\pldescf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}51] &amp; \qquad\qquad\qquad \supset : y \in \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} \supset \mathrel{.} {\sim}(\exists v) \mathrel{.} v \in p\descf\overleftarrow{P}\pldescf P\pldescf\alpha \mathrel{.} v P y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}105] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} y \mathrel{\sim\in} \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf P\pldescf\alpha \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (6) \mathrel{.} (1) \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad y \in \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} \supset \mathrel{.} y \in p\descf\overleftarrow{P}\pldescf P\pldescf\alpha \cap C\descf P - \breve{P}\pldescf p\descf\overleftarrow{P}\pldescf P\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}143] &amp; \qquad\qquad\qquad\qquad\quad \supset \mathrel{.} y \in \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The point of "*10·51" is faint ("*10 51"); read as *10·51.  Specks under "y" in line (1) -->
+        <!-- and after "(2)" in the line below it are not marks of the text. -->
+        <!-- XREF: *205·101 (star-205, *205·101); *37·265, *13·195, *37·1, *40·53, *50·24, *10·51, *37·105 (Volume I, not in this book); *202·103 (star-202, *202·103); *201·1 (star-201, *201·1) -->
+    </p>
+    <!-- page 568 (PDF 604) -->
+    <!-- Original: *206·35 -->
+    <p>
+        <md xml:id="star-206-35">
+            {\ast}\mathbf{206{\cdot}35}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\alpha = \mathrm{seq}_P\descf P\pldescf\alpha \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}34 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\alpha \in \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}16 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\alpha = \mathrm{seq}_P\descf P\pldescf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}14{\cdot}21 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *14·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·36 -->
+    <p>
+        <md xml:id="star-206-36">
+            {\ast}\mathbf{206{\cdot}36}.\quad \vdash :: P \in \mathrm{Ser} \mathrel{.} \supset :. \mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \mathrel{.} \equiv : \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \vee \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}35{\cdot}331 \mathrel{.} \supset \vdash :. \mathrm{Hp} : \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \vee \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha : \supset \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}34 \mathrel{.} \qquad \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : {\sim}\mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \mathrel{.} \supset \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}33] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{seq}_P\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The condition <m>(\alpha) : \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \vee \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha</m> is the definition of what may
+        be called <q>Dedekindian</q> series, <em>i.e.</em> series in which, when any division of the
+        field into two parts is made in such a way that the first part wholly precedes
+        the second, then either the first part has a last term or the second part has
+        a first term. (When these alternatives are also mutually exclusive, the series
+        has <q>Dedekindian continuity.</q>) If <m>\alpha</m> is any class, <m>P\pldescf\alpha</m> is the segment of
+        <m>C\descf P</m> defined by <m>\alpha</m>. In virtue of the above proposition, every segment of
+        a Dedekindian series has a sequent. The sequent of a class having no
+        maximum is what is commonly called a <em>limit</em>. Thus in a series having
+        Dedekindian continuity (in which segments never have maxima), every
+        segment has a limit.
+    </p>
+    <!-- A speck between "Dedekindian" and "continuity" above is not a mark of the text. -->
+    <!-- Original: *206·37 -->
+    <p>
+        <md xml:id="star-206-37">
+            {\ast}\mathbf{206{\cdot}37}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha = \overrightarrow{\mathrm{min}}_P\descf(\overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}16 \mathrel{.} \supset \vdash : \overrightarrow{\mathrm{max}}_P\descf\alpha = \Lambda \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{min}}_P\descf(\overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}36 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}16] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}24{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \Lambda \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \overrightarrow{\mathrm{min}}_P\descf(\overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) = \overrightarrow{\mathrm{min}}_P\descf\overrightarrow{\mathrm{seq}}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}17 \mathrel{.} {\ast}206{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}33] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}17{\cdot}3 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists !\, \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \overrightarrow{\mathrm{min}}_P\descf(\overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) = \overrightarrow{\mathrm{max}}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha \tag{4}
+            </mrow>
+            <!-- page 569 (PDF 605) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}16 \mathrel{.} {\ast}205{\cdot}3 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \exists !\, \overrightarrow{\mathrm{max}}_P\descf\alpha \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \overrightarrow{\mathrm{min}}_P\descf(\overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) = \overrightarrow{\mathrm{min}}_P\descf(\iota\descf\mathrm{max}_P\descf\alpha \cup \iota\descf\mathrm{seq}_P\descf\alpha)
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}27 \mathrel{.} {\ast}205{\cdot}182] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \iota\descf\mathrm{max}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The point of "*205·17·3" is faint ("*205 17·3"); read as *205·17·3. -->
+        <!-- XREF: *205·16, *205·17, *205·17·3, *205·3, *205·182 (star-205, *205·16, *205·17, *205·3, *205·182); *24·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·38 -->
+    <p>
+        <md xml:id="star-206-38">
+            {\ast}\mathbf{206{\cdot}38}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \alpha \cap \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}35 \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha \subset \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}621] &amp; \qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \alpha \cap \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}3 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}33 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha = \overrightarrow{\mathrm{seq}}_P\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}2] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \alpha \cap \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [(2)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \alpha \cap \overrightarrow{\mathrm{seq}}_P\descf P\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck under the H of the first "Hp" is not a mark of the text. -->
+        <!-- XREF: *205·111, *205·3 (star-205, *205·111, *205·3); *22·621 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·4 -->
+    <p>
+        <md xml:id="star-206-4">
+            {\ast}\mathbf{206{\cdot}4}.\quad \vdash : P \mathrel{\dot{\subset}} J \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.} x \mathrel{\mathrm{seq}_P} \overrightarrow{P}\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}134 \mathrel{.} {\ast}22{\cdot}43 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : x \mathrel{\mathrm{seq}_P} \overrightarrow{P}\descf x \mathrel{.} \equiv \mathrel{.} x \in C\descf P \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf\overrightarrow{P}\descf x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}200{\cdot}5 \mathrel{.} \supset \vdash : P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf\overrightarrow{P}\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks in the margin to the left of line (1) and below the last line are not marks of the text. -->
+        <!-- XREF: *22·43 (Volume I, not in this book); *200·5 (star-200, *200·5) -->
+    </p>
+    <!-- Original: *206·401 -->
+    <p>
+        <md xml:id="star-206-401">
+            {\ast}\mathbf{206{\cdot}401}.\quad \vdash : P \in \mathrm{connex} \cap \mathrm{Rl}\descf J \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.} x = \mathrm{seq}_P\descf\overrightarrow{P}\descf x \quad [{\ast}206{\cdot}4{\cdot}161]
+        </md>
+    </p>
+    <!-- Original: *206·41 -->
+    <p>
+        <md xml:id="star-206-41">
+            {\ast}\mathbf{206{\cdot}41}.\quad \vdash \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\overleftarrow{P}\descf x = \overleftarrow{P \mathbin{\dot{-}} P^2}\descf x \quad [{\ast}205{\cdot}25]
+        </md>
+        <!-- XREF: *205·25 (star-205, *205·25) -->
+    </p>
+    <!-- Original: *206·42 -->
+    <p>
+        <md xml:id="star-206-42">
+            {\ast}\mathbf{206{\cdot}42}.\quad \vdash : x \in C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\iota\descf x = \overleftarrow{P \mathbin{\dot{-}} P^2}\descf x = \overrightarrow{\mathrm{min}}_P\descf\overleftarrow{P}\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}53{\cdot}01{\cdot}31 \mathrel{.} \supset \vdash \mathrel{.} p\descf\overleftarrow{P}\pldescf\iota\descf x = \overleftarrow{P}\descf x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}41{\cdot}143 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *53·01·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-43">
+                &amp; {\ast}\mathbf{206{\cdot}43}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{Rl}\descf J \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\iota\descf x = \overleftarrow{P_1}\descf x
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}42 \mathrel{.} {\ast}201{\cdot}63]
+            </mrow>
+        </md>
+        <!-- XREF: *201·63 (star-201, *201·63) -->
+    </p>
+    <!-- Original: *206·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-44">
+                &amp; {\ast}\mathbf{206{\cdot}44}.\quad \vdash :. P \in \mathrm{trans} \cap \mathrm{Rl}\descf J \mathrel{.} x \in C\descf P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{E}!\,\mathrm{seq}_P\descf\iota\descf x \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\,\breve{P}_1\descf x : \mathrm{E}!\,\mathrm{seq}_P\descf\iota\descf x \mathrel{.} \supset \mathrel{.} \mathrm{seq}_P\descf\iota\descf x = \breve{P}_1\descf x
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}43]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 570 (PDF 606) -->
+    <!-- Original: *206·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-45">
+                &amp; {\ast}\mathbf{206{\cdot}45}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} x \in C\descf P \mathrel{.} \supset : \mathrm{E}!\,\mathrm{seq}_P\descf\iota\descf x \mathrel{.} \equiv \mathrel{.} x \in \mathrm{D}\descf P_1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}44 \mathrel{.} {\ast}204{\cdot}7 \mathrel{.} {\ast}71{\cdot}165]
+            </mrow>
+        </md>
+        <!-- XREF: *204·7 (star-204, *204·7); *71·165 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·451 -->
+    <p>
+        <md xml:id="star-206-451">
+            {\ast}\mathbf{206{\cdot}451}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{P_1}\descf\mathrm{seq}_P\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}41 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{P_1}\descf\mathrm{seq}_P\descf\alpha = \overrightarrow{\mathrm{max}}_P\descf\overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{max}}_P\descf\{(\alpha \cap C\descf P) \cup P\pldescf\alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}191] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{max}}_P\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·191 (star-205, *205·191) -->
+    </p>
+    <!-- Original: *206·46 -->
+    <p>
+        <md xml:id="star-206-46">
+            {\ast}\mathbf{206{\cdot}46}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{\mathrm{max}}_P\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}42 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf\overleftarrow{P}\descf\mathrm{max}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}65] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·65 (star-205, *205·65) -->
+    </p>
+    <!-- Original: *206·47 -->
+    <p>
+        <md xml:id="star-206-47">
+            {\ast}\mathbf{206{\cdot}47}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{seq}_P\descf\alpha = \mathrm{max}_P\descf(\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}134 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \cap C\descf P \subset \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}193{\cdot}151] &amp; \qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf(\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) = \overrightarrow{\mathrm{max}}_P\descf\overrightarrow{\mathrm{seq}}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}133 \mathrel{.} {\ast}205{\cdot}18] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \iota\descf\mathrm{seq}_P\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The first reference is printed "*206·134" (600 dpi), kept as printed. -->
+        <!-- XREF: *205·193·151, *205·18 (star-205, *205·193, *205·151, *205·18) -->
+    </p>
+    <!-- Original: *206·48 -->
+    <p>
+        <md xml:id="star-206-48">
+            {\ast}\mathbf{206{\cdot}48}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha)
+        </md>
+        <!-- A speck under the last arrowed "seq" is not a mark of the text. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}47 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{\mathrm{max}}_P\descf(\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf(\alpha \cup \mathrm{seq}_P\descf\alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}46] &amp; \qquad \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks under the "∪" and before "seq" in "E ! max_P‘(α ∪ seq_P‘α)" are not marks of the text. -->
+    </p>
+    <!-- Original: *206·5 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-5">
+                &amp; {\ast}\mathbf{206{\cdot}5}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{max}_P\descf\alpha \mathrel{(P \mathbin{\dot{-}} P^2)} \mathrm{seq}_P\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}46 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf\iota\descf\mathrm{max}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}42] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overleftarrow{P \mathbin{\dot{-}} P^2}\descf\mathrm{max}_P\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *206·51 -->
+    <p>
+        <md xml:id="star-206-51">
+            {\ast}\mathbf{206{\cdot}51}.\quad \vdash : \exists !\, \overrightarrow{\mathrm{max}}_P\descf\overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.} x \mathrel{\mathrm{seq}_P} \overrightarrow{P}\descf x
+        </md>
+        <!-- The point of the number is faint ("*206 51"); read as *206·51. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}161 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}42] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \in C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}134 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : x \mathrel{\mathrm{seq}_P} \overrightarrow{P}\descf x \mathrel{.} \equiv \mathrel{.} \overrightarrow{P}\descf x \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf\overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}42] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf\overrightarrow{P}\descf x \tag{2}
+            </mrow>
+            <!-- page 571 (PDF 607) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}101 \mathrel{.} \supset \vdash :. y \in \overrightarrow{\mathrm{max}}_P\descf\overrightarrow{P}\descf x \mathrel{.} \supset : y P x \mathrel{.} y \mathrel{\sim\in} P\pldescf\overrightarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad \supset : y P x : z P x \mathrel{.} \supset_z \mathrel{.} {\sim}(y P z) :
+            </mrow>
+            <mrow>
+                [{\ast}32{\cdot}18 \mathrel{.} {\ast}5{\cdot}31] &amp; \qquad\qquad\qquad\qquad\qquad \supset : z P x \mathrel{.} \supset_z \mathrel{.} y \in \overrightarrow{P}\descf x \mathrel{.} {\sim}(y P z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}53] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \supset_z \mathrel{.} z \mathrel{\sim\in} p\descf\overleftarrow{P}\pldescf\overrightarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}32{\cdot}18] &amp; \qquad\qquad\qquad\qquad\qquad \supset : \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf\overrightarrow{P}\descf x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} y \in \overrightarrow{\mathrm{max}}_P\descf\overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.} x \mathrel{\mathrm{seq}_P} \overrightarrow{P}\descf x : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck in the middle of the line marked [*32·18.*5·31] is not a mark of the text. -->
+        <!-- XREF: *205·161, *205·101 (star-205, *205·161, *205·101); *33·42, *22·42, *37·1, *32·18, *5·31, *40·53 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·52 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-52">
+                &amp; {\ast}\mathbf{206{\cdot}52}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf P\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{E}!\,\mathrm{seq}_P\descf P\pldescf\alpha \mathrel{.} \mathrm{seq}_P\descf P\pldescf\alpha = \mathrm{max}_P\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}7 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{E}!\,\mathrm{max}_P\descf\alpha \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} P\pldescf\alpha = \overrightarrow{P}\descf\mathrm{max}_P\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}206{\cdot}51 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\alpha \mathrel{\mathrm{seq}_P} P\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}161] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{max}_P\descf\alpha = \mathrm{seq}_P\descf P\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The proof's first line is printed on the same line as "Dem.". A speck in the margin -->
+        <!-- before [*205·22] is not a mark of the text. -->
+        <!-- XREF: *205·7, *205·22 (star-205, *205·7, *205·22) -->
+    </p>
+    <!-- Original: *206·53 -->
+    <p>
+        <md xml:id="star-206-53">
+            {\ast}\mathbf{206{\cdot}53}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{\mathrm{min}}_P\descf\alpha
+        </md>
+        <!-- A speck above the arrow over "min" is not a mark of the text. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P\}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}15{\cdot}16 \mathrel{.} {\ast}206{\cdot}18 \mathrel{.} {\ast}200{\cdot}54] &amp; \qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}_P\descf\{C\descf P \cap p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P)\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}204{\cdot}62 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{\mathrm{min}}_P\descf\{(\alpha \cap C\descf P) \cup \breve{P}\pldescf\alpha\}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}19 \mathrel{.} {\ast}201{\cdot}52] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}_P\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck under the point of "*205·19" is not a mark of the text. -->
+        <!-- XREF: *205·15·16, *205·19 (star-205, *205·15, *205·16, *205·19); *200·54 (star-200, *200·54); *204·62 (star-204, *204·62); *201·52 (star-201, *201·52) -->
+    </p>
+    <!-- Original: *206·531 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-531">
+                &amp; {\ast}\mathbf{206{\cdot}531}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{P}\descf x\} = \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{\mathrm{min}}_P\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}172 \mathrel{.} {\ast}201{\cdot}51 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P = \overrightarrow{P}\descf x\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}40{\cdot}62 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists !\,(\alpha \cap C\descf P) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{P}\descf x\} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}16 \mathrel{.} {\ast}206{\cdot}53 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}2 \mathrel{.} \supset \vdash : \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{P}\descf x\} = C\descf P \cap \hat{x}\,(\mathrm{V} = \overrightarrow{P}\descf x) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}50{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (x) \mathrel{.} x \mathrel{\sim\in} \overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}104] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} (x) \mathrel{.} \overrightarrow{P}\descf x \neq \mathrm{V} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{P}\descf x\} = \Lambda
+            </mrow>
+            <mrow>
+                [(3)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} {\ast}206{\cdot}53 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed: in lines (1), (2) and (3) the arrow over P in "seq_P‘p‘P“(α ∩ C‘P)" points to -->
+        <!-- the left (checked at 600 dpi), while the statement and line (6) print it pointing to the right. -->
+        <!-- XREF: *201·51 (star-201, *201·51); *40·62, *40·2, *50·24, *24·104 (Volume I, not in this book); *205·16 (star-205, *205·16) -->
+    </p>
+    <!-- page 572 (PDF 608) -->
+    <!-- Original: *206·54 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-54">
+                &amp; {\ast}\mathbf{206{\cdot}54}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : \mathrm{E}!\,\mathrm{seq}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\,\mathrm{min}_P\descf\alpha :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{E}!\,\mathrm{max}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\,\mathrm{prec}_P\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}53 \mathrel{.} \qquad \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \mathrm{E}!\,\mathrm{seq}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\,\mathrm{min}_P\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}13{\cdot}101 \mathrel{.} \supset \vdash : \mathrm{E}!\,\mathrm{max}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\,\mathrm{prec}_P\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck over the C of "C‘P" in line (1) is not a mark of the text. -->
+    </p>
+    <!-- Original: *206·55 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-55">
+                &amp; {\ast}\mathbf{206{\cdot}55}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{min}_P \cup \convdom\descf\mathrm{prec}_P \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\alpha) \mathrel{.} p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \quad [{\ast}206{\cdot}54{\cdot}161 \mathrel{.} {\ast}205{\cdot}32]
+            </mrow>
+        </md>
+        <!-- XREF: *205·32 (star-205, *205·32) -->
+    </p>
+    <!-- Original: *206·551 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-551">
+                &amp; {\ast}\mathbf{206{\cdot}551}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\quad \overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{\mathrm{max}}_P\descf p\descf\overrightarrow{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem</em>
+        <!-- "Dem" is printed here without its point (misprint); kept as printed. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}13 \mathrel{.} \qquad \supset \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}53 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf\{p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P\} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}200{\cdot}54 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}18 \mathrel{.} \qquad \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \Lambda \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}53 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{\mathrm{prec}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}13{\cdot}101 \mathrel{.} {\ast}200{\cdot}54] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{max}}_P\descf p\descf\overrightarrow{P}\pldescf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In line (2) a speck sits beside the "⊃" before "seq"; read "⊃ .". The point of -->
+        <!-- "*200·54" in the last reference is faint ("*200 54"); read as *200·54. -->
+        <!-- XREF: *200·54 (star-200, *200·54) -->
+    </p>
+    <!-- Original: *206·56 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-56">
+                &amp; {\ast}\mathbf{206{\cdot}56}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : (\alpha) \mathrel{.} p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}10{\cdot}1{\cdot}11 \mathrel{.} \supset \vdash : (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\alpha) \mathrel{.} p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}10{\cdot}1 \mathrel{.} \qquad \supset \vdash : (\alpha) \mathrel{.} p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad p\descf\overrightarrow{P}\pldescf p\descf\overleftarrow{P}\pldescf(\beta \cap C\descf P) \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}551] &amp; \qquad\qquad \supset \mathrel{.} \beta \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck over the arrow in the line after (1) is not a mark of the text. -->
+        <!-- XREF: *10·1·11, *10·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·57 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-57">
+                &amp; {\ast}\mathbf{206{\cdot}57}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{min}_P \cup \convdom\descf\mathrm{prec}_P \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \qquad [{\ast}206{\cdot}55{\cdot}56]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        This proposition is important, since it shows that when a serial relation
+        satisfies Dedekind<rsq/>s axiom, so does its converse. Thus if all classes which
+        have no maximum have an upper limit, then all classes which have no
+        minimum have a lower limit, and vice versa.
+    </p>
+    <!-- page 573 (PDF 609) -->
+    <!-- Original: *206·6 -->
+    <p>
+        <md xml:id="star-206-6">
+            {\ast}\mathbf{206{\cdot}6}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = S\pldescf p\descf\overleftarrow{Q}\pldescf\breve{S}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = p\descf S\tpldescf\breve{Q}\tpldescf\overleftarrow{S}\pldescf(\alpha \cap \mathrm{D}\descf S)
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}341] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = S\pldescf p\descf\breve{Q}\tpldescf\overleftarrow{S}\pldescf(\alpha \cap \mathrm{D}\descf S)
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}613] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = S\pldescf p\descf\overleftarrow{Q}\pldescf\breve{S}\pldescf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The inverted commas after S and after Q̆ in the first two lines are triple (‴), checked at 500 dpi. -->
+        <!-- XREF: *151·11 (star-151, *151·11); *72·341, *71·613 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·61 -->
+    <p>
+        <md xml:id="star-206-61">
+            {\ast}\mathbf{206{\cdot}61}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = S\pldescf\overrightarrow{\mathrm{seq}}_Q\descf\breve{S}\pldescf\alpha
+        </md>
+        <!-- A speck over the 6 of the number is not a mark of the text. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}8 \mathrel{.} {\ast}206{\cdot}6{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = S\pldescf\overrightarrow{\mathrm{min}}_Q\descf\breve{S}\pldescf S\pldescf p\descf\overleftarrow{Q}\pldescf\breve{S}\pldescf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}501 \mathrel{.} {\ast}151{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = S\pldescf\overrightarrow{\mathrm{min}}_Q\descf(p\descf\overleftarrow{Q}\pldescf\breve{S}\pldescf\alpha \cap C\descf Q)
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}13 \mathrel{.} {\ast}205{\cdot}15] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = S\pldescf\overrightarrow{\mathrm{seq}}_Q\descf\breve{S}\pldescf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The 0 of "*206·13" in the last reference is damaged in the print; read as *206·13. -->
+        <!-- XREF: *205·8, *205·15 (star-205, *205·8, *205·15); *72·501 (Volume I, not in this book); *151·11 (star-151, *151·11) -->
+    </p>
+    <!-- Original: *206·62 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-62">
+                &amp; {\ast}\mathbf{206{\cdot}62}.\quad \vdash :. S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset : \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\,\mathrm{seq}_Q\descf\breve{S}\pldescf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}61 \mathrel{.} {\ast}73{\cdot}22{\cdot}44 \mathrel{.} {\ast}53{\cdot}3]
+            </mrow>
+        </md>
+        <!-- XREF: *73·22·44, *53·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·63 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-63">
+                &amp; {\ast}\mathbf{206{\cdot}63}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{seq}_P\descf\alpha = S\descf\mathrm{seq}_Q\descf\breve{S}\pldescf\alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}206{\cdot}61{\cdot}62 \mathrel{.} {\ast}53{\cdot}31]
+            </mrow>
+        </md>
+        <!-- XREF: *53·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·7 -->
+    <p>
+        <md>
+            <mrow xml:id="star-206-7">
+                &amp; {\ast}\mathbf{206{\cdot}7}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \beta \subset C\descf P \mathrel{.} {\sim}(y P y) \mathrel{.} y \mathrel{\sim\in} \overrightarrow{\mathrm{max}}_P\descf\beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad p\descf\overleftarrow{P}\pldescf\beta = p\descf\overleftarrow{P}\pldescf(\beta - \iota\descf y)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}222 \mathrel{.} \supset \vdash : y \mathrel{\sim\in} \beta \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf\beta = p\descf\overleftarrow{P}\pldescf(\beta - \iota\descf y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} y \in \beta \mathrel{.} \supset : y \in P\pldescf\beta \mathrel{.} {\sim}(y P y) :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad \supset : (\exists x) \mathrel{.} x \in \beta - \iota\descf y \mathrel{.} y P x :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}56 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad \supset : z \in p\descf\overleftarrow{P}\pldescf(\beta - \iota\descf y) \mathrel{.} \supset \mathrel{.} y P z :
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}14 \mathrel{.} {\ast}51{\cdot}221] &amp; \qquad\qquad\qquad\qquad\qquad \supset : p\descf\overleftarrow{P}\pldescf(\beta - \iota\descf y) \subset p\descf\overleftarrow{P}\pldescf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad \supset : p\descf\overleftarrow{P}\pldescf(\beta - \iota\descf y) = p\descf\overleftarrow{P}\pldescf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks in the margin before [*37·1] and [*53·14.*51·221], and under the P in the line -->
+        <!-- marked [*40·16], are not marks of the text. -->
+        <!-- XREF: *51·222, *37·1, *10·56, *53·14, *51·221, *40·16 (Volume I, not in this book); *205·111 (star-205, *205·111) -->
+    </p>
+    <!-- Original: *206·71 -->
+    <p>
+        <md xml:id="star-206-71">
+            {\ast}\mathbf{206{\cdot}71}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \beta \subset C\descf P \mathrel{.} {\sim}(y P y) \mathrel{.} y \mathrel{\sim\in} \overrightarrow{\mathrm{max}}_P\descf\beta \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\beta = \overrightarrow{\mathrm{seq}}_P\descf(\beta - \iota\descf y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}222 \mathrel{.} \supset \vdash : y \mathrel{\sim\in} \beta \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\beta = \overrightarrow{\mathrm{seq}}_P\descf(\beta - \iota\descf y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} y \in \beta \mathrel{.} \supset \mathrel{.} y \in P\pldescf\beta \mathrel{.} {\sim}(y P y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists z) \mathrel{.} z \in \beta - \iota\descf y \mathrel{.} y P z \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}10{\cdot}56 \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} y \in \beta \mathrel{.} \beta - \iota\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.} y P x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}32{\cdot}18] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \beta \subset \overrightarrow{P}\descf x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}206{\cdot}7 \mathrel{.} \supset \vdash :. \mathrm{Hp}\,(2) \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad \beta \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overrightarrow{P}\pldescf\beta \mathrel{.} \equiv \mathrel{.} \beta - \iota\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overrightarrow{P}\pldescf(\beta - \iota\descf y) :
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}134] &amp; \supset : x \mathrel{\mathrm{seq}_P} \beta \mathrel{.} \equiv \mathrel{.} x \mathrel{\mathrm{seq}_P} (\beta - \iota\descf y) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed: in the line before (4) both arrows over P in "p‘P“β" and "p‘P“(β − ι‘y)" point -->
+        <!-- to the right (600 dpi); *206·134 and *206·7, which this line applies, have the arrow pointing left. -->
+        <!-- A speck under the y in line (2) is not a mark of the text. -->
+        <!-- XREF: *51·222, *37·1, *10·56, *32·18 (Volume I, not in this book); *205·111 (star-205, *205·111); *201·1 (star-201, *201·1) -->
+    </p>
+    <!-- page 574 (PDF 610) -->
+    <!-- Original: *206·72 -->
+    <p>
+        <md xml:id="star-206-72">
+            {\ast}\mathbf{206{\cdot}72}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} {\sim}(y P y) \mathrel{.} y \mathrel{\sim\in} \overrightarrow{\mathrm{max}}_P\descf\beta \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\beta = \overrightarrow{\mathrm{seq}}_P\descf(\beta - \iota\descf y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}71{\cdot}131 \mathrel{.} {\ast}205{\cdot}151 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\beta = \overrightarrow{\mathrm{seq}}_P\descf(\beta \cap C\descf P - \iota\descf y)
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}131] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_P\descf(\beta - \iota\descf y) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *205·151 (star-205, *205·151) -->
+    </p>
+    <!-- Original: *206·73 -->
+    <p>
+        <md xml:id="star-206-73">
+            {\ast}\mathbf{206{\cdot}73}.\quad \vdash : \exists !\, \gamma \cap C\descf P \mathrel{.} \mathrm{E}!\,\mathrm{prec}_P\descf\gamma \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\gamma \mathrel{.} \supset \mathrel{.} \mathrm{prec}_P\descf\gamma \mathrel{P^2} \mathrm{seq}_P\descf\gamma
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}211 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \gamma \cap C\descf P \subset \overrightarrow{P}\descf\mathrm{seq}_P\descf\gamma \cap \overleftarrow{P}\descf\mathrm{prec}_P\descf\gamma \mathrel{.} \exists !\, \gamma \cap C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}11] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{prec}_P\descf\gamma \mathrel{P^2} \mathrm{seq}_P\descf\gamma : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *34·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *206·731 -->
+    <p>
+        <md xml:id="star-206-731">
+            {\ast}\mathbf{206{\cdot}731}.\quad \vdash :. \exists !\, \gamma \cap C\descf P : P \in \mathrm{trans} \mathrel{.} \vee \mathrel{.} P^2 \mathrel{\dot{\subset}} J : \supset \mathrel{.} {\sim}(\mathrm{prec}_P\descf\gamma = \mathrm{seq}_P\descf\gamma)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}73 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \exists !\, \gamma \cap C\descf P \mathrel{.} \mathrm{E}!\,\mathrm{prec}_P\descf\gamma \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\gamma \mathrel{.} P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} \mathrm{prec}_P\descf\gamma \mathrel{P} \mathrm{seq}_P\descf\gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}133] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{prec}_P\descf\gamma \neq \mathrm{seq}_P\descf\gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}73 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \exists !\, \gamma \cap C\descf P \mathrel{.} \mathrm{E}!\,\mathrm{prec}_P\descf\gamma \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\gamma \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \mathrm{prec}_P\descf\gamma \neq \mathrm{seq}_P\descf\gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}14{\cdot}21 \mathrel{.} \supset \vdash : {\sim}(\mathrm{E}!\,\mathrm{prec}_P\descf\gamma \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\gamma) \mathrel{.} \supset \mathrel{.} {\sim}(\mathrm{prec}_P\descf\gamma = \mathrm{seq}_P\descf\gamma) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *14·21 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Note that <q><m>\mathrm{prec}_P\descf\gamma \neq \mathrm{seq}_P\descf\gamma</m></q> is not the same proposition as <m>{\sim}(\mathrm{prec}_P\descf\gamma = \mathrm{seq}_P\descf\gamma)</m>.
+        The former involves <m>\mathrm{E}!\,\mathrm{prec}_P\descf\gamma \mathrel{.} \mathrm{E}!\,\mathrm{seq}_P\descf\gamma</m>, while the latter does not, in virtue
+        of the conventions as to descriptive symbols explained in <m>{\ast}14</m><!-- XREF: *14, Volume I, not in this book -->.
+    </p>
+    <!-- Original: *206·732 -->
+    <p>
+        <md xml:id="star-206-732">
+            {\ast}\mathbf{206{\cdot}732}.\quad \vdash :. P \in \mathrm{trans} \mathrel{.} \vee \mathrel{.} P^2 \mathrel{\dot{\subset}} J : \supset \mathrel{.} {\sim}(\mathrm{prec}_P\descf\gamma = \mathrm{seq}_P\descf\gamma)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <!-- The page prints "seq_P'γ" here without the arrow (the next line has it); probably a misprint, kept as printed. -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}14 \mathrel{.} \supset \vdash : \gamma \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{prec}}_P\descf\gamma = \overrightarrow{B}\descf\breve{P} \mathrel{.} \mathrm{seq}_P\descf\gamma = \overrightarrow{B}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{prec}}_P\descf\gamma \cap \overrightarrow{\mathrm{seq}}_P\descf\gamma = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} {\sim}(\mathrm{prec}_P\descf\gamma = \mathrm{seq}_P\descf\gamma) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}206{\cdot}731 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·101, *53·4 (Volume I, not in this book) -->
+    </p>
+
 </chapter>
