@@ -2,7 +2,1362 @@
 <!-- Original: *165. Relations of relations of couples -->
 <chapter xml:id="star-165" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Relations of relations of couples</title>
+    <!-- page 375 (PDF 411) -->
+    <!-- The heading is printed "*165. RELATIONS OF RELATIONS OF COUPLES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-165-NNN; PreTeXt numbers none of them.  References inside the -->
+    <!-- mathematics cannot be links; each display that cites propositions of other numbers is followed by an XREF comment. -->
+    <!-- Signs: the downward arrow with ".," beneath it (P ↓ x, P ↓ ;Q, the relational sign of *165) is \rdown; the arrow -->
+    <!-- with ",," beneath it (α ↓ y, α ↓ “β, the class sign of *38) is \ddown; the plain arrow (x ↓ z, ↓ z ;P) is -->
+    <!-- \downarrow.  The semicolon of R ;P, printed with its dot above a comma, is \rsemi.  smor with a bar over it -->
+    <!-- is \overline{\mathrm{smor}}. -->
+
+    <paragraphs xml:id="star-165-summary">
+        <title>Summary of <m>{\ast}165</m></title>
+        <p>
+            In the present number, we shall give various propositions concerning the
+            relation <m>P \rdown \rsemi Q</m>, which has the same uses in relation-arithmetic as
+            <m>\alpha \ddown \pldescf\beta</m> has in cardinal arithmetic. The propositions of this
+            number will be used in the next number to establish the properties of the
+            arithmetical product of two relations <m>Q</m> and <m>P</m>, which is defined as
+            <m>\Sigma\descf P \rdown \rsemi Q</m>. Again in connection with exponentiation the
+            propositions of the present number will be useful, since, after the product of a
+            relation of relations has been defined
+            (<xref ref="star-172" text="custom"><m>{\ast}172</m></xref>), we shall define
+            exponentiation by means of the definition
+            <md>
+                P \exp Q = \mathrm{Prod}\descf P \rdown \rsemi Q \quad \mathrm{Df.} \quad
+                (\text{Cf. } {\ast}176.)
+            </md>
+            <!-- XREF: star-176 (the whole number *176) -->
+            There will also be occasional uses of the propositions of this number throughout
+            the theory of series. The relation <m>P \rdown \rsemi Q</m> is important because its
+            structure is thoroughly known. It is a <m>\mathrm{Rel}^2\,\mathrm{excl}</m> which
+            consists of <m>\mathrm{Nr}\descf Q</m> relations, each like <m>P</m>
+            (<xref ref="star-165-27" text="custom"><m>{\ast}165{\cdot}27</m></xref>); and if
+            <m>P \mathrel{\mathrm{smor}} P' \mathrel{.} Q \mathrel{\mathrm{smor}} Q'</m>, we can
+            construct a double correlator of <m>P \rdown \rsemi Q</m> and
+            <m>P' \rdown \rsemi Q'</m> without invoking the multiplicative axiom.
+            In fact we have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{165{\cdot}362}.\quad \vdash : R \upharpoonright C\descf P' \in P \mathrel{\overline{\mathrm{smor}}} P'
+                    \mathrel{.} S \upharpoonright C\descf Q' \in Q \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad (R \mathbin{\|} \breve{S}) \upharpoonright C\descf\Sigma\descf P' \rdown \rsemi Q' \in
+                    (P \rdown \rsemi Q) \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} (P' \rdown \rsemi Q')
+                </mrow>
+            </md>
+        </p>
+        <p>
+            This proposition should be compared with
+            <m>{\ast}113{\cdot}127</m><!-- XREF: star-113, *113·127 -->. In virtue of
+            <m>{\ast}164{\cdot}31</m><!-- XREF: star-164, *164·31 -->, together with various
+            propositions of <xref ref="star-165" text="custom"><m>{\ast}165</m></xref> and
+            <xref ref="star-166" text="custom"><m>{\ast}166</m></xref>, it will appear that
+            <xref ref="star-165-362" text="custom"><m>{\ast}165{\cdot}362</m></xref> includes
+            <m>{\ast}113{\cdot}127</m><!-- XREF: star-113, *113·127 --> as part of what it asserts.
+        </p>
+        <p>
+            In the present number, we begin with a set of propositions on fields.
+            We have
+            <md>
+                {\ast}\mathbf{165{\cdot}12}.\quad \vdash \mathrel{.} C\descf P \rdown \rsemi Q = P \rdown \pldescf C\descf Q
+            </md>
+            <md>
+                {\ast}\mathbf{165{\cdot}13}.\quad \vdash \mathrel{.} C\descf P \rdown z = {\downarrow}\, z\pldescf C\descf P
+                = (C\descf P) \ddown z
+            </md>
+            whence
+            <md>
+                {\ast}\mathbf{165{\cdot}14}.\quad \vdash \mathrel{.} C\pldescf C\descf P \rdown \rsemi Q = (C\descf P) \ddown \pldescf C\descf Q
+            </md>
+            which connects the theory of <m>P \rdown \rsemi Q</m> with that of
+            <m>\alpha \ddown \pldescf\beta</m>
+            (<xref ref="star-113" text="custom"><m>{\ast}113</m></xref> and
+            <xref ref="star-116" text="custom"><m>{\ast}116</m></xref>).
+            Hence
+            <md>
+                {\ast}\mathbf{165{\cdot}16}.\quad \vdash \mathrel{.} C\descf\Sigma\descf P \rdown \rsemi Q = C\descf Q \times C\descf P
+            </md>
+        </p>
+        <p>
+            In <xref ref="star-166" text="custom"><m>{\ast}166</m></xref>, we shall define
+            <m>Q \times P</m> as <m>\Sigma\descf P \rdown \rsemi Q</m>; thus the above will become
+            <md>
+                \vdash \mathrel{.} C\descf(Q \times P) = C\descf Q \times C\descf P.
+            </md>
+        </p>
+        <!-- page 376 (PDF 412) -->
+        <p>
+            We next have a set of propositions concerned with <m>P \rdown</m> as a relation,
+            and with the circumstances under which we can infer <m>x = y</m> or <m>P = Q</m> from
+            data as to <m>P \rdown x</m> and <m>Q \rdown y</m>. We have
+            <md>
+                {\ast}\mathbf{165{\cdot}21}.\quad \vdash \mathrel{.} P \rdown \rsemi Q \in \mathrm{Rel}^2\,\mathrm{excl}
+            </md>
+            <md>
+                {\ast}\mathbf{165{\cdot}211}.\quad \vdash : \exists !\, C\descf P \rdown x \cap C\descf P \rdown y \mathrel{.}
+                \supset \mathrel{.} x = y
+            </md>
+            <md>
+                {\ast}\mathbf{165{\cdot}22}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.} P \rdown \in 1 \to 1
+            </md>
+        </p>
+        <p>
+            We then have various propositions concerning <m>\dot{\Lambda}</m>, of which the chief are
+            <md>
+                {\ast}\mathbf{165{\cdot}241}.\quad \vdash : Q = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} P \rdown \rsemi Q = \dot{\Lambda}
+            </md>
+            <md>
+                {\ast}\mathbf{165{\cdot}242}.\quad \vdash : P = \dot{\Lambda} \mathrel{.} \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q = \dot{\Lambda} \downarrow \dot{\Lambda}
+            </md>
+        </p>
+        <p>
+            We have next four propositions which are constantly used, proving that
+            <m>P \rdown \rsemi Q</m> consists of <m>\mathrm{Nr}\descf Q</m> relations each like <m>P</m>.
+            These propositions are
+            <md>
+                {\ast}\mathbf{165{\cdot}25}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q \mathrel{\mathrm{smor}} Q \mathrel{.} (P \rdown) \upharpoonright C\descf Q \in
+                (P \rdown \rsemi Q) \mathrel{\overline{\mathrm{smor}}} Q
+            </md>
+            <md>
+                {\ast}\mathbf{165{\cdot}251}.\quad \vdash \mathrel{.} P \rdown x \mathrel{\mathrm{smor}} P \mathrel{.}
+                ({\downarrow}\, x) \upharpoonright C\descf P \in (P \rdown x) \mathrel{\overline{\mathrm{smor}}} P
+            </md>
+            <md>
+                {\ast}\mathbf{165{\cdot}26}.\quad \vdash \mathrel{.} C\descf P \rdown \rsemi Q \subset \mathrm{Nr}\descf P
+            </md>
+            <md>
+                {\ast}\mathbf{165{\cdot}27}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.}
+                C\descf P \rdown \rsemi Q \in \mathrm{Cl}\descf\mathrm{Nr}\descf P
+            </md>
+        </p>
+        <p>
+            From <xref ref="star-165-3" text="custom"><m>{\ast}165{\cdot}3</m></xref> to
+            <m>{\ast}165{\cdot}372</m><!-- As printed: the number has no *165·372; its last proposition of this group is *165·37. -->,
+            we are concerned with constructing a double correlator of <m>P \rdown \rsemi Q</m>
+            and <m>P' \rdown \rsemi Q'</m> when we are given simple correlators of <m>P</m>
+            with <m>P'</m> and of <m>Q</m> with <m>Q'</m>. The result
+            (<xref ref="star-165-362" text="custom"><m>{\ast}165{\cdot}362</m></xref>) has already
+            been given. Hence we have
+            <md>
+                {\ast}\mathbf{165{\cdot}37}.\quad \vdash : P \mathrel{\mathrm{smor}} P' \mathrel{.} Q \mathrel{\mathrm{smor}} Q' \mathrel{.}
+                \supset \mathrel{.} P \rdown \rsemi Q \mathrel{\mathrm{smor}\,\mathrm{smor}} P' \rdown \rsemi Q'
+            </md>
+            and by <m>{\ast}164{\cdot}48</m><!-- XREF: star-164, *164·48 --> and
+            <xref ref="star-165-27" text="custom"><m>{\ast}165{\cdot}27</m></xref> we have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{165{\cdot}38}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset :
+                </mrow>
+                <mrow>
+                    \qquad\qquad R \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.}
+                    C\descf R \subset \mathrm{Nr}\descf P \mathrel{.} \supset \mathrel{.}
+                    R \mathrel{\mathrm{smor}\,\mathrm{smor}} P \rdown \rsemi Q
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Hence propositions concerning a series of <m>\beta</m> series, each containing
+            <m>\alpha</m> terms (where <m>\alpha</m> and <m>\beta</m> are relation-numbers), which
+            in general require the multiplicative axiom, can be deduced, assuming that axiom,
+            from propositions (not requiring the axiom) concerning <m>P \rdown \rsemi Q</m>, where
+            <m>\mathrm{Nr}\descf P = \alpha</m> and <m>\mathrm{Nr}\descf Q = \beta</m>. Thus the use of
+            <m>P \rdown \rsemi Q</m> enables us to minimize the use of the multiplicative axiom.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule is printed here, between the summary and the propositions. -->
+    <!-- Original: *165·01 -->
     <p>
-        Not yet transcribed (printed pages 375-383).
+        <md xml:id="star-165-01">
+            {\ast}\mathbf{165{\cdot}01}.\quad \vdash \mathrel{.} P \rdown z = {\downarrow}\, z \rsemi P \qquad [{\ast}150{\cdot}6]
+        </md>
+        <!-- XREF: star-150, *150·6 -->
     </p>
+    <!-- Original: *165·1 -->
+    <p>
+        <md xml:id="star-165-1">
+            {\ast}\mathbf{165{\cdot}1}.\quad \vdash : R \,(P \rdown \rsemi Q)\, S \mathrel{.} \equiv \mathrel{.} (\exists z, w) \mathrel{.}
+            zQw \mathrel{.} R = {\downarrow}\, z \rsemi P \mathrel{.} S = {\downarrow}\, w \rsemi P \qquad [{\ast}150{\cdot}62]
+        </md>
+        <!-- XREF: star-150, *150·62 -->
+    </p>
+    <!-- Original: *165·11 -->
+    <p>
+        <md xml:id="star-165-11">
+            {\ast}\mathbf{165{\cdot}11}.\quad \vdash : X \,({\downarrow}\, z \rsemi P)\, Y \mathrel{.} \equiv \mathrel{.} (\exists x, y) \mathrel{.}
+            xPy \mathrel{.} X = x \downarrow z \mathrel{.} Y = y \downarrow z \qquad [{\ast}150{\cdot}55]
+        </md>
+        <!-- XREF: star-150, *150·55 -->
+    </p>
+    <!-- Original: *165·12 -->
+    <p>
+        <md xml:id="star-165-12">
+            {\ast}\mathbf{165{\cdot}12}.\quad \vdash \mathrel{.} C\descf P \rdown \rsemi Q = P \rdown \pldescf C\descf Q \qquad [{\ast}150{\cdot}22]
+        </md>
+        <!-- XREF: star-150, *150·22 -->
+    </p>
+    <!-- page 377 (PDF 413) -->
+    <!-- Original: *165·13 -->
+    <p>
+        <md xml:id="star-165-13">
+            {\ast}\mathbf{165{\cdot}13}.\quad \vdash \mathrel{.} C\descf P \rdown z = {\downarrow}\, z\pldescf C\descf P = (C\descf P) \ddown z
+            \qquad [{\ast}165{\cdot}01 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} {\ast}38{\cdot}2]
+        </md>
+        <!-- XREF: star-150, *150·22; *38·2 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·131 -->
+    <p>
+        <md xml:id="star-165-131">
+            {\ast}\mathbf{165{\cdot}131}.\quad \vdash \mathrel{.} C\pldescf P \rdown \pldescf\beta = (C\descf P) \ddown \pldescf\beta
+            \qquad [{\ast}165{\cdot}13 \mathrel{.} {\ast}38{\cdot}11 \mathrel{.} {\ast}37{\cdot}68]
+        </md>
+        <!-- XREF: *38·11, *37·68 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·14 -->
+    <p>
+        <md xml:id="star-165-14">
+            {\ast}\mathbf{165{\cdot}14}.\quad \vdash \mathrel{.} C\pldescf C\descf P \rdown \rsemi Q = (C\descf P) \ddown \pldescf C\descf Q
+            \qquad [{\ast}165{\cdot}12{\cdot}131]
+        </md>
+    </p>
+    <!-- Original: *165·15 -->
+    <p>
+        <md xml:id="star-165-15">
+            {\ast}\mathbf{165{\cdot}15}.\quad \vdash \mathrel{.} s\descf C\pldescf C\descf P \rdown \rsemi Q = C\descf Q \times C\descf P
+            \qquad [{\ast}165{\cdot}14 \mathrel{.} {\ast}113{\cdot}1]
+        </md>
+        <!-- XREF: star-113, *113·1 -->
+    </p>
+    <!-- Original: *165·16 -->
+    <p>
+        <md xml:id="star-165-16">
+            {\ast}\mathbf{165{\cdot}16}.\quad \vdash \mathrel{.} C\descf\Sigma\descf P \rdown \rsemi Q = C\descf Q \times C\descf P
+            \qquad [{\ast}165{\cdot}15 \mathrel{.} {\ast}162{\cdot}22]
+        </md>
+        <!-- XREF: star-162, *162·22 -->
+    </p>
+    <!-- Original: *165·161 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-161">
+                &amp; {\ast}\mathbf{165{\cdot}161}.\quad \vdash : M \,(F \rsemi P \rdown \rsemi Q)\, N \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists x, y, z, w) \mathrel{.} x, y \in C\descf P \mathrel{.} zQw \mathrel{.}
+                M = x \downarrow z \mathrel{.} N = y \downarrow w
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}52 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} M \,(F \rsemi P \rdown \rsemi Q)\, N \mathrel{.} \equiv : (\exists R, S) \mathrel{.}
+                R \,(P \rdown \rsemi Q)\, S \mathrel{.} M \in C\descf R \mathrel{.} N \in C\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}1] &amp; \quad \equiv : (\exists R, S, z, w) \mathrel{.} zQw \mathrel{.} R = {\downarrow}\, z \rsemi P \mathrel{.}
+                S = {\downarrow}\, w \rsemi P \mathrel{.} M \in C\descf R \mathrel{.} N \in C\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}01{\cdot}13] &amp; \quad \equiv : (\exists R, S, z, w) \mathrel{.} zQw \mathrel{.} R = {\downarrow}\, z \rsemi P \mathrel{.}
+                S = {\downarrow}\, w \rsemi P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad M \in {\downarrow}\, z\pldescf C\descf P \mathrel{.} N \in {\downarrow}\, w\pldescf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}21{\cdot}151] &amp; \quad \equiv : (\exists z, w) \mathrel{.} zQw \mathrel{.} M \in {\downarrow}\, z\pldescf C\descf P \mathrel{.}
+                N \in {\downarrow}\, w\pldescf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}38{\cdot}131] &amp; \quad \equiv : (\exists x, y, z, w) \mathrel{.} zQw \mathrel{.} x, y \in C\descf P \mathrel{.}
+                M = x \downarrow z \mathrel{.} N = y \downarrow w :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·52; *21·151, *38·131 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·162 -->
+    <p>
+        <md xml:id="star-165-162">
+            {\ast}\mathbf{165{\cdot}162}.\quad \vdash : M \,(\dot{s}\descf C\descf P \rdown \rsemi Q)\, N \mathrel{.} \equiv \mathrel{.}
+            (\exists x, y, z) \mathrel{.} xPy \mathrel{.} z \in C\descf Q \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow z
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}12 \mathrel{.} {\ast}41{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : M \,(\dot{s}\descf C\descf P \rdown \rsemi Q)\, N \mathrel{.} \equiv \mathrel{.} (\exists R) \mathrel{.}
+                R \in P \rdown \pldescf C\descf Q \mathrel{.} MRN \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}38{\cdot}13] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists z) \mathrel{.} z \in C\descf Q \mathrel{.}
+                M \,(P \rdown z)\, N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}01{\cdot}11] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists x, y, z) \mathrel{.} xPy \mathrel{.}
+                z \in C\descf Q \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow z : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *41·11, *38·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·17 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-17">
+                &amp; {\ast}\mathbf{165{\cdot}17}.\quad \vdash :\mathrel{.} M \,(\Sigma\descf P \rdown \rsemi Q)\, N \mathrel{.} \equiv :
+                (\exists x, y, z, w) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad x, y \in C\descf P \mathrel{.} z, w \in C\descf Q : zQw \mathrel{.} \vee \mathrel{.} z = w \mathrel{.} xPy :
+                M = x \downarrow z \mathrel{.} N = y \downarrow w
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}161{\cdot}162 \mathrel{.} {\ast}162{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} M \,(\Sigma\descf P \rdown \rsemi Q)\, N \mathrel{.} \equiv : (\exists x, y, z, w) \mathrel{.}
+                x, y \in C\descf P \mathrel{.} zQw \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists x, y, z) \mathrel{.} xPy \mathrel{.} z \in C\descf Q \mathrel{.}
+                M = x \downarrow z \mathrel{.} N = y \downarrow w :
+                <!-- As printed: "N = y ↓ w", though w is not bound in this clause. -->
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad \equiv : (\exists x, y, z, w) \mathrel{.} x, y \in C\descf P \mathrel{.} zQw \mathrel{.}
+                M = x \downarrow z \mathrel{.} N = y \downarrow w \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists x, y, z, w) \mathrel{.} xPy \mathrel{.} z, w \in C\descf Q \mathrel{.} z = w \mathrel{.}
+                M = x \downarrow z \mathrel{.} N = y \downarrow w :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}17 \mathrel{.} {\ast}4{\cdot}71] &amp; \qquad\qquad \equiv : (\exists x, y, z, w) \mathrel{.} x, y \in C\descf P \mathrel{.}
+                z, w \in C\descf Q \mathrel{.} zQw \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists x, y, z, w) \mathrel{.} x, y \in C\descf P \mathrel{.} z, w \in C\descf Q \mathrel{.}
+                xPy \mathrel{.} z = w \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w :
+            </mrow>
+            <mrow>
+                [{\ast}11{\cdot}41 \mathrel{.} {\ast}4{\cdot}4] &amp; \qquad\qquad \equiv : (\exists x, y, z, w) : x, y \in C\descf P \mathrel{.}
+                z, w \in C\descf Q : zQw \mathrel{.} \vee \mathrel{.} z = w \mathrel{.} xPy :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad M = x \downarrow z \mathrel{.} N = y \downarrow w :\mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·11; *13·195, *33·17, *4·71, *11·41, *4·4 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·18 -->
+    <p>
+        <md xml:id="star-165-18">
+            {\ast}\mathbf{165{\cdot}18}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf P \rdown \rsemi Q = P \rdown \rsemi \breve{Q}
+            \qquad [{\ast}150{\cdot}12]
+        </md>
+        <!-- XREF: star-150, *150·12 -->
+    </p>
+    <!-- Original: *165·181 -->
+    <p>
+        <md xml:id="star-165-181">
+            {\ast}\mathbf{165{\cdot}181}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf P \rdown z = \breve{P} \rdown z
+            \qquad [{\ast}165{\cdot}01 \mathrel{.} {\ast}150{\cdot}12]
+        </md>
+        <!-- XREF: star-150, *150·12 -->
+    </p>
+    <!-- page 378 (PDF 414) -->
+    <!-- Original: *165·182 -->
+    <p>
+        <md xml:id="star-165-182">
+            {\ast}\mathbf{165{\cdot}182}.\quad \vdash \mathrel{.} \mathrm{Cnv} \rsemi P \rdown \rsemi Q = \breve{P} \rdown \rsemi Q
+            \qquad [{\ast}165{\cdot}181 \mathrel{.} {\ast}150{\cdot}35]
+        </md>
+        <!-- XREF: star-150, *150·35 -->
+    </p>
+    <!-- Original: *165·19 -->
+    <p>
+        <md xml:id="star-165-19">
+            {\ast}\mathbf{165{\cdot}19}.\quad \vdash \mathrel{.} \mathrm{Cnv}\descf\mathrm{Cnv} \rsemi P \rdown \rsemi Q = \breve{P} \rdown \rsemi \breve{Q}
+            = \mathrm{Cnv} \rsemi \mathrm{Cnv}\descf P \rdown \rsemi Q \qquad [{\ast}165{\cdot}18{\cdot}182]
+        </md>
+    </p>
+    <!-- Original: *165·2 -->
+    <p>
+        <md xml:id="star-165-2">
+            {\ast}\mathbf{165{\cdot}2}.\quad \vdash \mathrel{.} P \rdown \in 1 \to \mathrm{Cls} \qquad [{\ast}72{\cdot}14]
+        </md>
+        <!-- XREF: *72·14 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·201 -->
+    <p>
+        <md xml:id="star-165-201">
+            {\ast}\mathbf{165{\cdot}201}.\quad \vdash \mathrel{.} C\descf(P \rdown z) = (C\descf P \uparrow \iota\descf z)_{\Delta}\descf\iota\descf z
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}103 \mathrel{.} \supset \vdash : y \,(C\descf P \uparrow \iota\descf z)\, z \mathrel{.} \equiv \mathrel{.}
+                y \in C\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}85{\cdot}51] &amp; \supset \vdash \mathrel{.} (C\descf P \uparrow \iota\descf z)_{\Delta}\descf\iota\descf z = {\downarrow}\, z\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\quad = C\descf(P \rdown z) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·103, *85·51 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·202 -->
+    <p>
+        <md xml:id="star-165-202">
+            {\ast}\mathbf{165{\cdot}202}.\quad \vdash \mathrel{.} C\pldescf C\descf P \rdown \rsemi Q = (C\descf P \uparrow C\descf Q)_{\Delta}\pldescf\iota\pldescf C\descf Q
+            \qquad [{\ast}165{\cdot}14 \mathrel{.} {\ast}113{\cdot}103]
+        </md>
+        <!-- XREF: star-113, *113·103 -->
+    </p>
+    <!-- Original: *165·203 -->
+    <p>
+        <md xml:id="star-165-203">
+            {\ast}\mathbf{165{\cdot}203}.\quad \vdash \mathrel{.} C\pldescf C\descf P \rdown \rsemi Q \in \mathrm{Cls}^2\,\mathrm{excl}
+            \qquad [{\ast}84{\cdot}55 \mathrel{.} {\ast}165{\cdot}202]
+        </md>
+        <!-- XREF: *84·55 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·204 -->
+    <p>
+        <md xml:id="star-165-204">
+            {\ast}\mathbf{165{\cdot}204}.\quad \vdash : C\descf P \rdown x = C\descf P \rdown y \mathrel{.} \equiv \mathrel{.} P \rdown x = P \rdown y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}13 \mathrel{.} {\ast}55{\cdot}232 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : C\descf P \rdown x = C\descf P \rdown y \mathrel{.} \exists !\, C\descf P \rdown x \mathrel{.} \supset \mathrel{.} x = y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} P \rdown x = P \rdown y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} \supset \vdash : C\descf P \rdown x = C\descf P \rdown y \mathrel{.}
+                C\descf P \rdown x = \Lambda \mathrel{.} \supset \mathrel{.} P \rdown x = \dot{\Lambda} \mathrel{.} P \rdown y = \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : C\descf P \rdown x = C\descf P \rdown y \mathrel{.}
+                \supset \mathrel{.} P \rdown x = P \rdown y \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}30{\cdot}37 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·232, *30·37, *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·205 -->
+    <p>
+        <md xml:id="star-165-205">
+            {\ast}\mathbf{165{\cdot}205}.\quad \vdash \mathrel{.} C \upharpoonright \mathrm{D}\descf P \rdown \in 1 \to 1
+            \qquad [{\ast}165{\cdot}204 \mathrel{.} {\ast}71{\cdot}58]
+        </md>
+        <!-- XREF: *71·58 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·206 -->
+    <p>
+        <md xml:id="star-165-206">
+            {\ast}\mathbf{165{\cdot}206}.\quad \vdash : (x) \mathrel{.} \mathrm{E}!\, P \rdown \descf x : (\alpha) \mathrel{.} \alpha \subset \convdom\descf P \rdown
+            \qquad [{\ast}38{\cdot}12 \mathrel{.} {\ast}33{\cdot}431]
+        </md>
+        <!-- XREF: *38·12, *33·431 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·21 -->
+    <p>
+        <md xml:id="star-165-21">
+            {\ast}\mathbf{165{\cdot}21}.\quad \vdash \mathrel{.} P \rdown \rsemi Q \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}205 \mathrel{.} {\ast}150{\cdot}203 \mathrel{.} \supset \vdash \mathrel{.}
+                C \upharpoonright C\descf P \rdown \rsemi Q \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}165{\cdot}203 \mathrel{.} {\ast}163{\cdot}17 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·203; star-163, *163·17 -->
+    </p>
+    <!-- Original: *165·211 -->
+    <p>
+        <md xml:id="star-165-211">
+            {\ast}\mathbf{165{\cdot}211}.\quad \vdash : \exists !\, C\descf P \rdown x \cap C\descf P \rdown y \mathrel{.} \supset \mathrel{.} x = y
+            \qquad [{\ast}165{\cdot}13 \mathrel{.} {\ast}55{\cdot}232]
+        </md>
+        <!-- XREF: *55·232 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·212 -->
+    <p>
+        <md xml:id="star-165-212">
+            {\ast}\mathbf{165{\cdot}212}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \equiv \mathrel{.} \dot{\exists} !\, P \rdown x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}11{\cdot}01 \mathrel{.} \supset \vdash : \dot{\exists} !\, P \rdown x \mathrel{.} \equiv \mathrel{.}
+                (\exists X, Y, x, y) \mathrel{.} xPy \mathrel{.} X = x \downarrow z \mathrel{.} Y = y \downarrow z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}19] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} (\exists x, y) \mathrel{.} xPy : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·19 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·22 -->
+    <p>
+        <md xml:id="star-165-22">
+            {\ast}\mathbf{165{\cdot}22}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.} P \rdown \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}212 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \dot{\exists} !\, P \rdown x :
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37 \mathrel{.} {\ast}24{\cdot}571 \mathrel{.} {\ast}33{\cdot}24] &amp; \supset : P \rdown x = P \rdown y \mathrel{.} \supset \mathrel{.}
+                \exists !\, C\descf P \rdown x \cap C\descf P \rdown y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}211] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x = y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}71{\cdot}54 \mathrel{.} {\ast}165{\cdot}2 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *30·37, *24·571, *33·24, *71·54 (Volume I, not in this book) -->
+    </p>
+    <!-- page 379 (PDF 415) -->
+    <!-- Original: *165·221 -->
+    <p>
+        <md xml:id="star-165-221">
+            {\ast}\mathbf{165{\cdot}221}.\quad \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \supset : \dot{\exists} !\, P \rdown x \mathbin{\dot{\cap}} P \rdown y
+            \mathrel{.} \equiv \mathrel{.} P \rdown x = P \rdown y \mathrel{.} \equiv \mathrel{.} x = y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}252 \mathrel{.} \supset \vdash : \dot{\exists} !\, P \rdown x \mathbin{\dot{\cap}} P \rdown y \mathrel{.}
+                \supset \mathrel{.} \exists !\, C\descf P \rdown x \cap C\descf P \rdown y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}211] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x = y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}212 \mathrel{.} {\ast}25{\cdot}571 \mathrel{.} \supset \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \supset :
+                x = y \mathrel{.} \supset \mathrel{.} \dot{\exists} !\, P \rdown x \mathbin{\dot{\cap}} P \rdown y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}165{\cdot}212 \mathrel{.} {\ast}30{\cdot}37 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·252, *25·571, *30·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·222 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-222">
+                &amp; {\ast}\mathbf{165{\cdot}222}.\quad \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \supset : \exists !\, C\descf P \rdown x \cap C\descf P \rdown y
+                \mathrel{.} \equiv \mathrel{.} C\descf P \rdown x = C\descf P \rdown y \mathrel{.} \equiv \mathrel{.} x = y
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [\text{Proof as in } {\ast}165{\cdot}221]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *165·223 -->
+    <p>
+        <md xml:id="star-165-223">
+            {\ast}\mathbf{165{\cdot}223}.\quad \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \supset : P \rdown \rsemi Q = P \rdown \rsemi R
+            \mathrel{.} \equiv \mathrel{.} Q = R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}31 \mathrel{.} {\ast}165{\cdot}22 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                P \rdown \rsemi Q = P \rdown \rsemi R \mathrel{.} \supset \mathrel{.} Q = R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}29 \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \quad \supset \vdash : Q = R \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q = P \rdown \rsemi R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·31; star-150, *150·1; *34·29 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·23 -->
+    <p>
+        <md xml:id="star-165-23">
+            {\ast}\mathbf{165{\cdot}23}.\quad \vdash : P \rdown x = Q \rdown y \mathrel{.} \supset \mathrel{.} P = Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}184 \mathrel{.} {\ast}150{\cdot}153 \mathrel{.} \supset \vdash : {\downarrow}\, x \rsemi P = {\downarrow}\, x \rsemi Q \mathrel{.}
+                \supset \mathrel{.} P = Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}165{\cdot}01 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·153; *72·184 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·231 -->
+    <p>
+        <md xml:id="star-165-231">
+            {\ast}\mathbf{165{\cdot}231}.\quad \vdash : P \rdown x = Q \rdown x \mathrel{.} \equiv \mathrel{.} P = Q
+            \qquad [{\ast}165{\cdot}23 \mathrel{.} {\ast}30{\cdot}37]
+        </md>
+        <!-- The page shows "*165 23", the raised point not printed (or worn away); read as *165·23. -->
+        <!-- XREF: *30·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·232 -->
+    <p>
+        <md xml:id="star-165-232">
+            {\ast}\mathbf{165{\cdot}232}.\quad \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \vee \mathrel{.} \dot{\exists} !\, Q : \supset :
+            P \rdown x = Q \rdown y \mathrel{.} \equiv \mathrel{.} P = Q \mathrel{.} x = y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}23 \mathrel{.} \supset \vdash :\mathrel{.} P \rdown x = Q \rdown y \mathrel{.} \supset : P = Q : \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12 \mathrel{.} \mathrm{Hp}\,(1)] &amp; \qquad\qquad\qquad\qquad \supset : P \rdown x = P \rdown y \mathrel{.}
+                Q \rdown x = Q \rdown y :
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}221] &amp; \qquad\qquad\qquad\qquad \supset : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.} x = y :
+                \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.} x = y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \vee \mathrel{.} \dot{\exists} !\, Q : \supset :
+                P \rdown x = Q \rdown y \mathrel{.} \supset \mathrel{.} P = Q \mathrel{.} x = y \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}13{\cdot}12{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·12, *13·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·233 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-233">
+                &amp; {\ast}\mathbf{165{\cdot}233}.\quad \vdash : \exists !\, C\descf P \rdown x \cap C\descf Q \rdown y \mathrel{.} \equiv \mathrel{.}
+                x = y \mathrel{.} \exists !\, C\descf P \cap C\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}55{\cdot}232 \mathrel{.} {\ast}165{\cdot}13]
+            </mrow>
+        </md>
+        <!-- XREF: *55·232 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·24 -->
+    <p>
+        <md xml:id="star-165-24">
+            {\ast}\mathbf{165{\cdot}24}.\quad \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} P \rdown x = \dot{\Lambda} \mathrel{.}
+            P \rdown = \iota\descf\dot{\Lambda} \uparrow \mathrm{V}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}212 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.}
+                P \rdown x = \dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}38{\cdot}1 \mathrel{.} \qquad \supset \vdash :\mathrel{.} P = \dot{\Lambda} \mathrel{.} \supset :
+                R \,(P \rdown)\, x \mathrel{.} \equiv \mathrel{.} R = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}15 \mathrel{.} {\ast}24{\cdot}104] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.}
+                R \in \iota\descf\dot{\Lambda} \mathrel{.} x \in \mathrm{V} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}103] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.}
+                R \,(\iota\descf\dot{\Lambda} \uparrow \mathrm{V})\, x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *38·1, *51·15, *24·104, *35·103 (Volume I, not in this book) -->
+    </p>
+    <!-- page 380 (PDF 416) -->
+    <!-- Original: *165·241 -->
+    <p>
+        <md xml:id="star-165-241">
+            {\ast}\mathbf{165{\cdot}241}.\quad \vdash : Q = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} P \rdown \rsemi Q = \dot{\Lambda}
+            \qquad [{\ast}150{\cdot}42]
+        </md>
+        <!-- XREF: star-150, *150·42 -->
+    </p>
+    <!-- Original: *165·242 -->
+    <p>
+        <md xml:id="star-165-242">
+            {\ast}\mathbf{165{\cdot}242}.\quad \vdash : P = \dot{\Lambda} \mathrel{.} \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.}
+            P \rdown \rsemi Q = \dot{\Lambda} \downarrow \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}1{\cdot}24 \mathrel{.} \supset \vdash :\mathrel{.} P = \dot{\Lambda} \mathrel{.} \supset :
+                R \,(P \rdown \rsemi Q)\, S \mathrel{.} \equiv \mathrel{.} (\exists z, w) \mathrel{.} zQw \mathrel{.} R = \dot{\Lambda} \mathrel{.} S = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.}
+                \dot{\exists} !\, Q \mathrel{.} R = \dot{\Lambda} \mathrel{.} S = \dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}55{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·35, *55·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·243 -->
+    <p>
+        <md xml:id="star-165-243">
+            {\ast}\mathbf{165{\cdot}243}.\quad \vdash : \dot{\exists} !\, Q \mathrel{.} \equiv \mathrel{.} \dot{\exists} !\, P \rdown \rsemi Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}1 \mathrel{.} \supset \vdash : \dot{\exists} !\, P \rdown \rsemi Q \mathrel{.} \equiv \mathrel{.}
+                (\exists x, y, R, S) \mathrel{.} xQy \mathrel{.} R = P \rdown x \mathrel{.} S = P \rdown y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}19] &amp; \qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} (\exists x, y) \mathrel{.} xQy : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·19 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·244 -->
+    <p>
+        <md xml:id="star-165-244">
+            {\ast}\mathbf{165{\cdot}244}.\quad \vdash : \dot{\Lambda} \in C\descf P \rdown \rsemi Q \mathrel{.} \equiv \mathrel{.} P = \dot{\Lambda} \mathrel{.}
+            \dot{\exists} !\, Q \mathrel{.} \equiv \mathrel{.} P \rdown \rsemi Q = \dot{\Lambda} \downarrow \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}212{\cdot}12 \mathrel{.} \qquad \supset \vdash : \dot{\Lambda} \in C\descf P \rdown \rsemi Q \mathrel{.}
+                \supset \mathrel{.} P = \dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}10{\cdot}24 \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash : \dot{\Lambda} \in C\descf P \rdown \rsemi Q \mathrel{.}
+                \supset \mathrel{.} \dot{\exists} !\, P \rdown \rsemi Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}243] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \dot{\exists} !\, Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}242 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \dot{\exists} !\, Q \mathrel{.}
+                \supset \mathrel{.} \dot{\Lambda} \in C\descf P \rdown \rsemi Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \qquad \supset \vdash : \dot{\Lambda} \in C\descf P \rdown \rsemi Q \mathrel{.}
+                \equiv \mathrel{.} P = \dot{\Lambda} \mathrel{.} \dot{\exists} !\, Q \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \qquad\qquad \supset \vdash : P \rdown \rsemi Q = \dot{\Lambda} \downarrow \dot{\Lambda} \mathrel{.}
+                \supset \mathrel{.} \dot{\Lambda} \in C\descf P \rdown \rsemi Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [(4)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} P = \dot{\Lambda} \mathrel{.} \dot{\exists} !\, Q \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}165{\cdot}242 \mathrel{.} \qquad \supset \vdash : P = \dot{\Lambda} \mathrel{.} \dot{\exists} !\, Q \mathrel{.}
+                \equiv \mathrel{.} P \rdown \rsemi Q = \dot{\Lambda} \downarrow \dot{\Lambda} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *10·24, *33·24, *55·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·245 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-245">
+                &amp; {\ast}\mathbf{165{\cdot}245}.\quad \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \vee \mathrel{.} Q = \dot{\Lambda} : \equiv \mathrel{.}
+                \dot{\Lambda} \mathrel{\sim\in} C\descf P \rdown \rsemi Q \mathrel{.} \equiv \mathrel{.} \dot{\Lambda} \mathrel{\sim\in} (C\descf P) \ddown \pldescf C\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}165{\cdot}244 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} {\ast}165{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-25">
+                &amp; {\ast}\mathbf{165{\cdot}25}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q \mathrel{\mathrm{smor}} Q \mathrel{.} (P \rdown) \upharpoonright C\descf Q \in
+                (P \rdown \rsemi Q) \mathrel{\overline{\mathrm{smor}}} Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}165{\cdot}22{\cdot}206 \mathrel{.} {\ast}151{\cdot}231]
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·231 -->
+    </p>
+    <!-- Original: *165·251 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-251">
+                &amp; {\ast}\mathbf{165{\cdot}251}.\quad \vdash \mathrel{.} P \rdown x \mathrel{\mathrm{smor}} P \mathrel{.}
+                ({\downarrow}\, x) \upharpoonright C\descf P \in (P \rdown x) \mathrel{\overline{\mathrm{smor}}} P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}72{\cdot}184 \mathrel{.} {\ast}55{\cdot}21 \mathrel{.} {\ast}151{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·22; *72·184, *55·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·26 -->
+    <p>
+        <md xml:id="star-165-26">
+            {\ast}\mathbf{165{\cdot}26}.\quad \vdash \mathrel{.} C\descf P \rdown \rsemi Q \subset \mathrm{Nr}\descf P
+            \qquad [{\ast}165{\cdot}251{\cdot}12 \mathrel{.} {\ast}152{\cdot}11]
+        </md>
+        <!-- XREF: star-152, *152·11 -->
+    </p>
+    <!-- Original: *165·27 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-27">
+                &amp; {\ast}\mathbf{165{\cdot}27}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.}
+                C\descf P \rdown \rsemi Q \in \mathrm{Cl}\descf\mathrm{Nr}\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad [{\ast}165{\cdot}21{\cdot}25 \mathrel{.} {\ast}152{\cdot}11 \mathrel{.} {\ast}165{\cdot}26]
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·11 -->
+    </p>
+    <p>
+        The following propositions are concerned in proving that, if <m>R</m> is a correlator
+        of <m>P</m> and <m>P'</m>, and <m>S</m> is a correlator of <m>Q</m> and <m>Q'</m>, then
+        <m>R \mathbin{\|} \breve{S}</m> (with its converse domain limited) is a double correlator of
+        <m>P \rdown \rsemi Q</m> and <m>P' \rdown \rsemi Q'</m>. This proposition is required
+        subsequently in establishing likenesses.
+    </p>
+    <!-- page 381 (PDF 417) -->
+    <!-- "R|" (the relation of R|S to S, *43) followed by an inverted comma or the semicolon is written R \mid\descf, R \mid \rsemi; -->
+    <!-- on this page and the next the bar of "R|" is sometimes worn to a hairline, read as | throughout. -->
+    <!-- Original: *165·3 -->
+    <p>
+        <md xml:id="star-165-3">
+            {\ast}\mathbf{165{\cdot}3}.\quad \vdash : \mathrm{E}!\, R\descf y \mathrel{.} \supset \mathrel{.} {\downarrow}\, z\descf R\descf y
+            = R \mid\descf {\downarrow}\, z\descf y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}1 \mathrel{.} {\ast}38{\cdot}11 \mathrel{.} \supset \vdash : u \,\{R \mid\descf {\downarrow}\, z\descf y\}\, w \mathrel{.}
+                \equiv \mathrel{.} (\exists v) \mathrel{.} uRv \mathrel{.} v \,(y \downarrow z)\, w \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} uRy \mathrel{.} w = z \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}30{\cdot}4 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                u \,\{R \mid\descf {\downarrow}\, z\descf y\}\, w \mathrel{.} \equiv \mathrel{.} u = R\descf y \mathrel{.} w = z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}13 \mathrel{.} {\ast}38{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.}
+                u \,({\downarrow}\, z\descf R\descf y)\, w :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *34·1, *38·11, *55·13, *30·4 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·301 -->
+    <p>
+        <md xml:id="star-165-301">
+            {\ast}\mathbf{165{\cdot}301}.\quad \vdash : R \in 1 \to \mathrm{Cls} \mathrel{.} \supset \mathrel{.} {\downarrow}\, z \mid R
+            = (R \mid) \mid ({\downarrow}\, z) \upharpoonright \convdom\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}3 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{E}!\, R\descf y \mathrel{.} \supset :
+                M \,\{({\downarrow}\, z) \mid R\}\, y \mathrel{.} \equiv \mathrel{.} M \,\{(R \mid) \mid {\downarrow}\, z\}\, y :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}16 \mathrel{.} {\ast}34{\cdot}36] &amp; \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                M \,\{({\downarrow}\, z) \mid R\}\, y \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad M \,\{(R \mid) \mid {\downarrow}\, z\}\, y \mathrel{.} y \in \convdom\descf R :\mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·16, *34·36 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·302 -->
+    <p>
+        <md xml:id="star-165-302">
+            {\ast}\mathbf{165{\cdot}302}.\quad \vdash : \mathrm{E}!!\, R\pldescf C\descf P \mathrel{.} \supset \mathrel{.}
+            {\downarrow}\, z \rsemi R \rsemi P = R \mid \rsemi {\downarrow}\, z \rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}3 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : y \in C\descf P \mathrel{.}
+                \supset \mathrel{.} {\downarrow}\, z\descf R\descf y = R \mid\descf {\downarrow}\, z\descf y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}35{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·35, *150·13 -->
+    </p>
+    <!-- Original: *165·31 -->
+    <p>
+        <md xml:id="star-165-31">
+            {\ast}\mathbf{165{\cdot}31}.\quad \vdash : \mathrm{E}!!\, R\pldescf C\descf P \mathrel{.} \supset \mathrel{.}
+            (R \rsemi P) \rdown z = R \mid \rsemi P \rdown z \mathrel{.} (R \rsemi P) \rdown \rsemi Q = (R \mid){\dagger} \rsemi P \rdown \rsemi Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}302{\cdot}01 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (R \rsemi P) \rdown z = R \mid \rsemi P \rdown z \tag{1}
+                <!-- The page shows "*165·302 01", the second raised point not printed (or worn away). -->
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (R \mid){\dagger}\descf P \rdown z \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}150{\cdot}35 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·1, *150·35 -->
+    </p>
+    <!-- Original: *165·311 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-311">
+                &amp; {\ast}\mathbf{165{\cdot}311}.\quad \vdash : R \upharpoonright C\descf P \in 1 \to \mathrm{Cls} \mathrel{.}
+                C\descf P \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (R \rsemi P) \rdown z = R \mid \rsemi P \rdown z \mathrel{.}
+                (R \rsemi P) \rdown \rsemi Q = (R \mid){\dagger} \rsemi P \rdown \rsemi Q
+                <!-- A speck stands above the final Q; not a mark of the text. -->
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}31 \mathrel{.} {\ast}71{\cdot}571]
+            </mrow>
+        </md>
+        <!-- XREF: *71·571 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·32 -->
+    <p>
+        <md xml:id="star-165-32">
+            {\ast}\mathbf{165{\cdot}32}.\quad \vdash : \mathrm{E}!\, S\descf z \mathrel{.} \supset \mathrel{.} {\downarrow}\, (S\descf z)
+            = (\mid \breve{S}) \mid {\downarrow}\, z \mathrel{.} {\downarrow}\, (S\descf z) \rsemi P = \mid \breve{S} \rsemi {\downarrow}\, z \rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}1 \mathrel{.} {\ast}43{\cdot}101 \mathrel{.} {\ast}38{\cdot}101 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : M \,\{(\mid \breve{S}) \mid {\downarrow}\, z\}\, x \mathrel{.} \equiv \mathrel{.} (\exists N) \mathrel{.}
+                M = N \mid \breve{S} \mathrel{.} N = x \downarrow z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad\qquad\quad \equiv \mathrel{.} M = (x \downarrow z) \mid \breve{S} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}55{\cdot}581 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M \,\{(\mid \breve{S}) \mid {\downarrow}\, z\}\, x \mathrel{.} \equiv \mathrel{.}
+                M = x \downarrow (S\descf z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}38{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} M \,\{{\downarrow}\, (S\descf z)\}\, x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}21{\cdot}43 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                {\downarrow}\, (S\descf z) = (\mid \breve{S}) \mid {\downarrow}\, z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} {\downarrow}\, (S\descf z) \rsemi P
+                = \mid \breve{S} \rsemi {\downarrow}\, z \rsemi P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·13; *34·1, *43·101, *38·101, *13·195, *55·581, *21·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·321 -->
+    <p>
+        <md xml:id="star-165-321">
+            {\ast}\mathbf{165{\cdot}321}.\quad \vdash : \mathrm{E}!\, S\descf z \mathrel{.} \supset \mathrel{.} P \rdown (S\descf z)
+            = \mid \breve{S} \rsemi P \rdown z \qquad [{\ast}165{\cdot}32{\cdot}01]
+        </md>
+    </p>
+    <!-- page 382 (PDF 418) -->
+    <!-- Original: *165·33 -->
+    <p>
+        <md xml:id="star-165-33">
+            {\ast}\mathbf{165{\cdot}33}.\quad \vdash : \mathrm{E}!!\, S\pldescf C\descf Q \mathrel{.} \supset \mathrel{.}
+            P \rdown \rsemi S \rsemi Q = (\mid \breve{S}){\dagger} \rsemi P \rdown \rsemi Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}321 \mathrel{.} {\ast}38{\cdot}11 \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : z \in C\descf Q \mathrel{.} \supset \mathrel{.}
+                P \rdown \descf S\descf z = (\mid \breve{S}){\dagger}\descf P \rdown \descf z \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}35 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·1, *150·35; *38·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·331 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-331">
+                &amp; {\ast}\mathbf{165{\cdot}331}.\quad \vdash : S \upharpoonright C\descf Q \in 1 \to \mathrm{Cls} \mathrel{.}
+                C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi S \rsemi Q = (\mid \breve{S}){\dagger} \rsemi P \rdown \rsemi Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}33 \mathrel{.} {\ast}71{\cdot}571]
+            </mrow>
+        </md>
+        <!-- XREF: *71·571 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·34 -->
+    <p>
+        <md xml:id="star-165-34">
+            {\ast}\mathbf{165{\cdot}34}.\quad \vdash : \mathrm{E}!!\, R\pldescf C\descf P \mathrel{.} \mathrm{E}!!\, S\pldescf C\descf Q \mathrel{.} \supset \mathrel{.}
+            (R \rsemi P) \rdown \rsemi (S \rsemi Q) = (R \mathbin{\|} \breve{S}){\dagger} \rsemi (P \rdown \rsemi Q)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (R \rsemi P) \rdown \rsemi (S \rsemi Q) = (R \mid){\dagger} \rsemi P \rdown \rsemi (S \rsemi Q)
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}33] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = (R \mid){\dagger} \rsemi (\mid \breve{S}){\dagger} \rsemi P \rdown \rsemi Q
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}13{\cdot}14 \mathrel{.} ({\ast}43{\cdot}01)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = (R \mathbin{\|} \breve{S}){\dagger} \rsemi (P \rdown \rsemi Q) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·13, *150·14; *43·01 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·341 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-341">
+                &amp; {\ast}\mathbf{165{\cdot}341}.\quad \vdash : R \upharpoonright C\descf P, S \upharpoonright C\descf Q \in 1 \to \mathrm{Cls} \mathrel{.}
+                C\descf P \subset \convdom\descf R \mathrel{.} C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (R \rsemi P) \rdown \rsemi (S \rsemi Q) = (R \mathbin{\|} \breve{S}){\dagger} \rsemi P \rdown \rsemi Q
+                \qquad [{\ast}165{\cdot}34 \mathrel{.} {\ast}71{\cdot}571]
+            </mrow>
+        </md>
+        <!-- XREF: *71·571 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·35 -->
+    <p>
+        <md xml:id="star-165-35">
+            {\ast}\mathbf{165{\cdot}35}.\quad \vdash : R \upharpoonright C\descf P \in \mathrm{Cls} \to 1 \mathrel{.} C\descf P \subset \convdom\descf R \mathrel{.}
+            \supset \mathrel{.} (R \mid) \upharpoonright C\descf\Sigma\descf P \rdown \rsemi Q \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}118 \mathrel{.} {\ast}165{\cdot}16 \mathrel{.} \supset \vdash \mathrel{.}
+                s\descf\mathrm{D}\pldescf C\descf\Sigma\descf P \rdown \rsemi Q \subset C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}74{\cdot}751 \frac{C\descf\Sigma\descf P \rdown \rsemi Q,\ C\descf P}{\lambda,\ \alpha}
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+                <!-- The bar of the substitution is printed broken, as a row of short dashes. -->
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·118; *74·751 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·351 -->
+    <p>
+        <md xml:id="star-165-351">
+            {\ast}\mathbf{165{\cdot}351}.\quad \vdash : S \upharpoonright C\descf Q \in \mathrm{Cls} \to 1 \mathrel{.} C\descf Q \subset \convdom\descf S \mathrel{.}
+            \supset \mathrel{.} (\mid \breve{S}) \upharpoonright C\descf\Sigma\descf P \rdown \rsemi Q \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}118 \mathrel{.} {\ast}165{\cdot}16 \mathrel{.} \supset \vdash \mathrel{.}
+                s\descf\convdom\pldescf C\descf\Sigma\descf P \rdown \rsemi Q \subset C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                \left[{\ast}74{\cdot}75 \frac{\breve{S}}{Q}\right] &amp; \qquad\qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\mid \breve{S}) \upharpoonright C\descf\Sigma\descf P \rdown \rsemi Q \in 1 \to 1 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·118; *74·75 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·352 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-352">
+                &amp; {\ast}\mathbf{165{\cdot}352}.\quad \vdash : R \upharpoonright C\descf P, S \upharpoonright C\descf Q \in \mathrm{Cls} \to 1 \mathrel{.}
+                C\descf P \subset \convdom\descf R \mathrel{.} C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (R \mathbin{\|} \breve{S}) \upharpoonright C\descf\Sigma\descf P \rdown \rsemi Q \in 1 \to 1
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}118 \mathrel{.} {\ast}165{\cdot}16 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} s\descf\mathrm{D}\pldescf C\descf\Sigma\descf P \rdown \rsemi Q \subset C\descf P \mathrel{.}
+                s\descf\convdom\pldescf C\descf\Sigma\descf P \rdown \rsemi Q \subset C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; [{\ast}74{\cdot}773] \supset \mathrel{.} (R \mathbin{\|} \breve{S}) \upharpoonright C\descf\Sigma\descf P \rdown \rsemi Q \in 1 \to 1 :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·118; *74·773 (Volume I, not in this book) -->
+    </p>
+    <!-- page 383 (PDF 419) -->
+    <!-- Original: *165·36 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-36">
+                &amp; {\ast}\mathbf{165{\cdot}36}.\quad \vdash : R \upharpoonright C\descf P' \in P \mathrel{\overline{\mathrm{smor}}} P' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (R \mid) \upharpoonright C\descf\Sigma\descf P' \rdown \rsemi Q \in
+                (P \rdown \rsemi Q) \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} (P' \rdown \rsemi Q)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} {\ast}165{\cdot}35 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (R \mid) \upharpoonright C\descf\Sigma\descf P' \rdown \rsemi Q \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}43{\cdot}3 \mathrel{.} \qquad\qquad\qquad\qquad \supset \vdash \mathrel{.}
+                C\descf\Sigma\descf P' \rdown \rsemi Q \subset \convdom\descf R \mid \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} {\ast}165{\cdot}311 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q = (\| R){\dagger} \rsemi P' \rdown \rsemi Q \tag{3}
+                <!-- As printed: "(‖ R)", two strokes before R, where (R|) of *165·311 would be expected. -->
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·22; star-164, *164·18; *43·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *165·361 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-361">
+                &amp; {\ast}\mathbf{165{\cdot}361}.\quad \vdash : S \upharpoonright C\descf Q' \in Q \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\mid \breve{S}) \upharpoonright C\descf\Sigma\descf P \rdown \rsemi Q' \in
+                (P \rdown \rsemi Q) \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} (P \rdown \rsemi Q')
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}351{\cdot}331]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The proof proceeds as in <xref ref="star-165-36" text="custom"><m>{\ast}165{\cdot}36</m></xref>.
+    </p>
+    <!-- Original: *165·362 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-362">
+                &amp; {\ast}\mathbf{165{\cdot}362}.\quad \vdash : R \upharpoonright C\descf P' \in P \mathrel{\overline{\mathrm{smor}}} P' \mathrel{.}
+                S \upharpoonright C\descf Q' \in Q \mathrel{\overline{\mathrm{smor}}} Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (R \mathbin{\|} \breve{S}) \upharpoonright C\descf\Sigma\descf P' \rdown \rsemi Q' \in
+                (P \rdown \rsemi Q) \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} (P' \rdown \rsemi Q')
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}352{\cdot}341]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The above three propositions are of great utility in relation-arithmetic.
+    </p>
+    <!-- Original: *165·37 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-37">
+                &amp; {\ast}\mathbf{165{\cdot}37}.\quad \vdash : P \mathrel{\mathrm{smor}} P' \mathrel{.} Q \mathrel{\mathrm{smor}} Q' \mathrel{.}
+                \supset \mathrel{.} P \rdown \rsemi Q \mathrel{\mathrm{smor}\,\mathrm{smor}} P' \rdown \rsemi Q'
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}165{\cdot}362 \mathrel{.} {\ast}164{\cdot}11 \mathrel{.} {\ast}151{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: star-164, *164·11; star-151, *151·12 -->
+    </p>
+    <!-- Original: *165·38 -->
+    <p>
+        <md>
+            <mrow xml:id="star-165-38">
+                &amp; {\ast}\mathbf{165{\cdot}38}.\quad \vdash :\mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset : R \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.}
+                C\descf R \subset \mathrm{Nr}\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R \mathrel{\mathrm{smor}\,\mathrm{smor}} P \rdown \rsemi Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}48 \mathrel{.} {\ast}165{\cdot}27 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \dot{\exists} !\, P \mathrel{.}
+                \supset \mathrel{.} R \mathrel{\mathrm{smor}\,\mathrm{smor}} P \rdown \rsemi Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}17 \mathrel{.} {\ast}165{\cdot}241 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : Q = \dot{\Lambda} \mathrel{.} R \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf Q \mathrel{.} \supset \mathrel{.}
+                R = \dot{\Lambda} \mathrel{.} P \rdown \rsemi Q = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}164{\cdot}32] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                R \mathrel{\mathrm{smor}\,\mathrm{smor}} P \rdown \rsemi Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}242 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q = \dot{\Lambda} \downarrow \dot{\Lambda} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}17 \mathrel{.} {\ast}51{\cdot}4 \mathrel{.} {\ast}151{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : R \in \mathrm{Nr}\descf Q \mathrel{.} C\descf R \subset \mathrm{Nr}\descf P \mathrel{.} P = \dot{\Lambda} \mathrel{.}
+                \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.} C\descf R = \iota\descf\dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}56{\cdot}381] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                R = \dot{\Lambda} \downarrow \dot{\Lambda} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}153{\cdot}101 \mathrel{.} {\ast}164{\cdot}34 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : R \in \mathrm{Nr}\descf Q \mathrel{.} C\descf R \subset \mathrm{Nr}\descf P \mathrel{.} P = \dot{\Lambda} \mathrel{.}
+                \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.} R \mathrel{\mathrm{smor}\,\mathrm{smor}} P \rdown \rsemi Q \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-164, *164·48, *164·32, *164·34; star-153, *153·17, *153·101; star-151, *151·32; *51·4, *56·381 (Volume I, not in this book) -->
+    </p>
+
 </chapter>
