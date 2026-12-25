@@ -1,0 +1,10 @@
+entry: star-114
+decisions:
+  - pdf_page: 158
+    where: "every \\sim in the entry (*114·33 and the later 'Λ ∼ε γ' hypotheses)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation tilde before ε ('α ∼ ε κ' in *114·33): the ordinary negation sign ∼ of Principia. It cannot be confused with anything else, so \\sim (in \\mathrel{\\sim\\in}) is the right transcription and no new rule is needed."
+summary: "The Claude reviewer found nothing. The one check finding (\\sim not named in the conventions) was rejected: the page prints the plain negation tilde, and \\sim is right. The entry is unchanged."
