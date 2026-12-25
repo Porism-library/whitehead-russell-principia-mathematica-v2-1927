@@ -179,6 +179,7 @@
             <mrow>
                 [{\ast}37{\cdot}6] &amp; \supset \mathrel{.} (\exists Q, R) \mathrel{.} Q, R \in C\descf P \mathrel{.} M = \Pi\descf Q \mathrel{.} N = \Pi\descf R \mathrel{.} \exists !\, C\descf M \cap C\descf N \mathrel{.}
             </mrow>
+            <!-- The scan prints the separator in (∃Q, R) on this line faintly, so that it looks like a full stop; read as a comma, as in the lines above and below. -->
             <mrow>
                 [{\ast}172{\cdot}12] &amp; \supset \mathrel{.} (\exists Q, R) \mathrel{.} Q, R \in C\descf P \mathrel{.} M = \Pi\descf Q \mathrel{.} N = \Pi\descf R \mathrel{.} \exists !\, F_{\Delta}\descf C\descf Q \cap F_{\Delta}\descf C\descf R \mathrel{.}
             </mrow>
