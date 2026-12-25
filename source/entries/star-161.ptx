@@ -2,7 +2,846 @@
 <!-- Original: *161. Addition of a term to a relation -->
 <chapter xml:id="star-161" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Addition of a term to a relation</title>
+    <!-- page 347 (PDF 383) -->
+    <!-- The heading is printed "*161. ADDITION OF A TERM TO A RELATION", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-161-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- \plusrarr is P +-> x (a term added at the end), \pluslarr is x <-+ P (a term added at the -->
+    <!-- beginning), \relsum is the sum of two relations of *160 (an upward arrow crossed by a bar). -->
+    <!-- The union of relations is printed with a dot inside the cup, \mathbin{\dot{\cup}}; the union -->
+    <!-- of classes without it, \cup. -->
+
+    <paragraphs xml:id="star-161-summary">
+        <title>Summary of <m>{\ast}161</m></title>
+        <p>
+            The addition of a term has two forms, according as it occurs at the
+            beginning or end of the field of the relation in question. If we add first <m>x</m>
+            and then <m>y</m> at the end, the result is the same as if we added
+            <m>x \downarrow y</m>
+            (<xref ref="star-161-22" text="custom"><m>{\ast}161{\cdot}22</m></xref>);
+            if at the beginning, it is the same as if we added
+            <m>y \downarrow x</m>
+            (<xref ref="star-161-221" text="custom"><m>{\ast}161{\cdot}221</m></xref>). The
+            propositions of the present number are all obvious, and offer no difficulties of
+            any kind. As explained in the
+            <xref ref="part4-section-b" text="custom">introduction to this section</xref>, we put
+            <md>
+                <mrow>
+                    P \plusrarr x = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \quad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    x \pluslarr P = \iota\descf x \uparrow C\descf P \mathbin{\dot{\cup}} P \quad \mathrm{Df}.
+                </mrow>
+            </md>
+            Most of the propositions of this number require the hypothesis <m>\dot{\exists}!\, P</m>, because
+            if <m>P = \dot{\Lambda}</m>, <m>P \plusrarr x = x \pluslarr P = \dot{\Lambda}</m>
+            (<xref ref="star-161-2" text="custom"><m>{\ast}161{\cdot}2</m></xref><xref ref="star-161-201" text="custom"><m>{\cdot}201</m></xref>).
+            This is connected with the fact
+            that there is no ordinal number 1. Apart from propositions already
+            mentioned, the chief propositions of this number are the following (we omit
+            propositions about <m>x \pluslarr P</m> when they are merely analogues of propositions
+            about <m>P \plusrarr x</m>):
+            <!-- A speck is printed to the right of this line, below "analogues"; not transcribed. -->
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{161{\cdot}12}.\quad \vdash \mathrel{.} x \pluslarr P = \mathrm{Cnv}\descf(\breve{P} \plusrarr x)
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{161{\cdot}14}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                C\descf(P \plusrarr x) = C\descf P \cup \iota\descf x = C\descf(x \pluslarr P)
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{161{\cdot}15}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad \overrightarrow{B}\descf(P \plusrarr x) = \overrightarrow{B}\descf P \mathrel{.}
+                    \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \plusrarr x) = \iota\descf x \mathrel{.}
+                    B\descf(x \pluslarr \breve{P}) = x
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{161{\cdot}211}.\quad \vdash \mathrel{.} x \pluslarr (y \downarrow z) =
+                x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z = (x \downarrow y) \plusrarr z
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{161{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}} Q \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.}
+                    y \mathrel{\sim\in} C\descf Q \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad P \plusrarr x \mathrel{\mathrm{smor}} Q \plusrarr y \mathrel{.}
+                    x \pluslarr P \mathrel{\mathrm{smor}} y \pluslarr Q
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{161{\cdot}4}.\quad \vdash : C\descf Q \subset \convdom\descf S \mathrel{.} x \in \convdom\descf S \mathrel{.}
+                S \in 1 \to \mathrm{Cls} \mathrel{.} \supset \mathrel{.} S \rsemi (Q \plusrarr x) = S \rsemi Q \plusrarr S\descf x
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A rule is printed here, between the summary and the propositions. -->
+    <!-- Original: *161·01 -->
     <p>
-        Not yet transcribed (printed pages 347-351).
+        <md xml:id="star-161-01">
+            {\ast}\mathbf{161{\cdot}01}.\quad P \plusrarr x = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *161·02 -->
+    <p>
+        <md xml:id="star-161-02">
+            {\ast}\mathbf{161{\cdot}02}.\quad x \pluslarr P = \iota\descf x \uparrow C\descf P \mathbin{\dot{\cup}} P \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *161·1 -->
+    <p>
+        <md xml:id="star-161-1">
+            {\ast}\mathbf{161{\cdot}1}.\quad \vdash \mathrel{.} P \plusrarr x = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x
+            \qquad [({\ast}161{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *161·101 -->
+    <p>
+        <md xml:id="star-161-101">
+            {\ast}\mathbf{161{\cdot}101}.\quad \vdash \mathrel{.} x \pluslarr P = \iota\descf x \uparrow C\descf P \mathbin{\dot{\cup}} P
+            \qquad [({\ast}161{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *161·11 -->
+    <p>
+        <md xml:id="star-161-11">
+            {\ast}\mathbf{161{\cdot}11}.\quad \vdash :\mathrel{.} y \, (P \plusrarr x) \, z \mathrel{.} \equiv : y P z \mathrel{.} \vee \mathrel{.}
+            y \in C\descf P \mathrel{.} z = x
+            \qquad [{\ast}161{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *161·111 -->
+    <p>
+        <md xml:id="star-161-111">
+            {\ast}\mathbf{161{\cdot}111}.\quad \vdash :\mathrel{.} y \, (x \pluslarr P) \, z \mathrel{.} \equiv : y = x \mathrel{.}
+            z \in C\descf P \mathrel{.} \vee \mathrel{.} y P z
+            \qquad [{\ast}161{\cdot}101]
+        </md>
+    </p>
+    <!-- Original: *161·12 -->
+    <p>
+        <md xml:id="star-161-12">
+            {\ast}\mathbf{161{\cdot}12}.\quad \vdash \mathrel{.} x \pluslarr P = \mathrm{Cnv}\descf(\breve{P} \plusrarr x)
+            \qquad [{\ast}161{\cdot}1{\cdot}101 \mathrel{.} {\ast}35{\cdot}84 \mathrel{.} {\ast}33{\cdot}22]
+        </md>
+        <!-- XREF: *35·84, *33·22 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 348 (PDF 384) -->
+    <!-- Original: *161·13 -->
+    <p>
+        <md xml:id="star-161-13">
+            {\ast}\mathbf{161{\cdot}13}.\quad \vdash \mathrel{.} \mathrm{D}\descf(P \plusrarr x) = C\descf P \mathrel{.}
+            \convdom\descf(x \pluslarr P) = C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{D}\descf(P \plusrarr x) =
+                \mathrm{D}\descf P \cup \mathrm{D}\descf(C\descf P \uparrow \iota\descf x)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}85] &amp; \qquad\qquad\qquad\qquad\qquad = \mathrm{D}\descf P \cup C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}161] &amp; \qquad\qquad\qquad\qquad\qquad = C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \text{Similarly} \quad \vdash \mathrel{.} \convdom\descf(x \pluslarr P) = C\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·85, *33·161 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·131 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-131">
+                &amp; {\ast}\mathbf{161{\cdot}131}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                \convdom\descf(P \plusrarr x) = \convdom\descf P \cup \iota\descf x \mathrel{.}
+                \mathrm{D}\descf(x \pluslarr P) = \mathrm{D}\descf P \cup \iota\descf x
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}35{\cdot}86 \mathrel{.} {\ast}161{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *35·86 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·14 -->
+    <p>
+        <md xml:id="star-161-14">
+            {\ast}\mathbf{161{\cdot}14}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            C\descf(P \plusrarr x) = C\descf P \cup \iota\descf x = C\descf(x \pluslarr P)
+            \qquad [{\ast}161{\cdot}13{\cdot}131]
+        </md>
+    </p>
+    <p>
+        The hypothesis <m>\dot{\exists}!\, P</m> is necessary in this proposition, since without it we
+        have <m>P \plusrarr x = \dot{\Lambda}</m>.
+    </p>
+    <!-- Original: *161·141 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-141">
+                &amp; {\ast}\mathbf{161{\cdot}141}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{B}\descf(P \plusrarr x) = \overrightarrow{B}\descf P - \iota\descf x \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \plusrarr x) = \iota\descf x - C\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}161{\cdot}13{\cdot}131 \mathrel{.} {\ast}93{\cdot}101]
+            </mrow>
+        </md>
+        <!-- XREF: *93·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-15">
+                &amp; {\ast}\mathbf{161{\cdot}15}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \overrightarrow{B}\descf(P \plusrarr x) = \overrightarrow{B}\descf P \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf(P \plusrarr x) = \iota\descf x \mathrel{.}
+                B\descf(x \pluslarr \breve{P}) = x
+                \qquad [{\ast}161{\cdot}141]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *161·16 -->
+    <p>
+        <md xml:id="star-161-16">
+            {\ast}\mathbf{161{\cdot}16}.\quad \vdash : x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+            (P \plusrarr x) \fieldlim C\descf P = (P \plusrarr x) \fieldlim (-\iota\descf x) = P
+            \qquad [{\ast}161{\cdot}1]
+        </md>
+    </p>
+    <p>
+        The above proposition is used in the theory of connected relations
+        (<m>{\ast}202{\cdot}412</m><!-- XREF: star-202, *202·412 -->).
+    </p>
+    <!-- Original: *161·161 -->
+    <p>
+        <md xml:id="star-161-161">
+            {\ast}\mathbf{161{\cdot}161}.\quad \vdash : x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+            (x \pluslarr P) \fieldlim C\descf P = (x \pluslarr P) \fieldlim (-\iota\descf x) = P
+        </md>
+    </p>
+    <p>
+        The two following propositions are frequently used.
+    </p>
+    <!-- Original: *161·2 -->
+    <p>
+        <md xml:id="star-161-2">
+            {\ast}\mathbf{161{\cdot}2}.\quad \vdash \mathrel{.} \dot{\Lambda} \plusrarr x = \dot{\Lambda}
+            \qquad [{\ast}35{\cdot}75{\cdot}82 \mathrel{.} {\ast}161{\cdot}1]
+        </md>
+        <!-- XREF: *35·75, *35·82 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·201 -->
+    <p>
+        <md xml:id="star-161-201">
+            {\ast}\mathbf{161{\cdot}201}.\quad \vdash \mathrel{.} x \pluslarr \dot{\Lambda} = \dot{\Lambda}
+        </md>
+    </p>
+    <!-- Original: *161·21 -->
+    <p>
+        <md xml:id="star-161-21">
+            {\ast}\mathbf{161{\cdot}21}.\quad \vdash \mathrel{.} (x \downarrow y) \plusrarr z =
+            x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}1 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.}
+                (x \downarrow y) \plusrarr z = x \downarrow y \mathbin{\dot{\cup}} (\iota\descf x \cup \iota\descf y) \uparrow \iota\descf z
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}41 \mathrel{.} {\ast}55{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·15, *35·82, *35·41, *55·1 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Note that <m>x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z</m> is the relation which orders <m>x</m> and <m>y</m> and <m>z</m>
+        in the order <m>x</m>, <m>y</m>, <m>z</m>.
+        <!-- A speck is printed in the right margin of the first line of this paragraph; not transcribed. -->
+    </p>
+    <!-- Original: *161·211 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-211">
+                &amp; {\ast}\mathbf{161{\cdot}211}.\quad \vdash \mathrel{.} x \pluslarr (y \downarrow z) =
+                x \downarrow y \mathbin{\dot{\cup}} x \downarrow z \mathbin{\dot{\cup}} y \downarrow z = (x \downarrow y) \plusrarr z
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}161{\cdot}21]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *161·212 -->
+    <p>
+        <md xml:id="star-161-212">
+            {\ast}\mathbf{161{\cdot}212}.\quad P \plusrarr x \plusrarr y = (P \plusrarr x) \plusrarr y \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *161·213 -->
+    <p>
+        <md xml:id="star-161-213">
+            {\ast}\mathbf{161{\cdot}213}.\quad x \pluslarr y \pluslarr P = x \pluslarr (y \pluslarr P) \qquad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        These definitions serve merely for the avoidance of brackets.
+    </p>
+    <!-- Original: *161·22 -->
+    <p>
+        <md xml:id="star-161-22">
+            {\ast}\mathbf{161{\cdot}22}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            (P \plusrarr x) \plusrarr y = P \relsum (x \downarrow y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}14{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (P \plusrarr x) \plusrarr y = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \mathbin{\dot{\cup}}
+                (C\descf P \cup \iota\descf x) \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}41] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf y
+                \mathbin{\dot{\cup}} \iota\descf x \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}412] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} C\descf P \uparrow (\iota\descf x \cup \iota\descf y) \mathbin{\dot{\cup}}
+                \iota\descf x \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}1{\cdot}15] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} C\descf P \uparrow C\descf(x \downarrow y) \mathbin{\dot{\cup}} x \downarrow y
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = P \relsum (x \downarrow y) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·82, *35·41, *35·412, *55·1, *55·15 (Volume I, not in this book); *160·1 (star-160, *160·1) -->
+    </p>
+
+    <!-- page 349 (PDF 385) -->
+    <!-- Original: *161·221 -->
+    <p>
+        <md xml:id="star-161-221">
+            {\ast}\mathbf{161{\cdot}221}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            x \pluslarr (y \pluslarr P) = (x \downarrow y) \relsum P
+        </md>
+    </p>
+    <!-- Original: *161·23 -->
+    <p>
+        <md xml:id="star-161-23">
+            {\ast}\mathbf{161{\cdot}23}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.}
+            (P \relsum Q) \plusrarr y = P \relsum (Q \plusrarr y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- A speck is printed to the right of "Dem." here; not transcribed. -->
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}14{\cdot}1 \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad P \relsum (Q \plusrarr y) = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}}
+                C\descf Q \uparrow \iota\descf y \mathbin{\dot{\cup}} C\descf P \uparrow (C\descf Q \cup \iota\descf y)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}412] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q \mathbin{\dot{\cup}}
+                C\descf P \uparrow \iota\descf y \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = P \relsum Q \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf y \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}41 \mathrel{.} {\ast}160{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = P \relsum Q \mathbin{\dot{\cup}} C\descf(P \relsum Q) \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = (P \relsum Q) \plusrarr y : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *160·1, *160·14 (star-160, *160·1, *160·14); *35·82, *35·41, *35·412 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·231 -->
+    <p>
+        <md xml:id="star-161-231">
+            {\ast}\mathbf{161{\cdot}231}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            x \pluslarr (P \relsum Q) = (x \pluslarr P) \relsum Q
+        </md>
+    </p>
+    <!-- Original: *161·232 -->
+    <p>
+        <md xml:id="star-161-232">
+            {\ast}\mathbf{161{\cdot}232}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.}
+            P \relsum (x \pluslarr Q) = (P \plusrarr x) \relsum Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}14{\cdot}101 \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad P \relsum (x \pluslarr Q) = P \mathbin{\dot{\cup}} \iota\descf x \uparrow C\descf Q
+                \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow (\iota\descf x \cup C\descf Q)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}412] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}}
+                C\descf P \uparrow C\descf Q \mathbin{\dot{\cup}} \iota\descf x \uparrow C\descf Q
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}1{\cdot}14 \mathrel{.} {\ast}35{\cdot}82{\cdot}41] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = (P \plusrarr x) \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf(P \plusrarr x) \uparrow C\descf Q
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = (P \plusrarr x) \relsum Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *160·1 (star-160, *160·1); *35·82, *35·41, *35·412 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·24 -->
+    <p>
+        <md xml:id="star-161-24">
+            {\ast}\mathbf{161{\cdot}24}.\quad \vdash \mathrel{.} x \pluslarr (P \plusrarr y) = (x \pluslarr P) \plusrarr y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}101{\cdot}14 \mathrel{.} \supset \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad x \pluslarr (P \plusrarr y) = \iota\descf x \uparrow (C\descf P \cup \iota\descf y)
+                \mathbin{\dot{\cup}} P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}412] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = \iota\descf x \uparrow C\descf P \mathbin{\dot{\cup}} P \mathbin{\dot{\cup}} \iota\descf x \uparrow \iota\descf y
+                \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}41 \mathrel{.} {\ast}161{\cdot}101{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = (x \pluslarr P) \mathbin{\dot{\cup}} C\descf(x \pluslarr P) \uparrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                = (x \pluslarr P) \plusrarr y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}2{\cdot}201 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.}
+                x \pluslarr (P \plusrarr y) = \dot{\Lambda} \mathrel{.} (x \pluslarr P) \plusrarr y = \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The first reference of the third line is printed "[*35·82 412]", the point between 82 and 412 -->
+        <!-- not visible; read as *35·82·412, as in the proofs above. -->
+        <!-- XREF: *35·82, *35·41, *35·412 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·25 -->
+    <p>
+        <md xml:id="star-161-25">
+            {\ast}\mathbf{161{\cdot}25}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.}
+            (P \plusrarr x) \relsum (y \pluslarr Q) = P \relsum (x \downarrow y) \relsum Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}14 \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (P \plusrarr x) \relsum (y \pluslarr Q) =
+                (P \plusrarr x) \mathbin{\dot{\cup}} (y \pluslarr Q) \mathbin{\dot{\cup}}
+                (C\descf P \cup \iota\descf x) \uparrow (C\descf Q \cup \iota\descf y)
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}1{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \mathbin{\dot{\cup}} \iota\descf y \uparrow C\descf Q
+                \mathbin{\dot{\cup}} Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \mathbin{\dot{\cup}} (C\descf P \cup \iota\descf x) \uparrow (C\descf Q \cup \iota\descf y)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}82{\cdot}41{\cdot}412] &amp; \qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} C\descf P \uparrow (\iota\descf x \cup \iota\descf y) \mathbin{\dot{\cup}}
+                \iota\descf x \uparrow \iota\descf y \mathbin{\dot{\cup}} Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \mathbin{\dot{\cup}} (C\descf P \cup \iota\descf x \cup \iota\descf y) \uparrow C\descf Q
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}15{\cdot}1 \mathrel{.} {\ast}160{\cdot}14{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad
+                = \{P \relsum (x \downarrow y)\} \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}}
+                C\descf\{P \relsum (x \downarrow y)\} \uparrow C\descf Q
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1 \mathrel{.} ({\ast}160{\cdot}32)] &amp; \qquad\qquad\qquad\qquad\qquad
+                = P \relsum (x \downarrow y) \relsum Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *160·1, *160·14, *160·32 (star-160, *160·1, *160·14, *160·32); *35·82, *35·41, *35·412, *55·15, *55·1 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 350 (PDF 386) -->
+    <!-- Original: *161·26 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-26">
+                {\ast}\mathbf{161{\cdot}26}.\quad \vdash \mathrel{.} x \pluslarr \{y \pluslarr (z \downarrow w)\}
+                &amp; = (x \downarrow y) \relsum (z \downarrow w) = \{(x \downarrow y) \plusrarr z\} \plusrarr w
+            </mrow>
+            <mrow>
+                &amp; = \{x \pluslarr (y \downarrow z)\} \plusrarr w
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}221 \mathrel{.} {\ast}55{\cdot}134 \mathrel{.} \supset \vdash \mathrel{.}
+                x \pluslarr \{y \pluslarr (z \downarrow w)\} = (x \downarrow y) \relsum (z \downarrow w)
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}22 \mathrel{.} {\ast}55{\cdot}134] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \{(x \downarrow y) \plusrarr z\} \plusrarr w
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}211] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \{x \pluslarr (y \downarrow z)\} \plusrarr w \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·134 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following propositions lead up to
+        <xref ref="star-161-33" text="custom"><m>{\ast}161{\cdot}33</m></xref>.
+    </p>
+    <!-- Original: *161·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-3">
+                &amp; {\ast}\mathbf{161{\cdot}3}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} S \in P \mathbin{\overline{\mathrm{smor}}} Q \mathrel{.}
+                x \mathrel{\sim\in} C\descf P \mathrel{.} y \mathrel{\sim\in} C\descf Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad S \mathbin{\dot{\cup}} x \downarrow y \in (P \plusrarr x) \mathbin{\overline{\mathrm{smor}}} (Q \plusrarr y)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11{\cdot}131 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                S \in 1 \to 1 \mathrel{.} C\descf Q = \convdom\descf S \mathrel{.} P = S \rsemi Q \mathrel{.} C\descf P = \mathrm{D}\descf S \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\descf S \cap \mathrm{D}\descf(x \downarrow y) = \Lambda \mathrel{.}
+                \convdom\descf S \cup \convdom\descf(x \downarrow y) = \Lambda \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}182 \mathrel{.} {\ast}71{\cdot}242] &amp; \qquad\qquad
+                \supset \mathrel{.} S \mathbin{\dot{\cup}} x \downarrow y \in 1 \to 1 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \convdom\descf(S \mathbin{\dot{\cup}} x \downarrow y) = C\descf Q \cup \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = C\descf(Q \plusrarr y) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}34{\cdot}301 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (x \downarrow y) \mathbin{|} Q = \dot{\Lambda} \mathrel{.} Q \mathbin{|} (y \downarrow x) = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                (x \downarrow y) \mathbin{|} (C\descf Q \uparrow \iota\descf y) = \dot{\Lambda} \mathrel{.}
+                (C\descf Q \uparrow \iota\descf y) \mathbin{|} \breve{S} = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}25{\cdot}26] &amp; \qquad\qquad
+                \supset \mathrel{.} (S \mathbin{\dot{\cup}} x \downarrow y) \mathbin{|} (Q \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf y)
+                = S \mathbin{|} (Q \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf y) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad
+                (Q \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf y) \mathbin{|} (y \downarrow x \mathbin{\dot{\cup}} \breve{S})
+                = Q \mathbin{|} \breve{S} \mathbin{\dot{\cup}} (C\descf Q \uparrow \iota\descf y) \mathbin{|} (y \downarrow x)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}89 \mathrel{.} {\ast}55{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = Q \mathbin{|} \breve{S} \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf x \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (S \mathbin{\dot{\cup}} x \downarrow y) \rsemi (Q \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf y)
+                = S \mathbin{|} \{Q \mathbin{|} \breve{S} \mathbin{\dot{\cup}} C\descf Q \uparrow \iota\descf x\}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = S \rsemi Q \mathbin{\dot{\cup}} S \mathbin{|} C\descf Q \uparrow \iota\descf x
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}81 \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}23] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} {\ast}161{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (S \mathbin{\dot{\cup}} x \downarrow y) \rsemi (Q \plusrarr y) = P \plusrarr x \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (7) \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck is printed in the right margin below the last line of this proof; not transcribed. -->
+        <!-- In line (2) the second union, "Ꮖ‘S ∪ Ꮖ‘(x↓y) = Λ", is printed ∪ (read at 600 dpi), not ∩; kept as printed. -->
+        <!-- XREF: *151·11, *151·131 (star-151, *151·11, *151·131); *150·1, *150·23 (star-150, *150·1, *150·23); -->
+        <!-- *55·15, *72·182, *71·242, *34·301, *34·25, *34·26, *35·89, *55·1, *37·81 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·301 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-301">
+                &amp; {\ast}\mathbf{161{\cdot}301}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} S \in P \mathbin{\overline{\mathrm{smor}}} Q \mathrel{.}
+                x \mathrel{\sim\in} C\descf P \mathrel{.} y \mathrel{\sim\in} C\descf Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x \downarrow y \mathbin{\dot{\cup}} S \in (x \pluslarr P) \mathbin{\overline{\mathrm{smor}}} (y \pluslarr Q)
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *161·31 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-31">
+                &amp; {\ast}\mathbf{161{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}} Q \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.}
+                y \mathrel{\sim\in} C\descf Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad P \plusrarr x \mathrel{\mathrm{smor}} Q \plusrarr y \mathrel{.}
+                x \pluslarr P \mathrel{\mathrm{smor}} y \pluslarr Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}3{\cdot}301 \mathrel{.} {\ast}151{\cdot}12 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.}
+                P \plusrarr x \mathrel{\mathrm{smor}} Q \plusrarr y \mathrel{.} x \pluslarr P \mathrel{\mathrm{smor}} y \pluslarr Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}32 \mathrel{.} {\ast}161{\cdot}2{\cdot}201 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} Q = \dot{\Lambda} \mathrel{.} \supset \mathrel{.}
+                P \plusrarr x = \dot{\Lambda} \mathrel{.} Q \plusrarr y = \dot{\Lambda} \mathrel{.}
+                x \pluslarr P = \dot{\Lambda} \mathrel{.} y \pluslarr Q = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}153{\cdot}101] &amp; \qquad\qquad
+                \supset \mathrel{.} P \plusrarr x \mathrel{\mathrm{smor}} Q \plusrarr y \mathrel{.} x \pluslarr P \mathrel{\mathrm{smor}} y \pluslarr Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *151·12, *151·32 (star-151, *151·12, *151·32); *153·101 (star-153, *153·101) -->
+    </p>
+
+    <!-- page 351 (PDF 387) -->
+    <!-- Original: *161·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-32">
+                &amp; {\ast}\mathbf{161{\cdot}32}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.}
+                y \mathrel{\sim\in} C\descf Q \mathrel{.} S \in (P \plusrarr x) \mathbin{\overline{\mathrm{smor}}} (Q \plusrarr y) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad S \upharpoonright (-\iota\descf y) \in P \mathbin{\overline{\mathrm{smor}}} Q \mathrel{.} x S y
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}5 \mathrel{.} {\ast}161{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x S y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                u \, \{S \upharpoonright (-\iota\descf y) \rsemi Q\} \, v \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} (\exists z, w) \mathrel{.} z \, (Q \plusrarr y) \, w \mathrel{.} u \neq x \mathrel{.} v \neq x \mathrel{.}
+                u S z \mathrel{.} v S w \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} u \neq x \mathrel{.} v \neq x \mathrel{.} u \, (P \plusrarr x) \, v \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} u P v \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}64 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \convdom\descf S \upharpoonright (-\iota\descf y) = C\descf(Q \plusrarr y) - \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}14{\cdot}2] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = C\descf Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The not-equal sign is printed as an equals sign crossed by a slanted stroke; written \neq. -->
+        <!-- XREF: *151·5, *151·11 (star-151, *151·5, *151·11); *150·1 (star-150, *150·1); *35·64 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·321 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-321">
+                &amp; {\ast}\mathbf{161{\cdot}321}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.}
+                y \mathrel{\sim\in} C\descf Q \mathrel{.} S \in (x \pluslarr P) \mathbin{\overline{\mathrm{smor}}} (y \pluslarr Q) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad S \upharpoonright (-\iota\descf y) \in P \mathbin{\overline{\mathrm{smor}}} Q \mathrel{.} x S y
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *161·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-161-33">
+                &amp; {\ast}\mathbf{161{\cdot}33}.\quad \vdash :\mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.} y \mathrel{\sim\in} C\descf Q \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad P \mathrel{\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.} (P \plusrarr x) \mathrel{\mathrm{smor}} (Q \plusrarr y) \mathrel{.}
+                \equiv \mathrel{.} (x \pluslarr P) \mathrel{\mathrm{smor}} (y \pluslarr Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}161{\cdot}31{\cdot}32{\cdot}321{\cdot}2{\cdot}201 \mathrel{.} {\ast}153{\cdot}101]
+            </mrow>
+        </md>
+        <!-- XREF: *153·101 (star-153, *153·101) -->
+    </p>
+    <p>
+        The above proposition justifies addition of 1 or subtraction of 1 in ordinal
+        arithmetic.
+    </p>
+    <p>
+        The following proposition
+        (<xref ref="star-161-4" text="custom"><m>{\ast}161{\cdot}4</m></xref>) is much used.
+    </p>
+    <!-- Original: *161·4 -->
+    <p>
+        <md xml:id="star-161-4">
+            {\ast}\mathbf{161{\cdot}4}.\quad \vdash : C\descf Q \subset \convdom\descf S \mathrel{.} x \in \convdom\descf S \mathrel{.}
+            S \in 1 \to \mathrm{Cls} \mathrel{.} \supset \mathrel{.} S \rsemi (Q \plusrarr x) = S \rsemi Q \plusrarr S\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}1 \mathrel{.} {\ast}150{\cdot}3 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                S \rsemi (Q \plusrarr x) = S \rsemi Q \mathbin{\dot{\cup}} S \rsemi (C\descf Q \uparrow \iota\descf x)
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}73] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = S \rsemi Q \mathbin{\dot{\cup}} (S\pldescf C\descf Q) \uparrow (S\pldescf\iota\descf x) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} {\ast}53{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                S \rsemi (Q \plusrarr x) = S \rsemi Q \mathbin{\dot{\cup}} (C\descf S \rsemi Q) \uparrow (\iota\descf S\descf x)
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = S \rsemi Q \plusrarr S\descf x : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *150·3, *150·73, *150·22 (star-150, *150·3, *150·73, *150·22); *53·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·41 -->
+    <p>
+        <md xml:id="star-161-41">
+            {\ast}\mathbf{161{\cdot}41}.\quad \vdash : C\descf Q \subset \convdom\descf S \mathrel{.} x \in \convdom\descf S \mathrel{.}
+            S \in 1 \to \mathrm{Cls} \mathrel{.} \supset \mathrel{.} S \rsemi (x \pluslarr Q) = S\descf x \pluslarr S \rsemi Q
+        </md>
+    </p>
+    <!-- Original: *161·42 -->
+    <p>
+        <md xml:id="star-161-42">
+            {\ast}\mathbf{161{\cdot}42}.\quad \vdash \mathrel{.} {\downarrow}\, y \rsemi (Q \plusrarr x) = {\downarrow}\, y \rsemi Q \plusrarr (x \downarrow y)
+            \qquad [{\ast}161{\cdot}4 \mathrel{.} {\ast}55{\cdot}21 \mathrel{.} {\ast}72{\cdot}184]
+        </md>
+        <!-- XREF: *55·21, *72·184 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *161·43 -->
+    <p>
+        <md xml:id="star-161-43">
+            {\ast}\mathbf{161{\cdot}43}.\quad \vdash \mathrel{.} {\downarrow}\, y \rsemi (x \pluslarr Q) = (x \downarrow y) \pluslarr {\downarrow}\, y \rsemi Q
+        </md>
     </p>
 </chapter>
