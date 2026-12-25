@@ -51,8 +51,8 @@
             fields of these relations. If <m>Q</m> be any relation, <m>{\downarrow}\, x\semicol Q</m> will be the corresponding
             relation between ordered couples of which <m>x</m> is the relatum; <em>i.e.</em> if <m>yQz</m>, the
             relation <m>{\downarrow}\, x\semicol Q</m> will hold between <m>y \downarrow x</m> and <m>z \downarrow x</m>. If <m>Q</m> is a relation between
-            classes, and we have <m>\beta Q\gamma</m>, then the relation <m>\alpha \dot{\cup}\semicol Q</m> will hold between <m>\alpha \dot{\cup} \beta</m>
-            and <m>\alpha \dot{\cup} \gamma</m>. In short, whenever <m>S</m> is a one-many relation, and therefore gives
+            classes, and we have <m>\beta Q\gamma</m>, then the relation <m>\alpha \cup\semicol Q</m> will hold between <m>\alpha \cup \beta</m>
+            and <m>\alpha \cup \gamma</m>. In short, whenever <m>S</m> is a one-many relation, and therefore gives
             rise to a descriptive function, then <m>S\semicol Q</m> is the relation which holds between
             <m>S\descf y</m> and <m>S\descf z</m> whenever <m>Q</m> holds between <m>y</m> and <m>z</m>.
             <!-- A speck over the x of the first "↓ x;Q", and one in the right margin below this paragraph. -->

@@ -1,0 +1,18 @@
+entry: star-150
+decisions:
+  - pdf_page: 334
+    where: "Summary, third paragraph: \"the relation α ∪ ;Q will hold between α ∪ β and α ∪ γ\""
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\dot{\\cup}", "\\cup"]
+    note: "At 300 dpi the three cups are solid with no dot. The dotted cup in the sign list on PDF 337 has a clearly visible dot, so these are plain class sums. That also fits the sense, since β and γ are classes. Set to \\cup in all three places."
+  - pdf_page: 342
+    where: "*150·75, the only \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the usual Principia negation tilde in ∼(yQy). \\sim is the standard rendering, so no new rule is needed."
+summary: "Fixed one finding: the three cups in the summary on PDF 334 are plain ∪ on the page, not dotted ∪̇. Rejected the checks finding about \\sim, which is the negation sign actually printed in *150·75."
