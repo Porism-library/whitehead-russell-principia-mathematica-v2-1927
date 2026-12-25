@@ -2,7 +2,649 @@
 <!-- Original: *126. On typically indefinite inductive cardinals -->
 <chapter xml:id="star-126" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On typically indefinite inductive cardinals</title>
+    <!-- page 285 (PDF 321) -->
+    <!-- The heading is printed "*126. ON TYPICALLY INDEFINITE INDUCTIVE CARDINALS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-126-NNN (*126·01 is star-126-01, *126·1 is star-126-1); -->
+    <!-- PreTeXt numbers none of them.  Proof steps (1), (2), ... are hand tags.  References inside the -->
+    <!-- mathematics cannot be links; a display that cites propositions outside this entry is followed by an -->
+    <!-- XREF comment listing them.  Notation as in star-110 and star-117: ‘ is \descf, “ is \pldescf, -->
+    <!-- +c and ×c are +_{\mathrm{c}} and \times_{\mathrm{c}}, ϖ is \varpi, = with a stroke is \neq, -->
+    <!-- ⩾ is \geqslant (conventions.md). -->
+
+    <paragraphs xml:id="star-126-summary">
+        <title>Recapitulation of Conventions and Summary of <m>{\ast}126</m></title>
+        <p>
+            We have now arrived at the stage where we can adopt the standpoint of
+            ordinary arithmetic, and can for the future in arithmetical operations with
+            cardinals ignore differences of type. In order to understand how this is so,
+            it will be necessary briefly to recall the line of thought of some of the previous
+            numbers and the conventions upon which the symbolism is based.
+        </p>
+        <p>
+            The symbolism of <xref ref="star-102" text="custom"><m>{\ast}102</m></xref>, though perfectly precise as to the typical relations
+            of the various symbols, is in fact too complex for use, except in cases of
+            absolute necessity. It is better to use the typically ambiguous symbols Nc
+            and sm, combined with some simple rules of interpretation of the symbolism,
+            so as to secure that the various occurrences of the same symbols are in their
+            proper relationships of type. This is the course followed in
+            <xref ref="star-100" text="custom"><m>{\ast}100</m></xref>, <xref ref="star-101" text="custom"><m>{\ast}101</m></xref>, and
+            in every number from <xref ref="star-110" text="custom"><m>{\ast}110</m></xref> onwards.
+        </p>
+        <p>
+            The important symbols which involve an explicit or implicit use of Nc or
+            sm are called <q>formal numbers,</q> and it is only necessary to make the rules of
+            interpretation apply to them.
+        </p>
+        <p>
+            A constant formal number is any symbol representing a typically ambiguous
+            constant such that there is a constant <m>\alpha</m> such that, however the ambiguities
+            of type may be determined, the former constant is identical with <m>\mathrm{Nc}\descf\alpha</m>. The
+            variable formal numbers are defined by enumeration. They are divided into
+            three Sets, the Primary Set, the Argumental Set, and the Arithmetical Set.
+        </p>
+        <p>
+            The Primary Set consists of <m>\mathrm{Nc}\descf\alpha</m>, <m>\Sigma\,\mathrm{Nc}\descf\kappa</m>, <m>\Pi\,\mathrm{Nc}\descf\kappa</m>, where <m>\alpha</m> is a variable
+            Cls of any type and <m>\kappa</m> is a variable <m>\mathrm{Cls}^2</m> of any type. Also <m>\alpha</m> and <m>\kappa</m> may
+            themselves be complex symbols which in some way involve variables.
+        </p>
+        <p>
+            The Argumental Set has only one member <m>\mathrm{sm}\pldescf\mu</m>, where <m>\mu</m> is a variable
+            <m>\mathrm{Cls}^2</m> of any type. In its capacity of a formal number <m>\mathrm{sm}\pldescf\mu</m> is only interesting
+            when <m>\mu</m> is an NC; then <m>\mathrm{sm}\pldescf\mu</m> gives the corresponding NC in another type,
+            provided that <m>\mu</m> is not <m>\Lambda</m>. Also <m>\mu</m> may be a complex symbol which in some
+            way involves a variable, <em>e.g.</em> <m>\mathrm{sm}\pldescf\mathrm{Nc}\descf\alpha</m> is a formal number of the Argumental
+            Set: <m>\mu</m> is called the <em>argument</em> of <m>\mathrm{sm}\pldescf\mu</m>.
+        </p>
+        <p>
+            The Arithmetical Set consists of <m>\mu +_{\mathrm{c}} \nu</m>, <m>\mu \times_{\mathrm{c}} \nu</m>, <m>\mu^{\nu}</m>, <m>\mu -_{\mathrm{c}} \nu</m>. These formal
+            numbers are only interesting when <m>\mu</m> and <m>\nu</m> are also members of NC. Also
+            <m>\mu</m> and <m>\nu</m> may be complex symbols, so long as one of them at least involves a
+            variable. For example <m>2^{3 +_{\mathrm{c}} \nu}</m> is a formal number, and so is <m>\alpha +_{\mathrm{c}} (3 +_{\mathrm{c}} \nu)</m>.
+        </p>
+        <p>
+            The Primary and Argumental and Arithmetical Sets of Formal Numbers
+            are derived from the corresponding sets of <em>variable</em> formal numbers, by
+            <!-- page 286 (PDF 322) -->
+            adding to them the constant formal numbers obtained by substituting constants
+            for the variables occurring in the expressions for the members of the variable
+            set in question.
+        </p>
+        <p>
+            In the formal numbers of the arithmetical set as written above, <m>\mu</m> and <m>\nu</m>
+            are called the <em>first components</em>. Thus every formal number of this set has
+            two first components. The first components (if any) of the first components
+            are also called <em>components</em> of the original formal number, and so on; so that
+            components of components are components of the original symbol.
+        </p>
+        <p>
+            A formal number of the arithmetical set, whose components are all formal
+            numbers, either constant or variable but <em>not</em> belonging to the argumental set,
+            is called a <em>pure arithmetical</em> formal number. These are the formal numbers
+            which it is important in arithmetic to secure from assuming the value <m>\Lambda</m>
+            owing to lowness of type.
+        </p>
+        <p>
+            The logical investigation of <xref ref="star-100" text="custom"><m>{\ast}100</m></xref> and
+            <xref ref="star-101" text="custom"><m>{\ast}101</m></xref>, where typically ambiguous
+            formal numbers are used, is directly concerned in investigating the premisses
+            necessary to secure various propositions from fluctuating truth-values owing
+            to the intrusion of null-values among the cardinals. The convention, necessary
+            to avoid determinations of type which we never wish to consider, is as follows,
+            where the terms used are explained fully in the
+            <xref ref="prefatory-statement" text="custom">prefatory statement</xref>:
+        </p>
+        <p xml:id="star-126-conv-it">
+            IT. Argumental occurrences are bound to logical and attributive
+            occurrences; and, if there are no argumental occurrences, equational occurrences
+            are bound to logical occurrences. This rule only applies so far as meaning
+            permits after the assignment of types to the real variables.
+            <!-- Set in roman, as printed; the prefatory statement's IT has a further first clause. -->
+        </p>
+        <p>
+            In <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>, <xref ref="star-113" text="custom"><m>{\ast}113</m></xref>,
+            <xref ref="star-116" text="custom"><m>{\ast}116</m></xref>, <xref ref="star-119" text="custom"><m>{\ast}119</m></xref> we consider the arithmetical operations of
+            addition, multiplication, exponentiation, and subtraction. Also in
+            <xref ref="star-117" text="custom"><m>{\ast}117</m></xref> we
+            consider the comparison of cardinal numbers in respect to the relation of
+            greater and less.
+        </p>
+        <p>
+            There is no interest in complicating our theorems by allowing for the cases
+            when a pure arithmetical formal number, whose components are ambiguous
+            as to type, becomes equal to <m>\Lambda</m> owing to the low type of one of its <em>components</em>.
+            Also in the theory of greater and less the possibility of null-values in low
+            types has no real interest. Accordingly these are excluded from any
+            consideration by the definitions
+            <!-- A speck over the e of "the cases" in the first line of this paragraph. -->
+            <md>
+                {\ast}110{\cdot}03{\cdot}04,\ {\ast}113{\cdot}04{\cdot}05,\ {\ast}116{\cdot}03{\cdot}04,\ {\ast}117{\cdot}02{\cdot}03,
+            </md>
+            <!-- XREF: star-110, *110·03·04; star-113, *113·04·05; star-116, *116·03·04; star-117, *117·02·03 -->
+            as far as members of the primary set of formal numbers are concerned; and
+            for other formal numbers by the following convention:
+        </p>
+        <p xml:id="star-126-conv-iit">
+            IIT. Whenever a formal number <m>\sigma</m> occurs, so that, if it were replaced by
+            <m>\mathrm{Nc}\descf\alpha</m>, the dominant type of <m>\mathrm{Nc}\descf\alpha</m> would by definition have to be adequate,
+            then the dominant type of <m>\sigma</m> is also to be adequate.
+        </p>
+        <!-- page 287 (PDF 323) -->
+        <p>
+            When <m>\sigma</m> is a pure arithmetical formal number, this convention secures
+            that the type of every component is adequate.
+        </p>
+        <p>
+            But in arithmetic we also wish to avoid the intrusion of null-values into
+            the consideration of equations, so far as this avoidance can be attained by the
+            use of high types. Accordingly when we are concerned with the purely
+            arithmetical point of view, we add also the following definition and
+            convention (<xref ref="star-126-conv-at" text="custom">AT</xref>).
+        </p>
+        <!-- Run-in italic head "Definition.", kept as words of the paragraph, as the prefatory statement does. -->
+        <p xml:id="star-126-def-arithmetical-equation">
+            <em>Definition.</em> An <em>arithmetical equation</em> is an equation between pure
+            arithmetical formal numbers whose dominant types are both determined adequately.
+        </p>
+        <p xml:id="star-126-conv-at">
+            AT. All equations involving pure arithmetical formal numbers are to be
+            arithmetical.
+        </p>
+        <p>
+            This convention is used in <xref ref="star-117" text="custom"><m>{\ast}117</m></xref> and in some earlier propositions which
+            are noted in the <xref ref="prefatory-statement" text="custom">prefatory statement</xref>.
+        </p>
+        <p>
+            Its effect is to render the statement of hypotheses often unnecessary.
+            Examples of its application to the numbers where it is not used in the
+            symbolism are also considered in the <xref ref="prefatory-statement" text="custom">prefatory statement</xref>.
+        </p>
+        <p>
+            In the case of the inductive numbers we cannot logically prove, apart
+            from Infin ax, that one type exists which is adequate for all the formal
+            numbers 0, 1, 2, 3, etc. But we can prove that for any particular inductive
+            number, say 521, a type exists for which 521 is not equal to <m>\Lambda</m>. Accordingly
+            for a given symbolic form, in which the symbolism necessarily has only finite
+            complexity, when the types of variables which by hypothesis represent
+            inductive classes or inductive numbers, not <m>\Lambda</m>, have been settled, it is always
+            possible to fix on a type which will be adequate for all the pure arithmetical
+            formal numbers produced by the symbolism of the form, and also at the same
+            time (and here the peculiar properties of inductive numbers come in) to have
+            chosen the original types of the variables so that any of the variables can assume
+            the value of any assigned constant inductive number, say 521, without being
+            null.
+            <!-- A speck under the a of "value" in the last line but one. -->
+        </p>
+        <p>
+            The result is that we may assume that the symbols representing inductive
+            numbers are never null, and thereby obtain the stable truth-values of
+            propositions about them.
+        </p>
+        <p>
+            Accordingly we proceed as follows: we put
+            <md>
+                {\ast}\mathbf{126{\cdot}01}.\quad \mathrm{NC\ ind} = \mathrm{NC\ induct} - \iota\descf\Lambda \quad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            We make the rule that when NC ind appears, convention
+            <xref ref="star-126-conv-at" text="custom">AT</xref> is always
+            applied. The result is that when a formal number is an NC ind we need
+            never think about its type, and accordingly all the conventions vanish from
+            the mind, as far as pure arithmetical indefinite inductive cardinals are
+            concerned. We supersede all other conventions by the single one that, if it has
+            been proved or assumed that a formal number represents an inductive cardinal,
+            <!-- page 288 (PDF 324) -->
+            the types are so arranged that that formal number is not equal to <m>\Lambda</m>. The
+            proofs of propositions in this number consist largely of the production of a
+            definite type in which this result is attained.
+        </p>
+        <p>
+            The important propositions are
+            <md>
+                <mrow>
+                    {\ast}\mathbf{126{\cdot}12}. &amp;\quad \vdash : \nu \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.}
+                    (\nu +_{\mathrm{c}} 1) \cap t\descf\nu \in \mathrm{NC\ ind}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{126{\cdot}121}. &amp;\quad \vdash \mathrel{.} 1, 2, 3, \ldots \in \mathrm{NC\ ind}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{126{\cdot}13{\cdot}14{\cdot}15}. &amp;\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.}
+                    \alpha +_{\mathrm{c}} \beta,\ \alpha \times_{\mathrm{c}} \beta,\ \alpha^{\beta} \in \mathrm{NC\ ind}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{126{\cdot}141}. &amp;\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} - \iota\descf 0 \mathrel{.} \equiv \mathrel{.}
+                    \alpha \times_{\mathrm{c}} \beta \in \mathrm{NC\ ind} - \iota\descf 0
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{126{\cdot}151}. &amp;\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} - \iota\descf 0 \mathrel{.} \alpha \neq 1
+                    \mathrel{.} \equiv \mathrel{.} \alpha^{\beta} \in \mathrm{NC\ ind} - \iota\descf 0 - \iota\descf 1
+                </mrow>
+            </md>
+            <!-- As printed: the list gives *126·13 with ⊃ (with ·14·15); the proposition itself (PDF 325) has ≡. -->
+        </p>
+        <p>
+            Also <xref ref="star-126-4" text="custom"><m>{\ast}126{\cdot}4</m></xref><xref ref="star-126-42" text="custom"><m>{\cdot}42</m></xref><xref ref="star-126-43" text="custom"><m>{\cdot}43</m></xref>
+            give the fundamental propositions for subtraction,
+            division, and <q>inverse exponentiation</q>; and
+            <xref ref="star-126-5" text="custom"><m>{\ast}126{\cdot}5</m></xref><xref ref="star-126-51" text="custom"><m>{\cdot}51</m></xref><xref ref="star-126-52" text="custom"><m>{\cdot}52</m></xref><xref ref="star-126-53" text="custom"><m>{\cdot}53</m></xref>
+            the fundamental propositions for the relations of greater and less.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *126·01 -->
     <p>
-        Not yet transcribed (printed pages 285-290).
+        <md xml:id="star-126-01">
+            {\ast}\mathbf{126{\cdot}01}.\quad \mathrm{NC\ ind} = \mathrm{Nc\ induct} - \iota\descf\Lambda \quad \mathrm{Df}
+        </md>
+        <!-- As printed: "Nc induct", with a small c, where the copy of this definition in the summary (PDF 323) has "NC induct". -->
+    </p>
+    <p>
+        Whenever the symbol NC ind is used the <em>Rule of Indefinite Numbers</em> is
+        adhered to, so that all consideration of distinctions in type among inductive
+        cardinals can be laid aside (cf. <xref ref="prefatory-statement" text="custom">Prefatory Statement</xref> and also the
+        <xref ref="star-126-summary" text="custom">Summary</xref> of
+        this number).
+    </p>
+    <!-- Original: *126·011 -->
+    <p>
+        <md xml:id="star-126-011">
+            {\ast}\mathbf{126{\cdot}011}.\quad \vdash : \nu \in \mathrm{NC\ ind} \mathrel{.} \equiv \mathrel{.}
+            \nu \in \mathrm{NC\ induct} - \iota\descf\Lambda \qquad [({\ast}126{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *126·1 -->
+    <p>
+        <md xml:id="star-126-1">
+            {\ast}\mathbf{126{\cdot}1}.\quad \vdash : \nu \in \mathrm{NC\ ind} \mathrel{.} \equiv \mathrel{.} (\exists \alpha)
+            \mathrel{.} \alpha \in \mathrm{Cls\ induct} \mathrel{.} \nu = \mathrm{Nc}\descf\alpha \mathrel{.} \exists\,!\,\nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}120{\cdot}14 \mathrel{.} {\ast}100{\cdot}4 \mathrel{.} {\ast}126{\cdot}011 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad \vdash : \nu \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.} (\exists \alpha) \mathrel{.}
+                \nu = \mathrm{Nc}\descf\alpha \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf\Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}118{\cdot}01] &amp;\qquad\qquad\qquad \supset \mathrel{.} (\exists \alpha) \mathrel{.} \nu = \mathrm{Nc}\descf\alpha
+                \mathrel{.} \mathrm{Nc}\descf\alpha \in \mathrm{NC\ induct} - \iota\descf\Lambda \mathrel{.} \exists\,!\,\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}211] &amp;\qquad\qquad\qquad \supset \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in \mathrm{Cls\ induct}
+                \mathrel{.} \nu = \mathrm{Nc}\descf\alpha \mathrel{.} \exists\,!\,\nu \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}120{\cdot}21 \mathrel{.} \supset \vdash : (\exists \alpha) \mathrel{.} \alpha \in \mathrm{Cls\ induct}
+                \mathrel{.} \nu = \mathrm{Nc}\descf\alpha \mathrel{.} \exists\,!\,\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad \supset \mathrel{.} (\exists \alpha) \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha \in
+                \mathrm{NC\ induct} \mathrel{.} \nu = \mathrm{Nc}\descf\alpha \mathrel{.} \exists\,!\,\nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}15 \mathrel{.} {\ast}100{\cdot}511] &amp;\qquad\qquad\qquad \supset \mathrel{.} \nu \in
+                \mathrm{NC\ induct} - \iota\descf\Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·14; star-100, *100·4; star-118, *118·01; star-120, *120·211; star-120, *120·21; star-120, *120·15; star-100, *100·511 -->
+        <!-- A speck before the tag (2) on the page. -->
+    </p>
+    <!-- Original: *126·101 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-101">
+                &amp;{\ast}\mathbf{126{\cdot}101}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{NC\ ind} \mathrel{.} \exists\,!\,\mu_{\lambda}
+                \mathrel{.} \supset : \mu_{\lambda} = \nu_{\lambda} \mathrel{.} \equiv \mathrel{.} \mu_{\lambda} = \nu \mathrel{.}
+                \equiv \mathrel{.} \mu = \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}126{\cdot}1 \mathrel{.} {\ast}103{\cdot}16]
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·16 -->
+    </p>
+    <!-- Original: *126·11 -->
+    <p>
+        <md xml:id="star-126-11">
+            {\ast}\mathbf{126{\cdot}11}.\quad \vdash \mathrel{.} 0 \in \mathrm{NC\ ind} \qquad [{\ast}120{\cdot}12 \mathrel{.} {\ast}101{\cdot}12]
+        </md>
+        <!-- XREF: star-120, *120·12; star-101, *101·12 -->
+    </p>
+    <!-- Original: *126·12 -->
+    <p>
+        <md xml:id="star-126-12">
+            {\ast}\mathbf{126{\cdot}12}.\quad \vdash : \nu \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.}
+            (\nu +_{\mathrm{c}} 1) \cap t\descf\nu \in \mathrm{NC\ ind}
+        </md>
+        <!-- A stray mark in the right margin beside this line is not the book's. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}120{\cdot}151 \mathrel{.} \supset \vdash : \nu \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.}
+                \nu +_{\mathrm{c}} 1 \in \mathrm{NC\ induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}117{\cdot}66 \mathrel{.} {\ast}118{\cdot}01 \mathrel{.} \supset \vdash : \alpha \in \mathrm{Cls\ induct}
+                \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \exists\,!\,\nu \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nc}\descf\mathrm{Cl}\descf\alpha \gt \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}126{\cdot}1 \mathrel{.} {\ast}120{\cdot}429] &amp;\qquad\qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\descf\mathrm{Cl}\descf\alpha \geqslant \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}13 \mathrel{.} {\ast}117{\cdot}32] &amp;\qquad\qquad\qquad \supset \mathrel{.}
+                \exists\,!\,(\nu +_{\mathrm{c}} 1) \cap t\descf\mathrm{Cl}\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}12 \mathrel{.} {\ast}60{\cdot}34] &amp;\qquad\qquad\qquad \supset \mathrel{.}
+                \exists\,!\,(\nu +_{\mathrm{c}} 1) \cap t\descf\nu \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}126{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·151; star-117, *117·66; star-118, *118·01; star-120, *120·429; star-103, *103·13; star-117, *117·32; star-103, *103·12; *60·34, Volume I, not in this book -->
+    </p>
+    <!-- page 289 (PDF 325) -->
+    <!-- Original: *126·121 -->
+    <p>
+        <md xml:id="star-126-121">
+            {\ast}\mathbf{126{\cdot}121}.\quad \vdash \mathrel{.} 1, 2, 3, \ldots \in \mathrm{NC\ ind} \qquad [{\ast}126{\cdot}11{\cdot}12]
+        </md>
+    </p>
+    <p>
+        This proposition, taken in connection with
+        <m>{\ast}120{\cdot}4232</m><!-- XREF: star-120, *120·4232 -->, embodies the
+        convention named the Rule of Indefinite Numbers and its justification. The
+        convention is that 1, 2, 3, ... are always in future to be used in existential
+        types. In other words whenever any particular inductive number is employed,
+        it is determined in a type in which it is not <m>\Lambda</m>. The justification is that by
+        <xref ref="star-126-11" text="custom"><m>{\ast}126{\cdot}11</m></xref><xref ref="star-126-12" text="custom"><m>{\cdot}12</m></xref>
+        such a type can always be found for each particular inductive
+        number.
+        <!-- A speck after the hyphen of "con-" at the end of the first line. -->
+    </p>
+    <p>
+        The convention is also applied to arithmetical formal numbers in
+        <xref ref="star-126-13" text="custom"><m>{\ast}126{\cdot}13</m></xref><xref ref="star-126-14" text="custom"><m>{\cdot}14</m></xref><xref ref="star-126-15" text="custom"><m>{\cdot}15</m></xref>.
+    </p>
+    <p>
+        For all arithmetical and equational occurrences this convention is really
+        the outcome of <xref ref="star-126-conv-it" text="custom">IT</xref>,
+        <xref ref="star-126-conv-iit" text="custom">IIT</xref>, and
+        <xref ref="star-126-conv-at" text="custom">AT</xref>.
+    </p>
+    <!-- Original: *126·13 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-13">
+                &amp;{\ast}\mathbf{126{\cdot}13}.\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} \mathrel{.} \equiv \mathrel{.}
+                \alpha +_{\mathrm{c}} \beta \in \mathrm{NC\ ind}
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}120{\cdot}71 \mathrel{.} {\ast}126{\cdot}1 \mathrel{.} {\ast}110{\cdot}3 \mathrel{.} {\ast}103{\cdot}13]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·71; star-110, *110·3; star-103, *103·13 -->
+    </p>
+    <!-- Original: *126·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-14">
+                &amp;{\ast}\mathbf{126{\cdot}14}.\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.}
+                \alpha \times_{\mathrm{c}} \beta \in \mathrm{NC\ ind}
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}120{\cdot}72 \mathrel{.} {\ast}126{\cdot}1 \mathrel{.} {\ast}113{\cdot}25 \mathrel{.} {\ast}103{\cdot}13]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·72; star-113, *113·25; star-103, *103·13 -->
+    </p>
+    <!-- Original: *126·141 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-141">
+                &amp;{\ast}\mathbf{126{\cdot}141}.\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} - \iota\descf 0 \mathrel{.} \equiv \mathrel{.}
+                \alpha \times_{\mathrm{c}} \beta \in \mathrm{NC\ ind} - \iota\descf 0
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}120{\cdot}721 \mathrel{.} {\ast}113{\cdot}114]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·721; star-113, *113·114 -->
+        <!-- A speck to the right of the reference line on the page. -->
+    </p>
+    <!-- Original: *126·15 -->
+    <p>
+        <md xml:id="star-126-15">
+            {\ast}\mathbf{126{\cdot}15}.\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.}
+            \alpha^{\beta} \in \mathrm{NC\ ind} \qquad [{\ast}120{\cdot}73 \mathrel{.} {\ast}116{\cdot}25 \mathrel{.} {\ast}103{\cdot}13]
+        </md>
+        <!-- XREF: star-120, *120·73; star-116, *116·25; star-103, *103·13 -->
+    </p>
+    <!-- Original: *126·151 (printed "*126 151", with a space and no point) -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-151">
+                &amp;{\ast}\mathbf{126{\cdot}151}.\quad \vdash : \alpha, \beta \in \mathrm{NC\ ind} - \iota\descf 0 \mathrel{.} \alpha \neq 1
+                \mathrel{.} \equiv \mathrel{.} \alpha^{\beta} \in \mathrm{NC\ ind} - \iota\descf 0 - \iota\descf 1
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}120{\cdot}731 \mathrel{.} {\ast}116{\cdot}35 \mathrel{.} {\ast}117{\cdot}592]
+            </mrow>
+        </md>
+        <!-- The page prints the number "*126 151", a space where the point should be (the point lost in the print); read as *126·151. -->
+        <!-- XREF: star-120, *120·731; star-116, *116·35; star-117, *117·592 -->
+    </p>
+    <!-- Original: *126·23 -->
+    <p>
+        <md xml:id="star-126-23">
+            {\ast}\mathbf{126{\cdot}23}.\quad \vdash : \mu \in \mathrm{NC} \mathrel{.} \exists\,!\,\mu \cap t\descf\alpha \mathrel{.} \supset \mathrel{.}
+            \exists\,!\,2^{\mu} \cap t\descf t\descf\alpha \mathrel{.} \exists\,!\,(\mu +_{\mathrm{c}} 1) \cap t\descf t\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}63{\cdot}661 \mathrel{.} {\ast}116{\cdot}72 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash : \mu \in \mathrm{NC} \mathrel{.} \beta \in \mu \cap t\descf\alpha \mathrel{.} \supset \mathrel{.}
+                \mathrm{Cl}\descf\beta \in 2^{\mu} \cap t\descf t\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} {\ast}117{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash : \mathrm{Hp}\,(1) \mathrel{.} 2^{\mu} \geqslant \nu \mathrel{.} \supset \mathrel{.}
+                \exists\,!\,\mathrm{sm}\pldescf\nu \cap t\descf t\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}117{\cdot}661{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.}
+                2^{\mu} \geqslant \mu +_{\mathrm{c}} 1 \tag{3}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}100{\cdot}511 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·661, Volume I, not in this book; star-116, *116·72; star-117, *117·32; star-117, *117·661·31; star-100, *100·511 -->
+    </p>
+    <!-- Original: *126·31 -->
+    <p>
+        <md xml:id="star-126-31">
+            {\ast}\mathbf{126{\cdot}31}.\quad \vdash : \alpha +_{\mathrm{c}} 1 \in \mathrm{NC\ ind} \mathrel{.} \equiv \mathrel{.}
+            \alpha \in \mathrm{NC\ ind} \qquad [{\ast}126{\cdot}12{\cdot}13{\cdot}121 \mathrel{.} {\ast}120{\cdot}452]
+        </md>
+        <!-- XREF: star-120, *120·452 -->
+    </p>
+    <p>
+        Note that the specification of the type of <m>\alpha +_{\mathrm{c}} 1</m> is omitted in accordance
+        with the convention. The reference to <xref ref="star-126-12" text="custom"><m>{\ast}126{\cdot}12</m></xref> shows that it is always
+        possible to apply the convention.
+    </p>
+    <!-- Original: *126·32 -->
+    <p>
+        <md xml:id="star-126-32">
+            {\ast}\mathbf{126{\cdot}32}.\quad \vdash : \alpha \in \mathrm{NC} - \iota\descf 0 - \iota\descf\Lambda \mathrel{.}
+            \nu \in \mathrm{NC\ ind} \mathrel{.} \supset \mathrel{.} \alpha +_{\mathrm{c}} \nu \gt \nu \qquad
+            [{\ast}120{\cdot}428 \mathrel{.} {\ast}110{\cdot}3]
+        </md>
+        <!-- XREF: star-120, *120·428; star-110, *110·3 -->
+    </p>
+    <!-- Original: *126·33 -->
+    <p>
+        <md xml:id="star-126-33">
+            {\ast}\mathbf{126{\cdot}33}.\quad \vdash :\mathrel{.} \alpha \in \mathrm{NC\ ind} \mathrel{.} \beta \in \mathrm{NC} - \iota\descf\Lambda
+            \mathrel{.} \supset : \alpha \lt \beta \mathrel{.} \vee \mathrel{.} \alpha = \beta \mathrel{.} \vee \mathrel{.} \alpha \gt \beta
+            \qquad [{\ast}120{\cdot}441]
+        </md>
+        <!-- XREF: star-120, *120·441 -->
+    </p>
+    <!-- Original: *126·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-4">
+                &amp;{\ast}\mathbf{126{\cdot}4}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \supset :
+                \mu +_{\mathrm{c}} \varpi = \nu +_{\mathrm{c}} \varpi \mathrel{.} \equiv \mathrel{.} \mu = \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}126{\cdot}13 \mathrel{.} {\ast}120{\cdot}41]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·41 -->
+    </p>
+    <!-- Original: *126·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-41">
+                &amp;{\ast}\mathbf{126{\cdot}41}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \varpi \neq 0
+                \mathrel{.} \supset : \mu \times_{\mathrm{c}} \varpi = \nu \times_{\mathrm{c}} \varpi \mathrel{.} \equiv \mathrel{.} \mu = \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}120{\cdot}51 \mathrel{.} {\ast}126{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·51 -->
+    </p>
+    <!-- page 290 (PDF 326) -->
+    <!-- Original: *126·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-42">
+                &amp;{\ast}\mathbf{126{\cdot}42}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \varpi \neq 0
+                \mathrel{.} \supset : \mu^{\varpi} = \nu^{\varpi} \mathrel{.} \equiv \mathrel{.} \mu = \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}120{\cdot}55 \mathrel{.} {\ast}126{\cdot}15]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·55 -->
+    </p>
+    <!-- Original: *126·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-43">
+                &amp;{\ast}\mathbf{126{\cdot}43}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \varpi \neq 0
+                \mathrel{.} \varpi \neq 1 \mathrel{.} \supset : \varpi^{\mu} = \varpi^{\nu} \mathrel{.} \equiv \mathrel{.} \mu = \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}120{\cdot}53 \mathrel{.} {\ast}126{\cdot}15]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·53 -->
+    </p>
+    <!-- Original: *126·5 -->
+    <p>
+        <md xml:id="star-126-5">
+            {\ast}\mathbf{126{\cdot}5}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \supset :
+            \mu +_{\mathrm{c}} \varpi \gt \nu +_{\mathrm{c}} \varpi \mathrel{.} \equiv \mathrel{.} \mu \gt \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}117{\cdot}561 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \mu \gt \nu \mathrel{.}
+                \supset \mathrel{.} \mu +_{\mathrm{c}} \varpi \geqslant \nu +_{\mathrm{c}} \varpi \tag{1}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}126{\cdot}4 \mathrel{.} \qquad\qquad\quad \supset \vdash : \mathrm{Hp} \mathrel{.} \mu \gt \nu \mathrel{.}
+                \supset \mathrel{.} \mu +_{\mathrm{c}} \varpi \neq \nu +_{\mathrm{c}} \varpi \tag{2}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}117{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mu \gt \nu \mathrel{.}
+                \supset \mathrel{.} \mu +_{\mathrm{c}} \varpi \gt \nu +_{\mathrm{c}} \varpi \tag{3}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}117{\cdot}561 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}117{\cdot}281 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \mu +_{\mathrm{c}} \varpi \gt \nu +_{\mathrm{c}} \varpi \mathrel{.}
+                \supset \mathrel{.} \sim(\nu \geqslant \mu) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}126{\cdot}33] &amp;\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \mu \gt \nu \tag{4}
+            </mrow>
+            <mrow>
+                &amp;\vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·561; star-117, *117·26; star-117, *117·281 -->
+    </p>
+    <!-- Original: *126·51 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-51">
+                &amp;{\ast}\mathbf{126{\cdot}51}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \varpi \neq 0
+                \mathrel{.} \supset : \mu \times_{\mathrm{c}} \varpi \gt \nu \times_{\mathrm{c}} \varpi \mathrel{.} \equiv \mathrel{.} \mu \gt \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}117{\cdot}571 \mathrel{.} {\ast}126{\cdot}41]
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·571 -->
+    </p>
+    <p>
+        The proof proceeds as in <xref ref="star-126-5" text="custom"><m>{\ast}126{\cdot}5</m></xref>.
+    </p>
+    <!-- Original: *126·52 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-52">
+                &amp;{\ast}\mathbf{126{\cdot}52}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \varpi \neq 0
+                \mathrel{.} \supset : \mu^{\varpi} \gt \nu^{\varpi} \mathrel{.} \equiv \mathrel{.} \mu \gt \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}117{\cdot}581 \mathrel{.} {\ast}126{\cdot}42]
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·581 -->
+    </p>
+    <!-- Original: *126·53 -->
+    <p>
+        <md>
+            <mrow xml:id="star-126-53">
+                &amp;{\ast}\mathbf{126{\cdot}53}.\quad \vdash :\mathrel{.} \mu, \nu, \varpi \in \mathrm{NC\ ind} \mathrel{.} \varpi \neq 0
+                \mathrel{.} \varpi \neq 1 \mathrel{.} \supset : \varpi^{\mu} \gt \varpi^{\nu} \mathrel{.} \equiv \mathrel{.} \mu \gt \nu
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad [{\ast}117{\cdot}591 \mathrel{.} {\ast}126{\cdot}43]
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·591 -->
     </p>
 </chapter>
