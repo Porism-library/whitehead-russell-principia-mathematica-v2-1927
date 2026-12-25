@@ -1,0 +1,34 @@
+entry: star-116
+decisions:
+  - pdf_page: 176
+    pdf_pages: [175, 176]
+    where: "Summary, top of p. 140: 'This is a further connection of multiplication and exponentiation.'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The line is set flush left at the top of p. 140. Other paragraphs on the page are indented, so it carries on the paragraph that ends in the display at the foot of p. 139. Joined the two p elements and moved the page comment inside."
+  - pdf_page: 177
+    pdf_pages: [177, 195]
+    where: "*116·13 Dem., first line; *116·658 and Dem., *116·659 and Dem., *116·66 Dem. (PDF 195)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\underline{\\downarrow}", "\\overline{\\downarrow}"]
+    note: "At 300 dpi the *85 sign has its bar across the top (↧) on both PDF 177 and PDF 195. Every \\dnbar is now \\bardownarrow, as in star-112 and star-114, and the two comments describing the sign are corrected."
+  - pdf_page: 178
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde (e.g. '~(α = Λ . ∃! β)' and 'Λ ~ε α ↓ “β' in *116·172 Dem.), so \\sim is correct. No new rule is needed."
+  - pdf_page: 189
+    where: "*116·532 Dem., hint before step (2): '[*55 202]'"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "The page prints '*55 202' with no point. The point was supplied without the usual comment, so the comment is now added."
+summary: "Three of the four findings were real and are fixed: the *85 barred arrow (bar on top, now \\bardownarrow on PDF 177 and 195), a paragraph wrongly split at the top of p. 140, and a missing 'printed without a visible point' comment. The \\sim check was rejected because the sign is the ordinary negation tilde."

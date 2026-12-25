@@ -152,9 +152,7 @@
             <md>
                 \mathrm{Nc}\descf\epsilon_{\Delta}\descf\overrightarrow{T}\pldescf\gamma = \mathrm{Nc}\descf T_{\Delta}\descf\gamma = \mathrm{Nc}\descf(\kappa \exp \gamma) = (\mathrm{Nc}\descf\kappa)^{\mathrm{Nc}\descf\gamma}.
             </md>
-        </p>
-        <!-- page 140 (PDF 176) -->
-        <p>
+            <!-- page 140 (PDF 176) -->
             This is a further connection of multiplication and exponentiation. (On the
             purport of this and following propositions, see the explanation preceding
             <xref ref="star-116-4" text="custom"><m>{\ast}116{\cdot}4</m></xref>.) In <xref ref="star-116-43" text="custom"><m>{\ast}116{\cdot}43</m></xref>, the hypothesis is somewhat modified. We still have a
@@ -339,7 +337,7 @@
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}85{\cdot}53 \mathrel{.} \supset \vdash \mathrel{.} (\alpha \uparrow \beta)_{\Delta}\descf\beta =
-                \dot{s}\pldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf(\alpha \uparrow \beta) \dnbar \pldescf\beta
+                \dot{s}\pldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf(\alpha \uparrow \beta) \bardownarrow \pldescf\beta
             </mrow>
             <mrow>
                 [{\ast}113{\cdot}103] &amp; \qquad = \dot{s}\pldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf\alpha \dnarr \pldescf\beta
@@ -348,8 +346,8 @@
                 [{\ast}115{\cdot}1 \mathrel{.} ({\ast}116{\cdot}01)] &amp; \qquad = \dot{s}\pldescf(\alpha \exp \beta) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
-        <!-- PDF 177: the sign after (α ↑ β) in the first line is a down arrow standing on a bar (⤓), unlike the -->
-        <!-- arrow with the double comma beneath of the next line; written \dnbar. -->
+        <!-- PDF 177: the sign after (α ↑ β) in the first line is a down arrow with a bar across its top (↧), unlike the -->
+        <!-- arrow with the double comma beneath of the next line; written \bardownarrow, as in star-112 and star-114. -->
         <!-- XREF: star-113, *113·103; star-115, *115·1; *85·53 (Volume I, not in this book) -->
     </p>
     <p>
@@ -2190,6 +2188,7 @@
             <mrow>
                 [{\ast}55{\cdot}202] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} z = w \tag{2}
             </mrow>
+            <!-- PDF 189: "*55 202" is printed without a visible point. -->
             <!-- page 154 (PDF 190) -->
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} \qquad \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : z, w \in \gamma \mathrel{.} M\descf z = M\descf w \mathrel{.}
@@ -2948,7 +2947,7 @@
     <!-- Original: *116·658 -->
     <p>
         <md xml:id="star-116-658">
-            {\ast}\mathbf{116{\cdot}658}.\quad \vdash \mathrel{.} \alpha \exp (\epsilon \dnbar \beta) = \{{\mid}(\mathrm{Cnv}\descf{\downarrow}\, \beta)\}_{\epsilon}\pldescf(\alpha \exp \beta)
+            {\ast}\mathbf{116{\cdot}658}.\quad \vdash \mathrel{.} \alpha \exp (\epsilon \bardownarrow\beta) = \{{\mid}(\mathrm{Cnv}\descf{\downarrow}\, \beta)\}_{\epsilon}\pldescf(\alpha \exp \beta)
         </md>
     </p>
     <p>
@@ -2959,10 +2958,10 @@
                 \{{\mid}(\mathrm{Cnv}\descf{\downarrow}\, \beta)\}_{\epsilon}\pldescf(\alpha \exp \beta) = \alpha \exp (\beta \dnarr \beta)
             </mrow>
             <mrow>
-                [{\ast}85{\cdot}601] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \alpha \exp (\epsilon \dnbar \beta) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+                [{\ast}85{\cdot}601] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \alpha \exp (\epsilon \bardownarrow\beta) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
-        <!-- PDF 195: the sign in ε ⤓ β is the down arrow standing on a bar, as in *116·13 Dem. (PDF 177). -->
+        <!-- PDF 195: the sign in ε ↧ β is the down arrow with a bar across its top (\bardownarrow), as in *116·13 Dem. (PDF 177). -->
         <!-- XREF: *37·401, *85·601 (Volume I, not in this book) -->
     </p>
     <!-- Original: *116·659 -->
@@ -2973,7 +2972,7 @@
                 \nu = {\mid}(\mathrm{Cnv}\descf{\downarrow}\, \beta)\pldescf\mu\} \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                \qquad\qquad\qquad\qquad\qquad\qquad T \in (\alpha \exp)\pldescf\epsilon \dnbar \pldescf\kappa \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\alpha \exp)\pldescf\kappa
+                \qquad\qquad\qquad\qquad\qquad\qquad T \in (\alpha \exp)\pldescf\epsilon \bardownarrow\pldescf\kappa \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\alpha \exp)\pldescf\kappa
             </mrow>
         </md>
         <!-- PDF 195: the proposition is printed without an assertion sign after its number (checked at 600 dpi); kept as printed. -->
@@ -3017,14 +3016,14 @@
                 &amp; \qquad\qquad\qquad\qquad\qquad \varpi = {\mid}(\mathrm{Cnv}\descf{\downarrow}\, \beta)\pldescf\mu = {\mid}(\mathrm{Cnv}\descf{\downarrow}\, \gamma)\pldescf\nu \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad \varpi \in \alpha \exp (\epsilon \dnbar \beta) \cap \alpha \exp (\epsilon \dnbar \gamma) \mathrel{.}
+                &amp; \qquad\qquad\qquad\qquad\qquad \varpi \in \alpha \exp (\epsilon \bardownarrow\beta) \cap \alpha \exp (\epsilon \bardownarrow\gamma) \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}116{\cdot}656] &amp; \qquad \supset \mathrel{.} (\exists \beta, \gamma) \mathrel{.} \beta, \gamma \in \kappa \mathrel{.}
                 {\mid}(\mathrm{Cnv}\descf{\downarrow}\, \beta)\pldescf\mu = {\mid}(\mathrm{Cnv}\descf{\downarrow}\, \gamma)\pldescf\nu \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \epsilon \dnbar \beta = \epsilon \dnbar \gamma \mathrel{.}
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \epsilon \bardownarrow\beta = \epsilon \bardownarrow\gamma \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}85{\cdot}601] &amp; \qquad \supset \mathrel{.} (\exists \beta) \mathrel{.} \beta \in \kappa \mathrel{.}
@@ -3038,10 +3037,10 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}116{\cdot}658 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \beta \in \kappa \mathrel{.} \supset \mathrel{.}
-                T\pldescf(\alpha \exp \beta) = \alpha \exp (\epsilon \dnbar \beta) :
+                T\pldescf(\alpha \exp \beta) = \alpha \exp (\epsilon \bardownarrow\beta) :
             </mrow>
             <mrow>
-                [{\ast}37{\cdot}69] &amp; \qquad\qquad\qquad \supset : T_{\epsilon}\pldescf(\alpha \exp)\pldescf\kappa = (\alpha \exp)\pldescf\epsilon \dnbar \pldescf\kappa \tag{5}
+                [{\ast}37{\cdot}69] &amp; \qquad\qquad\qquad \supset : T_{\epsilon}\pldescf(\alpha \exp)\pldescf\kappa = (\alpha \exp)\pldescf\epsilon \bardownarrow\pldescf\kappa \tag{5}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} {\ast}111{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -3061,11 +3060,11 @@
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}116{\cdot}659 \mathrel{.} {\ast}115{\cdot}51 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prod}\descf(\alpha \exp)\pldescf\kappa \mathrel{\mathrm{sm}}
-                \mathrm{Prod}\descf(\alpha \exp)\pldescf\epsilon \dnbar \pldescf\kappa \tag{1}
+                \mathrm{Prod}\descf(\alpha \exp)\pldescf\epsilon \bardownarrow\pldescf\kappa \tag{1}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}85{\cdot}61 \mathrel{.} {\ast}116{\cdot}654 \mathrel{.} \quad \supset \vdash \mathrel{.} \mathrm{Prod}\descf(\alpha \exp)\pldescf\epsilon \dnbar \pldescf\kappa
-                \mathrel{\mathrm{sm}} \{\alpha \exp (s\descf\epsilon \dnbar \pldescf\kappa)\} \tag{2}
+                &amp; \vdash \mathrel{.} {\ast}85{\cdot}61 \mathrel{.} {\ast}116{\cdot}654 \mathrel{.} \quad \supset \vdash \mathrel{.} \mathrm{Prod}\descf(\alpha \exp)\pldescf\epsilon \bardownarrow\pldescf\kappa
+                \mathrel{\mathrm{sm}} \{\alpha \exp (s\descf\epsilon \bardownarrow\pldescf\kappa)\} \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}112{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
