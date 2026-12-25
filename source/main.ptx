@@ -19,6 +19,9 @@
             \newcommand{\bardownarrow}{\mathord{\overline{\downarrow}}}
             \newcommand{\ddown}{\mathbin{\underset{,,}{\downarrow}}}
             \newcommand{\ddcup}{\mathbin{\underset{,,}{\dot{\cup}}}}
+            \newcommand{\intoc}{\mathrel{\dashv}}
+            \newcommand{\intco}{\mathrel{\vdash}}
+            \newcommand{\intoo}{\mathrel{-}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->

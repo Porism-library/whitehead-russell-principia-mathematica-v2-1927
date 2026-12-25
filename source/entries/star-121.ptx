@@ -2,7 +2,2955 @@
 <!-- Original: *121. Intervals -->
 <chapter xml:id="star-121" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Intervals</title>
+    <!-- page 226 (PDF 262) -->
+    <!-- The heading is printed "*121. INTERVALS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-121-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: the four intervals P(x ⊢⊣ y), P(x ⊣ y), P(x ⊢ y), P(x − y) are \intcc, \intoc, \intco, \intoo; -->
+    <!-- an arrow or breve over a relation letter covers the letter only, its suffix (po, *, ν) following; -->
+    <!-- the dotted inclusion of relations (P_po ⊂̇ J) is \dot{\subset}; cardinal + and − with the suffix c are -->
+    <!-- +_{\mathrm{c}}, -_{\mathrm{c}}; the dotted minus (P ∸ P²) is \mathbin{\dot{-}}. -->
+
+    <paragraphs xml:id="star-121-summary">
+        <title>Summary of <m>{\ast}121</m></title>
+        <p>
+            The present number is concerned with the class of terms between <m>x</m> and <m>y</m>
+            with respect to some relation <m>P</m>, <em>i.e.</em> those terms which lie on a road from <m>x</m>
+            to <m>y</m> on which any two consecutive terms have the relation <m>P</m>. Such a road
+            may be called a <m>P</m>-road, and if <m>zPw</m>, the step from <m>z</m> to <m>w</m> may be called a
+            <m>P</m>-step. In order that a <m>P</m>-road from <m>x</m> to <m>y</m> should exist, it is necessary and
+            sufficient that we should have <m>xP_{\mathrm{po}}y</m>. When this condition is fulfilled, there
+            will in general be many <m>P</m>-roads from <m>x</m> to <m>y</m>. But if
+            <m>P \in \mathrm{Cls} \to 1 \mathrel{.} {\sim}(yP_{\mathrm{po}}y)</m>,
+            or if <m>P \in 1 \to \mathrm{Cls} \mathrel{.} {\sim}(xP_{\mathrm{po}}x)</m>, then at most one road leads from <m>x</m> to <m>y</m>. This
+            follows from the propositions of <m>{\ast}96</m><!-- XREF: *96, Volume I, not in this book -->. In virtue of those propositions, if
+            <m>P \in \mathrm{Cls} \to 1 \mathrel{.} {\sim}(yP_{\mathrm{po}}y) \mathrel{.} xP_{\mathrm{po}}y</m>, <m>P</m> is <m>1 \to 1</m> throughout the road from <m>x</m> to <m>y</m>,
+            and this road forms an open series. The two other possibilities with a
+            <m>\mathrm{Cls} \to 1</m> are (assuming <m>xP_{\mathrm{po}}y</m>)
+            <md>
+                <mrow>(1)\ xP_{\mathrm{po}}x,</mrow>
+                <mrow>(2)\ yP_{\mathrm{po}}y \mathrel{.} {\sim}(xP_{\mathrm{po}}x).</mrow>
+            </md>
+        </p>
+        <p>
+            In the first case, there is a cyclic road from <m>x</m> to <m>x</m>, and there are two
+            roads from <m>x</m> to <m>y</m>, one consisting of that part of the cycle which is required
+            to reach <m>y</m>, the other consisting of this part together with the whole cycle
+            required to travel from <m>y</m> back to <m>y</m>. Thus the class of terms which can be
+            reached in some journey from <m>x</m> to <m>y</m> is the whole class of descendants of <m>x</m>,
+            <em>i.e.</em> the class <m>\overleftarrow{R}_{\ast}\descf x</m>, which is the cycle composing the road from <m>x</m> to <m>x</m>.
+            <!-- The page prints R, not P, in "R_*‘x" (kept as printed). -->
+        </p>
+        <p>
+            In the second case, the descendants of <m>x</m> form a <m>Q</m>, and <m>y</m> is in the
+            circular part of the <m>Q</m>. Here, as before, there are two roads from <m>x</m> to <m>y</m>, of
+            which the first stops as soon as it reaches <m>y</m>, while the second proceeds to
+            travel round the circle until it comes to <m>y</m> again. Thus here again, all the
+            descendants of <m>x</m> lie on some road between <m>x</m> and <m>y</m>.
+        </p>
+        <p>
+            The <em>interval</em> between <m>x</m> and <m>y</m> is defined as the class of terms lying on
+            some road from <m>x</m> to <m>y</m>. There will be four kinds of interval, according as we
+            do or do not include the end-points as such. We denote the kind including
+            both end-points by
+            <md>
+                P\,(x \intcc y),
+            </md>
+            that excluding both by
+            <md>
+                P\,(x \intoo y),
+            </md>
+            and the other two respectively by
+            <md>
+                P\,(x \intoc y),\ P\,(x \intco y).
+            </md>
+        </p>
+        <p>
+            The definitions are
+            <md>
+                \overleftarrow{P}_{\ast}\descf x \cap \overrightarrow{P}_{\ast}\descf y,\
+                \overleftarrow{P}_{\mathrm{po}}\descf x \cap \overrightarrow{P}_{\mathrm{po}}\descf y,\
+                \overleftarrow{P}_{\mathrm{po}}\descf x \cap \overrightarrow{P}_{\ast}\descf y,\
+                \overleftarrow{P}_{\ast}\descf x \cap \overrightarrow{P}_{\mathrm{po}}\descf y.
+            </md>
+        </p>
+        <!-- page 227 (PDF 263) -->
+        <p>
+            If <m>P</m> is either one-many or many-one, it will be one-one throughout the
+            interval <m>P\,(x \intcc y)</m>, except at most at one exceptional point, namely the
+            junction of the tail and circle of the <m>Q</m>. If <m>xP_{\mathrm{po}}x</m> or <m>{\sim}(yP_{\mathrm{po}}y)</m>, the interval
+            between <m>x</m> and <m>y</m> cannot be <m>Q</m>-shaped, but must be either open or cyclic; in
+            either case, <m>P</m> is <m>1 \to 1</m> throughout <m>P\,(x \intcc y)</m>, with no exceptions; for if
+            <m>P \in \mathrm{Cls} \to 1</m>, <m>P</m> is <m>1 \to 1</m> throughout the interval because the interval is
+            contained in <m>\overleftarrow{P}_{\ast}\descf x</m>, and if <m>P \in 1 \to \mathrm{Cls}</m>, because the interval is contained in
+            <m>\overrightarrow{P}_{\ast}\descf y</m>. Thus throughout this number we shall constantly have the hypothesis
+            <m>P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls})</m>; if <m>P \in \mathrm{Cls} \to 1</m>, the interval is to be supposed traversed
+            from <m>x</m> to <m>y</m>, while if <m>P \in 1 \to \mathrm{Cls}</m>, it is to be supposed traversed from <m>y</m> to <m>x</m>.
+            In either case the interval between <m>x</m> and <m>y</m> must be an <em>inductive</em> class.
+            This is proved in <xref ref="star-121-47" text="custom"><m>{\ast}121{\cdot}47</m></xref>. If, however, <m>P</m> is serial
+            (cf. <xref ref="star-204" text="custom"><m>{\ast}204</m></xref>), and thus
+            neither many-one nor one-many, the interval between <m>x</m> and <m>y</m> is the stretch
+            of the series between <m>x</m> and <m>y</m>, with or without end-points according to the
+            definition chosen, and need not be an inductive class.
+            <!-- A speck over the x of the first "P(x ⊢⊣ y)" on the page. -->
+        </p>
+        <p>
+            If the interval between <m>x</m> and <m>y</m> (both included) has <m>\nu +_{\mathrm{c}} 1</m> members, we
+            say that <m>xP_{\nu}y</m>. Thus if there is only one road from <m>x</m> to <m>y</m>, <q><m>xP_{\nu}y</m></q> means
+            that it requires <m>\nu</m> steps to get from <m>x</m> to <m>y</m>. Assuming <m>P \in \mathrm{Cls} \to 1</m>, if we also
+            have <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m> (<em>i.e.</em> if none of the families of <m>P</m> are cyclic), then if <m>xP_{\nu}y</m> and
+            <m>yPz</m>, we shall have <m>xP_{\nu +_{\mathrm{c}} 1}z</m>. On this basis an inductive theory of <m>P_{\nu}</m> is built
+            up, and it is shown that the class of such relations as <m>P_{\nu}</m> for different
+            inductive values of <m>\nu</m> is the same as <m>\mathrm{Potid}\descf P</m>, the class of powers of <m>P</m>
+            including <m>I \upharpoonright C\descf P</m>
+            (<xref ref="star-121-5" text="custom"><m>{\ast}121{\cdot}5</m></xref>). The definition of <m>P_{\nu}</m> is
+            <md>
+                P_{\nu} = \hat{x}\hat{y}\,\{\mathrm{N}_0\mathrm{c}\descf P\,(x \intcc y) = \nu +_{\mathrm{c}} 1\} \qquad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            The whole class of such relations as <m>P_{\nu}</m> for different inductive values of <m>\nu</m>
+            is called <m>\mathrm{finid}\descf P</m>, <em>i.e.</em> we put
+            <md>
+                \mathrm{finid}\descf P = \hat{R}\,\{(\exists \nu) \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf\Lambda \mathrel{.} R = P_{\nu}\} \qquad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            If <m>B\descf P</m> exists, and if <m>P \in \mathrm{Cls} \to 1</m>, then the descendants of <m>B\descf P</m>, so long as
+            we do not reach a term <m>y</m> for which <m>yP_{\mathrm{po}}y</m>, may be unambiguously described
+            as the 2nd, 3rd, <ellipsis/> <m>\nu</m>th, <ellipsis/> terms of the posterity of <m>B\descf P</m>, <m>B\descf P</m> itself being
+            the 1st term. The correlation thus effected with the inductive cardinals is
+            the logical essence of the process of counting; the last cardinal used in the
+            correlation is the cardinal number of terms counted. We will call these terms
+            <m>1_P, 2_P, \ldots\ \nu_P, \ldots</m>, defining <m>\nu_P</m> as follows:
+            <md>
+                \nu_P = \breve{P}_{\nu -_{\mathrm{c}} 1}\descf B\descf P \qquad \mathrm{Df}.
+            </md>
+            <!-- A speck between "of" and "the process" on the page. -->
+        </p>
+        <p>
+            This notation does not conflict with <m>\nu_{\xi}</m> as defined in
+            <m>{\ast}65{\cdot}01</m><!-- XREF: *65·01, Volume I, not in this book -->. There <m>\xi</m>
+            must be a class if <m>\nu</m> is a cardinal, here <m>\nu</m> must be a cardinal and <m>P</m> a relation.
+        </p>
+        <p>
+            Hence whenever <m>\nu_P</m> exists, the number of terms from the beginning to
+            <m>\nu_P</m> (both included) is <m>\nu</m>. This is the fact upon which counting relies. If <m>P</m> is
+            a many-one and <m>P_{\mathrm{po}}</m> is contained in diversity, and <m>\nu</m> is any inductive cardinal
+            <!-- page 228 (PDF 264) -->
+            other than 0, then <m>\nu_P</m> exists when and only when <m>\overleftarrow{P}_{\ast}\descf B\descf P</m> has at least <m>\nu</m>
+            members; <em>i.e.</em> roughly speaking, <m>\nu_P</m> exists whenever it could possibly be
+            expected to exist. In this case the whole posterity of <m>B\descf P</m> is contained in the
+            series <m>1_P, 2_P, \ldots\ \nu_P, \ldots</m> (<xref ref="star-121-62" text="custom"><m>{\ast}121{\cdot}62</m></xref>).
+            If the posterity is an inductive class, this
+            series stops; if not, it forms a <em>progression</em> (cf. <xref ref="star-122" text="custom"><m>{\ast}122</m></xref>).
+        </p>
+        <p>
+            The propositions of the present number are very useful, not only in this
+            section, but in the ordinal theory of finite and infinite and in parts of the
+            book subsequent to that theory.
+        </p>
+        <p>
+            After some propositions which merely repeat definitions and give immediate
+            consequences, we proceed (<xref ref="star-121-3" text="custom"><m>{\ast}121{\cdot}3</m></xref> ff.) to the theory of <m>P_{\nu}</m>. We have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}302}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                    P_0 = I \upharpoonright C\descf P
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}305}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                    P_1 \mathrel{\dot{\subset}} P
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}31}.\quad \vdash : P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1) \mathrel{.}
+                    P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_1 = P
+                </mrow>
+            </md>
+            <!-- The page prints "*121 305" in this list, the point not visible; supplied. -->
+        </p>
+        <p>
+            When <m>P</m> is a transitive serial relation, we shall have <m>P_1 = P \mathbin{\dot{-}} P^2</m>.
+            <md>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}321}.\quad \vdash : \nu > 0 \mathrel{.} \supset \mathrel{.}
+                    P_{\nu} \mathrel{\dot{\subset}} P_{\mathrm{po}}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}333}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.}
+                    P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_{\nu +_{\mathrm{c}} 1} = P \mid P_{\nu}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}35{\cdot}351{\cdot}352}.\quad \vdash : P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1)
+                    \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \mu, \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad\qquad\qquad P_{\mu} \mid P_{\nu} = P_{\nu} \mid P_{\mu} = P_{\mu +_{\mathrm{c}} \nu}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            A similar result holds for <m>(P_{\mu})_{\nu}</m>, which <m>= P_{\mu \times_{\mathrm{c}} \nu}</m> in the same circumstances
+            <!-- No full stop at the end of the sentence on the page. -->
+        </p>
+        <p>
+            We next proceed to the proof that an interval (under a similar hypothesis)
+            is always an inductive class. This occupies
+            <xref ref="star-121-4" text="custom"><m>{\ast}121{\cdot}4</m></xref><mdash/><xref ref="star-121-47" text="custom"><m>{\cdot}47</m></xref>,
+            being summed up in the proposition
+            <md>
+                {\ast}\mathbf{121{\cdot}47}.\quad \vdash : R \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.} \supset \mathrel{.}
+                R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct}
+            </md>
+        </p>
+        <p>
+            This is an important proposition. It leads to
+            <md>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}481}.\quad \vdash :\mathrel{.} R \in \mathrm{Cls} \to 1 \mathrel{.} \supset :
+                    \mathrm{Nc}\descf R\,(x \intcc y) \leqslant \mathrm{Nc}\descf R\,(x \intcc z) \mathrel{.} \equiv \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad\qquad\qquad R\,(x \intcc y) \subset R\,(x \intcc z)
+                </mrow>
+            </md>
+            with a similar proposition if <m>R \in 1 \to \mathrm{Cls}</m>.
+        </p>
+        <p>
+            The next set of propositions
+            (<xref ref="star-121-5" text="custom"><m>{\ast}121{\cdot}5</m></xref><mdash/><xref ref="star-121-52" text="custom"><m>{\cdot}52</m></xref>)
+            is concerned with <m>\mathrm{finid}\descf P</m>.
+            Assuming <m>P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>,
+            we prove that <m>\mathrm{finid}\descf P = \mathrm{Potid}\descf P</m>
+            and <m>\mathrm{finid}\descf P - \iota\descf P_0 \subset \mathrm{Pot}\descf P</m>
+            (<xref ref="star-121-5" text="custom"><m>{\ast}121{\cdot}5</m></xref>); that if <m>P</m> is not null,
+            <m>\mathrm{finid}\descf P - \iota\descf P_0 = \mathrm{Pot}\descf P</m>
+            (<xref ref="star-121-501" text="custom"><m>{\ast}121{\cdot}501</m></xref>);
+            that <m>\dot{s}\descf\mathrm{finid}\descf P = P_{\ast}</m>
+            (<xref ref="star-121-52" text="custom"><m>{\ast}121{\cdot}52</m></xref>) and
+            <m>\dot{s}\descf(\mathrm{finid}\descf P - \iota\descf P_0) = P_{\mathrm{po}}</m>
+            (<xref ref="star-121-502" text="custom"><m>{\ast}121{\cdot}502</m></xref>);
+            and that <m>P_2 = P^2 \mathrel{.} P_3 = P^3 \mathrel{.}</m> etc.
+            (<xref ref="star-121-51" text="custom"><m>{\ast}121{\cdot}51</m></xref>).
+        </p>
+        <p>
+            Our next set of propositions is concerned with <m>\nu_P</m>
+            (<xref ref="star-121-6" text="custom"><m>{\ast}121{\cdot}6</m></xref><mdash/><xref ref="star-121-638" text="custom"><m>{\cdot}638</m></xref>).
+            We have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}601}.\quad \vdash : \mathrm{E}!\, B\descf P \mathrel{.} \supset \mathrel{.}
+                    B\descf P = 1_P \mathrel{.} {\sim}\{(B\descf P)\, P_{\mathrm{po}}\, (B\descf P)\}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}602}.\quad \vdash : \mathrm{E}!\, B\descf P \mathrel{.} P \in 1 \to 1 \mathrel{.}
+                    \supset \mathrel{.} \breve{P}\descf B\descf P = 2_P
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{121{\cdot}634}.\quad \vdash :\mathrel{.} P \in \mathrm{Cls} \to 1 \mathrel{.}
+                    P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset :
+                </mrow>
+                <mrow>
+                    \qquad\qquad\qquad\qquad \nu_P \in \mathrm{D}\descf P \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P
+                </mrow>
+            </md>
+        </p>
+        <!-- page 229 (PDF 265) -->
+        <p>
+            Finally we have three propositions
+            (<xref ref="star-121-7" text="custom"><m>{\ast}121{\cdot}7</m></xref><mdash/><xref ref="star-121-72" text="custom"><m>{\cdot}72</m></xref>)
+            on <m>\overrightarrow{R}_{\ast}\descf x</m>, of which the most useful is
+            <md>
+                {\ast}\mathbf{121{\cdot}7}.\quad \vdash : R \in 1 \to 1 \mathrel{.} aBR \mathrel{.} aR_{\ast}x \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{R}_{\ast}\descf x = R\,(a \intcc x) \mathrel{.} \overrightarrow{R}_{\ast}\descf x \in \mathrm{Cls}\,\mathrm{induct}
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *121·01 -->
     <p>
-        Not yet transcribed (printed pages 226-244).
+        <md xml:id="star-121-01">
+            {\ast}\mathbf{121{\cdot}01}.\quad P\,(x \intoo y) = \overleftarrow{P}_{\mathrm{po}}\descf x \cap
+            \overrightarrow{P}_{\mathrm{po}}\descf y \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *121·011 -->
+    <p>
+        <md xml:id="star-121-011">
+            {\ast}\mathbf{121{\cdot}011}.\quad P\,(x \intoc y) = \overleftarrow{P}_{\mathrm{po}}\descf x \cap
+            \overrightarrow{P}_{\ast}\descf y \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *121·012 -->
+    <p>
+        <md xml:id="star-121-012">
+            {\ast}\mathbf{121{\cdot}012}.\quad P\,(x \intco y) = \overleftarrow{P}_{\ast}\descf x \cap
+            \overrightarrow{P}_{\mathrm{po}}\descf y \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *121·013 -->
+    <p>
+        <md xml:id="star-121-013">
+            {\ast}\mathbf{121{\cdot}013}.\quad P\,(x \intcc y) = \overleftarrow{P}_{\ast}\descf x \cap
+            \overrightarrow{P}_{\ast}\descf y \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *121·02 -->
+    <p>
+        <md xml:id="star-121-02">
+            {\ast}\mathbf{121{\cdot}02}.\quad P_{\nu} = \hat{x}\hat{y}\,\{\mathrm{N}_0\mathrm{c}\descf P\,(x \intcc y)
+            = \nu +_{\mathrm{c}} 1\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *121·03 -->
+    <p>
+        <md xml:id="star-121-03">
+            {\ast}\mathbf{121{\cdot}03}.\quad \mathrm{finid}\descf P = \hat{R}\,\{(\exists \nu) \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf\Lambda \mathrel{.} R = P_{\nu}\} \qquad \mathrm{Df}
+        </md>
+        <!-- The dot after "(∃ν)" has a faint speck above it on the page; read as a single dot, as in the summary. -->
+    </p>
+    <!-- Original: *121·031 -->
+    <p>
+        <md xml:id="star-121-031">
+            {\ast}\mathbf{121{\cdot}031}.\quad \mathrm{fin}\descf P = \hat{R}\,\{(\exists \nu) \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf\Lambda - \iota\descf 0 \mathrel{.} R = P_{\nu}\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *121·04 -->
+    <p>
+        <md xml:id="star-121-04">
+            {\ast}\mathbf{121{\cdot}04}.\quad \nu_P = \breve{P}_{\nu -_{\mathrm{c}} 1}\descf B\descf P \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *121·1 -->
+    <p>
+        <md xml:id="star-121-1">
+            {\ast}\mathbf{121{\cdot}1}.\quad \vdash : z \in P\,(x \intoo y) \mathrel{.} \equiv \mathrel{.} xP_{\mathrm{po}}z \mathrel{.}
+            zP_{\mathrm{po}}y \qquad [({\ast}121{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *121·101 -->
+    <p>
+        <md xml:id="star-121-101">
+            {\ast}\mathbf{121{\cdot}101}.\quad \vdash : z \in P\,(x \intoc y) \mathrel{.} \equiv \mathrel{.} xP_{\mathrm{po}}z \mathrel{.}
+            zP_{\ast}y
+        </md>
+    </p>
+    <!-- Original: *121·102 -->
+    <p>
+        <md xml:id="star-121-102">
+            {\ast}\mathbf{121{\cdot}102}.\quad \vdash : z \in P\,(x \intco y) \mathrel{.} \equiv \mathrel{.} xP_{\ast}z \mathrel{.}
+            zP_{\mathrm{po}}y
+        </md>
+    </p>
+    <!-- Original: *121·103 -->
+    <p>
+        <md xml:id="star-121-103">
+            {\ast}\mathbf{121{\cdot}103}.\quad \vdash : z \in P\,(x \intcc y) \mathrel{.} \equiv \mathrel{.} xP_{\ast}z \mathrel{.}
+            zP_{\ast}y
+        </md>
+    </p>
+    <!-- Original: *121·11 -->
+    <p>
+        <md xml:id="star-121-11">
+            {\ast}\mathbf{121{\cdot}11}.\quad \vdash : xP_{\nu}y \mathrel{.} \equiv \mathrel{.} \mathrm{N}_0\mathrm{c}\descf P\,(x \intcc y)
+            = \nu +_{\mathrm{c}} 1 \qquad [({\ast}121{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *121·12 -->
+    <p>
+        <md xml:id="star-121-12">
+            {\ast}\mathbf{121{\cdot}12}.\quad \vdash : R \in \mathrm{finid}\descf P \mathrel{.} \equiv \mathrel{.} (\exists \nu) \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf\Lambda \mathrel{.} R = P_{\nu} \qquad [({\ast}121{\cdot}03)]
+        </md>
+    </p>
+    <!-- Original: *121·121 -->
+    <p>
+        <md xml:id="star-121-121">
+            {\ast}\mathbf{121{\cdot}121}.\quad \vdash : R \in \mathrm{fin}\descf P \mathrel{.} \equiv \mathrel{.} (\exists \nu) \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf\Lambda - \iota\descf 0 \mathrel{.} R = P_{\nu} \qquad [({\ast}121{\cdot}031)]
+        </md>
+    </p>
+    <!-- Original: *121·13 -->
+    <p>
+        <md xml:id="star-121-13">
+            {\ast}\mathbf{121{\cdot}13}.\quad \vdash : f(\nu_P) \mathrel{.} \equiv \mathrel{.}
+            f(\breve{P}_{\nu -_{\mathrm{c}} 1}\descf B\descf P) \qquad [({\ast}121{\cdot}04)]
+        </md>
+    </p>
+    <!-- Original: *121·131 -->
+    <p>
+        <md xml:id="star-121-131">
+            {\ast}\mathbf{121{\cdot}131}.\quad \vdash : \mathrm{E}!\, \breve{P}_{\nu -_{\mathrm{c}} 1}\descf B\descf P \mathrel{.}
+            \supset \mathrel{.} \nu_P = \breve{P}_{\nu -_{\mathrm{c}} 1}\descf B\descf P \qquad [{\ast}121{\cdot}13 \mathrel{.} {\ast}14{\cdot}28]
+        </md>
+        <!-- XREF: *14·28, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·14 -->
+    <p>
+        <md xml:id="star-121-14">
+            {\ast}\mathbf{121{\cdot}14}.\quad \vdash \mathrel{.} P\,(x \intoo y) = \breve{P}\,(y \intoo x)
+            \qquad [{\ast}121{\cdot}1 \mathrel{.} {\ast}91{\cdot}53]
+        </md>
+        <!-- XREF: *91·53, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·141 -->
+    <p>
+        <md xml:id="star-121-141">
+            {\ast}\mathbf{121{\cdot}141}.\quad \vdash \mathrel{.} P\,(x \intoc y) = \breve{P}\,(y \intco x)
+        </md>
+    </p>
+    <!-- Original: *121·142 -->
+    <p>
+        <md xml:id="star-121-142">
+            {\ast}\mathbf{121{\cdot}142}.\quad \vdash \mathrel{.} P\,(x \intco y) = \breve{P}\,(y \intoc x)
+        </md>
+    </p>
+    <!-- Original: *121·143 -->
+    <p>
+        <md xml:id="star-121-143">
+            {\ast}\mathbf{121{\cdot}143}.\quad \vdash \mathrel{.} P\,(x \intcc y) = \breve{P}\,(y \intcc x)
+        </md>
+    </p>
+    <!-- Original: *121·2 -->
+    <p>
+        <md xml:id="star-121-2">
+            {\ast}\mathbf{121{\cdot}2}.\quad \vdash : {\sim}(xP_{\mathrm{po}}x) \mathrel{.} \supset \mathrel{.} x \mathrel{\sim\in} P\,(x \intoo y)
+            \qquad [{\ast}121{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *121·201 -->
+    <p>
+        <md xml:id="star-121-201">
+            {\ast}\mathbf{121{\cdot}201}.\quad \vdash : {\sim}(yP_{\mathrm{po}}y) \mathrel{.} \supset \mathrel{.} y \mathrel{\sim\in} P\,(x \intoo y)
+        </md>
+    </p>
+    <!-- Original: *121·202 -->
+    <p>
+        <md xml:id="star-121-202">
+            {\ast}\mathbf{121{\cdot}202}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            x, y \mathrel{\sim\in} P\,(x \intoo y) \qquad [{\ast}121{\cdot}2{\cdot}201]
+        </md>
+    </p>
+    <!-- Original: *121·21 -->
+    <p>
+        <md xml:id="star-121-21">
+            {\ast}\mathbf{121{\cdot}21}.\quad \vdash : xP_{\mathrm{po}}y \mathrel{.} \equiv \mathrel{.} y \in P\,(x \intoc y) \mathrel{.}
+            \equiv \mathrel{.} \exists !\, P\,(x \intoc y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}12 \mathrel{.} {\ast}91{\cdot}54 \mathrel{.} \supset \vdash : xP_{\mathrm{po}}y
+                \mathrel{.} \equiv \mathrel{.} xP_{\mathrm{po}}y \mathrel{.} yP_{\ast}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}101] &amp; \qquad\qquad \equiv \mathrel{.} y \in P\,(x \intoc y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}101 \mathrel{.} \supset \vdash : \exists !\, P\,(x \intoc y) \mathrel{.}
+                \equiv \mathrel{.} xP_{\mathrm{po}} \mid P_{\ast}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}574] &amp; \qquad\qquad \equiv \mathrel{.} xP_{\mathrm{po}}y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *90·12, *91·54, *91·574 (Volume I, not in this book) -->
+    </p>
+    <!-- page 230 (PDF 266) -->
+    <!-- Original: *121·22 -->
+    <p>
+        <md xml:id="star-121-22">
+            {\ast}\mathbf{121{\cdot}22}.\quad \vdash : xP_{\mathrm{po}}y \mathrel{.} \equiv \mathrel{.} x \in P\,(x \intco y) \mathrel{.}
+            \equiv \mathrel{.} \exists !\, P\,(x \intco y)
+        </md>
+    </p>
+    <!-- Original: *121·23 -->
+    <p>
+        <md xml:id="star-121-23">
+            {\ast}\mathbf{121{\cdot}23}.\quad \vdash : xP_{\ast}y \mathrel{.} \equiv \mathrel{.} x, y \in P\,(x \intcc y) \mathrel{.}
+            \equiv \mathrel{.} \exists !\, P\,(x \intcc y)
+        </md>
+    </p>
+    <!-- Original: *121·231 -->
+    <p>
+        <md xml:id="star-121-231">
+            {\ast}\mathbf{121{\cdot}231}.\quad \vdash : x \in C\descf P \mathrel{.} \equiv \mathrel{.} x \in P\,(x \intcc x) \mathrel{.}
+            \equiv \mathrel{.} \exists !\, P\,(x \intcc x) \qquad [{\ast}121{\cdot}23 \mathrel{.} {\ast}90{\cdot}12]
+        </md>
+        <!-- XREF: *90·12, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·24 -->
+    <p>
+        <md xml:id="star-121-24">
+            {\ast}\mathbf{121{\cdot}24}.\quad \vdash : xP_{\mathrm{po}}y \mathrel{.} \supset \mathrel{.} P\,(x \intoc y) = P\,(x \intoo y)
+            \cup \iota\descf y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}54 \mathrel{.} {\ast}121{\cdot}101 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} z \in P\,(x \intoc y) \mathrel{.} \equiv : xP_{\mathrm{po}}z : zP_{\mathrm{po}}y \mathrel{.} \vee
+                \mathrel{.} z = y \mathrel{.} y \in C\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193 \mathrel{.} {\ast}91{\cdot}504] &amp; \equiv : xP_{\mathrm{po}}z \mathrel{.} zP_{\mathrm{po}}y \mathrel{.}
+                \vee \mathrel{.} xP_{\mathrm{po}}y \mathrel{.} z = y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}4{\cdot}73 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                z \in P\,(x \intoc y) \mathrel{.} \equiv : xP_{\mathrm{po}}z \mathrel{.} zP_{\mathrm{po}}y \mathrel{.} \vee \mathrel{.}
+                z = y :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·54, *13·193, *91·504, *4·73 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·241 -->
+    <p>
+        <md xml:id="star-121-241">
+            {\ast}\mathbf{121{\cdot}241}.\quad \vdash : xP_{\mathrm{po}}y \mathrel{.} \supset \mathrel{.} P\,(x \intco y) = P\,(x \intoo y)
+            \cup \iota\descf x
+        </md>
+    </p>
+    <!-- Original: *121·242 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-242">
+                &amp; {\ast}\mathbf{121{\cdot}242}.\quad \vdash : xP_{\ast}y \mathrel{.} \supset \mathrel{.} P\,(x \intcc y)
+                = P\,(x \intoc y) \cup \iota\descf x = P\,(x \intco y) \cup \iota\descf y
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad = P\,(x \intoo y) \cup \iota\descf x \cup \iota\descf y
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·25 -->
+    <p>
+        <md xml:id="star-121-25">
+            {\ast}\mathbf{121{\cdot}25}.\quad \vdash \mathrel{.} P_{\mathrm{po}}\,(x \intoo y) = P\,(x \intoo y)
+            \qquad [{\ast}91{\cdot}601 \mathrel{.} {\ast}121{\cdot}1]
+        </md>
+        <!-- XREF: *91·601, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·251 -->
+    <p>
+        <md xml:id="star-121-251">
+            {\ast}\mathbf{121{\cdot}251}.\quad \vdash \mathrel{.} P_{\mathrm{po}}\,(x \intoc y) = P\,(x \intoc y)
+        </md>
+        <!-- The page prints "*121 251", the point not visible; supplied. -->
+    </p>
+    <!-- Original: *121·252 -->
+    <p>
+        <md xml:id="star-121-252">
+            {\ast}\mathbf{121{\cdot}252}.\quad \vdash \mathrel{.} P_{\mathrm{po}}\,(x \intco y) = P\,(x \intco y)
+        </md>
+        <!-- The page prints "*121 252", the point not visible; supplied. -->
+    </p>
+    <!-- Original: *121·253 -->
+    <p>
+        <md xml:id="star-121-253">
+            {\ast}\mathbf{121{\cdot}253}.\quad \vdash \mathrel{.} P_{\mathrm{po}}\,(x \intcc y) = P\,(x \intcc y)
+        </md>
+    </p>
+    <!-- Original: *121·254 -->
+    <p>
+        <md xml:id="star-121-254">
+            {\ast}\mathbf{121{\cdot}254}.\quad \vdash \mathrel{.} P_{\nu} = (P_{\mathrm{po}})_{\nu} \qquad [{\ast}121{\cdot}253{\cdot}11]
+        </md>
+    </p>
+    <p>
+        <xref ref="star-121-254" text="custom"><m>{\ast}121{\cdot}254</m></xref> is frequently used in the theory of series.
+    </p>
+    <!-- Original: *121·26 -->
+    <p>
+        <md xml:id="star-121-26">
+            {\ast}\mathbf{121{\cdot}26}.\quad \vdash \mathrel{.} \breve{P}_{\nu} = (\breve{P})_{\nu}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}11{\cdot}143 \mathrel{.} \supset \vdash : x\breve{P}_{\nu}y \mathrel{.} \equiv \mathrel{.}
+                \mathrm{N}_0\mathrm{c}\descf\breve{P}\,(x \intcc y) = \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}132 \mathrel{.} {\ast}121{\cdot}11] &amp; \qquad\qquad \equiv \mathrel{.} x\,(\breve{P})_{\nu}\,y :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *90·132, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·27 -->
+    <p>
+        <md xml:id="star-121-27">
+            {\ast}\mathbf{121{\cdot}27}.\quad \vdash : xP_{\nu}y \mathrel{.} \supset \mathrel{.} \nu, \nu +_{\mathrm{c}} 1 \in
+            \mathrm{NC} - \iota\descf\Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} {\ast}103{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} P\,(x \intcc y) \in \nu +_{\mathrm{c}} 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}110{\cdot}4{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·12; star-110, *110·4, *110·42 -->
+    </p>
+    <!-- Original: *121·271 -->
+    <p>
+        <md xml:id="star-121-271">
+            {\ast}\mathbf{121{\cdot}271}.\quad \vdash : {\sim}(\nu, \nu +_{\mathrm{c}} 1 \in \mathrm{NC} - \iota\descf\Lambda) \mathrel{.}
+            \supset \mathrel{.} P_{\nu} = \dot{\Lambda} \qquad [{\ast}121{\cdot}27 \mathrel{.} \mathrm{Transp}]
+        </md>
+    </p>
+    <!-- Original: *121·272 -->
+    <p>
+        <md xml:id="star-121-272">
+            {\ast}\mathbf{121{\cdot}272}.\quad \vdash : \dot{\exists} !\, P_{\nu} \mathrel{.} \supset \mathrel{.} \nu \geqslant 0 \mathrel{.}
+            \nu +_{\mathrm{c}} 1 > 0 \mathrel{.} \nu +_{\mathrm{c}} 1 \geqslant 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}5 \mathrel{.} {\ast}121{\cdot}27 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \nu \geqslant 0 \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}561 \mathrel{.} {\ast}110{\cdot}641] &amp; \qquad\qquad \supset \mathrel{.} \nu +_{\mathrm{c}} 1 \geqslant 1 \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}511{\cdot}531] &amp; \qquad\qquad \supset \mathrel{.} \nu +_{\mathrm{c}} 1 > 0 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·5, *117·561, *117·511, *117·531; star-110, *110·641 -->
+    </p>
+    <!-- Original: *121·273 -->
+    <p>
+        <md xml:id="star-121-273">
+            {\ast}\mathbf{121{\cdot}273}.\quad \vdash : \dot{\exists} !\, P_{\nu +_{\mathrm{c}} 1} \mathrel{.} \supset \mathrel{.}
+            \nu +_{\mathrm{c}} 1 > 0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}27 \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \nu \in \mathrm{NC} - \iota\descf\Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}6] &amp; \qquad\qquad \supset \mathrel{.} \nu +_{\mathrm{c}} 1 \geqslant 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}511{\cdot}531] &amp; \qquad\qquad \supset \mathrel{.} \nu +_{\mathrm{c}} 1 > 0 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·4; star-117, *117·6, *117·511, *117·531 -->
+    </p>
+    <!-- page 231 (PDF 267) -->
+    <!-- Original: *121·3 -->
+    <p>
+        <md xml:id="star-121-3">
+            {\ast}\mathbf{121{\cdot}3}.\quad \vdash \mathrel{.} P_0 \mathrel{\dot{\subset}} I \upharpoonright C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} \supset \vdash : xP_0y \mathrel{.} \equiv \mathrel{.}
+                P\,(x \intcc y) \in 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}23] &amp; \qquad\qquad \supset \mathrel{.} xP_{\ast}y \mathrel{.} x = y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}12] &amp; \qquad\qquad \supset \mathrel{.} x\,(I \upharpoonright C\descf P)\,y : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *90·12, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·301 -->
+    <p>
+        <md xml:id="star-121-301">
+            {\ast}\mathbf{121{\cdot}301}.\quad \vdash : {\sim}(xP_{\mathrm{po}}x) \mathrel{.} \supset : xP_0y \mathrel{.} \equiv \mathrel{.}
+            x \in C\descf P \mathrel{.} x = y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}542{\cdot}56 \mathrel{.} \supset \vdash : xP_{\ast}z \mathrel{.} zP_{\ast}x \mathrel{.}
+                x \neq z \mathrel{.} \supset \mathrel{.} xP_{\mathrm{po}}x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                xP_{\ast}z \mathrel{.} zP_{\ast}x \mathrel{.} \supset_{x, z} \mathrel{.} x = z :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}231] &amp; \qquad\qquad \supset : x \in C\descf P \mathrel{.} \supset \mathrel{.}
+                P\,(x \intcc x) = \iota\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12 \mathrel{.} {\ast}52{\cdot}22] &amp; \qquad\qquad \supset : x \in C\descf P \mathrel{.} x = y \mathrel{.}
+                \supset \mathrel{.} P\,(x \intcc y) \in 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} xP_0y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}121{\cdot}3 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·542, *91·56, *13·12, *52·22 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·302 -->
+    <p>
+        <md xml:id="star-121-302">
+            {\ast}\mathbf{121{\cdot}302}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            P_0 = I \upharpoonright C\descf P \qquad [{\ast}121{\cdot}301]
+        </md>
+    </p>
+    <!-- Original: *121·303 -->
+    <p>
+        <md xml:id="star-121-303">
+            {\ast}\mathbf{121{\cdot}303}.\quad \vdash : \mathrm{Nc}\descf P\,(x \intcc y) > 1 \mathrel{.} \supset \mathrel{.} xP_{\mathrm{po}}y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}23 \mathrel{.} {\ast}52{\cdot}22 \mathrel{.} {\ast}117{\cdot}42 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : x \in P\,(x \intcc y) \mathrel{.} P\,(x \intcc y) \neq \iota\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}4 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad \supset : (\exists z) \mathrel{.} z \neq x \mathrel{.}
+                z \in P\,(x \intcc y) :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103 \mathrel{.} {\ast}91{\cdot}542] &amp; \qquad\qquad \supset : (\exists z) \mathrel{.} xP_{\mathrm{po}}z \mathrel{.}
+                zP_{\ast}y :
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}574] &amp; \qquad\qquad \supset : xP_{\mathrm{po}}y :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *52·22, *51·4, *91·542, *91·574 (Volume I, not in this book); star-117, *117·42 -->
+    </p>
+    <!-- Original: *121·304 -->
+    <p>
+        <md xml:id="star-121-304">
+            {\ast}\mathbf{121{\cdot}304}.\quad \vdash :\mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset : xP_1y \mathrel{.}
+            \equiv \mathrel{.} P\,(x \intcc y) = \iota\descf x \cup \iota\descf y \mathrel{.} x \neq y
+        </md>
+        <!-- A speck under the "1" of "xP_1y" on the page. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}303{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} xP_1y \mathrel{.}
+                \supset \mathrel{.} xP_{\mathrm{po}}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} x \neq y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}54{\cdot}53{\cdot}101 \mathrel{.} {\ast}121{\cdot}23{\cdot}11 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *54·53, *54·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·305 -->
+    <p>
+        <md xml:id="star-121-305">
+            {\ast}\mathbf{121{\cdot}305}.\quad \vdash : P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            P_1 \mathrel{\dot{\subset}} P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}303 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} xP_1y \mathrel{.}
+                \supset \mathrel{.} xP_{\mathrm{po}}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}52] &amp; \qquad\qquad \supset \mathrel{.} (\exists z) \mathrel{.} xPz \mathrel{.} zP_{\ast}y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}304 \mathrel{.} {\ast}91{\cdot}542 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} xP_1y \mathrel{.} \supset : xP_{\mathrm{po}}z \mathrel{.} zP_{\ast}y \mathrel{.}
+                \supset \mathrel{.} z = y :
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}502] &amp; \qquad \supset : xPz \mathrel{.} zP_{\ast}y \mathrel{.} \supset \mathrel{.} z = y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·52, *91·542, *91·502 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·306 -->
+    <p>
+        <md xml:id="star-121-306">
+            {\ast}\mathbf{121{\cdot}306}.\quad \vdash : P \in 1 \to \mathrm{Cls} \mathrel{.} {\sim}(xP_{\mathrm{po}}x) \mathrel{.} xPy \mathrel{.}
+            \supset \mathrel{.} P\,(x \intcc y) = \iota\descf x \cup \iota\descf y \mathrel{.} x \neq y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}542 \mathrel{.} \supset \vdash : xP_{\ast}z \mathrel{.} zP_{\ast}y \mathrel{.} z \neq x
+                \mathrel{.} z \neq y \mathrel{.} xPy \mathrel{.} \supset : xP_{\mathrm{po}}z \mathrel{.} zP_{\mathrm{po}}y \mathrel{.} xPy :
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}1] &amp; \qquad\qquad \supset : xP_{\mathrm{po}}z \mathrel{.} zP_{\mathrm{po}} \mid \breve{P}x :
+            </mrow>
+            <mrow>
+                [{\ast}92{\cdot}11] &amp; \qquad\qquad \supset : P \in 1 \to \mathrm{Cls} \mathrel{.} \supset \mathrel{.}
+                xP_{\mathrm{po}}z \mathrel{.} zP_{\ast}x :
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}574] &amp; \qquad\qquad \supset : P \in 1 \to \mathrm{Cls} \mathrel{.} \supset \mathrel{.}
+                xP_{\mathrm{po}}x \tag{1}
+            </mrow>
+            <!-- page 232 (PDF 268) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                xP_{\ast}z \mathrel{.} zP_{\ast}y \mathrel{.} \supset_z : z = x \mathrel{.} \vee \mathrel{.} z = y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}23 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x, y \in P\,(x \intcc y) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}502 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x \neq y \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}121{\cdot}103 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·542, *34·1, *92·11, *91·574, *91·502 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·307 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-307">
+                &amp; {\ast}\mathbf{121{\cdot}307}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} {\sim}(yP_{\mathrm{po}}y) \mathrel{.}
+                xPy \mathrel{.} \supset \mathrel{.} P\,(x \intcc y) = \iota\descf x \cup \iota\descf y \mathrel{.} x \neq y
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}306{\cdot}143]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·308 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-308">
+                &amp; {\ast}\mathbf{121{\cdot}308}.\quad \vdash : P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P \mathrel{\dot{\subset}} P_1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}306{\cdot}307{\cdot}11 \mathrel{.} {\ast}54{\cdot}101]
+            </mrow>
+        </md>
+        <!-- The page prints "*121 306·307·11", the first point not visible; supplied. -->
+        <!-- XREF: *54·101, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·31 -->
+    <p>
+        <md xml:id="star-121-31">
+            {\ast}\mathbf{121{\cdot}31}.\quad \vdash : P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1) \mathrel{.}
+            P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_1 = P \qquad [{\ast}121{\cdot}305{\cdot}308]
+        </md>
+    </p>
+    <!-- Original: *121·32 -->
+    <p>
+        <md xml:id="star-121-32">
+            {\ast}\mathbf{121{\cdot}32}.\quad \vdash \mathrel{.} P_{\nu} \mathrel{\dot{\subset}} P_{\ast}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} {\ast}120{\cdot}421 \mathrel{.} {\ast}101{\cdot}14 \mathrel{.} \mathrm{Transp}
+                \mathrel{.} \supset \vdash : xP_{\nu}y \mathrel{.} \supset \mathrel{.} \exists !\, P\,(x \intcc y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}23] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} xP_{\ast}y : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·421; star-101, *101·14 -->
+    </p>
+    <p>
+        If <m>\nu</m> is not a cardinal, or if <m>\nu +_{\mathrm{c}} 1 = \Lambda</m>, <m>P_{\nu} = \dot{\Lambda}</m>.
+    </p>
+    <!-- Original: *121·321 -->
+    <p>
+        <md xml:id="star-121-321">
+            {\ast}\mathbf{121{\cdot}321}.\quad \vdash : \nu > 0 \mathrel{.} \supset \mathrel{.} P_{\nu} \mathrel{\dot{\subset}} P_{\mathrm{po}}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}428 \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                xP_{\nu}y \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf P\,(x \intcc y) > 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}55 \mathrel{.} {\ast}52{\cdot}181 \mathrel{.} {\ast}121{\cdot}23] &amp; \qquad\qquad \supset \mathrel{.}
+                (\exists z) \mathrel{.} z \in P\,(x \intcc y) \mathrel{.} z \neq x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103 \mathrel{.} {\ast}91{\cdot}542] &amp; \qquad\qquad \supset \mathrel{.} (\exists z) \mathrel{.}
+                xP_{\mathrm{po}}z \mathrel{.} zR_{\ast}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}574] &amp; \qquad\qquad \supset \mathrel{.} xP_{\mathrm{po}}y : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page prints "zR_*y" (R, not P) in the third line; kept as printed. -->
+        <!-- XREF: star-120, *120·428; star-117, *117·55; *52·181, *91·542, *91·574 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·322 -->
+    <p>
+        <md xml:id="star-121-322">
+            {\ast}\mathbf{121{\cdot}322}.\quad \vdash \mathrel{.} C\descf P_{\nu} \subset C\descf P
+            \qquad [{\ast}121{\cdot}32 \mathrel{.} {\ast}90{\cdot}14]
+        </md>
+        <!-- XREF: *90·14, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·323 -->
+    <p>
+        <md xml:id="star-121-323">
+            {\ast}\mathbf{121{\cdot}323}.\quad \vdash : \nu > 0 \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\nu} \subset \mathrm{D}\descf P
+            \mathrel{.} \convdom\descf P_{\nu} \subset \convdom\descf P \qquad [{\ast}121{\cdot}321 \mathrel{.} {\ast}91{\cdot}504]
+        </md>
+        <!-- XREF: *91·504, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·324 -->
+    <p>
+        <md xml:id="star-121-324">
+            {\ast}\mathbf{121{\cdot}324}.\quad \vdash \mathrel{.} \mathrm{D}\descf P_{\nu +_{\mathrm{c}} 1} \subset \mathrm{D}\descf P
+            \mathrel{.} \convdom\descf P_{\nu +_{\mathrm{c}} 1} \subset \convdom\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}273{\cdot}323 \mathrel{.} \supset \vdash : \dot{\exists} !\, P_{\nu +_{\mathrm{c}} 1}
+                \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\nu +_{\mathrm{c}} 1} \subset \mathrm{D}\descf P \mathrel{.}
+                \convdom\descf P_{\nu +_{\mathrm{c}} 1} \subset \convdom\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks under the last "⊂" of line (1) and before "*33·241" on the page. -->
+        <!-- XREF: *33·241, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·325 -->
+    <p>
+        <md xml:id="star-121-325">
+            {\ast}\mathbf{121{\cdot}325}.\quad \vdash : \dot{\exists} !\, P_{\mu} \mathbin{\dot{\cap}} P_{\nu} \mathrel{.} \supset \mathrel{.} \mu = \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \exists !\, (\mu +_{\mathrm{c}} 1) \cap (\nu +_{\mathrm{c}} 1) \cap t_0\descf\mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}42 \mathrel{.} {\ast}110{\cdot}4] &amp; \qquad \supset \mathrel{.} \exists !\, (\mu +_{\mathrm{c}} 1) \cap
+                t_0\descf\mu \mathrel{.} (\mu +_{\mathrm{c}} 1) \cap t_0\descf\mu = \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}311] &amp; \qquad \supset \mathrel{.} \mu = \nu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-100, *100·42; star-110, *110·4; star-120, *120·311 -->
+    </p>
+    <!-- Original: *121·326 -->
+    <p>
+        <md xml:id="star-121-326">
+            {\ast}\mathbf{121{\cdot}326}.\quad \vdash \mathrel{.} \mathrm{fin}\descf P \subset \mathrm{finid}\descf P \mathrel{.}
+            \mathrm{finid}\descf P - \iota\descf P_0 \subset \mathrm{fin}\descf P \qquad [{\ast}121{\cdot}12{\cdot}121]
+        </md>
+        <!-- The page prints "*121 12·121", the first point not visible; supplied. -->
+    </p>
+    <!-- Original: *121·327 -->
+    <p>
+        <md xml:id="star-121-327">
+            {\ast}\mathbf{121{\cdot}327}.\quad \vdash : \dot{\exists} !\, P_0 \mathrel{.} \supset \mathrel{.} \mathrm{fin}\descf P
+            = \mathrm{finid}\descf P - \iota\descf P_0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}325 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}121{\cdot}121 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : R \in \mathrm{fin}\descf P \mathrel{.} \supset \mathrel{.} R \neq P_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}326 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <m>{\ast}121{\cdot}33{\cdot}331</m> are lemmas for
+        <xref ref="star-121-332" text="custom"><m>{\ast}121{\cdot}332</m></xref>, which is a very useful proposition.
+        <!-- *121·33·331 are star-121-33 and star-121-331 below; a printed pair of numbers cannot be one link. -->
+    </p>
+    <!-- page 233 (PDF 269) -->
+    <!-- Original: *121·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-33">
+                &amp; {\ast}\mathbf{121{\cdot}33}.\quad \vdash :\mathrel{.} P \in 1 \to \mathrm{Cls} \mathrel{.} \supset :
+                z \in P\,(x \intoo y) \mathrel{.} \equiv \mathrel{.} z \in P\,(x \intoc P\descf y) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad z \in P\,(x \intco y) \mathrel{.} \equiv \mathrel{.} z \in P\,(x \intcc P\descf y)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}7 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : zP_{\ast}(P\descf y)
+                \mathrel{.} \equiv \mathrel{.} zP_{\ast} \mid Py \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}52] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} zP_{\mathrm{po}}y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}1{\cdot}101{\cdot}102{\cdot}103 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·7, *91·52 (Volume I, not in this book) -->
+    </p>
+    <p>
+        From the above proposition it follows that
+        <md>
+            P \in 1 \to \mathrm{Cls} \mathrel{.} y \in \convdom\descf P \mathrel{.} \supset \mathrel{.} P\,(x \intoo y) = P\,(x \intoc P\descf y)
+            \mathrel{.} P\,(x \intco y) = P\,(x \intcc P\descf y).
+        </md>
+    </p>
+    <p>
+        This does not follow unless <m>y \in \convdom\descf P</m>, because
+        <md>
+            P\,(x \intoo y) = P\,(x \intoc P\descf y) \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, P\descf y,
+        </md>
+        whereas
+        <md>
+            z \in P\,(x \intoo y) \mathrel{.} \equiv_z \mathrel{.} z \in P\,(x \intoc P\descf y)
+        </md>
+        will always be true if <m>y \mathrel{\sim\in} \convdom\descf P</m>, and therefore (when <m>P \in 1 \to \mathrm{Cls}</m>)
+        if <m>{\sim}\mathrm{E}!\, P\descf y</m>.
+    </p>
+    <!-- Original: *121·331 -->
+    <p>
+        <md xml:id="star-121-331">
+            {\ast}\mathbf{121{\cdot}331}.\quad \vdash :\mathrel{.} P \in 1 \to \mathrm{Cls} \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+            \mathrel{.} \supset : xP_{\nu}(P\descf y) \mathrel{.} \equiv \mathrel{.} xP_{\nu +_{\mathrm{c}} 1}y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}324 \mathrel{.} {\ast}71{\cdot}16 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : xP_{\nu +_{\mathrm{c}} 1}y \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, P\descf y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}33 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, P\descf y \mathrel{.}
+                \supset \mathrel{.} P\,(x \intco y) = P\,(x \intcc P\descf y) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}242{\cdot}32 \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.}
+                xP_{\ast}y \mathrel{.} \supset \mathrel{.} P\,(x \intcc y) = P\,(x \intcc P\descf y) \cup \iota\descf y \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}52 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                {\sim}(yP_{\ast} \mid Py) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}7] &amp; \qquad\qquad\qquad \supset \mathrel{.} {\sim}\{yP_{\ast}(P\descf y)\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103] &amp; \qquad\qquad\qquad \supset \mathrel{.} {\sim}\{y \in P\,(x \intcc P\descf y)\} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}110{\cdot}63 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(3) \mathrel{.}
+                \supset \mathrel{.} \mathrm{Nc}\descf P\,(x \intcc y) = \mathrm{Nc}\descf P\,(x \intcc P\descf y) +_{\mathrm{c}} 1 \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} {\ast}121{\cdot}11{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} xP_{\nu +_{\mathrm{c}} 1}y \mathrel{.} \supset \mathrel{.} (\nu +_{\mathrm{c}} 1) +_{\mathrm{c}} 1
+                = \mathrm{Nc}\descf P\,(x \intcc P\descf y) +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}311 \mathrel{.} {\ast}121{\cdot}27] &amp; \supset \mathrel{.} \nu +_{\mathrm{c}} 1
+                = \mathrm{Nc}\descf P\,(x \intcc P\descf y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}11] &amp; \supset \mathrel{.} xP_{\nu}(P\descf y) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}14{\cdot}21 \mathrel{.} {\ast}121{\cdot}11{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} xP_{\nu}(P\descf y) \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf P\,(x \intcc y) = (\nu +_{\mathrm{c}} 1) +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} xP_{\nu +_{\mathrm{c}} 1}y \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page prints "*121 11·32" in the line after (5), the first point not visible; supplied. -->
+        <!-- XREF: *71·16, *91·52, *71·7, *14·21 (Volume I, not in this book); star-110, *110·63; star-120, *120·311 -->
+    </p>
+    <!-- Original: *121·332 -->
+    <p>
+        <md xml:id="star-121-332">
+            {\ast}\mathbf{121{\cdot}332}.\quad \vdash : P \in 1 \to \mathrm{Cls} \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \supset \mathrel{.} P_{\nu +_{\mathrm{c}} 1} = P_{\nu} \mid P \qquad [{\ast}121{\cdot}331]
+        </md>
+    </p>
+    <!-- Original: *121·333 -->
+    <p>
+        <md xml:id="star-121-333">
+            {\ast}\mathbf{121{\cdot}333}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \supset \mathrel{.} P_{\nu +_{\mathrm{c}} 1} = P \mid P_{\nu}
+        </md>
+    </p>
+    <!-- Original: *121·34 -->
+    <p>
+        <md xml:id="star-121-34">
+            {\ast}\mathbf{121{\cdot}34}.\quad \vdash : P \in 1 \to \mathrm{Cls} \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\nu} \in 1 \to \mathrm{Cls}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}3 \mathrel{.} \quad \supset \vdash \mathrel{.} P_0 \in 1 \to \mathrm{Cls} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}332 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : P_{\nu} \in 1 \to \mathrm{Cls}
+                \mathrel{.} \supset \mathrel{.} P_{\nu +_{\mathrm{c}} 1} \in 1 \to \mathrm{Cls} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}120{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page prints "*121 332" in line (2), the point not visible; supplied. -->
+        <!-- XREF: star-120, *120·11 -->
+    </p>
+    <!-- Original: *121·341 -->
+    <p>
+        <md xml:id="star-121-341">
+            {\ast}\mathbf{121{\cdot}341}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\nu} \in \mathrm{Cls} \to 1
+        </md>
+    </p>
+    <!-- Original: *121·342 -->
+    <p>
+        <md xml:id="star-121-342">
+            {\ast}\mathbf{121{\cdot}342}.\quad \vdash : P \in 1 \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\nu} \in 1 \to 1 \qquad [{\ast}121{\cdot}34{\cdot}341]
+        </md>
+    </p>
+    <!-- page 234 (PDF 270) -->
+    <!-- Original: *121·35 -->
+    <p>
+        <md xml:id="star-121-35">
+            {\ast}\mathbf{121{\cdot}35}.\quad \vdash : P \in 1 \to \mathrm{Cls} \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \mu, \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\mu} \mid P_{\nu} = P_{\mu +_{\mathrm{c}} \nu}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}50{\cdot}62 \mathrel{.} {\ast}121{\cdot}302{\cdot}322 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} P_{\mu} \mid P_0 = P_{\mu +_{\mathrm{c}} 0} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}332 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mu, \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} P_{\mu} \mid P_{\nu} = P_{\mu +_{\mathrm{c}} \nu} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad P_{\mu} \mid P_{\nu +_{\mathrm{c}} 1} = P_{\mu +_{\mathrm{c}} \nu} \mid P
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}332] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = P_{\mu +_{\mathrm{c}} \nu +_{\mathrm{c}} 1} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}120{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *50·62, Volume I, not in this book; star-120, *120·13 -->
+    </p>
+    <!-- Original: *121·351 -->
+    <p>
+        <md xml:id="star-121-351">
+            {\ast}\mathbf{121{\cdot}351}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \mu, \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\mu} \mid P_{\nu} = P_{\mu +_{\mathrm{c}} \nu}
+        </md>
+    </p>
+    <!-- Original: *121·352 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-352">
+                &amp; {\ast}\mathbf{121{\cdot}352}.\quad \vdash : P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \mu, \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad P_{\mu} \mid P_{\nu} = P_{\nu} \mid P_{\mu}
+                \qquad [{\ast}121{\cdot}35{\cdot}351 \mathrel{.} {\ast}110{\cdot}51]
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·51 -->
+    </p>
+    <!-- Original: *121·36 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-36">
+                &amp; {\ast}\mathbf{121{\cdot}36}.\quad \vdash : P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \mu, \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (P_{\mu})_{\nu} = P_{\mu \times_{\mathrm{c}} \nu}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}321 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P_{\mu} \mathrel{\dot{\subset}} P_{\mathrm{po}} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}59{\cdot}601] &amp; \qquad\qquad \supset \mathrel{.} (P_{\mu})_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}31{\cdot}34{\cdot}341] &amp; \qquad\qquad \supset \mathrel{.} (P_{\mu})_1 = P_{\mu} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}332{\cdot}333{\cdot}352 \mathrel{.} (1) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (P_{\mu})_{\nu +_{\mathrm{c}} 1} = (P_{\mu})_{\nu} \mid P_{\mu} :
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}27] &amp; \supset : (P_{\mu})_{\nu} = P_{\mu \times_{\mathrm{c}} \nu} \mathrel{.} \supset \mathrel{.}
+                (P_{\mu})_{\nu +_{\mathrm{c}} 1} = P_{\mu \times_{\mathrm{c}} \nu} \mid P_{\mu}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}35{\cdot}351] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = P_{(\mu \times_{\mathrm{c}} \nu) +_{\mathrm{c}} \mu}
+            </mrow>
+            <mrow>
+                [{\ast}113{\cdot}671] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = P_{\mu \times_{\mathrm{c}} (\nu +_{\mathrm{c}} 1)} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}120{\cdot}47 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page prints "*113 671", the point not visible; supplied. -->
+        <!-- XREF: *91·59, *91·601, *34·27 (Volume I, not in this book); star-113, *113·671; star-120, *120·47 -->
+    </p>
+    <!-- Original: *121·361 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-361">
+                &amp; {\ast}\mathbf{121{\cdot}361}.\quad \vdash : P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \mu, \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad (P_{\mu})_{\nu} = (P_{\nu})_{\mu}
+                \qquad [{\ast}121{\cdot}36 \mathrel{.} {\ast}113{\cdot}27]
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·27 -->
+    </p>
+    <!-- Original: *121·37 -->
+    <p>
+        <md xml:id="star-121-37">
+            {\ast}\mathbf{121{\cdot}37}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} y \in P\,(x \intcc z) \mathrel{.} \supset \mathrel{.}
+            P\,(x \intcc z) = P\,(x \intcc y) \cup P\,(y \intcc z)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}103 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} xP_{\ast}y \mathrel{.}
+                yP_{\ast}z \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}103 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : w \in P\,(x \intcc z) \mathrel{.} \equiv \mathrel{.} xP_{\ast}w \mathrel{.}
+                wP_{\ast}z \mathrel{.} xP_{\ast}y \mathrel{.} yP_{\ast}z \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}302 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} xP_{\ast}w \mathrel{.}
+                xP_{\ast}y \mathrel{.} \supset : wP_{\ast}y \mathrel{.} \vee \mathrel{.} yP_{\ast}w \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}4{\cdot}73 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} w \in P\,(x \intcc z) \mathrel{.} \equiv : xP_{\ast}w \mathrel{.} wP_{\ast}z
+                \mathrel{.} xP_{\ast}y \mathrel{.} yP_{\ast}z \mathrel{.} wP_{\ast}y \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad xP_{\ast}w \mathrel{.} wP_{\ast}z \mathrel{.} xP_{\ast}y \mathrel{.} yP_{\ast}z
+                \mathrel{.} yP_{\ast}w \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}17 \mathrel{.} {\ast}4{\cdot}73 \mathrel{.} \supset \vdash : wP_{\ast}y \mathrel{.} yP_{\ast}z
+                \mathrel{.} \equiv \mathrel{.} wP_{\ast}z \mathrel{.} wP_{\ast}y \mathrel{.} yP_{\ast}z :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad yP_{\ast}w \mathrel{.} wP_{\ast}z \mathrel{.} \equiv \mathrel{.} yP_{\ast}z
+                \mathrel{.} wP_{\ast}z \mathrel{.} yP_{\ast}w \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                w \in P\,(x \intcc z) \mathrel{.} \equiv : xP_{\ast}w \mathrel{.} xP_{\ast}y \mathrel{.} yP_{\ast}z \mathrel{.} wP_{\ast}y
+                \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad xP_{\ast}w \mathrel{.} wP_{\ast}z \mathrel{.} xP_{\ast}y
+                \mathrel{.} yP_{\ast}w :
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}17 \mathrel{.} {\ast}4{\cdot}73] &amp; \qquad \equiv : xP_{\ast}w \mathrel{.} wP_{\ast}y \mathrel{.} yP_{\ast}z
+                \mathrel{.} \vee \mathrel{.} xP_{\ast}y \mathrel{.} yP_{\ast}w \mathrel{.} wP_{\ast}z :
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}4{\cdot}73] &amp; \qquad \equiv : xP_{\ast}w \mathrel{.} wP_{\ast}y \mathrel{.} \vee \mathrel{.}
+                yP_{\ast}w \mathrel{.} wP_{\ast}z :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103] &amp; \qquad \equiv : w \in P\,(x \intcc y) \cup P\,(y \intcc z) :: \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·302, *4·73, *90·17 (Volume I, not in this book) -->
+    </p>
+    <!-- page 235 (PDF 271) -->
+    <!-- Original: *121·371 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-371">
+                &amp; {\ast}\mathbf{121{\cdot}371}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                y \in P\,(x \intcc z) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad P\,(x \intcc z) = P\,(x \intcc y) \cup P\,(y \intcc z) = P\,(x \intco y) \cup P\,(y \intcc z)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad = P\,(x \intcc y) \cup P\,(y \intoc z) \qquad
+                [\text{Proof as in } {\ast}121{\cdot}37]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·372 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-372">
+                &amp; {\ast}\mathbf{121{\cdot}372}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                y \in P\,(x \intoc z) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad P\,(x \intoc z) = P\,(x \intoc y) \cup P\,(y \intoc z) = P\,(x \intoc y) \cup P\,(y \intcc z)
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·373 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-373">
+                &amp; {\ast}\mathbf{121{\cdot}373}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                y \in P\,(x \intco z) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad P\,(x \intco z) = P\,(x \intco y) \cup P\,(y \intco z) = P\,(x \intcc y) \cup P\,(y \intco z)
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·374 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-374">
+                &amp; {\ast}\mathbf{121{\cdot}374}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                y \in P\,(x \intoo z) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad P\,(x \intoo z) = P\,(x \intoc y) \cup P\,(y \intoo z) = P\,(x \intoo y) \cup P\,(y \intco z)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad = P\,(x \intoc y) \cup P\,(y \intco z)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The proofs of these propositions are analogous to the proof of
+        <xref ref="star-121-37" text="custom"><m>{\ast}121{\cdot}37</m></xref>.
+    </p>
+    <!-- Original: *121·38 -->
+    <p>
+        <md xml:id="star-121-38">
+            {\ast}\mathbf{121{\cdot}38}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} xR_{\mathrm{po}}x \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc x) = \overleftarrow{R}_{\ast}\descf x \qquad [{\ast}97{\cdot}5]
+        </md>
+        <!-- XREF: *97·5, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·381 -->
+    <p>
+        <md xml:id="star-121-381">
+            {\ast}\mathbf{121{\cdot}381}.\quad \vdash : R \in 1 \to \mathrm{Cls} \mathrel{.} xR_{\mathrm{po}}x \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc x) = \overrightarrow{R}_{\ast}\descf x \qquad [{\ast}97{\cdot}501]
+        </md>
+        <!-- XREF: *97·501, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·382 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-382">
+                &amp; {\ast}\mathbf{121{\cdot}382}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} xR_{\mathrm{po}}x \mathrel{.}
+                xR_{\mathrm{po}}y \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R\,(x \intcc x) = R\,(x \intcc y) = \overleftarrow{R}_{\ast}\descf x = R\,(y \intcc y)
+                \qquad [{\ast}97{\cdot}5 \mathrel{.} {\ast}91{\cdot}56]
+            </mrow>
+        </md>
+        <!-- XREF: *97·5, *91·56 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·383 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-383">
+                &amp; {\ast}\mathbf{121{\cdot}383}.\quad \vdash : R \in 1 \to \mathrm{Cls} \mathrel{.} xR_{\mathrm{po}}x \mathrel{.}
+                yR_{\mathrm{po}}x \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R\,(x \intcc x) = R\,(y \intcc x) = \overrightarrow{R}_{\ast}\descf x = R\,(y \intcc y)
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·384 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-384">
+                &amp; {\ast}\mathbf{121{\cdot}384}.\quad \vdash : R \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                xR_{\mathrm{po}}x \mathrel{.} y \in R\,(x \intcc x) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R\,(x \intcc x) = R\,(x \intcc y) = R\,(y \intcc x) = R\,(y \intcc y)
+                \qquad [{\ast}121{\cdot}382{\cdot}383]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·39 -->
+    <p>
+        <md xml:id="star-121-39">
+            {\ast}\mathbf{121{\cdot}39}.\quad \vdash :\mathrel{.} R \in \mathrm{Cls} \to 1 \mathrel{.} \supset : R\,(x \intcc y) \subset R\,(x \intcc z)
+            \mathrel{.} \vee \mathrel{.} R\,(x \intcc z) \subset R\,(x \intcc y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}302 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} xR_{\ast}y \mathrel{.}
+                xR_{\ast}z \mathrel{.} \supset : yR_{\ast}z \mathrel{.} \vee \mathrel{.} zR_{\ast}y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}37 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} xR_{\ast}y \mathrel{.}
+                yR_{\ast}z \mathrel{.} \supset \mathrel{.} R\,(x \intcc y) \subset R\,(x \intcc z) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}37 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} xR_{\ast}z \mathrel{.}
+                zR_{\ast}y \mathrel{.} \supset \mathrel{.} R\,(x \intcc z) \subset R\,(x \intcc y) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} xR_{\ast}y
+                \mathrel{.} xR_{\ast}z \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad R\,(x \intcc y) \subset R\,(x \intcc z) \mathrel{.} \vee \mathrel{.}
+                R\,(x \intcc z) \subset R\,(x \intcc y) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}23 \mathrel{.} \qquad \supset \vdash : {\sim}(xR_{\ast}y) \mathrel{.} \supset \mathrel{.}
+                R\,(x \intcc y) = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}12] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} R\,(x \intcc y) \subset R\,(x \intcc z) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \frac{z, y}{y, z} \mathrel{.} \qquad \supset \vdash : {\sim}(xR_{\ast}z) \mathrel{.} \supset \mathrel{.}
+                R\,(x \intcc z) \subset R\,(x \intcc y) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·302, *24·12 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following series of propositions are concerned with proving
+        <xref ref="star-121-47" text="custom"><m>{\ast}121{\cdot}47</m></xref>, <em>i.e.</em>
+        <md>
+            R \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.} \supset \mathrel{.} R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct}.
+        </md>
+        The proof for <m>R \in 1 \to \mathrm{Cls}</m> follows from that for <m>R \in \mathrm{Cls} \to 1</m> by
+        <xref ref="star-121-143" text="custom"><m>{\ast}121{\cdot}143</m></xref>.
+        Confining ourselves, therefore, to <m>R \in \mathrm{Cls} \to 1</m>, we proceed as follows.
+        <!-- A speck over the "l" of the last "Cls" on the page. -->
+    </p>
+    <p>
+        We prove first that, starting from <m>z</m> and going backwards, each new step
+        adds only one term (which may not be distinct from all its predecessors); <em>i.e.</em>
+        we have
+        <md>
+            R \in \mathrm{Cls} \to 1 \mathrel{.} xRy \mathrel{.} yR_{\ast}z \mathrel{.} \supset \mathrel{.} R\,(x \intcc z)
+            = \iota\descf x \cup R\,(y \intcc z).
+        </md>
+    </p>
+    <!-- page 236 (PDF 272) -->
+    <p>
+        From this it follows by induction that if <m>R\,(z \intcc z)</m> is an inductive class, so is
+        <m>R\,(x \intcc z)</m>. Thus we only have to prove that <m>R\,(z \intcc z)</m> is an inductive class.
+        Here we must distinguish two cases, according as <m>{\sim}(zR_{\mathrm{po}}z)</m> or <m>zR_{\mathrm{po}}z</m>. In the
+        former case, we have
+        <md>
+            \exists !\, R\,(z \intcc z) \mathrel{.} \supset \mathrel{.} R\,(z \intcc z) = \iota\descf z,
+        </md>
+        whence <m>R\,(z \intcc z)</m> is an inductive class, and therefore so is <m>R\,(x \intcc z)</m>.
+    </p>
+    <p>
+        But in the latter case, when <m>zR_{\mathrm{po}}z</m>, the matter is more difficult. In this
+        case, <m>z</m> is a member of a cycle, the cycle being <m>R\,(z \intcc z)</m>. We have to prove
+        that this cycle must be an inductive class. Given <m>xR_{\ast}z</m>, <m>x</m> will be a member
+        of this cycle if <m>xR_{\mathrm{po}}x</m>, and may be at the end of the tail of a <m>Q</m>, if <m>{\sim}(xR_{\mathrm{po}}x)</m>.
+        (Cf. <m>{\ast}96</m>.)<!-- XREF: *96, Volume I, not in this book -->
+    </p>
+    <p>
+        By <m>{\ast}96{\cdot}453</m><!-- XREF: *96·453, Volume I, not in this book -->, we know that <m>R</m> is
+        <m>1 \to 1</m> when confined to <m>R\,(z \intcc z)</m>. Hence
+    </p>
+    <!-- The figure stands in the middle of the sentence "Hence ... in R(z ⊢⊣ z), z has a unique predecessor"; -->
+    <!-- the paragraph is split around it, since a figure cannot stand inside a p. -->
+    <figure xml:id="star-121-figure-1">
+        <caption/>
+        <image source="star-121-figure-1" width="45%">
+            <description><p>
+                A circle of points joined by arrows running clockwise, the cyclic part of a relation R. A
+                tail of points enters the circle from the left, starting at a point labelled x, with an arrow
+                labelled R; another arrow labelled R lies at the top of the circle, where a short vertical arrow
+                comes down onto the circle. On the right of the circle two consecutive points are labelled a and,
+                below it, z, with an arrow from a to z.
+            </p></description>
+        </image>
+    </figure>
+    <!-- No label or caption on the page. -->
+    <p>
+        in <m>R\,(z \intcc z)</m>, <m>z</m> has a unique predecessor, say <m>a</m>. Assume <m>a \neq z</m>. We then
+        imagine a barrier placed between <m>a</m> and <m>z</m>, <em>i.e.</em> we construct a relation <m>S</m> which
+        is to hold between any two consecutive members of <m>R\,(z \intcc z)</m> except <m>a</m> and <m>z</m>.
+        Putting <m>\alpha = R\,(z \intcc z) - \iota\descf a</m>, we have <m>S = \alpha \upharpoonleft R</m>. Then the relation <m>S</m> generates
+        an <em>open</em> series consisting of all the terms of <m>R\,(z \intcc z)</m>; <em>i.e.</em> we have
+        <md>
+            {\sim}(aS_{\mathrm{po}}a) \mathrel{.} S\,(z \intcc a) = R\,(z \intcc z).
+        </md>
+        Hence, by our previous case, since <m>S\,(z \intcc a)</m> is an inductive class, so is <m>R\,(z \intcc z)</m>.
+        <!-- The α of "α = R(z ⊢⊣ z) − ι‘a" and "S = α↿R" is set heavier than the italic α elsewhere; the "=" of -->
+        <!-- "S = α↿R" is faintly broken.  Read as α and =. -->
+    </p>
+    <p>
+        If <m>a = z</m>, then by <m>{\ast}96{\cdot}33</m><!-- XREF: *96·33, Volume I, not in this book --> the cycle
+        reduces to the single term <m>z</m>, and therefore <m>R\,(z \intcc z)</m> is still an inductive class.
+    </p>
+    <p>
+        Hence <m>R\,(z \intcc z)</m>, and therefore <m>R\,(x \intcc z)</m>, is always an inductive class when
+        <m>R \in \mathrm{Cls} \to 1</m>, which was to be proved.
+    </p>
+    <!-- Original: *121·4 -->
+    <p>
+        <md xml:id="star-121-4">
+            {\ast}\mathbf{121{\cdot}4}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} xRy \mathrel{.} yR_{\ast}z \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc z) = \iota\descf x \cup R\,(y \intcc z)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}311 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} xR_{\ast}w
+                \mathrel{.} \equiv : x = w \mathrel{.} \vee \mathrel{.} xR \mid R_{\ast}w :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}701 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad \equiv : x = w \mathrel{.} \vee \mathrel{.} yR_{\ast}w \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}172 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x = w
+                \mathrel{.} \supset \mathrel{.} wR_{\ast}z \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                xR_{\ast}w \mathrel{.} wR_{\ast}z \mathrel{.} \equiv : x = w \mathrel{.} \vee \mathrel{.} yR_{\ast}w \mathrel{.} wR_{\ast}z \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}121{\cdot}103 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck after the colon in "≡ : x = w" of the first line on the page. -->
+        <!-- XREF: *90·311, *71·701, *90·172 (Volume I, not in this book) -->
+    </p>
+    <!-- page 237 (PDF 273) -->
+    <!-- Original: *121·41 -->
+    <p>
+        <md xml:id="star-121-41">
+            {\ast}\mathbf{121{\cdot}41}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} R\,(z \intcc z) \in \mathrm{Cls}\,\mathrm{induct}
+            \mathrel{.} \supset \mathrel{.} R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}4 \mathrel{.} {\ast}120{\cdot}251 \mathrel{.} {\ast}90{\cdot}172 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \quad yR_{\ast}z \mathrel{.} R\,(y \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \mathrel{.} xRy \mathrel{.} \supset \mathrel{.}
+                xR_{\ast}z \mathrel{.} R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}90{\cdot}112 \frac{\breve{R}}{R} \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                xR_{\ast}z \mathrel{.} \supset \mathrel{.} R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}23 \mathrel{.} {\ast}120{\cdot}212 \mathrel{.} \supset \vdash : {\sim}(xR_{\ast}z) \mathrel{.}
+                \supset \mathrel{.} R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·251, *120·212; *90·172, *90·112 (Volume I, not in this book) -->
+    </p>
+    <p>
+        In virtue of this proposition, we have only to prove <m>R\,(z \intcc z) \in \mathrm{Cls}\,\mathrm{induct}</m>.
+        This is obvious when <m>{\sim}(zR_{\mathrm{po}}z)</m>, for then either <m>R\,(z \intcc z) = \iota\descf z</m>
+        or <m>R\,(z \intcc z) = \Lambda</m>. But when <m>zR_{\mathrm{po}}z</m>, it is more difficult.
+    </p>
+    <!-- Original: *121·42 -->
+    <p>
+        <md xml:id="star-121-42">
+            {\ast}\mathbf{121{\cdot}42}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} {\sim}(zR_{\mathrm{po}}z) \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}303 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}120{\cdot}441 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf R\,(z \intcc z) \leqslant 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}48] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{Nc}\descf R\,(z \intcc z)
+                \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}211] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} R\,(z \intcc z) \in
+                \mathrm{Cls}\,\mathrm{induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}41 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·441, *120·48, *120·211 -->
+    </p>
+    <!-- Original: *121·43 -->
+    <p>
+        <md xml:id="star-121-43">
+            {\ast}\mathbf{121{\cdot}43}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} zR_{\mathrm{po}}z \mathrel{.} \supset \mathrel{.}
+            \mathrm{E}!\, \breve{\iota}\descf(\overrightarrow{R}\descf z \cap \overleftarrow{R}_{\ast}\descf z)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}52 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists a)
+                \mathrel{.} zR_{\ast}a \mathrel{.} aRz \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}453 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\overleftarrow{R}_{\ast}\descf z) \upharpoonleft R \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}122] &amp; \qquad\qquad \supset \mathrel{.} \hat{a}\,(zR_{\ast}a \mathrel{.} aRz) \in 1 \cup
+                \iota\descf\Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \hat{a}\,(zR_{\ast}a \mathrel{.} aRz) \in 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}52{\cdot}15] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{E}!\, \breve{\iota}\descf(\overrightarrow{R}\descf z
+                \cap \overleftarrow{R}_{\ast}\descf z) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the line after (2) the a of "zR_*a" is damaged on the page; read a. -->
+        <!-- XREF: *91·52, *96·453, *71·122, *52·15 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·431 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-431">
+                &amp; {\ast}\mathbf{121{\cdot}431}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} zR_{\mathrm{po}}z \mathrel{.}
+                a = \breve{\iota}\descf(\overrightarrow{R}\descf z \cap \overleftarrow{R}_{\ast}\descf z) \mathrel{.}
+                \alpha = \overleftarrow{R}_{\ast}\descf z - \iota\descf a \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad S = \alpha \upharpoonleft R \mathrel{.} \supset \mathrel{.}
+                {\sim}(aS_{\mathrm{po}}a)
+            </mrow>
+        </md>
+        <!-- The α is set heavier here, as on PDF 272; read as α. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}61 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                a \mathrel{\sim\in} \mathrm{D}\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}504] &amp; \qquad\qquad \supset \mathrel{.} a \mathrel{\sim\in} \mathrm{D}\descf S_{\mathrm{po}} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}14] &amp; \qquad\qquad \supset \mathrel{.} {\sim}(aS_{\mathrm{po}}a) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·61, *91·504, *33·14 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·432 -->
+    <p>
+        <md xml:id="star-121-432">
+            {\ast}\mathbf{121{\cdot}432}.\quad \vdash : \mathrm{Hp}\, {\ast}121{\cdot}431 \mathrel{.} \supset \mathrel{.} S\,(z \intcc a) \in
+            \mathrm{Cls}\,\mathrm{induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}261 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} S \in
+                \mathrm{Cls} \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}431{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *71·261, Volume I, not in this book -->
+    </p>
+    <!-- page 238 (PDF 274) -->
+    <!-- Original: *121·433 -->
+    <p>
+        <md xml:id="star-121-433">
+            {\ast}\mathbf{121{\cdot}433}.\quad \vdash : \mathrm{Hp}\, {\ast}121{\cdot}431 \mathrel{.} z \neq a \mathrel{.} \supset \mathrel{.}
+            S\,(z \intcc a) = \overleftarrow{R}_{\ast}\descf z = R\,(z \intcc z)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}11 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                zS_{\ast}w \mathrel{.} \supset \mathrel{.} zR_{\ast}w \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}51{\cdot}3 \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : z \in \alpha \mathrel{.} z \in \mathrm{D}\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}61] &amp; \qquad\qquad \supset : z \in \mathrm{D}\descf S :
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}12] &amp; \qquad\qquad \supset : zS_{\ast}z \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}90{\cdot}16 \mathrel{.} \qquad \supset \vdash :: \mathrm{Hp} \mathrel{.}
+                \supset :\mathrel{.} zS_{\ast}w \mathrel{.} wRy \mathrel{.} \supset : w \in \alpha \cup \iota\descf a \mathrel{.} wRy :
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : wSy \mathrel{.} \vee \mathrel{.} w = a \mathrel{.} wRy :
+            </mrow>
+            <mrow>
+                [\mathrm{Hp} \mathrel{.} {\ast}71{\cdot}171] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : wSy \mathrel{.} \vee \mathrel{.}
+                y = z :
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}16{\cdot}17 \mathrel{.} (2)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : zS_{\ast}y \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}90{\cdot}112 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : zR_{\ast}w \mathrel{.} \supset \mathrel{.} zS_{\ast}w : \tag{4}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad \supset : zS_{\ast}a \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}171 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} aRy \mathrel{.} \supset \mathrel{.}
+                y = z \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}542{\cdot}504 \mathrel{.} {\ast}35{\cdot}61 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \supset : wS_{\ast}a \mathrel{.} w \neq a \mathrel{.} wRy \mathrel{.} \supset \mathrel{.} wS_{\mathrm{po}}a \mathrel{.} wSy \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}92{\cdot}111] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} yS_{\ast}a \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : wS_{\ast}a \mathrel{.} wRy \mathrel{.} \supset \mathrel{.} yS_{\ast}a \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (8) \mathrel{.} {\ast}90{\cdot}112 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : zR_{\ast}y \mathrel{.} \supset \mathrel{.} yS_{\ast}a \tag{9}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (9) \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                zR_{\ast}y \mathrel{.} \supset \mathrel{.} zS_{\ast}y \mathrel{.} yS_{\ast}a \tag{10}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \frac{y}{w} \mathrel{.} (10) \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : zS_{\ast}y \mathrel{.} yS_{\ast}a \mathrel{.} \equiv \mathrel{.} zR_{\ast}y :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : S\,(z \intcc a) = \overleftarrow{R}_{\ast}\descf z
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}38] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = R\,(z \intcc z) :\mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The α of "z ∈ α" and "w ∈ α ∪ ι‘a" is set heavier, as on PDF 272-273; read as α.  The a of "zS_*a" -->
+        <!-- in (5) is damaged; read a.  A speck to the right of (2). -->
+        <!-- XREF: *96·11, *51·3, *91·504, *35·61, *90·12, *90·16, *35·1, *71·171, *90·17, *90·112, *91·542, *92·111 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·434 -->
+    <p>
+        <md xml:id="star-121-434">
+            {\ast}\mathbf{121{\cdot}434}.\quad \vdash : \mathrm{Hp}\, {\ast}121{\cdot}431 \mathrel{.} z = a \mathrel{.} \supset \mathrel{.}
+            \overleftarrow{R}_{\ast}\descf z = R\,(z \intcc z) = \iota\descf z
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}32{\cdot}18 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} zRz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}96{\cdot}33] &amp; \qquad\qquad \supset \mathrel{.} \overleftarrow{R}_{\ast}\descf z = \iota\descf z \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}38] &amp; \qquad\qquad \supset \mathrel{.} R\,(z \intcc z) = \iota\descf z \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *32·18, *96·33 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·44 -->
+    <p>
+        <md xml:id="star-121-44">
+            {\ast}\mathbf{121{\cdot}44}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} zR_{\mathrm{po}}z \mathrel{.} \supset \mathrel{.}
+            R\,(z \intcc z) \in \mathrm{Cls}\,\mathrm{induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}43{\cdot}432{\cdot}433 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} z \neq \breve{\iota}\descf(\overrightarrow{R}\descf z \cap \overleftarrow{R}_{\ast}\descf z)
+                \mathrel{.} \supset \mathrel{.} R\,(z \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}434 \mathrel{.} {\ast}120{\cdot}213 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} z = \breve{\iota}\descf(\overrightarrow{R}\descf z \cap \overleftarrow{R}_{\ast}\descf z)
+                \mathrel{.} \supset \mathrel{.} R\,(z \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page prints "*121·43·432 433", the last point not visible; supplied. -->
+        <!-- XREF: star-120, *120·213 -->
+    </p>
+    <!-- Original: *121·441 -->
+    <p>
+        <md xml:id="star-121-441">
+            {\ast}\mathbf{121{\cdot}441}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} zR_{\mathrm{po}}z \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \qquad [{\ast}121{\cdot}44{\cdot}41]
+        </md>
+    </p>
+    <!-- Original: *121·45 -->
+    <p>
+        <md xml:id="star-121-45">
+            {\ast}\mathbf{121{\cdot}45}.\quad \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \qquad [{\ast}121{\cdot}42{\cdot}441]
+        </md>
+        <!-- The page prints "*121 45", the point not visible; supplied. -->
+    </p>
+    <!-- Original: *121·46 -->
+    <p>
+        <md xml:id="star-121-46">
+            {\ast}\mathbf{121{\cdot}46}.\quad \vdash : R \in 1 \to \mathrm{Cls} \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \qquad [{\ast}121{\cdot}45{\cdot}143]
+        </md>
+        <!-- The ε of "R ε 1" and the i of "induct" are worn on the page; read as ε (\in) and i. -->
+    </p>
+    <!-- Original: *121·47 -->
+    <p>
+        <md xml:id="star-121-47">
+            {\ast}\mathbf{121{\cdot}47}.\quad \vdash : R \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.} \supset \mathrel{.}
+            R\,(x \intcc z) \in \mathrm{Cls}\,\mathrm{induct} \qquad [{\ast}121{\cdot}45{\cdot}46]
+        </md>
+        <!-- The closing bracket of "(Cls → 1)" is broken on the page. -->
+    </p>
+    <!-- page 239 (PDF 275) -->
+    <!-- Original: *121·48 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-48">
+                &amp; {\ast}\mathbf{121{\cdot}48}.\quad \vdash :\mathrel{.} R \in \mathrm{Cls} \to 1 \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{Nc}\descf R\,(x \intcc y) &lt; \mathrm{Nc}\descf R\,(x \intcc z) \mathrel{.} \equiv \mathrel{.}
+                \exists !\, R\,(x \intcc z) - R\,(x \intcc y)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}39 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \exists !\, R\,(x \intcc z) - R\,(x \intcc y) \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad R\,(x \intcc y) \subset R\,(x \intcc z) \mathrel{.} R\,(x \intcc y) \neq R\,(x \intcc z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}7 \mathrel{.} {\ast}121{\cdot}45] &amp; \qquad \supset \mathrel{.} \mathrm{Nc}\descf R\,(x \intcc y)
+                &lt; \mathrm{Nc}\descf R\,(x \intcc z) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}222{\cdot}29 \mathrel{.} \supset \vdash : \mathrm{Nc}\descf R\,(x \intcc y)
+                &lt; \mathrm{Nc}\descf R\,(x \intcc z) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad {\sim}\{R\,(x \intcc z) \subset R\,(x \intcc y)\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}55] &amp; \qquad \supset \mathrel{.} \exists !\, R\,(x \intcc z) - R\,(x \intcc y) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the first line a small dot stands above and to the right of the minus in "R(x ⊢⊣ z) − R(x ⊢⊣ y)"; -->
+        <!-- read as the plain minus of the classes, as in the proposition and in line (2). -->
+        <!-- The page prints "*120 7" in the hint of line (1), the point not visible; supplied. -->
+        <!-- XREF: star-120, *120·7; star-117, *117·222, *117·29; *24·55, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·481 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-481">
+                &amp; {\ast}\mathbf{121{\cdot}481}.\quad \vdash :\mathrel{.} R \in \mathrm{Cls} \to 1 \mathrel{.} \supset :
+                \mathrm{Nc}\descf R\,(x \intcc y) \leqslant \mathrm{Nc}\descf R\,(x \intcc z) \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad R\,(x \intcc y) \subset R\,(x \intcc z)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}45 \mathrel{.} {\ast}120{\cdot}441 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mathrm{Nc}\descf R\,(x \intcc y) \leqslant \mathrm{Nc}\descf R\,(x \intcc z)
+                \mathrel{.} \equiv \mathrel{.} {\sim}\{\mathrm{Nc}\descf R\,(x \intcc z) &lt; \mathrm{Nc}\descf R\,(x \intcc y)\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}48] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} {\sim}\exists !\, R\,(x \intcc y)
+                - R\,(x \intcc z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}55] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} R\,(x \intcc y) \subset R\,(x \intcc z)
+                :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page prints "*121 45", the point not visible; supplied. -->
+        <!-- XREF: star-120, *120·441; *24·55, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition is used in the proof of
+        <m>{\ast}122{\cdot}35</m><!-- XREF: star-122, *122·35 -->, which is an important
+        proposition in the theory of progressions.
+    </p>
+    <p>
+        The following propositions are concerned with the identification of such
+        relations as <m>P_{\nu}</m> with powers of <m>P</m> in the sense of
+        <m>{\ast}91</m><!-- XREF: *91, Volume I, not in this book -->.
+    </p>
+    <!-- Original: *121·5 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-5">
+                &amp; {\ast}\mathbf{121{\cdot}5}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{finid}\descf P = \mathrm{Potid}\descf P \mathrel{.}
+                \mathrm{fin}\descf P = \mathrm{Pot}\descf P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}302{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P_0 = I \upharpoonright C\descf P \mathrel{.} P_1 = P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}332{\cdot}333{\cdot}352 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset : P_{\nu +_{\mathrm{c}} 1} = P_{\nu} \mid P : \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}341] &amp; \supset : P_{\nu} \in \mathrm{Potid}\descf P \mathrel{.} \supset \mathrel{.}
+                P_{\nu +_{\mathrm{c}} 1} \in \mathrm{Potid}\descf P : P_{\nu} \in \mathrm{Pot}\descf P \mathrel{.} \supset \mathrel{.}
+                P_{\nu +_{\mathrm{c}} 1} \in \mathrm{Pot}\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}91{\cdot}35 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P_0 \in \mathrm{Potid}\descf P \mathrel{.} P_1 \in \mathrm{Pot}\descf P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}120{\cdot}13{\cdot}47 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \supset : \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\nu} \in \mathrm{Potid}\descf P :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset \mathrel{.}
+                P_{\nu} \in \mathrm{Pot}\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}12{\cdot}121] &amp; \qquad\qquad\qquad \supset : \mathrm{finid}\descf P \subset \mathrm{Potid}\descf P
+                \mathrel{.} \mathrm{fin}\descf P \subset \mathrm{Pot}\descf P \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}121{\cdot}121 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\nu} \mid P \in \mathrm{fin}\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}12] &amp; \qquad\qquad\qquad \supset : Q \in \mathrm{finid}\descf P \mathrel{.} \supset \mathrel{.}
+                Q \mid P \in \mathrm{fin}\descf P :
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}91{\cdot}17{\cdot}171] &amp; \qquad\qquad\qquad \supset : \mathrm{Potid}\descf P \subset
+                \mathrm{finid}\descf P \mathrel{.} \mathrm{Pot}\descf P \subset \mathrm{fin}\descf P \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The page prints "*91 341" and "*120·13 47", the points not visible; supplied. -->
+        <!-- XREF: *91·341, *91·35, *91·17, *91·171 (Volume I, not in this book); star-120, *120·13, *120·47 -->
+    </p>
+    <!-- Original: *121·501 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-501">
+                &amp; {\ast}\mathbf{121{\cdot}501}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Pot}\descf P = \mathrm{finid}\descf P - \iota\descf P_0
+                = \mathrm{fin}\descf P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}302 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \dot{\exists} !\, P_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}5{\cdot}327 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- page 240 (PDF 276) -->
+    <!-- Original: *121·502 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-502">
+                &amp; {\ast}\mathbf{121{\cdot}502}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \dot{s}\descf(\mathrm{finid}\descf P - \iota\descf P_0) = P_{\mathrm{po}}
+                = \dot{s}\descf\mathrm{fin}\descf P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} {\ast}121{\cdot}5 \mathrel{.} \supset \vdash :
+                P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \dot{s}\descf(\mathrm{finid}\descf P - \iota\descf P_0) = \dot{\Lambda}
+                = P_{\mathrm{po}} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}501{\cdot}5 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A stray dot between "=" and the first dotted Λ of line (1), and a speck under "P_0" in the proposition. -->
+        <!-- XREF: *91·504, *33·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·51 -->
+    <p>
+        <md xml:id="star-121-51">
+            {\ast}\mathbf{121{\cdot}51}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+            P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P_2 = P^2 \mathrel{.} P_3 = P^3 \mathrel{.} \text{etc.}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}31 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P_1 = P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}332{\cdot}333 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P_2 = P_1 \mid P_1
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = P^2 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}332{\cdot}333{\cdot}352 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P_3 = P_2 \mid P_1
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} (2)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = P^3 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \text{etc.} \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·52 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-52">
+                &amp; {\ast}\mathbf{121{\cdot}52}.\quad \vdash : P \in (\mathrm{Cls} \to 1) \cup (1 \to \mathrm{Cls}) \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \dot{s}\descf\mathrm{finid}\descf P = P_{\ast}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}5 \mathrel{.} {\ast}91{\cdot}55]
+            </mrow>
+        </md>
+        <!-- XREF: *91·55, Volume I, not in this book -->
+    </p>
+    <p>
+        We shall at a later stage (<m>{\ast}301</m><!-- XREF: *301, Volume III, not in this book -->) give a general
+        definition of <m>P^{\nu}</m>. When this definition has been introduced, we shall be able to prove, with the
+        hypothesis of <xref ref="star-121-51" text="custom"><m>{\ast}121{\cdot}51</m></xref>,
+        <md>
+            \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} P_{\nu} = P^{\nu}.
+        </md>
+        The definition of <m>P^{\nu}</m> is postponed on account of various complications which
+        render a general definition of <m>P^{\nu}</m> difficult. The chief difficulty arises when
+        <m>\dot{\exists} !\, P \mathbin{\dot{\cap}} I</m>. Thus suppose we have <m>yPy</m>; we shall also have
+        <m>yP^2y</m>, <m>yP^3y</m>, etc. Hence if we have <m>xPy</m>, we have
+        <md>
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset_{\nu} \mathrel{.} xP^{\nu}y.
+        </md>
+        Again, suppose this case excluded, but suppose
+        <md>
+            (\exists \mu, y) \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} y \in P\,(x \intcc z) \mathrel{.} yP^{\mu}y.
+        </md>
+        Then we shall have
+        <md>
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 - \iota\descf\Lambda \mathrel{.} \supset \mathrel{.}
+            yP^{\mu \times_{\mathrm{c}} \nu}y.
+        </md>
+        Thus the general definition of <m>P^{\nu}</m> has to be complicated, except when
+        <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>.
+    </p>
+    <p>
+        The following propositions are concerned with the series of relations <m>P_{\nu}</m>
+        and the series of terms <m>\nu_P</m>. The relation <m>P_{\nu}</m> holds between two terms (roughly
+        speaking) when it requires <m>\nu</m> steps to get from the first to the second; the
+        term <m>\nu_P</m> is the <m>\nu</m>th term starting from <m>B\descf P</m>, which, when it exists, is <m>1_P</m>. In
+        order that <m>\nu_P</m> should exist, it is necessary that <m>B\descf P</m> should exist, and that
+        there should be just one term <m>x</m> in the field of <m>P</m> such that the interval from
+        <m>B\descf P</m> to <m>x</m> (both included) consists of <m>\nu</m> terms. When this is the case for all
+        inductive cardinals from 1 to <m>\nu</m>, we can say that <m>P</m> generates a series starting
+        from <m>B\descf P</m> and having at least <m>\nu</m> terms, each correlated with one of the cardinals
+        in the interval from 1 to <m>\nu</m>, both included; <em>i.e.</em> the series has a <m>\mu</m>th term,
+        whenever <m>1 \leqslant \mu \leqslant \nu</m>. If this holds for all inductive values of <m>\nu</m>, the family of
+        <!-- page 241 (PDF 277) -->
+        <m>B\descf P</m> is a progression<fn>Cf. <xref ref="star-122" text="custom"><m>{\ast}122</m></xref>, below.</fn>.
+        (It will be observed that all such terms as <m>\nu_P</m> belong
+        to the family of <m>B\descf P</m>, which need not form the whole field of <m>P</m>.)
+    </p>
+    <!-- Original: *121·6 -->
+    <p>
+        <md xml:id="star-121-6">
+            {\ast}\mathbf{121{\cdot}6}.\quad \vdash :\mathrel{.} \nu \neq 0 \mathrel{.} \supset \mathrel{.} f(\nu_P) \mathrel{.} \equiv \mathrel{.}
+            f\,[\breve{\iota}\descf\hat{y}\,\{\mathrm{Nc}\descf P\,(B\descf P \intcc y) = \nu\}]
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} {\ast}120{\cdot}414{\cdot}416 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad f\,[\breve{\iota}\descf\hat{y}\,\{\mathrm{Nc}\descf P\,(B\descf P \intcc y) = \nu\}] \mathrel{.}
+                \equiv \mathrel{.} f\,[\breve{\iota}\descf\hat{y}\,\{(B\descf P)\, P_{\nu -_{\mathrm{c}} 1}\, y\}] \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} f(\nu_P) :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·414, *120·416 -->
+    </p>
+    <!-- Original: *121·601 -->
+    <p>
+        <md xml:id="star-121-601">
+            {\ast}\mathbf{121{\cdot}601}.\quad \vdash : \mathrm{E}!\, B\descf P \mathrel{.} \supset \mathrel{.}
+            B\descf P = 1_P \mathrel{.} {\sim}\{(B\descf P)\, P_{\mathrm{po}}\, (B\descf P)\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} {\ast}93{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                {\sim}\{(B\descf P)\, P_{\mathrm{po}}\, (B\descf P)\} \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}301] &amp; \qquad \supset \vdash :\mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.} \supset :
+                (B\descf P)\, P_0\, y \mathrel{.} \equiv_y \mathrel{.} B\descf P = y :
+            </mrow>
+            <mrow>
+                [{\ast}31{\cdot}17] &amp; \qquad\qquad\qquad \supset : B\descf P = \breve{P}_0\descf B\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}13] &amp; \qquad\qquad\qquad \supset : B\descf P = 1_P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·504, *93·1, *31·17 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·602 -->
+    <p>
+        <md xml:id="star-121-602">
+            {\ast}\mathbf{121{\cdot}602}.\quad \vdash : \mathrm{E}!\, B\descf P \mathrel{.} P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            \breve{P}\descf B\descf P = 2_P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}306{\cdot}601 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P\,(B\descf P \intcc \breve{P}\descf B\descf P) \in 2 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}23{\cdot}601 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                (B\descf P)\, P_{\mathrm{po}}\, y \mathrel{.} \supset \mathrel{.} B\descf P, y \in P\,(B\descf P \intcc y) \mathrel{.}
+                B\descf P \neq y :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}54{\cdot}53 \mathrel{.} {\ast}121{\cdot}303] &amp; \supset :\mathrel{.} P\,(B\descf P \intcc y) \in 2 \mathrel{.}
+                \supset : P\,(B\descf P \intcc y) = \iota\descf B\descf P \cup \iota\descf y \mathrel{.} (B\descf P)\, P_{\mathrm{po}}\, y :
+            </mrow>
+            <mrow>
+                [{\ast}92{\cdot}111] &amp; \qquad\qquad\qquad \supset : (\breve{P}\descf B\descf P)\, P_{\ast}\, y \mathrel{.}
+                P\,(B\descf P \intcc y) = \iota\descf B\descf P \cup \iota\descf y :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103{\cdot}601] &amp; \qquad\qquad\qquad \supset : \breve{P}\descf B\descf P \in \iota\descf B\descf P
+                \cup \iota\descf y \mathrel{.} \breve{P}\descf B\descf P \neq B\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}232] &amp; \qquad\qquad\qquad \supset : y = \breve{P}\descf B\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}121{\cdot}6 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *54·53, *92·111, *51·232 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·61 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-61">
+                &amp; {\ast}\mathbf{121{\cdot}61}.\quad \vdash : P \in 1 \to \mathrm{Cls} \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+                x \in s\descf\mathrm{gen}\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\exists a, \nu) \mathrel{.} aBP \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct}
+                \mathrel{.} aP_{\nu}x
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}93{\cdot}36 \mathrel{.} \quad \supset \vdash :\mathrel{.} P \in 1 \to \mathrm{Cls} \mathrel{.}
+                x \in s\descf\mathrm{gen}\descf P \mathrel{.} \supset \mathrel{.} (\exists a) \mathrel{.} aBP \mathrel{.} aP_{\ast}x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}52 \mathrel{.} \supset \vdash :\mathrel{.} P \in 1 \to \mathrm{Cls} \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset : aP_{\ast}x \mathrel{.} \equiv \mathrel{.}
+                a\,(\dot{s}\descf\mathrm{finid}\descf P)\,x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists a)
+                \mathrel{.} aBP \mathrel{.} a\,(\dot{s}\descf\mathrm{finid}\descf P)\,x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}12] &amp; \qquad\qquad \supset \mathrel{.} (\exists a, \nu) \mathrel{.} aBP \mathrel{.}
+                \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} aP_{\nu}x : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·36, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·62 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-62">
+                &amp; {\ast}\mathbf{121{\cdot}62}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+                (B\descf P)\, P_{\ast}\, x \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad (\exists \nu) \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct}
+                - \iota\descf 0 \mathrel{.} x = \nu_P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}52 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (B\descf P)\,(\dot{s}\descf\mathrm{finid}\descf P)\,x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}12] &amp; \qquad\qquad \supset \mathrel{.} (\exists \nu) \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct}
+                \mathrel{.} (B\descf P)\, P_{\nu}\, x \tag{1}
+            </mrow>
+            <!-- page 242 (PDF 278) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}341 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct}
+                \mathrel{.} \supset \mathrel{.} P_{\nu} \in \mathrm{Cls} \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists \nu) \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.} x = \breve{P}_{\nu}\descf B\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}13] &amp; \qquad\qquad \supset \mathrel{.} (\exists \nu) \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct}
+                \mathrel{.} x = (\nu +_{\mathrm{c}} 1)_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}471] &amp; \qquad\qquad \supset \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{NC}\,\mathrm{induct}
+                - \iota\descf 0 \mathrel{.} x = \mu_P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·471 -->
+    </p>
+    <!-- Original: *121·63 -->
+    <p>
+        <md xml:id="star-121-63">
+            {\ast}\mathbf{121{\cdot}63}.\quad \vdash : \mathrm{E}!\, \nu_P \mathrel{.} \supset \mathrel{.}
+            \mathrm{N}_0\mathrm{c}\descf P\,(B\descf P \intcc \nu_P) = \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}13{\cdot}131 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (B\descf P)\, P_{\nu -_{\mathrm{c}} 1}\, \nu_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}11] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{N}_0\mathrm{c}\descf P\,(B\descf P \intcc \nu_P)
+                = \nu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·631 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-631">
+                &amp; {\ast}\mathbf{121{\cdot}631}.\quad \vdash :\mathrel{.} P \in \mathrm{Cls} \to 1 \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{N}_0\mathrm{c}\descf P\,(B\descf P \intcc y) = \nu \mathrel{.} \equiv \mathrel{.}
+                y = \nu_P \mathrel{.} \equiv \mathrel{.} (B\descf P)\, P_{\nu -_{\mathrm{c}} 1}\, y
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}414{\cdot}416 \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mathrm{N}_0\mathrm{c}\descf P\,(B\descf P \intcc y) = \nu
+                \mathrel{.} \equiv \mathrel{.} (B\descf P)\, P_{\nu -_{\mathrm{c}} 1}\, y \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}341] &amp; \qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} y = \breve{P}_{\nu -_{\mathrm{c}} 1}\descf
+                B\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} y = \nu_P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·414, *120·416 -->
+    </p>
+    <p>
+        <m>{\ast}121{\cdot}632{\cdot}633</m> are required for proving
+        <xref ref="star-121-634" text="custom"><m>{\ast}121{\cdot}634</m></xref>.
+        <!-- *121·632·633 are star-121-632 and star-121-633 below. -->
+    </p>
+    <!-- Original: *121·632 -->
+    <p>
+        <md xml:id="star-121-632">
+            {\ast}\mathbf{121{\cdot}632}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} y = \nu_P \mathrel{.} yPz \mathrel{.} \supset \mathrel{.}
+            z = (\nu +_{\mathrm{c}} 1)_P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (B\descf P)\, P_{\nu -_{\mathrm{c}} 1}\, y \mathrel{.} yPz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}333{\cdot}352] &amp; \qquad\qquad \supset \mathrel{.} (B\descf P)\, P_{\nu}\, z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}631] &amp; \qquad\qquad \supset \mathrel{.} z = (\nu +_{\mathrm{c}} 1)_P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·633 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-633">
+                &amp; {\ast}\mathbf{121{\cdot}633}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+                \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \nu_P \in \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \mathrel{.}
+                (\nu +_{\mathrm{c}} 1)_P = \breve{P}\descf\nu_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}632]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·634 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-634">
+                &amp; {\ast}\mathbf{121{\cdot}634}.\quad \vdash :\mathrel{.} P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+                \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset : \nu_P \in \mathrm{D}\descf P \mathrel{.}
+                \equiv \mathrel{.} \mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}633{\cdot}631{\cdot}333{\cdot}352]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·635 -->
+    <p>
+        <md xml:id="star-121-635">
+            {\ast}\mathbf{121{\cdot}635}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \mathrm{E}!\, \nu_P \mathrel{.} \supset \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}63{\cdot}45 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \nu \in \mathrm{NC}\,\mathrm{induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}13 \mathrel{.} \quad \supset \vdash : \mathrm{E}!\, \nu_P \mathrel{.} \supset \mathrel{.}
+                \dot{\exists} !\, P_{(\nu -_{\mathrm{c}} 1)} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}272] &amp; \qquad\qquad \supset \mathrel{.} (\nu -_{\mathrm{c}} 1) +_{\mathrm{c}} 1 > 0 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}416] &amp; \qquad\qquad \supset \mathrel{.} \nu > 0 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·416 -->
+    </p>
+    <!-- Original: *121·636 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-636">
+                &amp; {\ast}\mathbf{121{\cdot}636}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+                \mathrel{.} \mathrm{E}!\, \nu_P \mathrel{.} {\sim}\mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \overleftarrow{P}_{\ast}\descf B\descf P = P\,(B\descf P \intcc \nu_P) \mathrel{.}
+                \mathrm{N}_0\mathrm{c}\descf\overleftarrow{P}_{\ast}\descf B\descf P = \nu
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}635 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}634 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} \nu_P \mathrel{\sim\in} \mathrm{D}\descf P \tag{2}
+            </mrow>
+            <!-- A speck over the ε of "ν_P ~ε D‘P" in (2). -->
+            <!-- page 243 (PDF 279) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}63 \mathrel{.} \quad \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                \exists !\, P\,(B\descf P \intcc \nu_P) :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}23] &amp; \qquad\qquad \supset :\mathrel{.} (B\descf P)\, P_{\ast}\, \nu_P :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}96{\cdot}302 \mathrel{.} {\ast}91{\cdot}542] &amp; \qquad\qquad \supset :\mathrel{.} (B\descf P)\, P_{\ast}\, z
+                \mathrel{.} \supset : zP_{\ast}\nu_P \mathrel{.} \vee \mathrel{.} \nu_P P_{\mathrm{po}} z \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : (B\descf P)\, P_{\ast}\, z \mathrel{.} \supset \mathrel{.} zP_{\ast}\nu_P :
+            </mrow>
+            <mrow>
+                [{\ast}4{\cdot}71] &amp; \qquad\qquad \supset : (B\descf P)\, P_{\ast}\, z \mathrel{.} \equiv \mathrel{.}
+                (B\descf P)\, P_{\ast}\, z \mathrel{.} zP_{\ast}\nu_P :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103] &amp; \qquad\qquad \supset : \overleftarrow{P}_{\ast}\descf B\descf P
+                = P\,(B\descf P \intcc \nu_P) : \tag{4}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}63] &amp; \qquad\qquad \supset : \mathrm{N}_0\mathrm{c}\descf\overleftarrow{P}_{\ast}\descf B\descf P
+                = \nu \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·302, *91·542, *91·504, *4·71 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·637 -->
+    <p>
+        <md xml:id="star-121-637">
+            {\ast}\mathbf{121{\cdot}637}.\quad \vdash : \mathrm{E}!\, \nu_P \mathrel{.} \supset \mathrel{.} \nu_P \in C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}13 \mathrel{.} {\ast}14{\cdot}28 \mathrel{.} \supset \vdash : \mathrm{E}!\, \nu_P \mathrel{.}
+                \equiv \mathrel{.} \nu_P = \breve{P}_{\nu -_{\mathrm{c}} 1}\descf B\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}322] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \nu_P \in C\descf P : \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *14·28, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·638 -->
+    <p>
+        <md xml:id="star-121-638">
+            {\ast}\mathbf{121{\cdot}638}.\quad \vdash :\mathrel{.} \mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \mathrel{.} \supset :
+            (B\descf P)\, P_{\nu}\, x \mathrel{.} \equiv \mathrel{.} x = (\nu +_{\mathrm{c}} 1)_P : (\nu +_{\mathrm{c}} 1) -_{\mathrm{c}} 1 = \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \mathrel{.} \equiv
+                \mathrel{.} \mathrm{E}!\, \breve{P}_{(\nu +_{\mathrm{c}} 1) -_{\mathrm{c}} 1}\descf B\descf P \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}272] &amp; \qquad\qquad \supset \mathrel{.} (\nu +_{\mathrm{c}} 1) -_{\mathrm{c}} 1 \geqslant 0 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}14{\cdot}21] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{E}!\, (\nu +_{\mathrm{c}} 1) -_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}14{\cdot}22 \mathrel{.} ({\ast}120{\cdot}411)] &amp; \qquad\qquad \supset \mathrel{.} (\nu +_{\mathrm{c}} 1)
+                -_{\mathrm{c}} 1 = \nu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (B\descf P)\, P_{\nu}\, x
+                \mathrel{.} \equiv \mathrel{.} (B\descf P)\, P_{(\nu +_{\mathrm{c}} 1) -_{\mathrm{c}} 1}\, x \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}30{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.}
+                x = \breve{P}_{(\nu +_{\mathrm{c}} 1) -_{\mathrm{c}} 1}\descf B\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} x = (\nu +_{\mathrm{c}} 1)_P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *14·21, *14·22, *30·4 (Volume I, not in this book); star-120, *120·411 -->
+    </p>
+    <!-- Original: *121·64 -->
+    <p>
+        <md xml:id="star-121-64">
+            {\ast}\mathbf{121{\cdot}64}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P
+            \geqslant \nu \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, \nu_P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}636 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \mathrm{E}!\, \nu_P \mathrel{.}
+                \supset : {\sim}\mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \mathrel{.} \supset \mathrel{.}
+                \mathrm{N}_0\mathrm{c}\descf\overleftarrow{P}_{\ast}\descf B\descf P = \nu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}428 \mathrel{.} \supset \vdash : \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \exists !\, \nu +_{\mathrm{c}} 1 \mathrel{.} \supset \mathrel{.} \nu +_{\mathrm{c}} 1 > \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}281] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} {\sim}(\nu \geqslant \nu +_{\mathrm{c}} 1) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}117{\cdot}15 \mathrel{.} \quad \supset \vdash : {\sim}\exists !\, \nu +_{\mathrm{c}} 1 \mathrel{.}
+                \supset \mathrel{.} {\sim}(\nu \geqslant \nu +_{\mathrm{c}} 1) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \quad \supset \vdash : \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+                \supset \mathrel{.} {\sim}(\nu \geqslant \nu +_{\mathrm{c}} 1) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \mathrm{E}!\, \nu_P
+                \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad {\sim}\mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \mathrel{.} \supset \mathrel{.}
+                {\sim}(\mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P \geqslant \nu +_{\mathrm{c}} 1) :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad \supset : \mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P \geqslant
+                \nu +_{\mathrm{c}} 1 \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} \mathrm{Syll} \mathrel{.} {\ast}117{\cdot}6 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} :
+                \mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P \geqslant \nu \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, \nu_P : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P \geqslant \nu +_{\mathrm{c}} 1
+                \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_P \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}14{\cdot}21 \mathrel{.} {\ast}121{\cdot}601 \mathrel{.} \supset \vdash :
+                \mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P \geqslant 1 \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, 1_P \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} {\ast}120{\cdot}473 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P \geqslant \nu
+                \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, \nu_P :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·428, *120·473; star-117, *117·281, *117·15, *117·6; *14·21, Volume I, not in this book -->
+    </p>
+    <!-- page 244 (PDF 280) -->
+    <!-- Original: *121·641 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-641">
+                &amp; {\ast}\mathbf{121{\cdot}641}.\quad \vdash :\mathrel{.} P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+                \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} - \iota\descf 0 \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Nc}\descf\overleftarrow{P}_{\ast}\descf B\descf P
+                \geqslant \nu \mathrel{.} \equiv \mathrel{.} \mathrm{E}!\, \nu_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}64{\cdot}63{\cdot}32]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *121·65 -->
+    <p>
+        <md xml:id="star-121-65">
+            {\ast}\mathbf{121{\cdot}65}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \mu \neq 0 \mathrel{.} \mathrm{E}!\, (\mu +_{\mathrm{c}} \nu)_P \mathrel{.} \supset \mathrel{.} \mu_P\, P_{\nu}\, (\mu +_{\mathrm{c}} \nu)_P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}631{\cdot}635{\cdot}64 \mathrel{.} {\ast}120{\cdot}452 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (B\descf P)\, P_{\mu -_{\mathrm{c}} 1}\, \mu_P \mathrel{.}
+                (B\descf P)\, P_{\mu +_{\mathrm{c}} \nu -_{\mathrm{c}} 1}\, (\mu +_{\mathrm{c}} \nu)_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}351 \mathrel{.} {\ast}120{\cdot}424] &amp; \supset \mathrel{.} (B\descf P)\, P_{\mu -_{\mathrm{c}} 1}\, \mu_P
+                \mathrel{.} (B\descf P)\, (P_{\mu -_{\mathrm{c}} 1} \mid P_{\nu})\, (\mu +_{\mathrm{c}} \nu)_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}341 \mathrel{.} {\ast}72{\cdot}591] &amp; \supset \mathrel{.} \mu_P\, P_{\nu}\, (\mu +_{\mathrm{c}} \nu)_P :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·452, *120·424; *72·591, Volume I, not in this book -->
+    </p>
+    <!-- Original: *121·66 -->
+    <p>
+        <md xml:id="star-121-66">
+            {\ast}\mathbf{121{\cdot}66}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+            \mathrm{Nc}\descf P\,(B\descf P \intcc x) > \nu \mathrel{.} \supset \mathrel{.} x \in \convdom\descf P_{\nu}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}45 \mathrel{.} {\ast}120{\cdot}48 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \nu \in \mathrm{NC}\,\mathrm{induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}429] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{Nc}\descf P\,(B\descf P \intcc x)
+                \geqslant \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}31] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \mu) \mathrel{.}
+                \mathrm{Nc}\descf P\,(B\descf P \intcc x) = \nu +_{\mathrm{c}} 1 +_{\mathrm{c}} \mu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}11] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \mu) \mathrel{.}
+                (B\descf P)\, P_{\nu +_{\mathrm{c}} \mu}\, x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}351{\cdot}352] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \mu) \mathrel{.}
+                (B\descf P)\, (P_{\mu} \mid P_{\nu})\, x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}36] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} x \in \convdom\descf P_{\nu} : \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·48, *120·429; star-117, *117·31; *34·36, Volume I, not in this book -->
+    </p>
+    <p>
+        The following proposition is used in
+        <m>{\ast}122{\cdot}38{\cdot}381</m><!-- XREF: star-122, *122·38, *122·381 -->.
+    </p>
+    <!-- Original: *121·7 -->
+    <p>
+        <md xml:id="star-121-7">
+            {\ast}\mathbf{121{\cdot}7}.\quad \vdash : R \in 1 \to 1 \mathrel{.} aBR \mathrel{.} aR_{\ast}x \mathrel{.} \supset \mathrel{.}
+            \overrightarrow{R}_{\ast}\descf x = R\,(a \intcc x) \mathrel{.} \overrightarrow{R}_{\ast}\descf x \in \mathrm{Cls}\,\mathrm{induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}25 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : yR_{\ast}x
+                \mathrel{.} \supset \mathrel{.} aR_{\ast}y :
+            </mrow>
+            <mrow>
+                [{\ast}4{\cdot}71] &amp; \qquad\qquad \supset : yR_{\ast}x \mathrel{.} \equiv \mathrel{.} aR_{\ast}y \mathrel{.} yR_{\ast}x :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103] &amp; \qquad\qquad \supset : \overrightarrow{R}_{\ast}\descf x = R\,(a \intcc x) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}121{\cdot}45 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·25, *4·71 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·71 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-71">
+                &amp; {\ast}\mathbf{121{\cdot}71}.\quad \vdash :\mathrel{.} R \in 1 \to 1 : x \in s\descf\mathrm{gen}\descf R \mathrel{.} \vee
+                \mathrel{.} (\exists y) \mathrel{.} y \in \overleftrightarrow{R}_{\ast}\descf x \mathrel{.} yR_{\mathrm{po}}y : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{R}_{\ast}\descf x \in \mathrm{Cls}\,\mathrm{induct}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}7 \mathrel{.} {\ast}93{\cdot}36 \mathrel{.} \supset \vdash : R \in 1 \to 1 \mathrel{.}
+                x \in s\descf\mathrm{gen}\descf R \mathrel{.} \supset \mathrel{.} \overrightarrow{R}_{\ast}\descf x \in \mathrm{Cls}\,\mathrm{induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}97{\cdot}55{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} R \in 1 \to 1 : (\exists y) \mathrel{.}
+                y \in \overleftrightarrow{R}_{\ast}\descf x \mathrel{.} yR_{\mathrm{po}}y : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad y \in \overleftrightarrow{R}_{\ast}\descf x \mathrel{.} \supset_y \mathrel{.} yR_{\mathrm{po}}y :
+                x \in \overleftrightarrow{R}_{\ast}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}26] &amp; \qquad\qquad\qquad\qquad \supset : xR_{\mathrm{po}}x :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}381] &amp; \qquad\qquad\qquad\qquad \supset : \overrightarrow{R}_{\ast}\descf x = R\,(x \intcc x) :
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}45] &amp; \qquad\qquad\qquad\qquad \supset : \overrightarrow{R}_{\ast}\descf x \in \mathrm{Cls}\,\mathrm{induct}
+                \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·36, *97·55, *97·111, *10·26 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *121·72 -->
+    <p>
+        <md>
+            <mrow xml:id="star-121-72">
+                &amp; {\ast}\mathbf{121{\cdot}72}.\quad \vdash : R \in 1 \to 1 \mathrel{.} \overrightarrow{R}_{\ast}\descf x \mathrel{\sim\in}
+                \mathrm{Cls}\,\mathrm{induct} \mathrel{.} \supset \mathrel{.} x \in p\descf\convdom\pldescf\mathrm{Pot}\descf R \mathrel{.}
+                R_{\mathrm{po}} \fieldlim \overleftrightarrow{R}_{\ast}\descf x \mathrel{\dot{\subset}} J
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}71 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}93{\cdot}271 \mathrel{.} {\ast}120{\cdot}212
+                \mathrel{.} {\ast}50{\cdot}24]
+            </mrow>
+        </md>
+        <!-- XREF: *93·271, *50·24 (Volume I, not in this book); star-120, *120·212 -->
     </p>
 </chapter>
