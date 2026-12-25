@@ -1,0 +1,17 @@
+entry: star-182
+decisions:
+  - pdf_page: 511
+    where: "*182·17, Dem., first line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page clearly prints a comma after *182·12 (\"*182·12 , *162·22\"); the transcription had silently set it to a dot. The comma misprint is now kept as printed, with a comment."
+  - pdf_page: 512
+    where: "*182·26, Dem., line (1), after *182·24·25"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "Zoomed at the largest size: the mark is a dot of the same weight as the other dots on the line, with no clear tail. Either way it is only a separator and does not change the sense; the dot stands."
+summary: "Two separator findings checked on the scan. The comma after *182·12 on PDF 511 is real and is now kept as printed, with a comment. The mark on PDF 512 reads as a dot, so it is unchanged."
