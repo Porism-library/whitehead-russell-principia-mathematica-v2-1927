@@ -1,0 +1,17 @@
+entry: star-207
+decisions:
+  - pdf_page: 611
+    where: "Summary of *207, the three unnumbered definitions of lt_P, limax_P, limin_P"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: punctuation
+    note: "The page prints 'Df.' with a full stop after each of the three summary definitions. Added \\mathrm{Df}. as other entries of the book write it. The numbered *207·01–·04 were left alone."
+  - pdf_page: 611
+    where: "every \\sim in the entry (e.g. *207·13)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's tilde negation sign (∼∃! in *207·13, zoomed). \\sim is the right reading, and 21 other entries already write it as {\\sim}. It is not a different glyph, and there is no other sign it could be confused with."
+summary: "One real error fixed: the full stop after 'Df' was missing from the three summary definitions on PDF 611. The \\sim check was rejected because the page prints the ordinary negation tilde, which the book writes as \\sim throughout."
