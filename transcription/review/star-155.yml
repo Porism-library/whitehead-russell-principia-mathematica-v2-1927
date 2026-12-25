@@ -1,0 +1,10 @@
+entry: star-155
+decisions:
+  - pdf_page: 371
+    where: "*155·23 and *155·35, the sign ∼∈"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde negation sign before ε (Λ ∼ε N₀R; Λ ∼ε NR^X(Y)), which is Principia's 'is not a member of'. \\mathrel{\\sim\\in} renders it faithfully and is the form used 188 times across the book's other entries; no new rule is needed."
+summary: "The reviewer found nothing. The single automated finding, \\sim in *155·23 and *155·35, was checked on the scan and is the printed ∼ε sign, written the way the rest of the book writes it, so it is rejected. The entry is unchanged."
