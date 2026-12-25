@@ -1088,7 +1088,7 @@
             </mrow>
             <mrow>
                 <!-- The point of *96·3 is blotted into the 3, with a speck above; read as *96·3, cited so above. -->
-                [{\ast}96{\cdot}3] &amp; \supset : u \in \overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf z \cap \convdom\descf R \mathrel{.} \supset_u \mathrel{.}
+                [{\ast}96{\cdot}3] &amp; \supset : u \in \overrightarrow{Q}\descf x \cap \overrightarrow{Q_{\ast}}\descf z \cap \convdom\descf R \mathrel{.} \supset_u \mathrel{.}
                 y \in P_{\ast}\pldescf R\pldescf(\overrightarrow{Q}\descf x \cap \overleftarrow{Q_{\ast}}\descf u) \tag{3}
             </mrow>
             <mrow>
