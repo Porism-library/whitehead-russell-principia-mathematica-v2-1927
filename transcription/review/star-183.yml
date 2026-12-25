@@ -1,0 +1,10 @@
+entry: star-183
+decisions:
+  - pdf_page: 520
+    where: "*183·33 and *183·331 (the summary repeat of *183·33 as well), Z \\sim\\in C\\descf P"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation tilde before the membership epsilon ('Z ∼ε C‘P'), the ordinary sign of negation in Principia; \\sim\\in is the faithful reading and no other glyph is in question. The conventions simply do not list it; a book-wide line for ∼ (negation) as \\sim could be added by a maintainer, but nothing here depends on it."
+summary: "The only finding (the checks' unnamed \\sim) is the printed negation tilde in 'Z ∼ε C‘P' and is already transcribed correctly; the Claude reviewer found nothing. No changes to the entry."
