@@ -1,0 +1,10 @@
+entry: star-120
+decisions:
+  - pdf_page: 238
+    where: "every \\sim in the entry (e.g. *120·491)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation sign, a swung dash (~), as in '⊢ :. ξ ~ε Cls induct' (*120·491) and '~ ∃ !' later; it is no other glyph, and \\sim is its standard transcription. conventions.md simply does not list it; a maintainer may add a line naming ~ (negation) as \\sim, but no change to the entry is needed."
+summary: "The Claude reviewer found nothing; the one worker check (\\sim not named in the conventions) was checked on PDF 238 and rejected: the printed sign is the negation tilde, correctly written \\sim. The transcription is unchanged."

@@ -2,7 +2,1889 @@
 <!-- Original: *122. Progressions -->
 <chapter xml:id="star-122" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Progressions</title>
+    <!-- page 245 (PDF 281) -->
+    <!-- The heading is printed "*122. PROGRESSIONS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-122-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: R_* (ancestral) is R_{\ast}, R_po is R_{\mathrm{po}}; the arrows over R_*, P_*, B are -->
+    <!-- \overleftarrow, \overrightarrow, \overleftrightarrow over the letter with its suffix; B‘R is B\descf R; -->
+    <!-- the converse domain is \convdom; the interval sign with a stroke at both ends (*121) is \intcc; the -->
+    <!-- dotted inclusion of relations is \dot{\subset}; limitation of domain (α↿P) is \upharpoonleft and of -->
+    <!-- converse domain (P↾α) \upharpoonright; the relative product is \mid. -->
+
+    <paragraphs xml:id="star-122-summary">
+        <title>Summary of <m>{\ast}122</m></title>
+        <p>
+            By a <q>progression</q> we mean a series which is like the series of the inductive
+            cardinals in order of magnitude (assuming that all inductive cardinals exist),
+            <em>i.e.</em> a series whose terms can be called
+            <md>
+                1_R,\ 2_R,\ 3_R,\ \ldots\ \nu_R,\ \ldots,
+            </md>
+            where every term of the series is correlated with some inductive cardinal, and
+            every inductive cardinal is correlated with some term of the series. Such
+            series belong to the relation-number (cf. <xref ref="star-152" text="custom"><m>{\ast}152</m></xref>
+            and <m>{\ast}263</m><!-- XREF: *263, Volume III, not in this book -->) which Cantor calls <m>\omega</m>.
+            Their generating relation may be taken to be the transitive relation of earlier
+            and later, or the one-one relation of immediate predecessor to immediate
+            successor. We shall reserve the notation <m>\omega</m> for the <em>transitive</em> generating
+            relations of progressions; for the present, we are concerned with the one-one
+            relations which generate progressions. The class of these relations we shall
+            call <q>Prog.</q>
+        </p>
+        <p>
+            It is not convenient to <em>define</em> a progression as a series which is ordinally
+            similar to that of the inductive cardinals, both because this definition only
+            applies if we assume the axiom of infinity, and because we have in any case
+            to show that (assuming the axiom of infinity) the series of inductive cardinals
+            has certain properties, which can be used to afford a direct definition of progressions.
+            The existence of progressions, however, is only obtainable by means
+            of the axiom of infinity, and is then most easily obtained from the fact that
+            the inductive cardinals form a progression. We shall not consider the existence-theorem
+            until the next number (<xref ref="star-123" text="custom"><m>{\ast}123</m></xref>).
+        </p>
+        <p>
+            From this number onwards convention
+            <xref ref="prefatory-statement-conv-infin" text="custom">Infin T</xref> of the
+            <xref ref="prefatory-statement" text="custom">Prefatory Statement</xref>
+            is used when relevant.
+            <!-- The page sets the T of "Infin T" in italic; written as the prefatory statement writes the name. -->
+        </p>
+        <p>
+            The characteristics of the generating relation <m>R</m> of a progression, which
+            we employ in the definition, are the following:
+        </p>
+        <p>
+            (1) <m>R</m> is a one-one relation;
+        </p>
+        <p>
+            (2) there is a first term, <em>i.e.</em> <m>\mathrm{E}\,!\, B\descf R</m>;
+        </p>
+        <p>
+            (3) the whole field is contained in the posterity of the first term, <em>i.e.</em>
+            <m>C\descf R = \overleftarrow{R_{\ast}}\descf B\descf R</m>. (If this failed, <m>C\descf R</m> would consist of two or more distinct
+            families, of which, since we have <m>\mathrm{E}\,!\, B\descf R</m>, all but one would have to be cyclic
+            families or infinite families with neither beginning nor end.)
+        </p>
+        <p>
+            (4) every term of the field has a successor, <em>i.e.</em> the series is endless.
+            This is secured by <m>\convdom\descf R \subset \mathrm{D}\descf R</m>, or (what is equivalent) <m>C\descf R = \mathrm{D}\descf R</m>.
+        </p>
+        <!-- page 246 (PDF 282) -->
+        <p>
+            These four properties suffice to define the one-one generating relations of
+            progressions. It will be observed that (2), (3) and (4) are all secured by
+            <md>
+                \mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R .
+            </md>
+            This secures <m>\mathrm{E}\,!\, B\descf R</m>, by <m>{\ast}14{\cdot}21</m><!-- XREF: *14·21, Volume I, not in this book -->;
+            it secures <m>\convdom\descf R \subset \mathrm{D}\descf R</m>, by <m>{\ast}37{\cdot}25</m><!-- XREF: *37·25, Volume I, not in this book --> and
+            <m>{\ast}90{\cdot}163</m><!-- XREF: *90·163, Volume I, not in this book -->; hence, by
+            <m>{\ast}33{\cdot}181</m><!-- XREF: *33·181, Volume I, not in this book -->, <m>\mathrm{D}\descf R = C\descf R</m>, and therefore
+            <md>
+                C\descf R = \overleftarrow{R_{\ast}}\descf B\descf R .
+            </md>
+            Hence our definition of progressions is
+            <md>
+                \mathrm{Prog} = (1 \to 1) \cap \hat{R}\, (\mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R) \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            Instead of stating in the definition that <m>R</m> is to be a one-one relation, it
+            is sufficient to put <m>R \in \mathrm{Cls} \to 1 \mathrel{.} R_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>, which, with
+            <m>\mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R</m>, implies
+            <m>R \in 1 \to 1</m>, and may be substituted for <m>R \in 1 \to 1</m> without altering the force of
+            the definition (<xref ref="star-122-17" text="custom"><m>{\ast}122{\cdot}17</m></xref>).
+        </p>
+        <p>
+            In the present number we shall prove, among other propositions, that
+            every existent class contained in a progression has a first term
+            (<xref ref="star-122-23" text="custom"><m>{\ast}122{\cdot}23</m></xref>), <em>i.e.</em>
+            that progressions are well-ordered series; that in a progression <m>R_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>
+            (<xref ref="star-122-16" text="custom"><m>{\ast}122{\cdot}16</m></xref>), which makes the propositions of
+            <xref ref="star-121" text="custom"><m>{\ast}121</m></xref> available; that if <m>\nu</m> is any
+            inductive cardinal other than 0, <m>\nu_R</m> exists (<xref ref="star-122-33" text="custom"><m>{\ast}122{\cdot}33</m></xref>),
+            <em>i.e.</em> the series has a <m>\nu</m>th
+            term; that any class contained in <m>\mathrm{D}\descf R</m> and having a last term is an inductive
+            class (<xref ref="star-122-43" text="custom"><m>{\ast}122{\cdot}43</m></xref>), and that any class contained in
+            <m>\mathrm{D}\descf R</m> and not having a last
+            term is itself the domain of a progression (<xref ref="star-122-45" text="custom"><m>{\ast}122{\cdot}45</m></xref>),
+            so that every class contained in <m>\mathrm{D}\descf R</m> is either inductive or the domain of a progression
+            (<xref ref="star-122-46" text="custom"><m>{\ast}122{\cdot}46</m></xref>);
+            that if <m>P</m> is a many-one, and <m>x</m> a member of its domain, and if the descendants
+            of <m>x</m> have no last term and are none of them descendants of themselves, then
+            <m>P</m> arranges these descendants in a progression (<xref ref="star-122-51" text="custom"><m>{\ast}122{\cdot}51</m></xref>);
+            and that the same holds if <m>P</m> is a one-one and <m>\sim(xPx)</m>
+            (<xref ref="star-122-52" text="custom"><m>{\ast}122{\cdot}52</m></xref>); and that if <m>P \in 1 \to 1</m> and <m>x</m>
+            belongs to one of the generations of <m>P</m>, but not to one of the generations of <m>\breve{P}</m>,
+            then <m>P</m> arranges the whole family of <m>x</m> in a progression
+            (<xref ref="star-122-54" text="custom"><m>{\ast}122{\cdot}54</m></xref>).
+            <!-- "~(xPx)" as printed, without the suffix po that the statement of *122·52 has. -->
+        </p>
+        <p>
+            The following general observations on the families of one-one relations
+            may serve to elucidate the bearing of the propositions of this section.
+        </p>
+        <p>
+            Given any relation <m>P</m>, we call <m>\overleftrightarrow{P_{\ast}}\descf x</m>, <em>i.e.</em>
+            <m>\overrightarrow{P_{\ast}}\descf x \cup \overleftarrow{P_{\ast}}\descf x</m>, the <em>family</em> of <m>x</m>. If
+            <m>P</m> is a one-one, this family may be of four different kinds. (1) It may be a
+            closed series, like the angles of a polygon. This occurs if <m>xP_{\mathrm{po}}x</m>. In this case
+            the family forms an inductive class. (2) It may be an open series with a
+            beginning and an end; this occurs if
+            <md>
+                \sim(xP_{\mathrm{po}}x) \mathrel{.} \mathrm{E}\,!\, \mathrm{min}_P\descf\overleftrightarrow{P_{\ast}}\descf x \mathrel{.}
+                \mathrm{E}\,!\, \mathrm{max}_P\descf\overleftrightarrow{P_{\ast}}\descf x .
+            </md>
+            <!-- A speck after the final full stop of this display. -->
+            In this case also the family forms an inductive class. (3) It may be an
+            <!-- page 247 (PDF 283) -->
+            open series with a beginning and no end, or an end and no beginning. This
+            occurs if
+            <md>
+                <mrow>
+                    &amp;\sim(xP_{\mathrm{po}}x) \mathrel{.} \mathrm{E}\,!\, \mathrm{min}_P\descf\overleftrightarrow{P_{\ast}}\descf x \mathrel{.}
+                    {\sim}\mathrm{E}\,!\, \mathrm{max}_P\descf\overleftrightarrow{P_{\ast}}\descf x ,
+                </mrow>
+                <mrow>
+                    \text{or if}\quad &amp;\sim(xP_{\mathrm{po}}x) \mathrel{.} {\sim}\mathrm{E}\,!\, \mathrm{min}_P\descf\overleftrightarrow{P_{\ast}}\descf x
+                    \mathrel{.} \mathrm{E}\,!\, \mathrm{max}_P\descf\overleftrightarrow{P_{\ast}}\descf x .
+                </mrow>
+            </md>
+            In this case, the series is of the type <m>\omega</m> or <m>\mathrm{Cnv}\pldescf\omega</m>, and is non-inductive and
+            reflexive. (4) The series may be open and have neither beginning nor end.
+            This occurs if
+            <md>
+                \sim(xP_{\mathrm{po}}x) \mathrel{.} {\sim}\mathrm{E}\,!\, \mathrm{min}_P\descf\overleftrightarrow{P_{\ast}}\descf x \mathrel{.}
+                {\sim}\mathrm{E}\,!\, \mathrm{max}_P\descf\overleftrightarrow{P_{\ast}}\descf x .
+            </md>
+            In this case we get a series whose relation-number is the sum (in the sense
+            of <xref ref="star-180" text="custom"><m>{\ast}180</m></xref>) of <m>\mathrm{Cnv}\pldescf\omega</m> and <m>\omega</m>,
+            which again is non-inductive and reflexive. In all
+            four cases, if <m>y</m> and <m>z</m> be any two members of the family of <m>x</m>, the interval
+            between <m>y</m> and <m>z</m> is an inductive class.
+        </p>
+        <p>
+            If <m>x</m> is a member of <m>\overrightarrow{B}\descf P</m>, or if the family of <m>x</m> contains a member of
+            <m>\overrightarrow{B}\descf P</m>,
+            cases (1) and (4) are excluded, since the series has a beginning. In this case
+            the number of predecessors of any term is an inductive number. It will be
+            observed that every family is either wholly contained in <m>s\descf\mathrm{gen}\descf P</m> or wholly
+            contained in <m>p\descf\convdom\pldescf\mathrm{Pot}\descf P</m>; families of kinds (2) and (3) (excluding, in (2),
+            those which have an end but no beginning) are contained in <m>s\descf\mathrm{gen}\descf P</m>, while
+            families of kinds (1) and (4), and those of (2) which have an end but no
+            beginning, are contained in <m>p\descf\convdom\pldescf\mathrm{Pot}\descf P</m>; families containing a member of
+            <m>\overrightarrow{B}\descf P</m> are contained in <m>s\descf\mathrm{gen}\descf P</m>, while all others are contained in
+            <m>p\descf\convdom\pldescf\mathrm{Pot}\descf P</m>.
+            <!-- A speck under the e of "the number of predecessors". -->
+        </p>
+        <p>
+            Thus a one-one relation in general gives rise to a number of wholly
+            disconnected series, some closed, others open and with or without a beginning
+            or an end. The condition that all the series should be open is <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>.
+        </p>
+        <p>
+            The case of a <m>Q</m>-shaped family, considered in <m>{\ast}96</m><!-- XREF: *96, Volume I, not in this book -->, cannot arise when
+            <m>P \in 1 \to 1</m>, for in a <m>Q</m>-shaped family the term at the junction of the tail and
+            the circle has two predecessors, one in the tail and one in the circle, so that
+            the relation in question is not <m>1 \to 1</m>. It follows that, when <m>P \in 1 \to 1</m>, if <m>\alpha</m> is
+            a family containing a member of <m>\overrightarrow{B}\descf P</m>, <m>\alpha \upharpoonleft P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>
+            (cf. <m>{\ast}96{\cdot}23</m><!-- XREF: *96·23, Volume I, not in this book -->).
+        </p>
+        <p>
+            When <m>B\descf P</m> exists, there is only one family which has a beginning. In
+            this case, ignoring the other families (if any), we call the members of the
+            family of <m>B\descf P</m> respectively <m>1_P</m>, <m>2_P</m>, <m>3_P</m>, <m>\ldots</m>. If the family has <m>\nu</m> members,
+            where <m>\nu</m> is an inductive cardinal, its last member will be <m>\nu_P</m>. If on the other
+            hand the number of members of the family is not an inductive cardinal, it
+            must be <m>\aleph_0</m>; in this case, the family forms a progression, whose members are
+            <m>1_P</m>, <m>2_P</m>, <m>3_P</m>, <m>\ldots</m>, <m>\nu_P</m>, <m>\ldots</m>, where <m>\nu_P</m> always exists when <m>\nu</m> is an inductive cardinal.
+        </p>
+        <p>
+            In addition to the propositions already mentioned, the following are
+            important:
+            <!-- A speck over the e of "the" in this sentence. -->
+        </p>
+        <!-- page 248 (PDF 284) -->
+        <p>
+            <md>
+                {\ast}\mathbf{122{\cdot}21}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} x, y \in C\descf R \mathrel{.} \supset :
+                xR_{\mathrm{po}}y \mathrel{.} \vee \mathrel{.} x = y \mathrel{.} \vee \mathrel{.} yR_{\mathrm{po}}x
+            </md>
+            (Cf. note to <xref ref="star-122-21" text="custom"><m>{\ast}122{\cdot}21</m></xref>, below.)
+            <md>
+                <mrow>
+                    {\ast}\mathbf{122{\cdot}34}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} \supset : \nu \in \mathrm{NC\ induct} - \iota\descf 0
+                    \mathrel{.} \equiv \mathrel{.} \mathrm{E}\,!\, \nu_R
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{122{\cdot}341}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R
+                    = \hat{x}\, \{(\exists \nu) \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0 \mathrel{.} x = \nu_R\}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            In virtue of these two propositions, the terms of a progression are
+            <md>
+                1_R,\ 2_R,\ 3_R,\ \ldots\ \nu_R,\ \ldots,
+            </md>
+            where every inductive cardinal occurs. This is the same fact as is usually
+            assumed when the terms are represented as
+            <md>
+                x_1,\ x_2,\ x_3,\ \ldots\ x_{\nu},\ \ldots .
+            </md>
+            <md>
+                <mrow>
+                    {\ast}\mathbf{122{\cdot}35}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0
+                    \mathrel{.} \supset \mathrel{.} \overrightarrow{B}\descf R_{\nu} = R\,(1_R \intcc \nu_R) \mathrel{.}
+                    \overrightarrow{B}\descf R_{\nu} \in \nu
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{122{\cdot}36}.\quad \vdash : \exists \,!\, \mathrm{Prog} \cap t^{11}\descf x \mathrel{.} \supset \mathrel{.}
+                    \mathrm{Infin\ ax}\,(x)
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{122{\cdot}37}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R
+                    \mathrel{\sim\in} \mathrm{Cls\ induct} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\mathrm{D}\descf R
+                    \mathrel{\sim\in} \mathrm{NC\ induct}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{122{\cdot}38}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+                    \overrightarrow{R_{\ast}}\descf x \in \mathrm{Cls\ induct}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> the number of terms up to any given point of a progression is inductive.
+        </p>
+    </paragraphs>
+
+    <!-- A short broken rule separates the summary from the propositions. -->
+    <!-- Original: *122·01 -->
     <p>
-        Not yet transcribed (printed pages 245-259).
+        <md xml:id="star-122-01">
+            {\ast}\mathbf{122{\cdot}01}.\quad \mathrm{Prog} = (1 \to 1) \cap \hat{R}\, (\mathrm{D}\descf R
+            = \overleftarrow{R_{\ast}}\descf B\descf R) \quad \mathrm{Df}
+        </md>
     </p>
+    <!-- Original: *122·1 -->
+    <p>
+        <md xml:id="star-122-1">
+            {\ast}\mathbf{122{\cdot}1}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \equiv \mathrel{.} R \in 1 \to 1 \mathrel{.}
+            \mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R \qquad [({\ast}122{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *122·11 -->
+    <p>
+        <md xml:id="star-122-11">
+            {\ast}\mathbf{122{\cdot}11}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} \equiv : R \in 1 \to 1 \mathrel{.}
+            \mathrm{E}\,!\, B\descf R : x \in \mathrm{D}\descf R \mathrel{.} \equiv_x \mathrel{.} x \in \overleftarrow{R_{\ast}}\descf B\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <!-- The bound letter of this proof is a Latin italic a, unlike the α of *122·12 (compared at 600 dpi). -->
+        <md>
+            <mrow>
+                &amp;\vdash \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} {\ast}14{\cdot}205 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp;\vdash :: R \in \mathrm{Prog} \mathrel{.} \equiv :\mathrel{.} R \in 1 \to 1 : (\exists a) \mathrel{.} a = B\descf R
+                \mathrel{.} \mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf a :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}20{\cdot}43] &amp;\qquad \equiv :\mathrel{.} R \in 1 \to 1 :\mathrel{.} (\exists a) : a = B\descf R : x \in \mathrm{D}\descf R
+                \mathrel{.} \equiv_x \mathrel{.} x \in \overleftarrow{R_{\ast}}\descf a :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}14{\cdot}15] &amp;\qquad \equiv :\mathrel{.} R \in 1 \to 1 :\mathrel{.} (\exists a) : a = B\descf R : x \in \mathrm{D}\descf R
+                \mathrel{.} \equiv_x \mathrel{.} x \in \overleftarrow{R_{\ast}}\descf B\descf R :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}14{\cdot}204] &amp;\qquad \equiv :\mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{E}\,!\, B\descf R : x \in \mathrm{D}\descf R
+                \mathrel{.} \equiv_x \mathrel{.} x \in \overleftarrow{R_{\ast}}\descf B\descf R :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *14·205, *20·43, *14·15, *14·204, Volume I, not in this book -->
+    </p>
+    <p>
+        Observe that, by the conventions as to descriptive symbols, <m>\mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R</m>
+        involves the existence of <m>B\descf R</m>, whereas <m>x \in \mathrm{D}\descf R \mathrel{.} \equiv_x \mathrel{.} x \in
+        \overleftarrow{R_{\ast}}\descf B\descf R</m> does not,
+        since, if <m>B\descf R</m> does not exist, we have <m>(x) \mathrel{.} x \mathrel{\sim\in} \overleftarrow{R_{\ast}}\descf B\descf R</m>, and therefore
+        <m>(x) \mathrel{.} x \mathrel{\sim\in} \mathrm{D}\descf R</m> will satisfy the equivalence, <em>i.e.</em> <m>\dot{\Lambda}</m> will satisfy the equivalence
+        although it has no first term. This is the reason why <m>\mathrm{E}\,!\, B\descf R</m> appears
+        explicitly in <xref ref="star-122-11" text="custom"><m>{\ast}122{\cdot}11</m></xref>, though it was only implicit in
+        <xref ref="star-122-1" text="custom"><m>{\ast}122{\cdot}1</m></xref>.
+    </p>
+    <!-- Original: *122·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-12">
+                &amp;{\ast}\mathbf{122{\cdot}12}.\quad \vdash :: R \in \mathrm{Prog} \mathrel{.} \equiv :\mathrel{.} R \in 1 \to 1 \mathrel{.}
+                \mathrm{E}\,!\, B\descf R :\mathrel{.} x \in \mathrm{D}\descf R \mathrel{.} \equiv_x :
+            </mrow>
+            <mrow>
+                &amp;\qquad\qquad\qquad B\descf R \in \alpha \mathrel{.} \breve{R}\pldescf\alpha \subset \alpha \mathrel{.} \supset_{\alpha} \mathrel{.}
+                x \in \alpha \qquad [{\ast}122{\cdot}11 \mathrel{.} {\ast}90{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *90·1, Volume I, not in this book -->
+    </p>
+    <!-- page 249 (PDF 285) -->
+    <!-- Original: *122·14 -->
+    <p>
+        <md xml:id="star-122-14">
+            {\ast}\mathbf{122{\cdot}14}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+            \overleftarrow{R_{\mathrm{po}}}\descf B\descf R = \convdom\descf R
+        </md>
+        <!-- Faint marks in the right margin beside this line are not the book's. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} {\ast}37{\cdot}25 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \convdom\descf R = \breve{R}\pldescf\overleftarrow{R_{\ast}}\descf B\descf R
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}52] &amp; \qquad\qquad = \overleftarrow{R_{\mathrm{po}}}\descf B\descf R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·25, *91·52, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·141 -->
+    <p>
+        <md xml:id="star-122-141">
+            {\ast}\mathbf{122{\cdot}141}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+            \convdom\descf R \subset \mathrm{D}\descf R \mathrel{.} C\descf R = \mathrm{D}\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} {\ast}37{\cdot}25 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \convdom\descf R = \breve{R}\pldescf\overleftarrow{R_{\ast}}\descf B\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}163] &amp; \qquad\qquad \supset \mathrel{.} \convdom\descf R \subset \overleftarrow{R_{\ast}}\descf B\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}1 \mathrel{.} {\ast}33{\cdot}181] &amp; \qquad\qquad \supset \mathrel{.} \convdom\descf R \subset
+                \mathrm{D}\descf R \mathrel{.} C\descf R = \mathrm{D}\descf R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·25, *90·163, *33·181, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·142 -->
+    <p>
+        <md xml:id="star-122-142">
+            {\ast}\mathbf{122{\cdot}142}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} P \in \mathrm{Pot}\descf R \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf P = \mathrm{D}\descf R \qquad [{\ast}122{\cdot}141 \mathrel{.} {\ast}92{\cdot}14]
+        </md>
+        <!-- XREF: *92·14, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·143 -->
+    <p>
+        <md xml:id="star-122-143">
+            {\ast}\mathbf{122{\cdot}143}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} P \in \mathrm{Pot}\descf R \mathrel{.} \supset \mathrel{.}
+            \convdom\descf P \subset \mathrm{D}\descf P \qquad [{\ast}122{\cdot}142{\cdot}141 \mathrel{.} {\ast}91{\cdot}271]
+        </md>
+        <!-- XREF: *91·271, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·15 -->
+    <p>
+        <md xml:id="star-122-15">
+            {\ast}\mathbf{122{\cdot}15}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+            R = (\overleftarrow{R_{\ast}}\descf B\descf R) \upharpoonleft R
+            = R \upharpoonright (\overleftarrow{R_{\mathrm{po}}}\descf B\descf R)
+            = R \upharpoonright (\overleftarrow{R_{\ast}}\descf B\descf R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} {\ast}35{\cdot}63 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} R = (\overleftarrow{R_{\ast}}\descf B\descf R) \upharpoonleft R
+            </mrow>
+            <mrow>
+                [{\ast}96{\cdot}2] &amp; \qquad\qquad = R \upharpoonright (\overleftarrow{R_{\mathrm{po}}}\descf B\descf R)
+            </mrow>
+            <mrow>
+                [{\ast}96{\cdot}21] &amp; \qquad\qquad = R \upharpoonright (\overleftarrow{R_{\ast}}\descf B\descf R) : \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·63, *96·2, *96·21, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·151 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-151">
+                &amp; {\ast}\mathbf{122{\cdot}151}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+                R_{\ast} = (\overleftarrow{R_{\ast}}\descf B\descf R) \upharpoonleft R_{\ast}
+                = R_{\ast} \upharpoonright (\overleftarrow{R_{\ast}}\descf B\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}35{\cdot}63{\cdot}66 \mathrel{.} {\ast}90{\cdot}14 \mathrel{.} {\ast}122{\cdot}141{\cdot}1]
+            </mrow>
+        </md>
+        <!-- The page shows "*122 151", the point not visible; it is supplied. -->
+        <!-- XREF: *35·63, *35·66, *90·14, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·152 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-152">
+                &amp; {\ast}\mathbf{122{\cdot}152}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+                R_{\mathrm{po}} = (\overleftarrow{R_{\ast}}\descf B\descf R) \upharpoonleft R_{\mathrm{po}}
+                = R_{\mathrm{po}} \upharpoonright (\overleftarrow{R_{\mathrm{po}}}\descf B\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = R_{\mathrm{po}} \upharpoonright (\overleftarrow{R_{\ast}}\descf B\descf R)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}35{\cdot}63{\cdot}66 \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} {\ast}121{\cdot}1{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: *35·63, *35·66, *91·504, Volume I, not in this book; star-121, *121·1, *121·14 -->
+    </p>
+    <!-- Original: *122·16 -->
+    <p>
+        <md xml:id="star-122-16">
+            {\ast}\mathbf{122{\cdot}16}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+            R_{\mathrm{po}} \mathrel{\dot{\subset}} J \qquad [{\ast}96{\cdot}23 \mathrel{.} {\ast}122{\cdot}152]
+        </md>
+        <!-- XREF: *96·23, Volume I, not in this book -->
+    </p>
+    <p>
+        This proposition enables us to apply to progressions all the propositions
+        of <xref ref="star-121" text="custom"><m>{\ast}121</m></xref> in which we have as hypothesis
+        <md>
+            R \in \mathrm{Cls} \to 1 \mathrel{.} R_{\mathrm{po}} \mathrel{\dot{\subset}} J, \text{ or } R \in 1 \to \mathrm{Cls} \mathrel{.}
+            R_{\mathrm{po}} \mathrel{\dot{\subset}} J.
+        </md>
+    </p>
+    <!-- Original: *122·17 -->
+    <p>
+        <md xml:id="star-122-17">
+            {\ast}\mathbf{122{\cdot}17}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \equiv \mathrel{.} R \in \mathrm{Cls} \to 1 \mathrel{.}
+            R_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}63 \mathrel{.} \supset \vdash : \mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R
+                \mathrel{.} \supset \mathrel{.} R = (\overleftarrow{R_{\ast}}\descf B\descf R) \upharpoonleft R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}453 \mathrel{.} \supset \vdash : R \in \mathrm{Cls} \to 1 \mathrel{.}
+                (\overleftarrow{R_{\ast}}\descf B\descf R) \upharpoonleft R_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                (\overleftarrow{R_{\ast}}\descf B\descf R) \upharpoonleft R \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{D}\descf R
+                = \overleftarrow{R_{\ast}}\descf B\descf R \mathrel{.} R \in \mathrm{Cls} \to 1 \mathrel{.} R_{\mathrm{po}} \mathrel{\dot{\subset}} J
+                \mathrel{.} \supset \mathrel{.} R \in \mathrm{Prog} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}122{\cdot}1{\cdot}16 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·63, *96·453, Volume I, not in this book -->
+    </p>
+    <!-- page 250 (PDF 286) -->
+    <p>
+        To illustrate this proposition, consider its application to the inductive
+        cardinals arranged in order of magnitude; <em>i.e.</em> take as a value of <m>R</m> the relation
+        <md>
+            \hat{\mu}\hat{\nu}\, (\mu \in \mathrm{NC\ induct} \mathrel{.} \nu = \mu +_{\mathrm{c}} 1).
+        </md>
+    </p>
+    <p>
+        We then have <m>R \in \mathrm{Cls} \to 1 \mathrel{.} 0 = B\descf R</m>; also
+        <md>
+            \mathrm{NC\ induct} = \mathrm{D}\descf R = \overleftarrow{R_{\ast}}\descf B\descf R.
+        </md>
+    </p>
+    <p>
+        We have also
+        <md>
+            <mrow>
+                &amp; \exists \,!\, \mu +_{\mathrm{c}} 1 \mathrel{.} \mu +_{\mathrm{c}} 1 = \nu +_{\mathrm{c}} 1 \mathrel{.} \supset \mathrel{.}
+                \mu = \nu,
+            </mrow>
+            <mrow>
+                \text{so that}\quad &amp; R \upharpoonright (-\iota\descf\Lambda) \in 1 \to \mathrm{Cls}.
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Again
+        <md>
+            <mrow>
+                &amp; \mu R_{\mathrm{po}} \nu \mathrel{.} \equiv \mathrel{.} (\exists \varpi) \mathrel{.} \varpi \in \mathrm{NC\ induct} - \iota\descf 0
+                \mathrel{.} \nu = \mu +_{\mathrm{c}} \varpi,
+            </mrow>
+            <mrow>
+                \text{whence}\quad &amp; \mu R_{\mathrm{po}} \nu \mathrel{.} \exists \,!\, \mu \mathrel{.} \supset \mathrel{.} \mu \neq \nu,
+            </mrow>
+            <mrow>
+                \textit{i.e.}\quad &amp; (-\iota\descf\Lambda) \upharpoonleft R_{\mathrm{po}} \mathrel{\dot{\subset}} J.
+            </mrow>
+        </md>
+    </p>
+    <p>
+        But we do not get <m>R \in 1 \to \mathrm{Cls}</m> or <m>R_{\mathrm{po}} \mathrel{\dot{\subset}} J</m> unless we have
+        <md>
+            \Lambda \mathrel{\sim\in} \mathrm{NC\ induct},
+        </md>
+        which is the axiom of infinity. If this condition fails, we reach at last an
+        inductive cardinal which <m>= \Lambda</m>, and we have
+        <md>
+            \Lambda = \Lambda +_{\mathrm{c}} 1,
+        </md>
+        so that <m>\Lambda</m> has two immediate predecessors, namely itself and the last existent
+        cardinal. The posterity of 0, in this case, is a <m>Q</m> in which the circle has
+        narrowed to a single term, namely <m>\Lambda</m>.
+    </p>
+    <p>
+        Thus we need the axiom of infinity in order to prove
+        <md>
+            \hat{\mu}\hat{\nu}\, (\mu \in \mathrm{NC\ induct} \mathrel{.} \nu = \mu +_{\mathrm{c}} 1) \in \mathrm{Prog}.
+        </md>
+    </p>
+    <!-- Original: *122·2 -->
+    <p>
+        <md xml:id="star-122-2">
+            {\ast}\mathbf{122{\cdot}2}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} x, y \in C\descf R \mathrel{.} \supset :
+            xR_{\ast}y \mathrel{.} \vee \mathrel{.} yR_{\ast}x \qquad [{\ast}96{\cdot}302 \mathrel{.} {\ast}122{\cdot}1{\cdot}141]
+        </md>
+        <!-- An ink blot after the final x (like a bracket), not a sign; left out. -->
+        <!-- XREF: *96·302, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-21">
+                &amp; {\ast}\mathbf{122{\cdot}21}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} x, y \in C\descf R \mathrel{.} \supset :
+                xR_{\mathrm{po}}y \mathrel{.} \vee \mathrel{.} x = y \mathrel{.} \vee \mathrel{.} yR_{\mathrm{po}}x
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad [{\ast}96{\cdot}303 \mathrel{.} {\ast}122{\cdot}1{\cdot}141]
+            </mrow>
+        </md>
+        <!-- XREF: *96·303, Volume I, not in this book -->
+    </p>
+    <p>
+        This proposition, together with <xref ref="star-122-16" text="custom"><m>{\ast}122{\cdot}16</m></xref> and
+        <m>{\ast}91{\cdot}56</m><!-- XREF: *91·56, Volume I, not in this book -->, shows that if <m>R \in \mathrm{Prog}</m>,
+        <m>R_{\mathrm{po}}</m> has the three properties by which transitive serial relations are defined
+        (cf. <xref ref="star-204" text="custom"><m>{\ast}204</m></xref>),
+        namely it is (1) transitive, (2) contained in diversity, (3) connected,
+        <em>i.e.</em> such that it relates any two distinct members of its field. We shall at a
+        later stage define the ordinal number <m>\omega</m> as the class of such relations as <m>R_{\mathrm{po}}</m>,
+        where <m>R \in \mathrm{Prog}</m>.
+        <!-- A speck over the e of "are defined". -->
+    </p>
+    <!-- Original: *122·22 -->
+    <p>
+        <md xml:id="star-122-22">
+            {\ast}\mathbf{122{\cdot}22}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+            x, y \in \alpha - \breve{R}_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset \mathrel{.} x = y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}21 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : xR_{\mathrm{po}}y \mathrel{.}
+                \vee \mathrel{.} x = y \mathrel{.} \vee \mathrel{.} yR_{\mathrm{po}}x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}105 \mathrel{.} \supset \vdash : x \in \alpha \mathrel{.} xR_{\mathrm{po}}y \mathrel{.} \supset
+                \mathrel{.} y \in \breve{R}_{\mathrm{po}}\pldescf\alpha :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad \supset \vdash : x \in \alpha \mathrel{.} y \mathrel{\sim\in} \breve{R}_{\mathrm{po}}\pldescf\alpha
+                \mathrel{.} \supset \mathrel{.} {\sim}(xR_{\mathrm{po}}y) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} {\sim}(xR_{\mathrm{po}}y) \mathrel{.}
+                {\sim}(yR_{\mathrm{po}}x) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·105, Volume I, not in this book -->
+    </p>
+    <!-- page 251 (PDF 287) -->
+    <!-- Original: *122·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-23">
+                &amp; {\ast}\mathbf{122{\cdot}23}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+                \exists \,!\, \alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{E}\,!\, \mathrm{min}\, (R_{\mathrm{po}})\descf\alpha \mathrel{.}
+                \alpha - \breve{R}_{\mathrm{po}}\pldescf\alpha = \iota\descf\mathrm{min}\, (R_{\mathrm{po}})\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}52 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \exists \,!\, \overrightarrow{\mathrm{min}}\, (R_{\mathrm{po}})\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}93{\cdot}111 \mathrel{.} {\ast}122{\cdot}22 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : x, y \in \overrightarrow{\mathrm{min}}\, (R_{\mathrm{po}})\descf\alpha \mathrel{.} \supset_{x, y} \mathrel{.} x = y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}32{\cdot}4 \mathrel{.} {\ast}93{\cdot}111 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·52, *93·111, *32·4, Volume I, not in this book -->
+    </p>
+    <p>
+        This proposition shows that every existent class contained in a progression
+        has a first term, <em>i.e.</em> that a progression is a well-ordered series
+        (cf. <m>{\ast}250</m><!-- XREF: *250, Volume III, not in this book -->).
+    </p>
+    <!-- Original: *122·231 -->
+    <p>
+        <md xml:id="star-122-231">
+            {\ast}\mathbf{122{\cdot}231}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \breve{R}_{\mathrm{po}}\pldescf\alpha
+            \mathrel{.} \supset \mathrel{.} \alpha = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \subset
+                \convdom\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}93{\cdot}11 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                {\sim}\mathrm{E}\,!\, \overrightarrow{\mathrm{min}}\, (R_{\mathrm{po}})\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}122{\cdot}23{\cdot}141 \mathrel{.} \mathrm{Transp} \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·504, *93·11, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·24 -->
+    <p>
+        <md xml:id="star-122-24">
+            {\ast}\mathbf{122{\cdot}24}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} P \in \mathrm{Pot}\descf R \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf P = \breve{P}_{\ast}\pldescf\overrightarrow{B}\descf P = s\descf\mathrm{gen}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} {\ast}92{\cdot}102 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}42] &amp; \qquad\qquad \supset \mathrel{.} p\descf\convdom\pldescf\mathrm{Pot}\descf P
+                = \breve{P}\pldescf p\descf\convdom\pldescf\mathrm{Pot}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}581] &amp; \qquad\qquad \supset \mathrel{.} p\descf\convdom\pldescf\mathrm{Pot}\descf P \subset
+                \breve{R}_{\mathrm{po}}\pldescf p\descf\convdom\pldescf\mathrm{Pot}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}231] &amp; \qquad\qquad \supset \mathrel{.} p\descf\convdom\pldescf\mathrm{Pot}\descf P = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}93{\cdot}37{\cdot}36 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} C\descf P = \breve{P}_{\ast}\pldescf\overrightarrow{B}\descf P = s\descf\mathrm{gen}\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}122{\cdot}143 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *92·102, *93·42, *91·581, *93·37, *93·36, Volume I, not in this book -->
+    </p>
+    <p>
+        Except when <m>P = R</m>, <m>\overrightarrow{B}\descf P</m> will not reduce to a single term. In fact, if
+        <m>P = R_{\nu}</m>, <m>\overrightarrow{B}\descf P = R\,(1_R \intcc \nu_R)</m>, <em>i.e.</em>
+        <m>\overrightarrow{B}\descf P</m> consists of the first <m>\nu</m> terms of the progression.
+    </p>
+    <!-- Original: *122·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-25">
+                &amp; {\ast}\mathbf{122{\cdot}25}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} P \in \mathrm{Pot}\descf R \mathrel{.}
+                x \in \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P \in \mathrm{Prog} \mathrel{.}
+                x = B\descf\{(\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} {\ast}92{\cdot}102 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}143 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{P_{\ast}}\descf x \subset \mathrm{D}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}62] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{D}\descf\{(\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P\}
+                = \overleftarrow{P_{\ast}}\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}4 \mathrel{.} {\ast}91{\cdot}52 \mathrel{.} \quad \supset \vdash \mathrel{.}
+                \convdom\descf\{(\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P\} = \overleftarrow{P_{\mathrm{po}}}\descf x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}16 \mathrel{.} {\ast}91{\cdot}6 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} x \mathrel{\sim\in} \overleftarrow{P_{\mathrm{po}}}\descf x \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}542 \mathrel{.} \qquad \supset \vdash : y \in \overleftarrow{P_{\ast}}\descf x \mathrel{.}
+                y \neq x \mathrel{.} \supset \mathrel{.} y \in \overleftarrow{P_{\mathrm{po}}}\descf x \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} x = B\descf\{(\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P\} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} {\ast}96{\cdot}131 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In line (4) a speck beside the full stop after "Hp". -->
+        <!-- XREF: *92·102, *35·62, *37·4, *91·52, *91·6, *91·542, *96·131, Volume I, not in this book -->
+    </p>
+    <!-- page 252 (PDF 288) -->
+    <p>
+        The above proposition shows that what we may call an <q>arithmetical
+        progression</q> in a progression is a progression, <em>i.e.</em> if, starting from any term
+        of a progression, we take every other term, or every third term, or every <m>\nu</m>th
+        term, we still have a progression.
+    </p>
+    <!-- Original: *122·26 -->
+    <p>
+        <md xml:id="star-122-26">
+            {\ast}\mathbf{122{\cdot}26}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset R_{\mathrm{po}}\pldescf\alpha \mathrel{.}
+            \exists \,!\, \alpha \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R = R_{\mathrm{po}}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}1 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                B\descf R \in \alpha \mathrel{.} \supset \mathrel{.} B\descf R \in R_{\mathrm{po}}\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}542 \mathrel{.} {\ast}122{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                B\descf R \mathrel{\sim\in} \alpha \mathrel{.} \supset : y \in \alpha \cap \mathrm{D}\descf R \mathrel{.} \supset_y \mathrel{.}
+                (B\descf R)\, R_{\mathrm{po}}y :
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}504 \mathrel{.} {\ast}37{\cdot}15] &amp; \qquad\qquad \supset : y \in \alpha \mathrel{.} \supset_y \mathrel{.}
+                (B\descf R)\, R_{\mathrm{po}}y :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}55 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad \supset : (\exists y) \mathrel{.} y \in \alpha \mathrel{.}
+                (B\descf R)\, R_{\mathrm{po}}y :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad \supset : B\descf R \in R_{\mathrm{po}}\pldescf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                B\descf R \in R_{\mathrm{po}}\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}92{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                x \in R_{\mathrm{po}}\pldescf\alpha \mathrel{.} xRy \mathrel{.} \supset \mathrel{.} y \in R_{\ast}\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}545] &amp; \qquad\qquad \supset \mathrel{.} y \in \alpha \cup R_{\mathrm{po}}\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad \supset \mathrel{.} y \in R_{\mathrm{po}}\pldescf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}90{\cdot}112 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : (B\descf R)\, R_{\ast}y \mathrel{.} \supset \mathrel{.} y \in R_{\mathrm{po}}\pldescf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *22·1, *91·542, *91·504, *37·15, *10·55, *37·1, *92·111, *91·545, *90·112, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition shows that if an existent class contained in a
+        progression has no maximum, then any assigned member of the progression
+        is succeeded by members of the class.
+    </p>
+    <p>
+        The following proposition states that if <m>\alpha</m> has members belonging to a
+        progression, and there are members of the progression which do not precede
+        any member of <m>\alpha</m>, then there is in the progression a last member of <m>\alpha</m>.
+    </p>
+    <!-- Original: *122·27 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-27">
+                &amp; {\ast}\mathbf{122{\cdot}27}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \exists \,!\, \mathrm{D}\descf R
+                - R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \exists \,!\, \alpha \cap \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{E}\,!\, \mathrm{max}\, (R_{\mathrm{po}})\descf\alpha \mathrel{.}
+                \exists \,!\, \alpha \cap \mathrm{D}\descf R - R_{\mathrm{po}}\pldescf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}26 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}37{\cdot}265 \mathrel{.} \quad \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \exists \,!\, \alpha \cap C\descf R - R_{\mathrm{po}}\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}21 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} x, y \in \alpha \cap
+                C\descf R - R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset \mathrel{.} x = y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}93{\cdot}115 \mathrel{.} {\ast}122{\cdot}141 \mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the last line the point after "*122·141" is printed low, like a comma; read as the usual dot. -->
+        <!-- XREF: *37·265, *93·115, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·28 -->
+    <p>
+        <md xml:id="star-122-28">
+            {\ast}\mathbf{122{\cdot}28}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \overrightarrow{R_{\ast}}\descf x \mathrel{.}
+            \exists \,!\, \alpha \mathrel{.} \supset \mathrel{.} \mathrm{E}\,!\, \mathrm{max}\, (R_{\mathrm{po}})\descf\alpha \mathrel{.}
+            \exists \,!\, \alpha \cap \mathrm{D}\descf R - R_{\mathrm{po}}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}13 \mathrel{.} {\ast}122{\cdot}141 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \alpha \subset \mathrm{D}\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}14 \mathrel{.} {\ast}122{\cdot}141 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} x \in \mathrm{D}\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}161 \mathrel{.} {\ast}122{\cdot}16] &amp; \qquad\qquad \supset \mathrel{.} \breve{R}\descf x \mathrel{\sim\in}
+                R_{\mathrm{po}}\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} \exists \,!\, \mathrm{D}\descf R - R_{\mathrm{po}}\pldescf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}122{\cdot}27 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *90·13, *90·14, *71·161, Volume I, not in this book -->
+    </p>
+    <!-- page 253 (PDF 289) -->
+    <!-- Original: *122·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-3">
+                &amp; {\ast}\mathbf{122{\cdot}3}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R
+                = \hat{x}\, \{(\exists \nu) \mathrel{.} \nu \in \mathrm{NC\ induct} \mathrel{.} (B\descf R)\, R_{\nu}x\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}52 \mathrel{.} {\ast}122{\cdot}1{\cdot}16]
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·52 -->
+    </p>
+    <!-- Original: *122·31 -->
+    <p>
+        <md xml:id="star-122-31">
+            {\ast}\mathbf{122{\cdot}31}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0 \mathrel{.}
+            \supset \mathrel{.} \convdom\descf R_{\nu} = \hat{y}\, \{\mathrm{Nc}\descf R\,(B\descf R \intcc y) > \nu\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}429 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mathrm{Nc}\descf R\,(B\descf R \intcc y) > \nu \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf R\,(B\descf R \intcc y)
+                \geqslant \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}31] &amp; \qquad \equiv \mathrel{.} (\exists \mu) \mathrel{.} \mu \in \mathrm{NC} \mathrel{.}
+                \mathrm{Nc}\descf R\,(B\descf R \intcc y) = \mu +_{\mathrm{c}} \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \nu +_{\mathrm{c}} 1, \mu +_{\mathrm{c}} \nu +_{\mathrm{c}} 1
+                \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}45 \mathrel{.} {\ast}120{\cdot}452 \mathrel{.} {\ast}110{\cdot}4] &amp; \qquad \equiv \mathrel{.}
+                (\exists \mu) \mathrel{.} \mu \in \mathrm{NC\ induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{Nc}\descf R\,(B\descf R \intcc y) = \mu +_{\mathrm{c}} \nu +_{\mathrm{c}} 1 \mathrel{.}
+                \mu +_{\mathrm{c}} \nu +_{\mathrm{c}} 1 \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}11{\cdot}35 \mathrel{.} {\ast}110{\cdot}43 \mathrel{.} {\ast}100{\cdot}3] &amp; \qquad \equiv \mathrel{.}
+                (\exists \mu) \mathrel{.} \mu \in \mathrm{NC\ induct} \mathrel{.} (B\descf R)\, R_{\mu} \mid R_{\nu}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}1] &amp; \qquad \equiv \mathrel{.} (\exists \mu, x) \mathrel{.} \mu \in \mathrm{NC\ induct} \mathrel{.}
+                (B\descf R)\, R_{\mu}x \mathrel{.} xR_{\nu}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}3] &amp; \qquad \equiv \mathrel{.} (\exists x) \mathrel{.} x \in \mathrm{D}\descf R \mathrel{.} xR_{\nu}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}323] &amp; \qquad \equiv \mathrel{.} (\exists x) \mathrel{.} xR_{\nu}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}131] &amp; \qquad \equiv \mathrel{.} y \in \convdom\descf R_{\nu} :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·429, *120·452; star-117, *117·31; star-121, *121·45, *121·11, *121·35, *121·323; star-110, *110·4, *110·43; star-100, *100·3; *34·1, *33·131, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-32">
+                &amp; {\ast}\mathbf{122{\cdot}32}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \overrightarrow{B}\descf R_{\nu} = \mathrm{D}\descf R \cap \hat{x}\,
+                \{\mathrm{Nc}\descf R\,(B\descf R \intcc x) \leqslant \nu\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}142 \mathrel{.} {\ast}121{\cdot}501 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{D}\descf R_{\nu} = \mathrm{D}\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}31 \mathrel{.} {\ast}120{\cdot}442 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} -\convdom\descf R_{\nu} = \hat{x}\, \{\mathrm{Nc}\descf R\,(B\descf R \intcc x) \leqslant \nu\} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}93{\cdot}101 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·501; star-120, *120·442; *93·101, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·33 -->
+    <p>
+        <md xml:id="star-122-33">
+            {\ast}\mathbf{122{\cdot}33}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0 \mathrel{.}
+            \supset \mathrel{.} \mathrm{E}\,!\, \nu_R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}601 \mathrel{.} {\ast}122{\cdot}11 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{E}\,!\, 1_R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}634{\cdot}637 \mathrel{.} {\ast}122{\cdot}141 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \mathrm{E}\,!\, \nu_R \mathrel{.} \supset \mathrel{.} \mathrm{E}\,!\, (\nu +_{\mathrm{c}} 1)_R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}120{\cdot}473 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·601, *121·634, *121·637; star-120, *120·473 -->
+    </p>
+    <!-- Original: *122·34 -->
+    <p>
+        <md xml:id="star-122-34">
+            {\ast}\mathbf{122{\cdot}34}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} \supset : \nu \in \mathrm{NC\ induct} - \iota\descf 0
+            \mathrel{.} \equiv \mathrel{.} \mathrm{E}\,!\, \nu_R \qquad [{\ast}122{\cdot}33 \mathrel{.} {\ast}121{\cdot}635]
+        </md>
+        <!-- XREF: star-121, *121·635 -->
+    </p>
+    <!-- Original: *122·341 -->
+    <p>
+        <md xml:id="star-122-341">
+            {\ast}\mathbf{122{\cdot}341}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R
+            = \hat{x}\, \{(\exists \nu) \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0 \mathrel{.} x = \nu_R\}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}3{\cdot}34 \mathrel{.} {\ast}121{\cdot}638 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R = \hat{x}\, \{(\exists \nu) \mathrel{.}
+                \nu \in \mathrm{NC\ induct} \mathrel{.} x = (\nu +_{\mathrm{c}} 1)_R\}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}471] &amp; \qquad\qquad = \hat{x}\, \{(\exists \nu) \mathrel{.} \nu \in \mathrm{NC\ induct}
+                - \iota\descf 0 \mathrel{.} x = \nu_R\} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·638; star-120, *120·471 -->
+    </p>
+    <p>
+        In virtue of <m>{\ast}122{\cdot}34{\cdot}341</m>, all the terms of a progression occur in the series
+        <m>1_R, 2_R, \ldots\ \nu_R, \ldots</m>, and every inductive cardinal except 0 is used in forming
+        this series.
+        <!-- *122·34·341 are star-122-34 and star-122-341 above; a printed pair of numbers cannot be one link. -->
+    </p>
+    <!-- page 254 (PDF 290) -->
+    <!-- Original: *122·35 -->
+    <p>
+        <md xml:id="star-122-35">
+            {\ast}\mathbf{122{\cdot}35}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0 \mathrel{.}
+            \supset \mathrel{.} \overrightarrow{B}\descf R_{\nu} = R\,(1_R \intcc \nu_R) \mathrel{.} \overrightarrow{B}\descf R_{\nu} \in \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}63 \mathrel{.} {\ast}122{\cdot}33 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Nc}\descf R\,(B\descf R \intcc \nu_R) = \nu \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}32] &amp; \qquad \supset \mathrel{.} \overrightarrow{B}\descf R_{\nu} = \mathrm{D}\descf R \cap \hat{x}\,
+                \{\mathrm{Nc}\descf R\,(B\descf R \intcc x) \leqslant \mathrm{Nc}\descf R\,(B\descf R \intcc \nu_R)\}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}481] &amp; \qquad\qquad = \mathrm{D}\descf R \cap \hat{x}\, \{R\,(B\descf R \intcc x)
+                \subset R\,(B\descf R \intcc \nu_R)\}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}1 \mathrel{.} {\ast}121{\cdot}103] &amp; \qquad\qquad = \hat{x}\, \{(B\descf R)\, R_{\ast}x :
+                yR_{\ast}x \mathrel{.} \supset_y \mathrel{.} yR_{\ast}\nu_R\}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}17{\cdot}13 \mathrel{.} {\ast}10{\cdot}1] &amp; \qquad\qquad = \hat{x}\, \{(B\descf R)\, R_{\ast}x \mathrel{.}
+                xR_{\ast}\nu_R\}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}103] &amp; \qquad\qquad = R\,(B\descf R \intcc \nu_R) \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}601 \mathrel{.} {\ast}122{\cdot}11] &amp; \qquad\qquad = R\,(1_R \intcc \nu_R) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·63, *121·481, *121·103, *121·601; *90·17, *90·13, *10·1, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·36 -->
+    <p>
+        <md xml:id="star-122-36">
+            {\ast}\mathbf{122{\cdot}36}.\quad \vdash : \exists \,!\, \mathrm{Prog} \cap t^{11}\descf x \mathrel{.} \supset \mathrel{.}
+            \mathrm{Infin\ ax}\,(x)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}35 \mathrel{.} \qquad \supset \vdash : R \in \mathrm{Prog} \cap t^{11}\descf x \mathrel{.}
+                \nu \in \mathrm{NC\ induct} - \iota\descf 0 \mathrel{.} \supset \mathrel{.} \exists \,!\, \nu\,(x) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}101{\cdot}12 \mathrel{.} \supset \vdash :\mathrel{.} R \in \mathrm{Prog} \cap
+                t^{11}\descf x \mathrel{.} \supset : \nu \in \mathrm{NC\ induct} \mathrel{.} \supset_{\nu} \mathrel{.} \exists \,!\, \nu\,(x) :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}301] &amp; \qquad\qquad \supset : \mathrm{Infin\ ax}\,(x) :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-101, *101·12; star-120, *120·301 -->
+    </p>
+    <!-- Original: *122·37 -->
+    <p>
+        <md xml:id="star-122-37">
+            {\ast}\mathbf{122{\cdot}37}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R
+            \mathrel{\sim\in} \mathrm{Cls\ induct} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\mathrm{D}\descf R \mathrel{\sim\in} \mathrm{NC\ induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}35 \mathrel{.} \supset \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} \supset :
+                \nu \in \mathrm{NC\ induct} \mathrel{.} \supset_{\nu} \mathrel{.} \exists \,!\, \mathrm{Cl}\descf\mathrm{D}\descf R \cap
+                (\nu +_{\mathrm{c}} 1) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}22{\cdot}107] &amp; \qquad\qquad\qquad \supset_{\nu} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\mathrm{D}\descf R
+                \geqslant \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}429] &amp; \qquad\qquad\qquad \supset_{\nu} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\mathrm{D}\descf R > \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}42] &amp; \qquad\qquad\qquad \supset_{\nu} \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\mathrm{D}\descf R \neq \nu :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}196] &amp; \qquad \supset : \mathrm{N}_0\mathrm{c}\descf\mathrm{D}\descf R \mathrel{\sim\in} \mathrm{NC\ induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}120{\cdot}21 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-117, *117·22, *117·107, *117·42; star-120, *120·429, *120·21; *13·196, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·38 -->
+    <p>
+        <md xml:id="star-122-38">
+            {\ast}\mathbf{122{\cdot}38}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.} \overrightarrow{R_{\ast}}\descf x \in
+            \mathrm{Cls\ induct} \qquad [{\ast}121{\cdot}7 \mathrel{.} {\ast}90{\cdot}13 \mathrel{.} {\ast}120{\cdot}212]
+        </md>
+        <!-- XREF: star-121, *121·7; *90·13, Volume I, not in this book; star-120, *120·212 -->
+    </p>
+    <!-- Original: *122·381 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-381">
+                &amp; {\ast}\mathbf{122{\cdot}381}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \nu \in \mathrm{NC\ induct} - \iota\descf 0
+                \mathrel{.} \supset \mathrel{.} \overrightarrow{R_{\ast}}\descf\nu_R = R\,(1_R \intcc \nu_R) \mathrel{.}
+                \overrightarrow{R_{\ast}}\descf\nu_R \in \nu
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}121{\cdot}7 \mathrel{.} {\ast}122{\cdot}35]
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·7 -->
+    </p>
+    <p>
+        The following series of propositions are concerned in proving that any
+        class contained in a progression is inductive if it has a last term, and is a
+        progression if it has no last term. In the latter case, it is supposed arranged
+        in the same order as it had in the original progression. A certain complication
+        is necessary in order to define its one-one generating relation. If <m>R</m> is the
+        generating relation of the original progression, we proceed first to <m>R_{\mathrm{po}}</m>, then
+        to <m>R_{\mathrm{po}} \fieldlim \alpha</m>, where <m>\alpha</m> is the class in question; this gives us a transitive generating
+        relation for <m>\alpha</m>. Calling this relation <m>P</m>, we then proceed to <m>P \mathbin{\dot{-}} P^2</m>, <em>i.e.</em> the
+        relation of consecutive members of the series generated by <m>P</m>. This relation
+        turns out to be one-one, and to arrange <m>\alpha</m> in a progression; hence our proposition
+        is proved. The reason for the necessity of this detour is that consecutive
+        members of <m>\alpha</m> may not be consecutive members of the original progression.
+        <!-- A speck over the s of "members" in "consecutive members of the series". -->
+    </p>
+    <!-- page 255 (PDF 291) -->
+    <!-- Original: *122·41 -->
+    <p>
+        <md xml:id="star-122-41">
+            {\ast}\mathbf{122{\cdot}41}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+            y \in \alpha - R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \subset R\,(B\descf R \intcc y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} {\ast}10{\cdot}51 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : z \in \alpha \mathrel{.} \supset_z \mathrel{.} {\sim}(yR_{\mathrm{po}}z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}21] &amp; \qquad\qquad\qquad \supset_z \mathrel{.} zR_{\ast}y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                z \in \alpha \mathrel{.} \supset_z \mathrel{.} (B\descf R)\, R_{\ast}z \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}121{\cdot}103 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·1, *10·51, Volume I, not in this book; star-121, *121·103 -->
+    </p>
+    <!-- Original: *122·42 -->
+    <p>
+        <md xml:id="star-122-42">
+            {\ast}\mathbf{122{\cdot}42}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset R\,(B\descf R \intcc y) \mathrel{.}
+            y \in \alpha \mathrel{.} \supset \mathrel{.} y = \mathrm{max}_R\descf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}103 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                z \in \alpha \mathrel{.} \supset_z \mathrel{.} zR_{\ast}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}574 \mathrel{.} {\ast}122{\cdot}16] &amp; \qquad\qquad\qquad \supset_z \mathrel{.} {\sim}(yR_{\mathrm{po}}z) :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1 \mathrel{.} {\ast}10{\cdot}51] &amp; \qquad \supset : y \mathrel{\sim\in} R_{\mathrm{po}}\pldescf\alpha : \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}96{\cdot}303] &amp; \qquad \supset : z \in \alpha - R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset_z \mathrel{.}
+                z = y \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}93{\cdot}115 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·103; *91·574, *37·1, *10·51, *96·303, *93·115, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-43">
+                &amp; {\ast}\mathbf{122{\cdot}43}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+                \exists \,!\, \alpha - R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \in \mathrm{Cls\ induct}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}122{\cdot}41 \mathrel{.} {\ast}121{\cdot}45 \mathrel{.} {\ast}120{\cdot}481]
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·45; star-120, *120·481 -->
+    </p>
+    <p>
+        Thus every class which is contained in a progression and has a last term
+        is inductive. We have next to prove
+        <md>
+            R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.} \exists \,!\, \alpha \mathrel{.}
+            {\sim}\exists \,!\, \alpha - R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \in \mathrm{D}\pldescf\mathrm{Prog}.
+        </md>
+        This is effected in the following propositions.
+    </p>
+    <!-- Original: *122·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-44">
+                &amp; {\ast}\mathbf{122{\cdot}44}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset R_{\mathrm{po}}\pldescf\alpha \mathrel{.}
+                \exists \,!\, \alpha \mathrel{.} P = R_{\mathrm{po}} \fieldlim \alpha \mathrel{.} Q = P \mathbin{\dot{-}} P^2 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Q \in 1 \to 1 \mathrel{.}
+                Q \mathrel{\dot{\subset}} R_{\mathrm{po}}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Note.</em> The hypothesis here exceeds what is necessary for the conclusion,
+        but is the hypothesis required for <xref ref="star-122-45" text="custom"><m>{\ast}122{\cdot}45</m></xref>, for which the present and the
+        following propositions are lemmas.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}23{\cdot}43 \mathrel{.} {\ast}35{\cdot}442 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                Q \mathrel{\dot{\subset}} R_{\mathrm{po}} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}36{\cdot}13 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                x, y, z \in \alpha \mathrel{.} xR_{\mathrm{po}}y \mathrel{.} yR_{\mathrm{po}}z \mathrel{.} \supset \mathrel{.} xP^2z :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad\qquad \supset : x, y, z \in \alpha \mathrel{.} xR_{\mathrm{po}}y \mathrel{.} {\sim}(xP^2z)
+                \mathrel{.} \supset \mathrel{.} {\sim}(yR_{\mathrm{po}}z) :
+            </mrow>
+            <mrow>
+                [{\ast}36{\cdot}13] &amp; \qquad\qquad \supset : xPy \mathrel{.} {\sim}(xP^2z) \mathrel{.} \supset \mathrel{.}
+                {\sim}(yR_{\mathrm{po}}z) :
+            </mrow>
+            <mrow>
+                [{\ast}3{\cdot}47] &amp; \qquad\qquad \supset : xQy \mathrel{.} xQz \mathrel{.} \supset \mathrel{.} {\sim}(yR_{\mathrm{po}}z) \mathrel{.}
+                {\sim}(zR_{\mathrm{po}}y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}21 \mathrel{.} (1)] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} y = z \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : xQz \mathrel{.} yQz \mathrel{.} \supset \mathrel{.} x = y \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck after the first assertion sign of the second line ("⊢′"). -->
+        <!-- XREF: *23·43, *35·442, *36·13, *3·47, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·441 -->
+    <p>
+        <md xml:id="star-122-441">
+            {\ast}\mathbf{122{\cdot}441}.\quad \vdash : \mathrm{Hp}\, {\ast}122{\cdot}44 \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf Q = \alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}41 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf Q
+                \subset \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \in \alpha
+                \mathrel{.} \supset \mathrel{.} (\exists y) \mathrel{.} y \in \alpha \mathrel{.} xR_{\mathrm{po}}y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}36{\cdot}13] &amp; \qquad\qquad\qquad \supset \mathrel{.} \exists \,!\, \overleftarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}23 \mathrel{.} {\ast}93{\cdot}11] &amp; \qquad\qquad\qquad \supset \mathrel{.} \exists \,!\,
+                \overleftarrow{P}\descf x - \breve{R}_{\mathrm{po}}\pldescf\overleftarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}442] &amp; \qquad\qquad\qquad \supset \mathrel{.} \exists \,!\, \overleftarrow{P}\descf x -
+                \breve{P}\pldescf\overleftarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}311 \mathrel{.} {\ast}32{\cdot}31{\cdot}35] &amp; \qquad\qquad\qquad \supset \mathrel{.} \exists \,!\,
+                \overleftarrow{Q}\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}33{\cdot}4 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "[*37 311": the point of the number is not visible; supplied.  After "Q‘x" in line (2) a small raised speck, not transcribed. -->
+        <!-- XREF: *37·41, *37·1, *36·13, *93·11, *35·442, *37·311, *32·31, *32·35, *33·4, Volume I, not in this book -->
+    </p>
+    <!-- page 256 (PDF 292) -->
+    <!-- Original: *122·442 -->
+    <p>
+        <md xml:id="star-122-442">
+            {\ast}\mathbf{122{\cdot}442}.\quad \vdash : \mathrm{Hp}\, {\ast}122{\cdot}44 \mathrel{.} \supset \mathrel{.} P = Q_{\mathrm{po}}
+        </md>
+    </p>
+    <p>
+        In proving <m>P \mathrel{\dot{\subset}} Q_{\mathrm{po}}</m> below, we assume <m>xPz</m> and consider the maximum of
+        <m>\overrightarrow{R_{\mathrm{po}}}\descf z \cap \overleftarrow{Q_{\ast}}\descf x</m>, which is shown to exist and be
+        <m>Q\descf z</m>, whence <m>xQ_{\mathrm{po}}z</m>.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}23{\cdot}43 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                Q \mathrel{\dot{\subset}} P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}56 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                P^2 \mathrel{\dot{\subset}} P :
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad \supset : S \mathrel{\dot{\subset}} P \mathrel{.} \supset \mathrel{.} S \mid Q
+                \mathrel{\dot{\subset}} P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}91{\cdot}171 \mathrel{.} {\ast}41{\cdot}151 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} Q_{\mathrm{po}} \mathrel{\dot{\subset}} P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}36{\cdot}13 \mathrel{.} {\ast}121{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : xP^2z \mathrel{.} \equiv \mathrel{.} x, z \in \alpha \mathrel{.} \exists \,!\, \alpha \cap R\,(x - z) :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp} \mathrel{.} \mathrm{Fact}] &amp; \qquad\qquad \supset : xQz \mathrel{.} \equiv \mathrel{.} x, z \in \alpha
+                \mathrel{.} xR_{\mathrm{po}}z \mathrel{.} \alpha \cap R\,(x - z) = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}441 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} xPz \mathrel{.} \supset :
+                x \in (\overrightarrow{R_{\mathrm{po}}}\descf z \cap \overleftarrow{Q_{\ast}}\descf x) :
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}27] &amp; \qquad \supset : \exists \,!\, \overrightarrow{R_{\mathrm{po}}}\descf z \cap
+                \overleftarrow{Q_{\ast}}\descf x - R_{\mathrm{po}}\pldescf(\overrightarrow{R_{\mathrm{po}}}\descf z \cap
+                \overleftarrow{Q_{\ast}}\descf x) :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}461] &amp; \qquad \supset : (\exists y) \mathrel{.} y \in \overrightarrow{R_{\mathrm{po}}}\descf z \cap
+                \overleftarrow{Q_{\ast}}\descf x \mathrel{.} \overleftarrow{R_{\mathrm{po}}}\descf y \cap \overrightarrow{R_{\mathrm{po}}}\descf z
+                \cap \overleftarrow{Q_{\ast}}\descf x = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}151] &amp; \qquad \supset : (\exists y) \mathrel{.} y \in \overrightarrow{R_{\mathrm{po}}}\descf z \cap
+                \overleftarrow{Q_{\ast}}\descf x \mathrel{.} \overleftarrow{R_{\mathrm{po}}}\descf y \cap \overrightarrow{R_{\mathrm{po}}}\descf z
+                \cap \overleftarrow{Q_{\ast}}\descf y = \Lambda :
+            </mrow>
+            <mrow>
+                [(4)] &amp; \qquad \supset : (\exists y) : y \in \overrightarrow{R_{\mathrm{po}}}\descf z \cap
+                \overleftarrow{Q_{\ast}}\descf x :
+            </mrow>
+            <mrow>
+                &amp; \qquad\quad {\sim}(\exists w) \mathrel{.} w \in \overleftarrow{R_{\mathrm{po}}}\descf y \cap
+                \overrightarrow{R_{\mathrm{po}}}\descf z \mathrel{.} \alpha \cap \overleftarrow{R_{\mathrm{po}}}\descf y \cap
+                \overrightarrow{R_{\mathrm{po}}}\descf w = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}43 \mathrel{.} {\ast}91{\cdot}56] &amp; \qquad \supset : (\exists y) : y \in
+                \overrightarrow{R_{\mathrm{po}}}\descf z \cap \overleftarrow{Q_{\ast}}\descf x :
+            </mrow>
+            <mrow>
+                &amp; \qquad\quad {\sim}(\exists w) \mathrel{.} w \in \alpha \cap \overleftarrow{R_{\mathrm{po}}}\descf y \cap
+                \overrightarrow{R_{\mathrm{po}}}\descf z \mathrel{.} \alpha \cap \overleftarrow{R_{\mathrm{po}}}\descf y \cap
+                \overrightarrow{R_{\mathrm{po}}}\descf z \cap \overrightarrow{R_{\mathrm{po}}}\descf w = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}461] &amp; \qquad \supset : (\exists y) \mathrel{.} y \in \overrightarrow{R_{\mathrm{po}}}\descf z \cap
+                \overleftarrow{Q_{\ast}}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\quad {\sim}\exists \,!\, \alpha \cap \overleftarrow{R_{\mathrm{po}}}\descf y \cap
+                \overrightarrow{R_{\mathrm{po}}}\descf z - \breve{R}_{\mathrm{po}}\pldescf(\alpha \cap
+                \overleftarrow{R_{\mathrm{po}}}\descf y \cap \overrightarrow{R_{\mathrm{po}}}\descf z) :
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}28 \mathrel{.} \mathrm{Transp}] &amp; \qquad \supset : (\exists y) \mathrel{.} y \in
+                \overrightarrow{R_{\mathrm{po}}}\descf z \cap \overleftarrow{Q_{\ast}}\descf x \mathrel{.} \alpha \cap
+                \overleftarrow{R_{\mathrm{po}}}\descf y \cap \overrightarrow{R_{\mathrm{po}}}\descf z = \Lambda :
+            </mrow>
+            <mrow>
+                [(4)] &amp; \qquad \supset : (\exists y) \mathrel{.} y \in \overleftarrow{Q_{\ast}}\descf x \mathrel{.} yQz :
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}52] &amp; \qquad \supset : xQ_{\mathrm{po}}z \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- R(x − z) is the interval of *121 printed with a plain rule between x and z. -->
+        <!-- XREF: *23·43, *91·56, *91·171, *41·151, *36·13, *37·461, *90·151, *22·43, *91·52, Volume I, not in this book; star-121, *121·1 -->
+    </p>
+    <!-- Original: *122·443 -->
+    <p>
+        <md xml:id="star-122-443">
+            {\ast}\mathbf{122{\cdot}443}.\quad \vdash : \mathrm{Hp}\, {\ast}122{\cdot}44 \mathrel{.} \supset \mathrel{.}
+            \mathrm{min}\, (R_{\mathrm{po}})\descf\alpha = B\descf Q \mathrel{.} \convdom\descf Q = \alpha \cap
+            \breve{R}_{\mathrm{po}}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} {\ast}122{\cdot}442 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \convdom\descf Q = \convdom\descf P
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}41] &amp; \qquad\qquad\qquad\qquad\qquad = \alpha \cap \breve{R}_{\mathrm{po}}\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}122{\cdot}441 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{B}\descf Q = \alpha - \breve{R}_{\mathrm{po}}\pldescf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}122{\cdot}23 \mathrel{.} \qquad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *91·504, *37·41, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·444 -->
+    <p>
+        <md xml:id="star-122-444">
+            {\ast}\mathbf{122{\cdot}444}.\quad \vdash : \mathrm{Hp}\, {\ast}122{\cdot}44 \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf Q
+            = \overleftarrow{Q_{\ast}}\descf B\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}443 \mathrel{.} {\ast}14{\cdot}21 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{E}\,!\, B\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}13] &amp; \qquad\qquad\qquad \supset \mathrel{.} \overleftarrow{Q_{\ast}}\descf B\descf Q \subset C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}441{\cdot}443] &amp; \qquad\qquad\qquad \supset \mathrel{.} \overleftarrow{Q_{\ast}}\descf B\descf Q
+                \subset \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}443 \mathrel{.} {\ast}96{\cdot}303 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} x \in \alpha \mathrel{.} x \neq B\descf Q \mathrel{.} \supset \mathrel{.}
+                (B\descf Q)\, R_{\mathrm{po}}x \mathrel{.} B\descf Q, x \in \alpha \mathrel{.}
+            </mrow>
+            <!-- page 257 (PDF 293) -->
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad \supset \mathrel{.} (B\descf Q)\, Px \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}442] &amp; \qquad\qquad\qquad \supset \mathrel{.} (B\descf Q)\, Q_{\mathrm{po}}x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}91{\cdot}54 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x \in \alpha \mathrel{.}
+                \supset \mathrel{.} (B\descf Q)\, Q_{\ast}x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{Q_{\ast}}\descf B\descf Q = \alpha
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}441] &amp; \qquad\qquad\qquad\qquad\qquad = \mathrm{D}\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The proof runs over the page; the comment for page 257 stands inside the display, before its first line there. -->
+        <!-- A faint mark in the left margin beside the line "⊢ . *122·443 . *96·303 . ⊃" (PDF 292) is not the book's. -->
+        <!-- XREF: *14·21, *90·13, *96·303, *91·54, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-45">
+                &amp; {\ast}\mathbf{122{\cdot}45}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset R_{\mathrm{po}}\pldescf\alpha
+                \mathrel{.} \exists \,!\, \alpha \mathrel{.} P = R_{\mathrm{po}} \fieldlim \alpha \mathrel{.} Q = P \mathbin{\dot{-}} P^2
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Q \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf Q = \alpha
+                \qquad [{\ast}122{\cdot}44{\cdot}444{\cdot}441]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        This proposition shows that every series extracted from a progression and
+        having no last term is a progression.
+    </p>
+    <!-- Original: *122·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-46">
+                &amp; {\ast}\mathbf{122{\cdot}46}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+                \supset \mathrel{.} \alpha \in \mathrm{Cls\ induct} \cup \mathrm{D}\pldescf\mathrm{Prog}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}122{\cdot}43{\cdot}45 \mathrel{.} {\ast}120{\cdot}212]
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·212 -->
+    </p>
+    <p>
+        This proposition shows that any number less than the number of terms
+        in a progression is inductive. This result will be developed in the next
+        number (<xref ref="star-123" text="custom"><m>{\ast}123</m></xref>).
+    </p>
+    <!-- Original: *122·47 -->
+    <p>
+        <md xml:id="star-122-47">
+            {\ast}\mathbf{122{\cdot}47}.\quad \vdash :\mathrel{.} R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+            \supset : \alpha \in \mathrm{Cls\ induct} - \iota\descf\Lambda \mathrel{.} \equiv \mathrel{.} \exists \,!\, \alpha
+            - R_{\mathrm{po}}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}45 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists \,!\, \alpha \mathrel{.}
+                {\sim}\exists \,!\, \alpha - R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \in
+                \mathrm{D}\pldescf\mathrm{Prog} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \alpha \mathrel{\sim\in}
+                \mathrm{Cls\ induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}122{\cdot}43 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *122·48 -->
+    <p>
+        <md xml:id="star-122-48">
+            {\ast}\mathbf{122{\cdot}48}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+            \alpha \in \mathrm{Cls\ induct} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R - \alpha \mathrel{\sim\in} \mathrm{Cls\ induct}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}71 \mathrel{.} \supset \vdash : \alpha \subset \mathrm{D}\descf R \mathrel{.}
+                \alpha, \mathrm{D}\descf R - \alpha \in \mathrm{Cls\ induct} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R \in
+                \mathrm{Cls\ induct} :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad \supset \vdash : \alpha \subset \mathrm{D}\descf R \mathrel{.} \alpha \in
+                \mathrm{Cls\ induct} \mathrel{.} \mathrm{D}\descf R \mathrel{\sim\in} \mathrm{Cls\ induct} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{D}\descf R - \alpha \mathrel{\sim\in}
+                \mathrm{Cls\ induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}122{\cdot}37 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·71 -->
+    </p>
+    <!-- Original: *122·49 -->
+    <p>
+        <md>
+            <mrow xml:id="star-122-49">
+                &amp; {\ast}\mathbf{122{\cdot}49}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \alpha \subset \mathrm{D}\descf R \mathrel{.}
+                \alpha \in \mathrm{Cls\ induct} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R - \alpha \in \mathrm{D}\pldescf\mathrm{Prog}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}122{\cdot}46{\cdot}48]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following propositions are concerned with circumstances under which
+        the posterity or the family of a term forms a progression.
+    </p>
+    <!-- Original: *122·51 -->
+    <p>
+        <md xml:id="star-122-51">
+            {\ast}\mathbf{122{\cdot}51}.\quad \vdash : P \in \mathrm{Cls} \to 1 \mathrel{.} I_P\descf x = \Lambda \mathrel{.} x \in
+            \mathrm{D}\descf P \mathrel{.} \overleftarrow{P_{\ast}}\descf x \subset \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.}
+            (\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P \in \mathrm{Prog}
+        </md>
+    </p>
+    <p>
+        Here <m>I_P\descf x</m> has the meaning defined in <m>{\ast}96</m><!-- XREF: *96, Volume I, not in this book -->.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}261 \mathrel{.} {\ast}96{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                Q = (\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad Q \in \mathrm{Cls} \to 1 \mathrel{.} Q_{\mathrm{po}}
+                = (\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P_{\mathrm{po}} \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}96{\cdot}104] &amp; \qquad\qquad\qquad \supset \mathrel{.} Q_{\mathrm{po}} \mathrel{\dot{\subset}} J \tag{2}
+            </mrow>
+            <!-- page 258 (PDF 294) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}61 \mathrel{.} {\ast}37{\cdot}4 \mathrel{.} \quad \supset \vdash : \mathrm{Hp}\,(1)
+                \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf Q = \overleftarrow{P_{\ast}}\descf x \mathrel{.} \convdom\descf Q
+                = \breve{P}\pldescf\overleftarrow{P_{\ast}}\descf x \tag{3}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}52] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \overleftarrow{P_{\mathrm{po}}}\descf x
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \overleftarrow{Q_{\mathrm{po}}}\descf x
+            </mrow>
+            <mrow>
+                [(2) \mathrel{.} {\ast}91{\cdot}542] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \overleftarrow{Q_{\ast}}\descf x - \iota\descf x \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \quad \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.}
+                \supset \mathrel{.} \mathrm{D}\descf Q = \overleftarrow{Q_{\ast}}\descf x \mathrel{.} \convdom\descf Q
+                = \overleftarrow{Q_{\ast}}\descf x - \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}101] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{B}\descf Q = \iota\descf x
+                \mathrel{.} \mathrm{D}\descf Q = \overleftarrow{Q_{\ast}}\descf x \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} Q = (\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P \mathrel{.} \supset \mathrel{.}
+                Q \in \mathrm{Cls} \to 1 \mathrel{.} Q_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.} \mathrm{D}\descf Q
+                = \overleftarrow{Q_{\ast}}\descf B\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}17] &amp; \qquad\qquad\qquad \supset \mathrel{.} Q \in \mathrm{Prog} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The proof runs over the page; the comment for page 258 stands inside the display, before its first line there. -->
+        <!-- XREF: *71·261, *96·13, *96·104, *35·61, *37·4, *91·52, *91·542, *93·101, Volume I, not in this book -->
+    </p>
+    <p>
+        The following proposition (<xref ref="star-122-52" text="custom"><m>{\ast}122{\cdot}52</m></xref>) is used in
+        <m>{\ast}123{\cdot}191</m><!-- XREF: star-123, *123·191 -->, <m>{\ast}261{\cdot}4</m><!-- XREF: *261·4, Volume III, not in this book --> and
+        <m>{\ast}264{\cdot}22</m><!-- XREF: *264·22, Volume III, not in this book -->.
+    </p>
+    <!-- Original: *122·52 -->
+    <p>
+        <md xml:id="star-122-52">
+            {\ast}\mathbf{122{\cdot}52}.\quad \vdash : P \in 1 \to 1 \mathrel{.} x \in \mathrm{D}\descf P \mathrel{.}
+            {\sim}(xP_{\mathrm{po}}x) \mathrel{.} \overleftarrow{P_{\ast}}\descf x \subset \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.}
+            (\overleftarrow{P_{\ast}}\descf x) \upharpoonleft P \in \mathrm{Prog}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}96{\cdot}492 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} I_P\descf x
+                = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}122{\cdot}51 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *96·492, Volume I, not in this book -->
+    </p>
+    <p>
+        The remaining propositions (<m>{\ast}122{\cdot}53{\cdot}54{\cdot}55</m>) are not used in the sequel.
+        <!-- *122·53·54·55 are star-122-53, star-122-54 and star-122-55 below; a printed group of numbers cannot be one link. -->
+    </p>
+    <!-- Original: *122·53 -->
+    <p>
+        <md xml:id="star-122-53">
+            {\ast}\mathbf{122{\cdot}53}.\quad \vdash : P \in 1 \to 1 \mathrel{.} x \in s\descf\mathrm{gen}\descf P \mathrel{.}
+            \overleftarrow{P_{\ast}}\descf x \subset \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.}
+            (\overleftrightarrow{P_{\ast}}\descf x) \upharpoonleft P \in \mathrm{Prog}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}97{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists y) \mathrel{.}
+                yBP \mathrel{.} \overleftrightarrow{P_{\ast}}\descf x = \overleftarrow{P_{\ast}}\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}96{\cdot}23 \mathrel{.} {\ast}93{\cdot}1] &amp; \qquad \supset \mathrel{.} (\exists y) \mathrel{.} y \in \mathrm{D}\descf P
+                \mathrel{.} \overleftrightarrow{P_{\ast}}\descf x = \overleftarrow{P_{\ast}}\descf y \mathrel{.} I_P\descf y = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}97{\cdot}17 \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} \mathrm{Hp}] &amp; \qquad \supset \mathrel{.} (\exists y) \mathrel{.}
+                y \in \mathrm{D}\descf P \mathrel{.} \overleftarrow{P_{\ast}}\descf y \subset \mathrm{D}\descf P \mathrel{.}
+                I_P\descf y = \Lambda \mathrel{.} \overleftrightarrow{P_{\ast}}\descf x = \overleftarrow{P_{\ast}}\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}51] &amp; \qquad \supset \mathrel{.} (\overleftrightarrow{P_{\ast}}\descf x) \upharpoonleft P \in
+                \mathrm{Prog} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *97·21, *96·23, *93·1, *97·17, *91·504, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·54 -->
+    <p>
+        <md xml:id="star-122-54">
+            {\ast}\mathbf{122{\cdot}54}.\quad \vdash : P \in 1 \to 1 \mathrel{.} x \in s\descf\mathrm{gen}\descf P
+            - s\descf\mathrm{gen}\descf\breve{P} \mathrel{.} \supset \mathrel{.} (\overleftrightarrow{P_{\ast}}\descf x)
+            \upharpoonleft P \in \mathrm{Prog}
+        </md>
+        <!-- A speck under the 1 of "1 → 1". -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}93{\cdot}27{\cdot}272 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x \in s\descf\mathrm{gen}\descf P \cap p\descf\convdom\pldescf\mathrm{Pot}\descf\breve{P} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}381] &amp; \qquad\qquad \supset \mathrel{.} x \in s\descf\mathrm{gen}\descf P \mathrel{.}
+                \overleftarrow{P_{\ast}}\descf x \subset \mathrm{D}\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}122{\cdot}53 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·27, *93·272, *93·381, Volume I, not in this book -->
+    </p>
+    <!-- Original: *122·55 -->
+    <p>
+        <md xml:id="star-122-55">
+            {\ast}\mathbf{122{\cdot}55}.\quad \vdash :\mathrel{.} P \in 1 \to 1 \mathrel{.} \supset : x \in s\descf\mathrm{gen}\descf P
+            - s\descf\mathrm{gen}\descf\breve{P} \mathrel{.} \equiv \mathrel{.} (\overleftrightarrow{P_{\ast}}\descf x)
+            \upharpoonleft P \in \mathrm{Prog}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}61 \mathrel{.} \quad \supset \vdash : Q = (\overleftrightarrow{P_{\ast}}\descf x)
+                \upharpoonleft P \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf Q = \overleftrightarrow{P_{\ast}}\descf x \cap
+                \mathrm{D}\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}4 \mathrel{.} \quad \supset \vdash :\mathrel{.} Q = (\overleftrightarrow{P_{\ast}}\descf x)
+                \upharpoonleft P \mathrel{.} \supset : \convdom\descf Q = \breve{P}\pldescf\overleftrightarrow{P_{\ast}}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}97{\cdot}17 \mathrel{.} {\ast}92{\cdot}111 \mathrel{.} {\ast}91{\cdot}54{\cdot}52] &amp; \supset : Q \in 1 \to 1
+                \mathrel{.} \supset \mathrel{.} \convdom\descf Q = \overleftrightarrow{P_{\ast}}\descf x \cap \convdom\descf P \tag{2}
+            </mrow>
+            <!-- page 259 (PDF 295) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(1) \mathrel{.}
+                \supset : \exists \,!\, \overrightarrow{B}\descf Q \mathrel{.} \supset \mathrel{.} \exists \,!\,
+                \overleftrightarrow{P_{\ast}}\descf x - \convdom\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}97{\cdot}17 \mathrel{.} {\ast}91{\cdot}504] &amp; \qquad\qquad\qquad \supset \mathrel{.} \exists \,!\,
+                \overrightarrow{P_{\ast}}\descf x - \convdom\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}38{\cdot}27] &amp; \qquad\qquad\qquad \supset \mathrel{.} x \in s\descf\mathrm{gen}\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}\,(3) \mathrel{.} \supset :
+                \mathrm{D}\descf Q = C\descf Q \mathrel{.} \supset \mathrel{.} \overleftrightarrow{P_{\ast}}\descf x \cap
+                \mathrm{D}\descf P = \overleftrightarrow{P_{\ast}}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}621] &amp; \qquad\qquad\qquad \supset \mathrel{.} \overleftrightarrow{P_{\ast}}\descf x \subset
+                \mathrm{D}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}97{\cdot}13] &amp; \qquad\qquad\qquad \supset \mathrel{.} \overleftarrow{P_{\ast}}\descf x \subset
+                \mathrm{D}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}381{\cdot}275] &amp; \qquad\qquad\qquad \supset \mathrel{.} x \mathrel{\sim\in}
+                s\descf\mathrm{gen}\descf\breve{P} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}122{\cdot}11{\cdot}141{\cdot}54 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The proof runs over the page; the comment for page 259 stands inside the display, before its first line there. -->
+        <!-- XREF: *35·61, *37·4, *97·17, *92·111, *91·54, *91·52, *91·504, *93·38, *93·27, *22·621, *97·13, *93·381, *93·275, Volume I, not in this book -->
+    </p>
+    <!-- The entry ends at the foot of page 259; *123 begins on the next page. -->
 </chapter>
