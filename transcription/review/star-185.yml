@@ -1,10 +1,10 @@
 entry: star-185
 decisions:
   - pdf_page: 526
-    where: "*185·32 and *185·321, the sign before C‘P"
+    where: "*185·32 and *185·321, \"Z ~ε C‘P\""
     reviewers: [checks]
     severity: minor
     verdict: rejected
     cause: already-right
-    note: "The page prints the negation tilde before the membership ε (∼ε, 'is not a member of'); \\mathrel{\\sim\\in} renders exactly that, and it is the form used in every other entry of the book (271 times). conventions.md has no rule for ∼ only because it is unambiguous; a maintainer may add one (∼ → \\sim, ∼ε → \\mathrel{\\sim\\in}) but no change is needed here."
-summary: "The Claude reviewer found no errors. The one automatic check (an unnamed \\sim) is rejected: the page prints ∼ε, which the transcription renders correctly and consistently with the rest of the book. The entry file is unchanged."
+    note: "The page prints the negation tilde before ε (Z ~ε C‘P, 'is not a member of'), the book's ordinary sign of negation; \\mathrel{\\sim\\in} renders it exactly and is how 53 other entries of this volume write it. No new rule is needed."
+summary: "The Claude reviewer found nothing; the one automated check (the \\sim in *185·32 and *185·321) is the printed negation sign ~ε, correctly transcribed, so it was rejected. The transcription is unchanged."
