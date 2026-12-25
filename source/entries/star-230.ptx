@@ -11,7 +11,7 @@
     <!-- Signs: Q with a bar and the suffix cn (the class R Q-bar-cn alpha) is \overline{Q}_{\mathrm{cn}}; -->
     <!-- the relation Q_cn without a bar is \mathrel{Q_{\mathrm{cn}}}; likewise cng.  The arrow over Q_* -->
     <!-- stands over the letter: \overleftarrow{Q}_{\ast}.  The converse-domain-limiting sign is -->
-    <!-- \upharpoonright, the reversed D \convdom, the dotted existence sign \dot{\exists}, and the -->
+    <!-- \upharpoonright, the field-limiting sign (hook at the foot as well) \fieldlim, the reversed D \convdom, the dotted existence sign \dot{\exists}, and the -->
     <!-- inverted commas \descf and \pldescf. -->
 
     <paragraphs xml:id="star-230-summary">
@@ -46,12 +46,12 @@
         <p>
             It is possible to generalize still further the notion of convergence, so as
             to apply to any property which belongs to <m>R</m> when confined to sufficiently
-            late arguments. For this purpose, we have to consider <m>R \upharpoonright \overleftarrow{Q}_{\ast}\descf z</m>, where <m>z</m> is
+            late arguments. For this purpose, we have to consider <m>R \fieldlim \overleftarrow{Q}_{\ast}\descf z</m>, where <m>z</m> is
             to be confined to terms later than or equal to some term <m>y</m>. If, under these
-            circumstances, <m>R \upharpoonright \overleftarrow{Q}_{\ast}\descf z</m> always belongs to the class <m>\lambda</m>, we may say that <m>R</m>
+            circumstances, <m>R \fieldlim \overleftarrow{Q}_{\ast}\descf z</m> always belongs to the class <m>\lambda</m>, we may say that <m>R</m>
             ultimately becomes a <m>\lambda</m>. We may put
             <md>
-                <mrow>R\overline{Q}_{\mathrm{cng}}\lambda &amp;= \hat{y}\,\{y \in C\descf Q \cap \convdom\descf R : y \mathrel{Q_{\ast}} z \mathrel{.} \supset_z \mathrel{.} R \upharpoonright \overleftarrow{Q}_{\ast}\descf z \in \lambda\} \quad \mathrm{Df},</mrow>
+                <mrow>R\overline{Q}_{\mathrm{cng}}\lambda &amp;= \hat{y}\,\{y \in C\descf Q \cap \convdom\descf R : y \mathrel{Q_{\ast}} z \mathrel{.} \supset_z \mathrel{.} R \fieldlim \overleftarrow{Q}_{\ast}\descf z \in \lambda\} \quad \mathrm{Df},</mrow>
                 <mrow>Q_{\mathrm{cng}} &amp;= \hat{R}\,\hat{\lambda}\,(\exists !\, R\overline{Q}_{\mathrm{cng}}\lambda) \quad \mathrm{Df}.</mrow>
             </md>
             This is the general conception of which <m>Q_{\mathrm{cn}}</m> is a particular case; in fact,
@@ -248,32 +248,32 @@
     <!-- Original: *230·16 -->
     <p>
         <md xml:id="star-230-16">
-            {\ast}\mathbf{230{\cdot}16}.\quad \vdash \mathrel{.} R\overline{Q}_{\mathrm{cn}}\alpha = R\,\overline{(Q_{\ast} \upharpoonright \convdom\descf R)}_{\mathrm{cn}}\alpha
+            {\ast}\mathbf{230{\cdot}16}.\quad \vdash \mathrel{.} R\overline{Q}_{\mathrm{cn}}\alpha = R\,\overline{(Q_{\ast} \fieldlim \convdom\descf R)}_{\mathrm{cn}}\alpha
         </md>
     </p>
     <p>
         <em>Dem.</em>
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}230{\cdot}14 \mathrel{.} \supset \vdash : C\descf Q \cap \convdom\descf R = \Lambda \mathrel{.} \supset \mathrel{.} R\overline{Q}_{\mathrm{cn}}\alpha = \Lambda \mathrel{.} R\,\overline{(Q_{\ast} \upharpoonright \convdom\descf R)}_{\mathrm{cn}}\alpha = \Lambda \tag{1}
+                &amp; \vdash \mathrel{.} {\ast}230{\cdot}14 \mathrel{.} \supset \vdash : C\descf Q \cap \convdom\descf R = \Lambda \mathrel{.} \supset \mathrel{.} R\overline{Q}_{\mathrm{cn}}\alpha = \Lambda \mathrel{.} R\,\overline{(Q_{\ast} \fieldlim \convdom\descf R)}_{\mathrm{cn}}\alpha = \Lambda \tag{1}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}90{\cdot}41 \mathrel{.} \quad \supset \vdash : \exists !\, C\descf Q \cap \convdom\descf R \mathrel{.} \supset \mathrel{.} C\descf(Q_{\ast} \upharpoonright \convdom\descf R) = C\descf Q \cap \convdom\descf R \tag{2}
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}41 \mathrel{.} \quad \supset \vdash : \exists !\, C\descf Q \cap \convdom\descf R \mathrel{.} \supset \mathrel{.} C\descf(Q_{\ast} \fieldlim \convdom\descf R) = C\descf Q \cap \convdom\descf R \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}37{\cdot}26 \mathrel{.} \quad \supset \vdash \mathrel{.} R\pldescf\overleftarrow{Q}_{\ast}\descf y = R\pldescf(\overleftarrow{Q}_{\ast}\descf y \cap \convdom\descf R) \tag{3}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}35{\cdot}102 \mathrel{.} \supset \vdash : y \in \convdom\descf R \mathrel{.} \supset \mathrel{.} R\pldescf\overleftarrow{Q}_{\ast}\descf y = R\pldescf\overleftarrow{Q_{\ast} \upharpoonright \convdom\descf R}\descf y \tag{4}
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}35{\cdot}102 \mathrel{.} \supset \vdash : y \in \convdom\descf R \mathrel{.} \supset \mathrel{.} R\pldescf\overleftarrow{Q}_{\ast}\descf y = R\pldescf\overleftarrow{Q_{\ast} \fieldlim \convdom\descf R}\descf y \tag{4}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} {\ast}230{\cdot}1 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash :. \exists !\, C\descf Q \cap \convdom\descf R \mathrel{.} \supset : y \in R\overline{Q}_{\mathrm{cn}}\alpha \mathrel{.} \equiv \mathrel{.} y \in C\descf(Q_{\ast} \upharpoonright \convdom\descf R) \cap \convdom\descf R \mathrel{.} R\pldescf\overleftarrow{Q_{\ast} \upharpoonright \convdom\descf R}\descf y \subset \alpha \mathrel{.}
+                &amp; \vdash :. \exists !\, C\descf Q \cap \convdom\descf R \mathrel{.} \supset : y \in R\overline{Q}_{\mathrm{cn}}\alpha \mathrel{.} \equiv \mathrel{.} y \in C\descf(Q_{\ast} \fieldlim \convdom\descf R) \cap \convdom\descf R \mathrel{.} R\pldescf\overleftarrow{Q_{\ast} \fieldlim \convdom\descf R}\descf y \subset \alpha \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}230{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} y \in R\,\overline{(Q_{\ast} \upharpoonright \convdom\descf R)}_{\mathrm{cn}}\alpha \tag{5}
+                [{\ast}230{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} y \in R\,\overline{(Q_{\ast} \fieldlim \convdom\descf R)}_{\mathrm{cn}}\alpha \tag{5}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -284,7 +284,7 @@
     <!-- Original: *230·161 -->
     <p>
         <md xml:id="star-230-161">
-            {\ast}\mathbf{230{\cdot}161}.\quad \vdash : Q_{\ast} \upharpoonright \convdom\descf R = S_{\ast} \upharpoonright \convdom\descf R \mathrel{.} \supset \mathrel{.} R\overline{Q}_{\mathrm{cn}}\alpha = R\overline{S}_{\mathrm{cn}}\alpha \quad [{\ast}230{\cdot}16]
+            {\ast}\mathbf{230{\cdot}161}.\quad \vdash : Q_{\ast} \fieldlim \convdom\descf R = S_{\ast} \fieldlim \convdom\descf R \mathrel{.} \supset \mathrel{.} R\overline{Q}_{\mathrm{cn}}\alpha = R\overline{S}_{\mathrm{cn}}\alpha \quad [{\ast}230{\cdot}16]
         </md>
     </p>
     <!-- Original: *230·17 -->
