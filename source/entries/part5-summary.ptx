@@ -1,7 +1,145 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part5-summary" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Summary of Part V</title>
-    <p>
-        Not yet transcribed (printed pages 497-499).
+    <!-- page 497 (PDF 533) -->
+    <!-- "A relation": the word "relation" is set in small capitals: typography. -->
+    <p xml:id="part5-summary-p1">
+        A relation is said to be <em>serial</em>, or to generate a series, when it possesses
+        three different properties, namely (1) being contained in diversity, (2) transitiveness,
+        (3) connexity, <em>i.e.</em> the property that the relation or its converse
+        holds between any two different members of its field. Thus <m>P</m> is a serial
+        relation if (1) <m>P \mathrel{\dot{\subset}} J</m>, (2) <m>P^2 \mathrel{\dot{\subset}} P</m>,
+        (3) <m>x, y \in C\descf P \mathrel{.} x \neq y \mathrel{.} \supset_{x,y} : xPy \mathrel{.} \vee \mathrel{.} yPx</m>. The
+        third characteristic, that of connexity, may be written more shortly
+        <md>
+            <mrow>x \in C\descf P \mathrel{.} \supset_x \mathrel{.} \overrightarrow{P}\descf x \cup \iota\descf x \cup \overleftarrow{P}\descf x = C\descf P,</mrow>
+        </md>
+        <!-- "i.e." is set at the left margin, on the line of the following display. -->
+        <em>i.e.</em>
+        <md>
+            <mrow>x \in C\descf P \mathrel{.} \supset_x \mathrel{.} \overleftrightarrow{P}\descf x = C\descf P,</mrow>
+        </md>
+        using the notation of <m>{\ast}97</m><!-- XREF: *97 (Volume I, not in this book) -->; and this, in virtue of
+        <m>{\ast}97{\cdot}23</m><!-- XREF: *97·23 (Volume I, not in this book) -->, is equivalent to
+        <md>
+            <mrow>\overleftrightarrow{P}\pldescf C\descf P \in 0 \cup 1.</mrow>
+        </md>
+    </p>
+    <p xml:id="part5-summary-p2">
+        In virtue of <m>{\ast}50{\cdot}47</m><!-- XREF: *50·47 (Volume I, not in this book) -->, the first two characteristics are equivalent to
+        <md>
+            <mrow>P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda} \mathrel{.} P^2 \mathrel{\dot{\subset}} P.</mrow>
+        </md>
+        When <m>P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda}</m>, we say that <m>P</m> is <q>asymmetrical.</q> Thus serial relations are
+        such as are asymmetrical, transitive, and connected.
+    </p>
+    <p xml:id="part5-summary-p3">
+        It might be thought that a serial relation need not be contained in
+        diversity, since we commonly speak of series in which there are repetitions,
+        <em>i.e.</em> in which an earlier term is identical with a later term. Thus, <em>e.g.</em>
+        <md>
+            <mrow>a,\ b,\ c,\ a,\ e,\ f,\ b,\ g,\ h</mrow>
+        </md>
+        would be called a series of letters, although the letters <m>a</m> and <m>b</m> recur. But in
+        all such cases, there is some means (in the above case, position in space) by
+        which one <em>occurrence</em> of a given term is distinguished from another occurrence,
+        and this will be found to mean that there is some other series (in the above
+        case, the series of positions in a line) free from repetitions, with which our
+        pseudo-series has a one-many correlation. Thus, in the above instance, we
+        have a series of nine positions, which we may call
+        <!-- A speck beside the comma after "4" on PDF 533; read as a comma. -->
+        <md>
+            <mrow>1,\ 2,\ 3,\ 4,\ 5,\ 6,\ 7,\ 8,\ 9,</mrow>
+        </md>
+        which form a true series without repetitions; we have a one-many relation,
+        that of <em>occupying</em> these positions, by means of which we distinguish occurrences
+        of <m>a</m>, the first occurrence being <m>a</m> as the correlate of 1, the second being
+        <m>a</m> as the correlate of 4. All series in which there are repetitions (which we
+        may call pseudo-series) are thus obtained by correlation with true series,
+        <em>i.e.</em> with series in which there is no repetition. That is to say, a pseudo-series
+        has as its generating relation a relation of the form <m>S \rsemi P</m>, where <m>P</m> is a serial
+        relation, and <m>S</m> is a one-many relation whose converse domain contains the
+        field of <m>P</m>. Thus what we may call self-subsistent series must be series without
+        repetitions, <em>i.e.</em> series whose generating relations are contained in diversity.
+    </p>
+    <!-- page 498 (PDF 534) -->
+    <p xml:id="part5-summary-p4">
+        For our purposes, there is no use in distinguishing a series from its
+        generating relation. A series is not a class, since it has a definite order,
+        <!-- A speck after "but" on PDF 534 (OCR "but:"); no mark is printed there. -->
+        while a class has no order, but is capable of many orders (unless it contains
+        only one term or none). The generating relation determines the order, and
+        also the class of terms ordered, since this class is the field of the generating
+        relation. Hence the generating relation completely determines the series,
+        and may, for all mathematical purposes, be taken to <em>be</em> the series.
+    </p>
+    <p xml:id="part5-summary-p5">
+        When <m>P</m> is transitive, we have
+        <md>
+            <mrow>P_{\mathrm{po}} = P \mathrel{.} P_{\ast} = P \mathbin{\dot{\cup}} I \upharpoonright C\descf P.</mrow>
+        </md>
+        Hence all the propositions of Part II, Section E<!-- XREF: Volume I, Part II, Section E, not in this book --> become greatly simplified
+        when applied to series.
+    </p>
+    <p xml:id="part5-summary-p6">
+        Also, since the field of a connected relation consists of a single family, a
+        series has one first term or none, and one last term or none.
+    </p>
+    <p xml:id="part5-summary-p7">
+        In the case of a serial relation <m>P</m>, the relation <m>P_1</m> (defined in
+        <xref ref="star-121-02" text="custom"><m>{\ast}121{\cdot}02</m></xref>)
+        becomes <m>P \mathbin{\dot{-}} P^2</m>, <em>i.e.</em> the relation <q>immediately preceding.</q> In a <em>discrete</em>
+        series, the terms in general immediately precede other terms. A <em>compact</em>
+        series, on the contrary, is defined as one in which there are terms between
+        any two: in such a series, <m>P_1 = \dot{\Lambda}</m>.
+    </p>
+    <p xml:id="part5-summary-p8">
+        It very frequently occurs that we wish to consider the relations of various
+        series which are all contained in some one series; for example, we may wish
+        to consider various series of real numbers, all arranged in order of magnitude.
+        In such a case, if <m>P</m> is the series in which all the others are contained, and
+        <m>\alpha, \beta, \gamma, \ldots</m> are the fields of the contained series, the contained series themselves
+        are <m>P \fieldlim \alpha, P \fieldlim \beta, P \fieldlim \gamma, \ldots</m>. Thus when series are given as contained
+        in a given series, they are completely determined by their fields.
+    </p>
+    <p xml:id="part5-summary-p9">
+        In what follows, <xref ref="part5-section-a" text="custom">Section A</xref> deals with the elementary properties of series,
+        including maximum and minimum points, sequent points and limits.
+    </p>
+    <p xml:id="part5-summary-p10">
+        <xref ref="part5-section-b" text="custom">Section B</xref> will deal with the theory of segments and kindred topics; in
+        this section we shall define <q>Dedekindian</q> series, and shall prove the important
+        proposition that the series of segments of a series is always Dedekindian,
+        <em>i.e.</em> that every class of segments has either a maximum or a limit.
+    </p>
+    <p xml:id="part5-summary-p11">
+        <xref ref="part5-section-c" text="custom">Section C</xref>, which stands outside the main developments of the book, is
+        concerned with convergence and the limits of functions and the definition of
+        a continuous function. Its purpose is to show how these notions can be
+        expressed, and many of their properties established, in a much more general
+        way than is usually done, and without assuming that the arguments or values
+        of the functions concerned are either numerical or numerically measurable.
+    </p>
+    <p xml:id="part5-summary-p12">
+        Section D<!-- XREF: Volume III, Part V, Section D, not in this book --> will deal with <q>well-ordered</q> series, <em>i.e.</em> series in which every
+        class containing members of the field has a first term. The properties of
+        <!-- page 499 (PDF 535) -->
+        well-ordered series are many and important; most of them depend upon the
+        fact that an extended variety of mathematical induction is possible in dealing
+        with well-ordered series. The term <q>ordinal number</q> is confined by usage
+        to the relation-number of a well-ordered series; ordinal numbers will also be
+        considered in our fourth section<!-- XREF: Volume III, Part V, Section D, not in this book -->.
+    </p>
+    <p xml:id="part5-summary-p13">
+        Section E<!-- XREF: Volume III, Part V, Section E, not in this book --> will deal with finite and infinite. We shall show that the
+        distinction between <q>inductive</q> and <q>non-reflexive</q> does not arise in well-ordered
+        series.
+    </p>
+    <p xml:id="part5-summary-p14">
+        Section F<!-- XREF: Volume III, Part V, Section F, not in this book --> will deal with <q>compact</q> series, <em>i.e.</em> series in which there is a
+        term between any two, <em>i.e.</em> in which <m>P^2 = P</m>. In particular we shall consider
+        <q>rational</q> series (<em>i.e.</em> series like the series of rationals in order of magnitude)
+        and continuous series (<em>i.e.</em> series like the series of real numbers in order of
+        magnitude). Our treatment of this subject will follow Cantor closely.
     </p>
 </chapter>
