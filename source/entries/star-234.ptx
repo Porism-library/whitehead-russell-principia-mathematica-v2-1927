@@ -1642,10 +1642,10 @@
                 &amp; {\ast}\mathbf{234{\cdot}33}.\quad \vdash : \mathrm{Hp}\,{\ast}234{\cdot}32 \mathrel{.} P^2 = P \mathrel{.} \exists !\, \mathrm{os}\,(P, Q_{\ast} \fieldlim \alpha)\descf R \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \mathrm{os}\,(P, Q_{\ast} \fieldlim \alpha)\descf R = \iota\descf(P\overline{R}Q)_{\mathrm{lmx}}\descf\alpha = \iota\descf(\breve{P}\overline{R}Q)_{\mathrm{lmx}}\descf\alpha \quad [{\ast}234{\cdot}25]
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \mathrm{os}\,(P, Q_{\ast} \fieldlim \alpha)\descf R = \iota\descf(P\overline{R}Q)_{\mathrm{lmx}}\descf\alpha = \iota\descf(\breve{P}\overline{R}Q)_{\mathrm{lmx}}\descf\alpha \quad [{\ast}234{\cdot}25
             </mrow>
         </md>
-        <!-- The closing bracket of "[*234·25]" is not printed (the line ends "[*234·25"); supplied. -->
+        <!-- The closing bracket of "[*234·25]" is not printed (the line ends "[*234·25"); kept as printed. -->
     </p>
     <!-- Original: *234·331 -->
     <p>
