@@ -2,7 +2,848 @@
 <!-- Original: *154. Relation-numbers of assigned types -->
 <chapter xml:id="star-154" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Relation-numbers of assigned types</title>
+    <!-- page 329 (PDF 365) -->
+    <!-- The heading is printed "*154. RELATION-NUMBERS OF ASSIGNED TYPES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-154-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: "smor" is \mathrm{smor} (\mathrel between relations), and with a bar over it -->
+    <!-- \overline{\mathrm{smor}}; the relational inclusion (a C with a dot inside) is \dot{\subset}, as in -->
+    <!-- star-113; the raised semicolon of S;Q, ι;P, x↓;P (*150) is {;}; the dotted s of *154·33 is \dot{s}; -->
+    <!-- α↑β is \uparrow, x↓y is \downarrow, the limited-domain sign of I↾ is \upharpoonright; the triple -->
+    <!-- inverted comma of C‘‘‘NR is \trdescf.  ι (iota) and t (italic Latin, a type) are told apart on the page. -->
+
+    <paragraphs xml:id="star-154-summary">
+        <title>Summary of <m>{\ast}154</m></title>
+        <p>
+            This number gives propositions analogous to those of <xref ref="star-102" text="custom"><m>{\ast}102</m></xref>. In accordance
+            with our general notations for typical definiteness, <q><m>\mathrm{Nr}\,(P)\descf Q</m></q> means <q>the
+            class of relations like <m>Q</m> and of the same type as <m>P</m>,</q> <q><m>\mathrm{Nr}\,(P_Q)</m></q> means <q>the
+            relation to a relation of the type of <m>Q</m> of the class of relations like it and of the
+            type of <m>P</m>.</q> By a special definition, <q><m>\mathrm{NR}^{Q}\,(P)</m></q> is to mean all typically definite
+            relation-numbers of the form <q><m>\mathrm{Nr}\,(P_Q)\descf R</m>,</q> <em>i.e.</em> all relation-numbers generated
+            by the relation <m>\mathrm{Nr}\,(P_Q)</m>, <em>i.e.</em> the domain of <m>\mathrm{Nr}\,(P_Q)</m>.
+        </p>
+        <p>
+            Existence-theorems in this subject can be proved by means of <xref ref="star-154-14" text="custom"><m>{\ast}154{\cdot}14</m></xref>,
+            which states that relations like <m>Q</m> exist in the type of <m>P</m> when, and only when,
+            classes similar to <m>C\descf Q</m> exist in the type of <m>C\descf P</m>. In virtue of this proposition,
+            the existence-theorems of our present topic are deducible from those for
+            cardinals. In symbols, this proposition is
+            <md>
+                {\ast}\mathbf{154{\cdot}14}.\quad \vdash : \exists !\, \mathrm{Nr}\,(P)\descf Q \mathrel{.} \equiv \mathrel{.}
+                \exists !\, \mathrm{Nc}\,(C\descf P)\descf C\descf Q
+            </md>
+        </p>
+        <p>
+            Hence by <xref ref="star-102-73" text="custom"><m>{\ast}102{\cdot}73</m></xref> we deduce
+            <md>
+                {\ast}\mathbf{154{\cdot}242}.\quad \vdash \mathrel{.} \Lambda \in \mathrm{NR}^{\iota{;}P}(P)
+            </md>
+            <!-- The mark between ι and P in the index is small; read as the raised semicolon, as in -->
+            <!-- *154·242 itself on page 331, whose proof ends in "t‘ι;P" (see notes). -->
+            whence, by <m>{\ast}152{\cdot}72</m><!-- XREF: star-152, *152·72 -->,
+            <md>
+                {\ast}\mathbf{154{\cdot}9}.\quad \vdash \mathrel{.} \mathrm{NC} = C\trdescf\mathrm{NR}
+            </md>
+        </p>
+        <p>
+            The remaining propositions are chiefly analogues of those in <xref ref="star-102" text="custom"><m>{\ast}102</m></xref>. Very
+            few of them are subsequently referred to.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *154·01 -->
     <p>
-        Not yet transcribed (printed pages 329-333).
+        <md xml:id="star-154-01">
+            {\ast}\mathbf{154{\cdot}01}.\quad \mathrm{NR}^{Y}(X) = \mathrm{D}\descf\mathrm{Nr}\,(X_Y) \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *154·1 -->
+    <p>
+        <md xml:id="star-154-1">
+            {\ast}\mathbf{154{\cdot}1}.\quad \vdash : \exists !\, \mathrm{Rl}\descf P \cap \mathrm{Nr}\descf Q \mathrel{.} \supset
+            \mathrel{.} \exists !\, \mathrm{Cl}\descf C\descf P \cap \mathrm{Nc}\descf C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists R) \mathrel{.} R \mathrel{\dot{\subset}} P \mathrel{.} R \mathrel{\mathrm{smor}} Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}18] &amp; \qquad\qquad \supset \mathrel{.} (\exists R) \mathrel{.} R \mathrel{\dot{\subset}} P
+                \mathrel{.} C\descf R \mathrel{\mathrm{sm}} C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}265] &amp; \qquad\qquad \supset \mathrel{.} (\exists R) \mathrel{.} C\descf R \subset C\descf P
+                \mathrel{.} C\descf R \mathrel{\mathrm{sm}} C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} \exists !\, \mathrm{Cl}\descf C\descf P \cap
+                \mathrm{Nc}\descf C\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck stands before "⊃" in the [*33·265] line; not transcribed. -->
+        <!-- XREF: star-152, *152·1; star-151, *151·18; *33·265 (Volume I, not in this book); star-100, *100·1 -->
+    </p>
+    <!-- Original: *154·11 -->
+    <p>
+        <md xml:id="star-154-11">
+            {\ast}\mathbf{154{\cdot}11}.\quad \vdash : \exists !\, \mathrm{Cl}\descf C\descf P \cap \mathrm{Nc}\descf C\descf Q
+            \mathrel{.} \supset \mathrel{.} (\exists R) \mathrel{.} R \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf R \subset C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}1 \mathrel{.} {\ast}73{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.} \mathrm{D}\descf S \subset C\descf P
+                \mathrel{.} \convdom\descf S = C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}1] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists S) \mathrel{.} \mathrm{D}\descf S \subset
+                C\descf P \mathrel{.} S{;}Q \mathrel{\mathrm{smor}} Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}203] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists S) \mathrel{.} C\descf S{;}Q \subset
+                C\descf P \mathrel{.} S{;}Q \mathrel{\mathrm{smor}} Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-100, *100·1; *73·1 (Volume I, not in this book); star-151, *151·1; star-150, *150·203 -->
+    </p>
+    <!-- page 330 (PDF 366) -->
+    <!-- Original: *154·12 -->
+    <p>
+        <md xml:id="star-154-12">
+            {\ast}\mathbf{154{\cdot}12}.\quad \vdash : \exists !\, \mathrm{Rl}\descf(\alpha \uparrow \alpha) \cap \mathrm{Nr}\descf Q
+            \mathrel{.} \equiv \mathrel{.} \exists !\, \mathrm{Cl}\descf\alpha \cap \mathrm{Nc}\descf C\descf Q \mathrel{.} \equiv
+            \mathrel{.} \mathrm{Nc}\descf\alpha \geqslant \mathrm{Nc}\descf C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}1 \mathrel{.} {\ast}35{\cdot}9 \mathrel{.} \supset \vdash : \exists !\,
+                \mathrm{Rl}\descf(\alpha \uparrow \alpha) \cap \mathrm{Nr}\descf Q \mathrel{.} \supset \mathrel{.} \exists !\,
+                \mathrm{Cl}\descf\alpha \cap \mathrm{Nc}\descf C\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}11 \mathrel{.} {\ast}35{\cdot}92 \mathrel{.} \supset \vdash : \exists !\,
+                \mathrm{Cl}\descf\alpha \cap \mathrm{Nc}\descf C\descf Q \mathrel{.} \supset \mathrel{.} \exists !\,
+                \mathrm{Rl}\descf(\alpha \uparrow \alpha) \cap \mathrm{Nr}\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·9, *35·92 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·121 -->
+    <p>
+        <md xml:id="star-154-121">
+            {\ast}\mathbf{154{\cdot}121}.\quad \vdash \mathrel{.} \mathrm{Rl}\descf(t_0\descf C\descf P \uparrow t_0\descf C\descf P)
+            = t\descf P = t_{00}\descf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}64{\cdot}5 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Rl}\descf(t_0\descf C\descf P
+                \uparrow t_0\descf C\descf P) = t\descf(C\descf P \uparrow C\descf P) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}64{\cdot}201 \mathrel{.} \supset \vdash \mathrel{.} t\descf(C\descf P \uparrow
+                C\descf P) = t\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}64{\cdot}54 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *64·5, *64·201, *64·54 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·13 -->
+    <p>
+        <md xml:id="star-154-13">
+            {\ast}\mathbf{154{\cdot}13}.\quad \vdash : \exists !\, t\descf P \cap \mathrm{Nr}\descf Q \mathrel{.} \equiv \mathrel{.}
+            \exists !\, t\descf C\descf P \cap \mathrm{Nc}\descf C\descf Q \mathrel{.} \equiv \mathrel{.}
+            \mathrm{Nc}\descf t_0\descf C\descf P \geqslant \mathrm{Nc}\descf C\descf Q
+        </md>
+        <!-- The middle term is printed "t‘C‘P", without the 0 of "t₀‘C‘P" in the last term (see notes). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}12 \frac{t_0\descf C\descf P}{\alpha} \mathrel{.} {\ast}154{\cdot}121
+                \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \exists !\, t\descf P \cap \mathrm{Nr}\descf Q \mathrel{.} \equiv \mathrel{.} \exists !\,
+                \mathrm{Cl}\descf t_0\descf C\descf P \cap \mathrm{Nc}\descf C\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}63{\cdot}65 \mathrel{.} {\ast}117{\cdot}22 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·65 (Volume I, not in this book); star-117, *117·22 -->
+    </p>
+    <!-- Original: *154·14 -->
+    <p>
+        <md xml:id="star-154-14">
+            {\ast}\mathbf{154{\cdot}14}.\quad \vdash : \exists !\, \mathrm{Nr}\,(P)\descf Q \mathrel{.} \equiv \mathrel{.}
+            \exists !\, \mathrm{Nc}\,(C\descf P)\descf C\descf Q \qquad [{\ast}154{\cdot}13 \mathrel{.} ({\ast}65{\cdot}04)]
+        </md>
+        <!-- XREF: *65·04 (Volume I, not in this book) -->
+    </p>
+    <p>
+        In virtue of <xref ref="star-154-14" text="custom"><m>{\ast}154{\cdot}14</m></xref> and the propositions of
+        <xref ref="star-102" text="custom"><m>{\ast}102</m></xref>, <xref ref="star-103" text="custom"><m>{\ast}103</m></xref>,
+        <xref ref="star-104" text="custom"><m>{\ast}104</m></xref>, <xref ref="star-105" text="custom"><m>{\ast}105</m></xref>,
+        <xref ref="star-106" text="custom"><m>{\ast}106</m></xref>, we see that all homogeneous or ascending relation-numbers exist, while
+        <m>\Lambda</m> is a member of every descending type of relation-numbers. Remembering
+        that the relations concerned must be homogeneous, we see that there are two
+        kinds of steps by which their types may be raised, namely (1) from <m>P</m> to
+        relations of the type of <m>t\descf C\descf P \uparrow t\descf C\descf P</m>, <em>i.e.</em> from <m>P</m> to relations of the type of
+        <m>C\descf P \downarrow C\descf P</m>, or of <m>\iota{;}P</m>; (2) from <m>P</m> to relations of the type of <m>t\descf P \uparrow t\descf P</m>, <em>i.e.</em> from
+        <m>P</m> to relations of the type of <m>P \downarrow P</m>, or of <m>{\downarrow}\,x{;}P</m> if <m>x \in t_0\descf C\descf P</m>. Thus repetitions
+        of the two steps from <m>P</m> to <m>\iota{;}P</m>, and from <m>P</m> to <m>{\downarrow}\,x{;}P</m>, where <m>x \in t_0\descf C\descf P</m>, will
+        enable us, without changing the relation-number, to raise its type indefinitely.
+        It will be observed that, in accordance with our general definitions for
+        relative types, the type of <m>\iota{;}P</m> is <m>t^{11}\descf C\descf P</m>, and the type of <m>{\downarrow}\,x{;}P</m> (where
+        <m>x \in t_0\descf C\descf P</m>) is <m>t^{11}\descf P</m>.
+        <!-- A dot stands above the comma after "P ↓ P"; read as an ordinary comma. -->
+    </p>
+    <!-- Original: *154·2 -->
+    <p>
+        <md xml:id="star-154-2">
+            {\ast}\mathbf{154{\cdot}2}.\quad \vdash \mathrel{.} \mathrm{Nr}\,(X_Y)\descf Q = \hat{P}\,\{P \mathrel{\mathrm{smor}_{(X,Y)}} Q\}
+            \qquad [{\ast}65{\cdot}2 \mathrel{.} ({\ast}152{\cdot}01)]
+        </md>
+        <!-- XREF: *65·2 (Volume I, not in this book); star-152, *152·01 -->
+    </p>
+    <!-- Original: *154·201 -->
+    <p>
+        <md xml:id="star-154-201">
+            {\ast}\mathbf{154{\cdot}201}.\quad \vdash \mathrel{.} \mathrm{Nr}\,(X)\descf Q = \mathrm{Nr}\descf Q \cap t\descf X
+            \qquad [\text{Proof as in } {\ast}102{\cdot}6]
+        </md>
+        <!-- XREF: star-102, *102·6 -->
+    </p>
+    <!-- Original: *154·202 -->
+    <p>
+        <md>
+            <mrow xml:id="star-154-202">
+                &amp; {\ast}\mathbf{154{\cdot}202}.\quad \vdash : P \in \mathrm{Nr}\,(X_Y)\descf Q \mathrel{.} \equiv \mathrel{.}
+                P \in \mathrm{Nr}\,(X)\descf Q \mathrel{.} Q \in t\descf Y \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad P \in \mathrm{Nr}\descf Q \mathrel{.} P \in t\descf X \mathrel{.} Q \in t\descf Y
+                \qquad [{\ast}152{\cdot}2{\cdot}201 \mathrel{.} ({\ast}65{\cdot}1)]
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·2, *152·201; *65·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·203 -->
+    <p>
+        <md xml:id="star-154-203">
+            {\ast}\mathbf{154{\cdot}203}.\quad \vdash : Q \in t\descf Y \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\,(X_Y)\descf Q =
+            \mathrm{Nr}\,(X)\descf Q \qquad [{\ast}154{\cdot}202]
+        </md>
+    </p>
+    <p>
+        When <m>Q</m> belongs to any other type than <m>t\descf Y</m>, <m>\mathrm{Nr}\,(X_Y)\descf Q</m> is meaningless.
+    </p>
+    <!-- Original: *154·21 -->
+    <p>
+        <md xml:id="star-154-21">
+            {\ast}\mathbf{154{\cdot}21}.\quad \vdash \mathrel{.} \mathrm{NR}^{Y}(X) = \hat{\lambda}\,\{(\exists Q) \mathrel{.} \lambda =
+            \mathrm{Nr}\,(X_Y)\descf Q\} \qquad [({\ast}154{\cdot}01)]
+        </md>
+    </p>
+    <!-- page 331 (PDF 367) -->
+    <!-- Original: *154·22 -->
+    <p>
+        <md xml:id="star-154-22">
+            {\ast}\mathbf{154{\cdot}22}.\quad \vdash \mathrel{.} \mathrm{NR}^{Y}(X) = \mathrm{Nr}\,(X)\pldescf t\descf Y =
+            (\cap\, t\descf X)\pldescf\mathrm{Nr}\pldescf t\descf Y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}21{\cdot}202 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \lambda \in \mathrm{NR}^{Y}(X) \mathrel{.} \equiv : (\exists Q) : P \in \lambda \mathrel{.}
+                \equiv_{P} \mathrel{.} P \in \mathrm{Nr}\,(X)\descf Q \mathrel{.} Q \in t\descf Y :
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}108 \mathrel{.} {\ast}4{\cdot}73] &amp; \qquad \equiv : (\exists Q) : Q \in t\descf Y : P \in
+                \lambda \mathrel{.} \equiv_{P} \mathrel{.} P \in \mathrm{Nr}\,(X)\descf Q :
+            </mrow>
+            <mrow>
+                [{\ast}20{\cdot}43] &amp; \qquad \equiv : (\exists Q) \mathrel{.} Q \in t\descf Y \mathrel{.} \lambda =
+                \mathrm{Nr}\,(X)\descf Q :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}6] &amp; \qquad \equiv : \lambda \in \mathrm{Nr}\,(X)\pldescf t\descf Y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}154{\cdot}201 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *63·108, *4·73, *20·43, *37·6 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·23 -->
+    <p>
+        <md xml:id="star-154-23">
+            {\ast}\mathbf{154{\cdot}23}.\quad \vdash : \Lambda \in \mathrm{NR}^{Q}(P) \mathrel{.} \equiv \mathrel{.} \Lambda \in
+            \mathrm{NC}^{C\descf Q}(C\descf P) \mathrel{.} \equiv \mathrel{.} \Lambda \in \mathrm{NC}\,(C\descf P)\pldescf
+            t\descf C\descf Q
+        </md>
+        <!-- The last term is printed "NC (C‘P)“t‘C‘Q", with a capital C; step (1) of the proof has "Nc" (see notes). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}22 \mathrel{.} \supset \vdash : \Lambda \in \mathrm{NR}^{Q}(P) \mathrel{.}
+                \equiv \mathrel{.} \Lambda \in \mathrm{Nr}\,(P)\pldescf t\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}6] &amp; \qquad\qquad\qquad \equiv \mathrel{.} (\exists R) \mathrel{.} R \in t\descf Q \mathrel{.}
+                \Lambda = \mathrm{Nr}\,(P)\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}154{\cdot}14 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad \equiv \mathrel{.} (\exists R) \mathrel{.}
+                R \in t\descf Q \mathrel{.} \Lambda = \mathrm{Nc}\,(C\descf P)\descf C\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}24] &amp; \qquad\qquad\qquad \equiv \mathrel{.} (\exists R) \mathrel{.} C\descf R \in
+                t\descf C\descf Q \mathrel{.} \Lambda = \mathrm{Nc}\,(C\descf P)\descf C\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}942] &amp; \qquad\qquad\qquad \equiv \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \in
+                t\descf C\descf Q \mathrel{.} \Lambda = \mathrm{Nc}\,(C\descf P)\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}6] &amp; \qquad\qquad\qquad \equiv \mathrel{.} \Lambda \in \mathrm{Nc}\,(C\descf P)\pldescf
+                t\descf C\descf Q \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}62] &amp; \qquad\qquad\qquad \equiv \mathrel{.} \Lambda \in \mathrm{NC}^{C\descf Q}(C\descf P)
+                \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A dot stands over the N of "Nc" in the [*154·14.Transp] line, and a speck at the right of the -->
+        <!-- last line; both are read as specks, not as signs. -->
+        <!-- XREF: *37·6, *64·24, *35·942 (Volume I, not in this book); star-102, *102·62 -->
+    </p>
+    <!-- Original: *154·24 -->
+    <p>
+        <md xml:id="star-154-24">
+            {\ast}\mathbf{154{\cdot}24}.\quad \vdash : C\descf Q = t\descf C\descf P \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nr}\,(P)\descf Q = \Lambda \qquad [{\ast}102{\cdot}73 \mathrel{.} {\ast}154{\cdot}14]
+        </md>
+        <!-- XREF: star-102, *102·73 -->
+    </p>
+    <!-- Original: *154·241 -->
+    <p>
+        <md xml:id="star-154-241">
+            {\ast}\mathbf{154{\cdot}241}.\quad \vdash \mathrel{.} \mathrm{Nr}\,(P)\descf I \upharpoonright t\descf C\descf P = \Lambda
+            \qquad [{\ast}154{\cdot}24]
+        </md>
+    </p>
+    <!-- Original: *154·242 -->
+    <p>
+        <md xml:id="star-154-242">
+            {\ast}\mathbf{154{\cdot}242}.\quad \vdash \mathrel{.} \Lambda \in \mathrm{NR}^{\iota{;}P}(P)
+        </md>
+        <!-- The point of the number is not visible ("*154 242"); the index is read as ι;P (see notes). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}91 \mathrel{.} \supset \vdash \mathrel{.} I \upharpoonright t\descf C\descf P
+                \mathrel{\dot{\subset}} t\descf C\descf P \uparrow t\descf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}64] &amp; \qquad\qquad\qquad \mathrel{\dot{\subset}} t_0\descf\iota\pldescf C\descf P \uparrow
+                t_0\descf\iota\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22] &amp; \qquad\qquad\qquad \mathrel{\dot{\subset}} t_0\descf C\descf\iota{;}P \uparrow
+                t_0\descf C\descf\iota{;}P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}154{\cdot}121 \mathrel{.} \supset \vdash \mathrel{.} I \upharpoonright
+                t\descf C\descf P \in t\descf\iota{;}P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}154{\cdot}22{\cdot}241 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *35·91, *63·64 (Volume I, not in this book); star-150, *150·22 -->
+    </p>
+    <!-- Original: *154·25 -->
+    <p>
+        <md xml:id="star-154-25">
+            {\ast}\mathbf{154{\cdot}25}.\quad \vdash : C\descf Q = t_{00}\descf C\descf P \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nr}\,(P)\descf Q = \Lambda \qquad [{\ast}106{\cdot}53 \mathrel{.} {\ast}154{\cdot}14]
+        </md>
+        <!-- The point of "*106·53" is not visible ("*106 53"); read as *106·53, cited again in *154·251. -->
+        <!-- XREF: star-106, *106·53 -->
+    </p>
+    <!-- Original: *154·251 -->
+    <p>
+        <md xml:id="star-154-251">
+            {\ast}\mathbf{154{\cdot}251}.\quad \vdash \mathrel{.} \Lambda \in \mathrm{NR}^{P \downarrow P}(P)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}23 \mathrel{.} \supset \vdash : \Lambda \in \mathrm{NR}^{P \downarrow P}(P)
+                \mathrel{.} \equiv \mathrel{.} \Lambda \in \mathrm{Nc}\,(C\descf P)\pldescf t\descf C\descf(P \downarrow P) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}15] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \Lambda \in \mathrm{Nc}\,(C\descf P)\pldescf
+                t\descf\iota\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}61] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \Lambda \in \mathrm{Nc}\,(C\descf P)\pldescf
+                t\descf t\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}154{\cdot}121] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \Lambda \in \mathrm{Nc}\,(C\descf P)\pldescf
+                t\descf t_{00}\descf C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}106{\cdot}53 \mathrel{.} {\ast}104{\cdot}264 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A stray mark stands above the closing bracket of "(C‘P)" in the first line; not transcribed. -->
+        <!-- XREF: *55·15, *63·61 (Volume I, not in this book); star-106, *106·53; star-104, *104·264 -->
+    </p>
+    <!-- Original: *154·26 -->
+    <p>
+        <md xml:id="star-154-26">
+            {\ast}\mathbf{154{\cdot}26}.\quad \vdash : P \in t\descf Q \mathrel{.} \supset \mathrel{.} \exists !\,
+            \mathrm{Nr}\,(P)\descf Q \qquad [{\ast}64{\cdot}231 \mathrel{.} {\ast}103{\cdot}3{\cdot}13 \mathrel{.} {\ast}154{\cdot}14]
+        </md>
+        <!-- XREF: *64·231 (Volume I, not in this book); star-103, *103·3, *103·13 -->
+    </p>
+    <!-- Original: *154·261 -->
+    <p>
+        <md xml:id="star-154-261">
+            {\ast}\mathbf{154{\cdot}261}.\quad \vdash : C\descf P \in t^{2}\descf C\descf Q \mathrel{.} \supset \mathrel{.} \exists !\,
+            \mathrm{Nr}\,(P)\descf Q \qquad [{\ast}104{\cdot}21{\cdot}1 \mathrel{.} {\ast}154{\cdot}14]
+        </md>
+        <!-- XREF: star-104, *104·21, *104·1 -->
+    </p>
+    <!-- Original: *154·262 -->
+    <p>
+        <md xml:id="star-154-262">
+            {\ast}\mathbf{154{\cdot}262}.\quad \vdash : C\descf P \in t_{00}\descf C\descf Q \mathrel{.} \supset \mathrel{.} \exists !\,
+            \mathrm{Nr}\,(P)\descf Q \qquad [{\ast}106{\cdot}21{\cdot}1 \mathrel{.} {\ast}154{\cdot}14]
+        </md>
+        <!-- XREF: star-106, *106·21, *106·1 -->
+    </p>
+    <!-- page 332 (PDF 368) -->
+    <p>
+        The following propositions are concerned with the two particular transformations
+        from <m>P</m> to <m>\iota{;}P</m> and from <m>P</m> to <m>x\,{\downarrow}{;}P</m>, which are useful in raising
+        the type of a relation-number.
+    </p>
+    <!-- Original: *154·31 -->
+    <p>
+        <md xml:id="star-154-31">
+            {\ast}\mathbf{154{\cdot}31}.\quad \vdash \mathrel{.} t\descf\iota{;}P = t^{11}\descf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}121 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.}
+                t\descf\iota{;}P = \mathrm{Rl}\descf(t_0\descf\iota\pldescf C\descf P \uparrow t_0\descf\iota\pldescf C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}64] &amp; \qquad\qquad\qquad\qquad = \mathrm{Rl}\descf(t\descf C\descf P \uparrow t\descf C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}56] &amp; \qquad\qquad\qquad\qquad = t^{11}\descf C\descf P \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22; *63·64, *64·56 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·311 -->
+    <p>
+        <md xml:id="star-154-311">
+            {\ast}\mathbf{154{\cdot}311}.\quad \vdash \mathrel{.} \exists !\, \mathrm{Nr}\,(t^{11}\descf C\descf P)\descf P
+            \qquad [{\ast}154{\cdot}31 \mathrel{.} {\ast}152{\cdot}6]
+        </md>
+        <!-- XREF: star-152, *152·6 -->
+    </p>
+    <!-- Original: *154·32 -->
+    <p>
+        <md xml:id="star-154-32">
+            {\ast}\mathbf{154{\cdot}32}.\quad \vdash : x \in t_0\descf C\descf P \mathrel{.} \supset \mathrel{.} t\descf x\,{\downarrow}{;}P
+            = t^{11}\descf P \mathrel{.} t_0\descf x\,{\downarrow}\pldescf C\descf P = t\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}121 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.}
+                t\descf x\,{\downarrow}{;}P = \mathrm{Rl}\descf\{(t_0\descf x\,{\downarrow}\pldescf C\descf P) \uparrow
+                (t_0\descf x\,{\downarrow}\pldescf C\descf P)\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}64{\cdot}52 \mathrel{.} \qquad \supset \vdash : x, y \in t_0\descf C\descf P \mathrel{.}
+                \supset \mathrel{.} x \downarrow y \in t\descf(t_0\descf C\descf P \uparrow t_0\descf C\descf P) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}154{\cdot}121] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \downarrow y \in t\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \qquad \supset \vdash : x \in t_0\descf C\descf P \mathrel{.} \supset \mathrel{.}
+                x\,{\downarrow}\pldescf C\descf P \subset t\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}63{\cdot}21] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} t_0\descf x\,{\downarrow}\pldescf
+                C\descf P = t\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                t\descf x\,{\downarrow}{;}P = \mathrm{Rl}\descf(t\descf P \uparrow t\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}56] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = t^{11}\descf P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22; *64·52, *63·21, *64·56 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·321 -->
+    <p>
+        <md xml:id="star-154-321">
+            {\ast}\mathbf{154{\cdot}321}.\quad \vdash \mathrel{.} \exists !\, \mathrm{Nr}\,(t^{11}\descf P)\descf P
+            \qquad [{\ast}154{\cdot}32 \mathrel{.} {\ast}152{\cdot}62 \mathrel{.} {\ast}63{\cdot}18]
+        </md>
+        <!-- XREF: star-152, *152·62; *63·18 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·322 -->
+    <p>
+        <md xml:id="star-154-322">
+            {\ast}\mathbf{154{\cdot}322}.\quad \vdash : x \in t_0\descf C\descf P \mathrel{.} \supset \mathrel{.}
+            t\descf{\downarrow}\,x{;}P = t^{11}\descf P \qquad [\text{Proof as in } {\ast}154{\cdot}32]
+        </md>
+    </p>
+    <!-- Original: *154·33 -->
+    <p>
+        <md xml:id="star-154-33">
+            {\ast}\mathbf{154{\cdot}33}.\quad \vdash : x \in t_0\descf C\descf P \mathrel{.} \supset \mathrel{.}
+            t\descf P\,{\downarrow}{;}x\,{\downarrow}{;}P = t^{11}\descf\dot{s}\descf t^{11}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P \in t_0\descf x\,{\downarrow}\pldescf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22] &amp; \qquad\qquad\qquad \supset \mathrel{.} P \in t_0\descf C\descf x\,{\downarrow}{;}P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}154{\cdot}32] &amp; \qquad\qquad\qquad \supset \mathrel{.} t\descf P\,{\downarrow}{;}x\,{\downarrow}{;}P =
+                t^{11}\descf x\,{\downarrow}{;}P
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}23] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = t^{11}\descf\dot{s}\descf t\descf x\,{\downarrow}{;}P
+            </mrow>
+            <mrow>
+                [{\ast}154{\cdot}32] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = t^{11}\descf\dot{s}\descf t^{11}\descf P :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22; *64·23 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·331 -->
+    <p>
+        <md xml:id="star-154-331">
+            {\ast}\mathbf{154{\cdot}331}.\quad \vdash \mathrel{.} \exists !\, \mathrm{Nr}\,(t^{11}\descf\dot{s}\descf t^{11}\descf P)
+            \qquad [{\ast}154{\cdot}33 \mathrel{.} {\ast}152{\cdot}62 \mathrel{.} {\ast}63{\cdot}18]
+        </md>
+        <!-- As printed: no "‘P" follows the closing bracket (compare *154·311, *154·321; see notes). -->
+        <!-- XREF: star-152, *152·62; *63·18 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *154·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-154-4">
+                &amp; {\ast}\mathbf{154{\cdot}4}.\quad \vdash \mathrel{.} \mathrm{Nr}\,(X_Y)\descf Q = \hat{P}\,\{(\exists S)
+                \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf Q \mathrel{.} P = S{;}Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{D}\descf S \in t\descf C\descf X \mathrel{.}
+                \convdom\descf S \in t\descf C\descf Y\}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}154{\cdot}202 \mathrel{.} {\ast}152{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} P \in \mathrm{Nr}\,(X_Y)\descf Q \mathrel{.} \equiv : (\exists S) \mathrel{.} S \in 1 \to 1
+                \mathrel{.} \convdom\descf S = C\descf Q \mathrel{.} P = S{;}Q : P \in t\descf X \mathrel{.} Q \in t\descf Y :
+            </mrow>
+            <mrow>
+                [{\ast}64{\cdot}24] &amp; \qquad \equiv : (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S =
+                C\descf Q \mathrel{.} P = S{;}Q \mathrel{.} C\descf P \in t\descf C\descf X \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad C\descf Q \in t\descf C\descf Y :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193 \mathrel{.} {\ast}150{\cdot}23] &amp; \qquad \equiv : (\exists S) \mathrel{.} S \in 1 \to 1
+                \mathrel{.} \convdom\descf S = C\descf Q \mathrel{.} P = S{;}Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{D}\descf S \in t\descf C\descf X \mathrel{.} \convdom\descf S
+                \in t\descf C\descf Y :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-152, *152·1; *64·24, *13·193 (Volume I, not in this book); star-150, *150·23 -->
+    </p>
+    <!-- page 333 (PDF 369) -->
+    <!-- Original: *154·401 -->
+    <p>
+        <md>
+            <mrow xml:id="star-154-401">
+                &amp; {\ast}\mathbf{154{\cdot}401}.\quad \vdash \mathrel{.} \mathrm{Nr}\,(X_Y)\descf Q = \hat{P}\,\{\exists !\,
+                (P \mathrel{\overline{\mathrm{smor}}} Q) \cap t\descf(C\descf X \uparrow C\descf Y)\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}154{\cdot}4 \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} {\ast}64{\cdot}63]
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11; *64·63 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The remaining propositions of this number (except <xref ref="star-154-9" text="custom"><m>{\ast}154{\cdot}9</m></xref>) are the analogues
+        of those whose numbers have the same decimal part in <xref ref="star-102" text="custom"><m>{\ast}102</m></xref>. They are here
+        given without proof, because the proofs are, step by step, analogous to the
+        proofs of the corresponding propositions in <xref ref="star-102" text="custom"><m>{\ast}102</m></xref>.
+        <!-- "propositions of" is set with a very narrow space ("propositionsof"); read as two words. -->
+    </p>
+    <!-- Original: *154·41 -->
+    <p>
+        <md xml:id="star-154-41">
+            {\ast}\mathbf{154{\cdot}41}.\quad \vdash : P \in \mathrm{Nr}\,(X_Z)\descf R \mathrel{.} Q \in \mathrm{Nr}\,(Y_Z)\descf R
+            \mathrel{.} \supset \mathrel{.} P \in \mathrm{Nr}\,(X_Y)\descf Q \mathrel{.} Q \in \mathrm{Nr}\,(Y_X)\descf P
+        </md>
+        <!-- A speck stands inside the first bracket, before X; not transcribed. -->
+    </p>
+    <!-- Original: *154·42 -->
+    <p>
+        <md xml:id="star-154-42">
+            {\ast}\mathbf{154{\cdot}42}.\quad \vdash \mathrel{.} P \in \mathrm{Nr}\,(P_P)\descf P
+        </md>
+    </p>
+    <!-- Original: *154·43 -->
+    <p>
+        <md xml:id="star-154-43">
+            {\ast}\mathbf{154{\cdot}43}.\quad \vdash \mathrel{.} \exists !\, \mathrm{Nr}\,(P_P)\descf P
+        </md>
+    </p>
+    <!-- Original: *154·46 -->
+    <p>
+        <md xml:id="star-154-46">
+            {\ast}\mathbf{154{\cdot}46}.\quad \vdash : P \in \mathrm{Nr}\,(X_Y)\descf Q \mathrel{.} \equiv \mathrel{.} Q \in
+            \mathrm{Nr}\,(Y_X)\descf P \mathrel{.} \equiv \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.} P \in t\descf X
+            \mathrel{.} Q \in t\descf Y
+        </md>
+    </p>
+    <!-- Original: *154·52 -->
+    <p>
+        <md xml:id="star-154-52">
+            {\ast}\mathbf{154{\cdot}52}.\quad \vdash : \exists !\, \mathrm{Nr}\,(X_Y)\descf Q \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nr}\,(X_Y)\descf Q \in \mathrm{NR}^{X}(X)
+        </md>
+    </p>
+    <!-- Original: *154·53 -->
+    <p>
+        <md xml:id="star-154-53">
+            {\ast}\mathbf{154{\cdot}53}.\quad \vdash \mathrel{.} \mathrm{NR}^{Y}(X) - \iota\descf\Lambda \subset \mathrm{NR}^{X}(X)
+        </md>
+    </p>
+    <!-- Original: *154·55 -->
+    <p>
+        <md xml:id="star-154-55">
+            {\ast}\mathbf{154{\cdot}55}.\quad \vdash : \Lambda \mathrel{\sim\in} \mathrm{NR}^{X}(Y) \mathrel{.} \supset \mathrel{.}
+            \mathrm{NR}^{Y}(X) - \iota\descf\Lambda = \mathrm{NR}^{X}(X)
+        </md>
+    </p>
+    <!-- Original: *154·64 -->
+    <p>
+        <md xml:id="star-154-64">
+            {\ast}\mathbf{154{\cdot}64}.\quad \vdash : \mu \in \mathrm{NR} \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.}
+            (\exists P, Q) \mathrel{.} \mu = \mathrm{Nr}\,(P)\descf Q
+        </md>
+    </p>
+    <!-- Original: *154·641 -->
+    <p>
+        <md xml:id="star-154-641">
+            {\ast}\mathbf{154{\cdot}641}.\quad \vdash : \mu \in \mathrm{NR} \mathrel{.} \supset \mathrel{.} (\exists P, Q) \mathrel{.}
+            \mu = \mathrm{Nr}\,(P)\descf Q \qquad [{\ast}154{\cdot}64{\cdot}241]
+        </md>
+    </p>
+    <!-- Original: *154·8 -->
+    <p>
+        <md xml:id="star-154-8">
+            {\ast}\mathbf{154{\cdot}8}.\quad \vdash : P \in \mathrm{Nr}\,(X_Y)\descf Q \mathrel{.} P \mathrel{\mathrm{smor}} R \mathrel{.}
+            R \in t\descf S \mathrel{.} \supset \mathrel{.} R \in \mathrm{Nr}\,(S_Y)\descf Q \mathrel{.} R \in \mathrm{Nr}\,(S_X)\descf P
+        </md>
+    </p>
+    <!-- Original: *154·81 -->
+    <p>
+        <md xml:id="star-154-81">
+            {\ast}\mathbf{154{\cdot}81}.\quad \vdash : P \in \mathrm{Nr}\,(X_Y)\descf Q \mathrel{.} \supset \mathrel{.}
+            \mathrm{smor}\pldescf\mathrm{Nr}\,(X_Y)\descf Q \cap t\descf S = \mathrm{Nr}\,(S_Y)\descf Q = \mathrm{Nr}\,(S_X)\descf P
+        </md>
+        <!-- The point of the number is not visible ("*154 81"). -->
+    </p>
+    <!-- Original: *154·82 -->
+    <p>
+        <md xml:id="star-154-82">
+            {\ast}\mathbf{154{\cdot}82}.\quad \vdash : \mu \in \mathrm{NR}^{Y}(X) \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.}
+            \mathrm{smor}\pldescf\mu \cap t\descf S \in \mathrm{NR}^{Y}(S)
+        </md>
+    </p>
+    <!-- Original: *154·83 -->
+    <p>
+        <md>
+            <mrow xml:id="star-154-83">
+                &amp; {\ast}\mathbf{154{\cdot}83}.\quad \vdash : \mu \in \mathrm{NR}^{Y}(X) \mathrel{.} \nu = \mathrm{smor}\pldescf\mu
+                \cap t\descf S \mathrel{.} \exists !\, \nu \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{smor}\pldescf\mu \cap t\descf S = \mathrm{smor}\pldescf\nu \cap t\descf S
+                \mathrel{.} \mu = \mathrm{smor}\pldescf\nu \cap t\descf X
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *154·84 -->
+    <p>
+        <md xml:id="star-154-84">
+            {\ast}\mathbf{154{\cdot}84}.\quad \vdash : (\exists P) \mathrel{.} P \mathrel{\mathrm{smor}} X \mathrel{.} P \in t\descf X
+            \mathrel{.} Q \mathrel{\mathrm{smor}} P \mathrel{.} \equiv \mathrel{.} Q \mathrel{\mathrm{smor}} X
+        </md>
+        <!-- The full stop after the number is not printed ("*154·84"); supplied like the others. -->
+    </p>
+    <!-- Original: *154·85 -->
+    <p>
+        <md xml:id="star-154-85">
+            {\ast}\mathbf{154{\cdot}85}.\quad \vdash \mathrel{.} \mathrm{smor}\pldescf\mu \cap t\descf Y = \mathrm{smor}_{Y}\pldescf\mu
+        </md>
+    </p>
+    <!-- Original: *154·86 -->
+    <p>
+        <md xml:id="star-154-86">
+            {\ast}\mathbf{154{\cdot}86}.\quad \vdash : \mu = \mathrm{Nr}\,(X)\descf Q \mathrel{.} \exists !\, \mu \mathrel{.} \supset
+            \mathrel{.} \mathrm{smor}_{Y}\pldescf\mu = \mathrm{Nr}\,(Y)\descf Q
+        </md>
+        <!-- The point of the number is not visible ("*154 86"). -->
+    </p>
+    <!-- Original: *154·861 -->
+    <p>
+        <md xml:id="star-154-861">
+            {\ast}\mathbf{154{\cdot}861}.\quad \vdash \mathrel{.} \mathrm{smor}_{X}\pldescf\mathrm{smor}_{Y}\pldescf\mu \subset
+            \mathrm{smor}_{X}\pldescf\mu
+        </md>
+    </p>
+    <!-- Original: *154·87 -->
+    <p>
+        <md xml:id="star-154-87">
+            {\ast}\mathbf{154{\cdot}87}.\quad \vdash : \mu = \mathrm{Nr}\,(Y)\descf Q \mathrel{.} \exists !\, \mathrm{Nr}\,(X)\descf Q
+            \mathrel{.} \supset \mathrel{.} \mathrm{smor}_{P}\pldescf\mu = \mathrm{smor}_{P}\pldescf\mathrm{smor}_{X}\pldescf\mu
+        </md>
+    </p>
+    <!-- Original: *154·88 -->
+    <p>
+        <md>
+            <mrow xml:id="star-154-88">
+                &amp; {\ast}\mathbf{154{\cdot}88}.\quad \vdash : \mu = \mathrm{Nr}\,(Y)\descf Q \mathrel{.} \exists !\,
+                \mathrm{smor}_{P}\pldescf\mu \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{smor}_{P}\pldescf\mu = \mathrm{Nr}\,(P)\descf Q \mathrel{.}
+                \mathrm{smor}_{X}\pldescf\mu = \mathrm{Nr}\,(X)\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{smor}_{X}\pldescf\mu = \mathrm{smor}_{X}\pldescf\mathrm{smor}_{P}\pldescf\mu
+                = \mathrm{smor}_{X}\pldescf\mathrm{Nr}\,(P)\descf Q
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *154·9 -->
+    <p>
+        <md xml:id="star-154-9">
+            {\ast}\mathbf{154{\cdot}9}.\quad \vdash \mathrel{.} \mathrm{NC} = C\trdescf\mathrm{NR}
+        </md>
+        <!-- The point of the number is not visible ("*154 9"). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} \supset \vdash : \mu = \Lambda \mathrel{.} \supset \mathrel{.}
+                \mu = C\pldescf\Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}154{\cdot}241] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mu \in C\trdescf\mathrm{NR} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} \supset \vdash : \nu = \Lambda \mathrel{.} \supset \mathrel{.}
+                C\pldescf\nu = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}102{\cdot}73] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\pldescf\nu \in \mathrm{NC} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}152{\cdot}72 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The point of "*102·73" is not visible ("*102 73"); read as *102·73, cited in the summary for the same fact. -->
+        <!-- XREF: *37·29 (Volume I, not in this book); star-102, *102·73; star-152, *152·72 -->
     </p>
 </chapter>
