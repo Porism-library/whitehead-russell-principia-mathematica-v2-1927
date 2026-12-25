@@ -1,0 +1,11 @@
+entry: star-125
+decisions:
+  - pdf_page: 317
+    pdf_pages: [317, 318, 319]
+    where: "every \\sim in the entry (∼ε, ∼(γ sm ρ), ∼∃!)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde ∼ (e.g. 'Λ∼ε NC induct' in *125·13 on PDF 317); \\sim is its plain reading, and the not-member form \\mathrel{\\sim\\in} matches star-118. No other glyph is involved. conventions.md does not list the sign, but there is nothing for a rule to decide."
+summary: "The Claude reviewer found nothing. The single check finding (no convention names \\sim) is rejected: the page prints the plain negation tilde, which is transcribed correctly. The transcription is unchanged."
