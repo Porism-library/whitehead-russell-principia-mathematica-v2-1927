@@ -41,18 +41,18 @@
             exist whenever there are existent parts of <m>C\descf P</m> which have upper limits. The
             series <m>P \fieldlim \mathrm{D}\descf\mathrm{lt}_P</m> is the <q>first derivative</q> of <m>P</m>. The definition of a limit is
             <md>
-                \mathrm{lt}_P = \mathrm{seq}_P \upharpoonright (-\convdom\descf\mathrm{max}_P) \quad \mathrm{Df}
+                \mathrm{lt}_P = \mathrm{seq}_P \upharpoonright (-\convdom\descf\mathrm{max}_P) \quad \mathrm{Df}.
             </md>
         </p>
         <p>
             Besides the limit, we require, for many purposes, a single notation for the
             <q>limit or maximum.</q> This we denote by <q><m>\mathrm{limax}_P</m>,</q> putting
             <md>
-                \mathrm{limax}_P = \mathrm{max}_P \mathbin{\dot{\cup}} \mathrm{lt}_P \quad \mathrm{Df}
+                \mathrm{limax}_P = \mathrm{max}_P \mathbin{\dot{\cup}} \mathrm{lt}_P \quad \mathrm{Df}.
             </md>
             Similarly for the lower limit or minimum we use <q><m>\mathrm{limin}_P</m>,</q> putting
             <md>
-                \mathrm{limin}_P = \mathrm{min}_P \mathbin{\dot{\cup}} \mathrm{tl}_P \quad \mathrm{Df}
+                \mathrm{limin}_P = \mathrm{min}_P \mathbin{\dot{\cup}} \mathrm{tl}_P \quad \mathrm{Df}.
             </md>
             We have <m>\mathrm{tl}_P = \mathrm{lt}\,(\breve{P})</m> (<xref ref="star-207-101" text="custom"><m>{\ast}207{\cdot}101</m></xref>) and <m>\mathrm{limin}_P = \mathrm{limax}\,(\breve{P})</m> (<xref ref="star-207-401" text="custom"><m>{\ast}207{\cdot}401</m></xref>). Hence
             it is unnecessary to prove propositions concerning lower limits, since they
