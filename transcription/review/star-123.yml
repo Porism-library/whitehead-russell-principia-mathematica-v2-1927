@@ -1,0 +1,18 @@
+entry: star-123
+decisions:
+  - pdf_page: 298
+    where: "every \\sim in the entry (e.g. *123·15, *123·191, *123·192 (2))"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary tilde of negation (α ∼ ε Cls induct, ∼(xR_po x)). Every other entry of this volume writes it \\sim, so \\sim is the book's reading; it is not a new sign. Recording it in conventions.md is a matter for the maintainer, not a change here."
+  - pdf_page: 301
+    pdf_pages: [301, 303]
+    where: "*123·361 (PDF 301); *123·47 and the hint [*103·26] in the proof of *123·44 (PDF 303)"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The scan shows a gap where the raised point should be, in '*123 361' on PDF 301 and likewise in the two places on PDF 303: the point has broken off or dropped out of the type. The numbering of the neighbouring propositions (*123·36, *123·37) and the star-number form that conventions.md keeps ('with the raised point') settle it as *123·361, *123·47, *103·26. The meaning does not change, and each place already has a comment saying what the page shows, so this is not a question."
+summary: "Two findings, both rejected: \\sim is the book's usual negation tilde, and the three missing raised points in star numbers are broken type, rightly supplied with comments. The transcription is unchanged."

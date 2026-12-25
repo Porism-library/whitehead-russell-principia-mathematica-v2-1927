@@ -1,8 +1,1539 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *123. ℵ₀ -->
 <chapter xml:id="star-123" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>ℵ₀</title>
+    <title><m>\aleph_0</m></title>
+    <shorttitle>ℵ₀</shorttitle>
+    <!-- page 260 (PDF 296) -->
+    <!-- The heading is printed "*123. ℵ₀". -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-123-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: "NC induct" is \mathrm{NC\,induct}, "Cls induct" \mathrm{Cls\,induct}, "Infin ax" -->
+    <!-- \mathrm{Infin\,ax}; R_* with an arrow over it is \overleftarrow{R}_{\ast}; the ordinal couple x ↓ y is -->
+    <!-- \downarrow; the interval sign of *121 in "B‘R ⊢⊣ x" is \intcc; =|= is \neq (scans.md). -->
+
+    <paragraphs xml:id="star-123-summary">
+        <title>Summary of <m>{\ast}123</m></title>
+        <p>
+            In this number we are concerned with the arithmetical properties of <m>\aleph_0</m>,
+            the smallest of Cantor's transfinite cardinals. Cantor defines <m>\aleph_0</m> as the
+            cardinal number of any class which can be put into one-one relation with
+            the inductive cardinals. This definition assumes that <m>\nu \neq \nu +_{\mathrm{c}} 1</m>, when <m>\nu</m> is
+            an inductive cardinal; in other words, it assumes the axiom of infinity; for
+            without this, the inductive cardinals would form a finite series, with a last
+            term, namely <m>\Lambda</m>. For this reason among others, we do not make similarity
+            with the inductive cardinals our <em>definition</em>. We define <m>\aleph_0</m> as the class of
+            those classes which can be arranged in progressions, <em>i.e.</em> as <m>\mathrm{D}\pldescf\mathrm{Prog}</m>. We then
+            have to prove that <m>\aleph_0</m> so defined is a cardinal, and that if it is not null, it is
+            the number of the inductive numbers.
+        </p>
+        <p>
+            For convenience we put for the moment <m>N</m> for the relation of <m>\mu</m> to <m>\mu +_{\mathrm{c}} 1</m>
+            when <m>\mu</m> is an inductive cardinal. We then easily prove
+            <md>
+                {\ast}\mathbf{123{\cdot}21{\cdot}23}.\quad \vdash \mathrel{.} N \in \mathrm{Cls} \to 1 \mathrel{.}
+                \mathrm{D}\descf N = \mathrm{NC\,induct} \mathrel{.} B\descf N = 0 \mathrel{.}
+                \overleftarrow{N}_{\ast}\descf 0 = \mathrm{NC\,induct}
+            </md>
+        </p>
+        <p>
+            The only thing further required to prove <m>N \in \mathrm{Prog}</m> is <m>N \in 1 \to \mathrm{Cls}</m>, <em>i.e.</em>
+            <md>
+                \mu, \nu \in \mathrm{NC\,induct} \mathrel{.} \mu +_{\mathrm{c}} 1 = \nu +_{\mathrm{c}} 1 \mathrel{.}
+                \supset \mathrel{.} \mu = \nu .
+            </md>
+        </p>
+        <p>
+            By <m>{\ast}120{\cdot}311</m><!-- XREF: star-120, *120·311 -->, this holds if
+            <m>\exists !\, \mu +_{\mathrm{c}} 1</m>, which holds if Infin ax holds. Hence
+            <md>
+                {\ast}\mathbf{123{\cdot}25{\cdot}26}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+                N \fieldlim t^3\descf x \in \mathrm{Prog} \mathrel{.} \mathrm{NC\,induct} \cap t^3\descf x \in \aleph_0
+            </md>
+            <!-- A speck after the final ℵ₀ (PDF 296) is not transcribed. -->
+            whence, by <m>{\ast}122{\cdot}36</m><!-- XREF: star-122, *122·36 -->,
+            <md>
+                {\ast}\mathbf{123{\cdot}27}.\quad \vdash : \exists !\, \aleph_0\,(x) \mathrel{.} \supset \mathrel{.}
+                \mathrm{NC\,induct} \cap t^3\descf x \in \aleph_0
+            </md>
+        </p>
+        <p>
+            Again it is obvious from <m>{\ast}122{\cdot}34{\cdot}341</m><!-- XREF: star-122, *122·34, *122·341 --> that if <m>R</m> is a progression, <m>\mathrm{D}\descf R</m> can
+            always be put into a <m>1 \to 1</m> relation to the inductive cardinals
+            (<xref ref="star-123-3" text="custom"><m>{\ast}123{\cdot}3</m></xref>) since
+            <m>\mathrm{D}\descf R</m> consists of the terms <m>1_R</m>, <m>2_R</m>, <m>\ldots \nu_R, \ldots</m>, and all the inductive cardinals are
+            used in putting <m>\mathrm{D}\descf R</m> into this form. Hence
+            <md>
+                {\ast}\mathbf{123{\cdot}31}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+                \alpha \mathrel{\mathrm{sm}} \mathrm{NC\,induct}
+            </md>
+            whence also
+            <md>
+                {\ast}\mathbf{123{\cdot}311}.\quad \vdash : \alpha, \beta \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+                \alpha \mathrel{\mathrm{sm}} \beta
+            </md>
+        </p>
+        <p>
+            It remains to prove that any class similar to the inductive cardinals is an
+            <m>\aleph_0</m>; this can only be proved by assuming the axiom of infinity. We prove
+            <!-- page 261 (PDF 297) -->
+            first (<xref ref="star-123-32" text="custom"><m>{\ast}123{\cdot}32</m></xref>) that if <m>R</m> is a progression, and <m>S</m> is a one-one whose converse
+            domain is <m>\mathrm{D}\descf R</m>, then <m>S \mid R \mid \breve{S}</m> is a progression whose domain is <m>\mathrm{D}\descf S</m>. Hence
+            <md>
+                {\ast}\mathbf{123{\cdot}321}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+                \mathrel{.} \supset \mathrel{.} \beta \in \aleph_0
+            </md>
+            <!-- Specks over "similar" (PDF 296, last lines) and over "previous" (PDF 297) are not transcribed. -->
+        </p>
+        <p>
+            From this and <m>\alpha, \beta \in \aleph_0 \mathrel{.} \supset \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta</m>, we obtain
+            <md>
+                {\ast}\mathbf{123{\cdot}322}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+                \aleph_0 = \mathrm{Nc}\descf\alpha
+            </md>
+        </p>
+        <p>
+            Hence by our previous results
+            <md>
+                {\ast}\mathbf{123{\cdot}34}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+                \aleph_0 = \mathrm{Nc}\descf(\mathrm{NC\,induct} \cap t^3\descf x)
+            </md>
+        </p>
+        <p>
+            Also we have, by <xref ref="star-123-322" text="custom"><m>{\ast}123{\cdot}322</m></xref> above,
+            <md>
+                \exists !\, \aleph_0 \mathrel{.} \supset \mathrel{.} \aleph_0 \in \mathrm{NC},
+            </md>
+            whence, since <m>\Lambda \in \mathrm{NC}</m>, we obtain at last
+            <md>
+                {\ast}\mathbf{123{\cdot}36}.\quad \vdash \mathrel{.} \aleph_0 \in \mathrm{NC}
+            </md>
+        </p>
+        <p>
+            As to the existence of <m>\aleph_0</m> in various types, if <m>\mathrm{Infin\,ax}\,(x)</m> holds, <em>i.e.</em> if, given
+            any inductive cardinal <m>\nu</m>, there are classes having <m>\nu</m> terms and composed of
+            terms of the same type as <m>x</m>, then <m>\mathrm{NC\,induct}\,(t\descf x) \in \aleph_0\,(t^2\descf x)</m>. Thus
+            <md>
+                {\ast}\mathbf{123{\cdot}37}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+                \exists !\, \aleph_0\,(t^2\descf x) \mathrel{.} \aleph_0\,(t^2\descf x) \in \mathrm{N}_0\mathrm{C}
+            </md>
+        </p>
+        <p>
+            The arithmetical properties of <m>\aleph_0</m> in regard to addition, multiplication and
+            exponentiation by an inductive cardinal are easily proved. We have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{123{\cdot}41}.\quad \vdash : \nu \in \mathrm{NC\,induct} \mathrel{.} \supset \mathrel{.}
+                    \aleph_0 = \aleph_0 +_{\mathrm{c}} \nu
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{123{\cdot}421}.\quad \vdash \mathrel{.} \aleph_0 = \aleph_0 +_{\mathrm{c}} \aleph_0
+                    = 2 \times_{\mathrm{c}} \aleph_0
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{123{\cdot}422}.\quad \vdash : \nu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.}
+                    \supset \mathrel{.} \nu \times_{\mathrm{c}} \aleph_0 = \aleph_0
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{123{\cdot}52}.\quad \vdash \mathrel{.} \aleph_0 = \aleph_0 \times_{\mathrm{c}} \aleph_0
+                    = \aleph_0^2
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{123{\cdot}53}.\quad \vdash : \nu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.}
+                    \supset \mathrel{.} \aleph_0^{\nu} = \aleph_0
+                </mrow>
+            </md>
+        </p>
+        <p>
+            All these propositions are well known.
+        </p>
+        <p>
+            The early propositions of the present number are for the most part
+            immediate consequences of propositions proved in <xref ref="star-122" text="custom"><m>{\ast}122</m></xref>.
+        </p>
+    </paragraphs>
+    <!-- A short rule ends the summary (PDF 297). -->
+
+    <!-- Original: *123·01 -->
     <p>
-        Not yet transcribed (printed pages 260-269).
+        <md xml:id="star-123-01">
+            {\ast}\mathbf{123{\cdot}01}.\quad \aleph_0 = \mathrm{D}\pldescf\mathrm{Prog} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *123·02 -->
+    <p>
+        <md xml:id="star-123-02">
+            {\ast}\mathbf{123{\cdot}02}.\quad N = \hat{\mu}\hat{\nu}\,\{\mu \in \mathrm{NC\,induct} \mathrel{.}
+            \nu = (\mu +_{\mathrm{c}} 1) \cap t_0\descf\mu\} \qquad \mathrm{Dft}\ [{\ast}123\text{—}4]
+        </md>
+    </p>
+    <!-- Original: *123·1 -->
+    <p>
+        <md xml:id="star-123-1">
+            {\ast}\mathbf{123{\cdot}1}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \equiv \mathrel{.} (\exists R) \mathrel{.}
+            R \in \mathrm{Prog} \mathrel{.} \alpha = \mathrm{D}\descf R \qquad [{\ast}37{\cdot}1 \mathrel{.} ({\ast}123{\cdot}01)]
+        </md>
+        <!-- XREF: *37·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·101 -->
+    <p>
+        <md xml:id="star-123-101">
+            {\ast}\mathbf{123{\cdot}101}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf R \in \aleph_0 \qquad [{\ast}123{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *123·11 -->
+    <p>
+        <md xml:id="star-123-11">
+            {\ast}\mathbf{123{\cdot}11}.\quad \vdash : R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R
+            = \overleftarrow{R}_{\ast}\descf B\descf R \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R \in \aleph_0
+            \qquad [{\ast}123{\cdot}101 \mathrel{.} {\ast}122{\cdot}1]
+        </md>
+        <!-- XREF: star-122, *122·1 -->
+        <!-- A speck after the closing bracket (PDF 297) is not transcribed. -->
+    </p>
+    <!-- Original: *123·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-12">
+                &amp; {\ast}\mathbf{123{\cdot}12}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+                (\exists R) \mathrel{.} \mathrm{D}\descf R = \alpha \mathrel{.} R \in 1 \to 1 \mathrel{.}
+                \convdom\descf R \subset \mathrm{D}\descf R \mathrel{.} \overrightarrow{B}\descf R \in 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad [{\ast}123{\cdot}1 \mathrel{.} {\ast}122{\cdot}141{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·141, *122·11 -->
+    </p>
+    <!-- page 262 (PDF 298) -->
+    <!-- Original: *123·13 -->
+    <p>
+        <md xml:id="star-123-13">
+            {\ast}\mathbf{123{\cdot}13}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\alpha +_{\mathrm{c}} 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}12 \mathrel{.} {\ast}110{\cdot}32 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.} (\exists R) \mathrel{.}
+                \mathrm{D}\descf R = \alpha \mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{Nc}\descf\mathrm{D}\descf R
+                = \mathrm{Nc}\descf\convdom\descf R +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}100{\cdot}321] &amp; \qquad\qquad \supset \mathrel{.} (\exists R) \mathrel{.} \mathrm{D}\descf R = \alpha
+                \mathrel{.} \mathrm{Nc}\descf\mathrm{D}\descf R = \mathrm{Nc}\descf\mathrm{D}\descf R +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}94 \mathrel{.} {\ast}13{\cdot}195] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\descf\alpha = \mathrm{Nc}\descf\alpha +_{\mathrm{c}} 1 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·32; star-100, *100·321; *35·94, *13·195 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·14 -->
+    <p>
+        <md xml:id="star-123-14">
+            {\ast}\mathbf{123{\cdot}14}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \nu \in \mathrm{NC\,induct}
+            \mathrel{.} \supset \mathrel{.} \exists !\, \nu \cap \mathrm{Cl}\descf\alpha \qquad [{\ast}122{\cdot}35]
+        </md>
+        <!-- XREF: star-122, *122·35 -->
+    </p>
+    <!-- Original: *123·15 -->
+    <p>
+        <md xml:id="star-123-15">
+            {\ast}\mathbf{123{\cdot}15}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \alpha \mathrel{\sim\in} \mathrm{Cls\,induct} \qquad [{\ast}122{\cdot}37]
+        </md>
+        <!-- XREF: star-122, *122·37 -->
+    </p>
+    <!-- Original: *123·16 -->
+    <p>
+        <md xml:id="star-123-16">
+            {\ast}\mathbf{123{\cdot}16}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \mathrm{Cl}\descf\alpha \subset \mathrm{Cls\,induct} \cup \aleph_0 \qquad [{\ast}122{\cdot}46]
+        </md>
+        <!-- XREF: star-122, *122·46 -->
+    </p>
+    <!-- Original: *123·17 -->
+    <p>
+        <md xml:id="star-123-17">
+            {\ast}\mathbf{123{\cdot}17}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \beta \in \mathrm{Cls\,induct}
+            \mathrel{.} \supset \mathrel{.} \alpha - \beta \in \aleph_0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}481 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \alpha \cap \beta \in \mathrm{Cls\,induct} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}49] &amp; \qquad\qquad \supset \mathrel{.} \alpha - (\alpha \cap \beta) \in \aleph_0 :
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·481; star-122, *122·49 -->
+    </p>
+    <!-- Original: *123·18 -->
+    <p>
+        <md xml:id="star-123-18">
+            {\ast}\mathbf{123{\cdot}18}.\quad \vdash : \exists !\, \aleph_0\,(x) \mathrel{.} \supset \mathrel{.}
+            \mathrm{Infin\,ax}\,(x) \qquad [{\ast}122{\cdot}36]
+        </md>
+        <!-- XREF: star-122, *122·36 -->
+    </p>
+    <!-- Original: *123·19 -->
+    <p>
+        <md xml:id="star-123-19">
+            {\ast}\mathbf{123{\cdot}19}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \exists !\, \alpha \mathrel{.}
+            \alpha \subset R_{\mathrm{po}}\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \in \aleph_0
+            \qquad [{\ast}122{\cdot}45]
+        </md>
+        <!-- XREF: star-122, *122·45 -->
+    </p>
+    <!-- Original: *123·191 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-191">
+                &amp; {\ast}\mathbf{123{\cdot}191}.\quad \vdash : R \in 1 \to 1 \mathrel{.} x \in \mathrm{D}\descf R \mathrel{.}
+                {\sim}(x R_{\mathrm{po}} x) \mathrel{.} \overleftarrow{R}_{\ast}\descf x \subset \mathrm{D}\descf R \mathrel{.}
+                \supset \mathrel{.} \overleftarrow{R}_{\ast}\descf x \in \aleph_0
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad [{\ast}122{\cdot}52]
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·52 -->
+    </p>
+    <!-- Original: *123·192 -->
+    <p>
+        <md xml:id="star-123-192">
+            {\ast}\mathbf{123{\cdot}192}.\quad \vdash : R \in 1 \to 1 \mathrel{.} \convdom\descf R \subset \mathrm{D}\descf R
+            \mathrel{.} \supset \mathrel{.} \overleftarrow{R}_{\ast}\pldescf\overrightarrow{B}\descf R \subset \aleph_0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}93{\cdot}101 \mathrel{.} \qquad \supset \vdash : x \in \overrightarrow{B}\descf R
+                \mathrel{.} \supset \mathrel{.} x \in \mathrm{D}\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}504 \mathrel{.} {\ast}93{\cdot}101 \mathrel{.} \qquad \supset \vdash :
+                x \in \overrightarrow{B}\descf R \mathrel{.} \supset \mathrel{.} {\sim}(x R_{\mathrm{po}} x) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}13 \mathrel{.} \qquad \supset \vdash : \convdom\descf R \subset
+                \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.} \overleftarrow{R}_{\ast}\descf x \subset \mathrm{D}\descf R \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}123{\cdot}191 \mathrel{.}
+                \supset \vdash : \mathrm{Hp} \mathrel{.} x \in \overrightarrow{B}\descf R \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{R}_{\ast}\descf x \in \aleph_0 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·101, *91·504, *90·13 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·2 -->
+    <p>
+        <md xml:id="star-123-2">
+            {\ast}\mathbf{123{\cdot}2}.\quad \vdash : \mu N \nu \mathrel{.} \equiv \mathrel{.} \mu \in \mathrm{NC\,induct}
+            \mathrel{.} \nu = (\mu +_{\mathrm{c}} 1) \cap t_0\descf\mu \qquad [({\ast}123{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *123·21 -->
+    <p>
+        <md xml:id="star-123-21">
+            {\ast}\mathbf{123{\cdot}21}.\quad \vdash \mathrel{.} N \in \mathrm{Cls} \to 1 \mathrel{.} \mathrm{D}\descf N
+            = \mathrm{NC\,induct} \mathrel{.} \convdom\descf N = \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.} B\descf N = 0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}2 \mathrel{.} {\ast}13{\cdot}172 \mathrel{.} \supset \vdash :
+                \mu N \nu \mathrel{.} \mu N \varpi \mathrel{.} \supset \mathrel{.} \nu = \varpi :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}171] &amp; \qquad\qquad \supset \vdash \mathrel{.} N \in \mathrm{Cls} \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}2 \mathrel{.} \qquad \supset \vdash \mathrel{.} \mathrm{D}\descf N
+                = \mathrm{NC\,induct} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}2 \mathrel{.} \qquad \supset \vdash \mathrel{.} \convdom\descf N
+                = \hat{\nu}\,\{(\exists \mu) \mathrel{.} \mu \in \mathrm{NC\,induct} \mathrel{.} \nu = \mu +_{\mathrm{c}} 1\}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}423] &amp; \qquad\qquad\qquad = \mathrm{NC\,induct} - \iota\descf 0 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}93{\cdot}101 \mathrel{.} \supset \vdash \mathrel{.}
+                B\descf N = 0 \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In line (4) the 0 is broken, with a tail like "Q" (PDF 298); read as 0, as in the proposition. -->
+        <!-- XREF: *13·172, *71·171, *93·101 (Volume I, not in this book); star-120, *120·423 -->
+    </p>
+    <!-- Original: *123·22 -->
+    <p>
+        <md xml:id="star-123-22">
+            {\ast}\mathbf{123{\cdot}22}.\quad \vdash \mathrel{.} \breve{N} = (+_{\mathrm{c}} 1) \upharpoonright \mathrm{NC\,induct}
+            \qquad [{\ast}123{\cdot}2]
+        </md>
+    </p>
+    <!-- page 263 (PDF 299) -->
+    <!-- Original: *123·23 -->
+    <p>
+        <md xml:id="star-123-23">
+            {\ast}\mathbf{123{\cdot}23}.\quad \vdash \mathrel{.} \overleftarrow{N}_{\ast}\descf 0 = \mathrm{NC\,induct}
+            = \mathrm{D}\descf N
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \overleftarrow{N}_{\ast}\descf 0
+                = \hat{\mu}\,[\mu\,\{(+_{\mathrm{c}} 1) \upharpoonright \mathrm{NC\,induct}\}_{\ast}\, 0]
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}1 \mathrel{.} {\ast}96{\cdot}21{\cdot}131] &amp; \qquad
+                = \hat{\mu}\,[\mu\,\{\mathrm{NC\,induct} \upharpoonleft (+_{\mathrm{c}} 1)_{\ast}\}\, 0]
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}1] &amp; \qquad = \mathrm{NC\,induct} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}123{\cdot}21 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·1; *96·21, *96·131 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·24 -->
+    <p>
+        <md xml:id="star-123-24">
+            {\ast}\mathbf{123{\cdot}24}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+            N \fieldlim t^3\descf x \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}301{\cdot}121 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.}
+                \supset :\mathrel{.} \mu \in \mathrm{NC\,induct} \mathrel{.} \supset : \exists !\, (\mu +_{\mathrm{c}} 1)
+                \cap t^2\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}311] &amp; \qquad\qquad \supset : (\mu +_{\mathrm{c}} 1) \cap t^2\descf x
+                = \nu +_{\mathrm{c}} 1 \mathrel{.} \supset \mathrel{.} \mu = \nu :
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}2 \mathrel{.} {\ast}71{\cdot}17] &amp; \qquad\qquad \supset : N \fieldlim t^3\descf x
+                \in 1 \to \mathrm{Cls} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}123{\cdot}21 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·301, *120·121, *120·311; *71·17 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·25 -->
+    <p>
+        <md xml:id="star-123-25">
+            {\ast}\mathbf{123{\cdot}25}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+            N \fieldlim t^3\descf x \in \mathrm{Prog} \qquad [{\ast}123{\cdot}21{\cdot}23{\cdot}24 \mathrel{.} {\ast}122{\cdot}1]
+        </md>
+        <!-- XREF: star-122, *122·1 -->
+    </p>
+    <!-- Original: *123·26 -->
+    <p>
+        <md xml:id="star-123-26">
+            {\ast}\mathbf{123{\cdot}26}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+            \mathrm{NC\,induct} \cap t^3\descf x \in \aleph_0 \qquad [{\ast}123{\cdot}25{\cdot}21{\cdot}101]
+        </md>
+    </p>
+    <!-- Original: *123·27 -->
+    <p>
+        <md xml:id="star-123-27">
+            {\ast}\mathbf{123{\cdot}27}.\quad \vdash : \exists !\, \aleph_0\,(x) \mathrel{.} \supset \mathrel{.}
+            \mathrm{NC\,induct} \cap t^3\descf x \in \aleph_0 \qquad [{\ast}123{\cdot}26{\cdot}18]
+        </md>
+    </p>
+    <!-- Original: *123·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-3">
+                &amp; {\ast}\mathbf{123{\cdot}3}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} S = \hat{x}\hat{\nu}\,
+                \{\nu \in \mathrm{NC\,induct} \mathrel{.} x = (\nu +_{\mathrm{c}} 1)_R\} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad S \in 1 \to 1 \mathrel{.} \mathrm{D}\descf S = \mathrm{D}\descf R \mathrel{.}
+                \convdom\descf S = \mathrm{NC\,induct}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}423 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\descf S = \hat{x}\,\{(\exists \mu) \mathrel{.} \mu \in \mathrm{NC\,induct} - \iota\descf 0
+                \mathrel{.} x = \mu_R\}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}341] &amp; \qquad\qquad\qquad = \mathrm{D}\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}14{\cdot}204 \mathrel{.} {\ast}122{\cdot}34 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \convdom\descf S = \hat{\nu}\,\{\mathrm{E}!\, (\nu +_{\mathrm{c}} 1)_R\}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}34] &amp; \qquad\qquad\qquad = \hat{\nu}\,\{\nu +_{\mathrm{c}} 1 \in \mathrm{NC\,induct}
+                - \iota\descf 0\} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}36 \mathrel{.} {\ast}120{\cdot}3 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \nu +_{\mathrm{c}} 1 \in \mathrm{NC\,induct} \mathrel{.} \supset \mathrel{.}
+                \exists !\, \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}422] &amp; \qquad\qquad \supset \mathrel{.} \nu \in \mathrm{NC\,induct} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}120{\cdot}421{\cdot}121 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : \nu +_{\mathrm{c}} 1 \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.}
+                \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \nu \in \mathrm{NC\,induct} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \convdom\descf S = \mathrm{NC\,induct} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}13{\cdot}172 \mathrel{.} {\ast}71{\cdot}17 \mathrel{.} \qquad \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} S \in 1 \to \mathrm{Cls} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}631 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \supset : x S \mu \mathrel{.} x S \nu \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{Nc}\descf R\,(B\descf R \intcc x) = \mu +_{\mathrm{c}} 1 \mathrel{.}
+                \mathrm{Nc}\descf R\,(B\descf R \intcc x) = \nu +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}171] &amp; \qquad\qquad \supset \mathrel{.} \mu +_{\mathrm{c}} 1 = \nu +_{\mathrm{c}} 1 \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}122{\cdot}36 \mathrel{.} {\ast}120{\cdot}3 \mathrel{.} \supset \vdash
+                :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x S \mu \mathrel{.} \supset \mathrel{.} \exists !\,
+                \mu +_{\mathrm{c}} 1 :
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}41] &amp; \qquad\qquad \supset : x S \mu \mathrel{.} \mu +_{\mathrm{c}} 1 = \nu +_{\mathrm{c}} 1
+                \mathrel{.} \supset \mathrel{.} \mu = \nu :
+            </mrow>
+            <mrow>
+                [(7)] &amp; \qquad\qquad \supset : x S \mu \mathrel{.} x S \nu \mathrel{.} \supset \mathrel{.} \mu = \nu :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}171] &amp; \qquad\qquad \supset : S \in \mathrm{Cls} \to 1 \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} (8) \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·423, *120·3, *120·422, *120·421, *120·121, *120·41; star-122, *122·341, *122·34, *122·36; star-121, *121·631; *14·204, *13·172, *71·17, *13·171, *71·171 (Volume I, not in this book) -->
+        <!-- The sign in "B‘R ⊢⊣ x" is the closed-interval sign of *121 (a bar with an upright stroke at each end); \intcc. -->
+    </p>
+    <!-- page 264 (PDF 300) -->
+    <!-- Original: *123·31 -->
+    <p>
+        <md xml:id="star-123-31">
+            {\ast}\mathbf{123{\cdot}31}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \alpha \mathrel{\mathrm{sm}} \mathrm{NC\,induct} \qquad [{\ast}123{\cdot}3]
+        </md>
+    </p>
+    <!-- Original: *123·311 -->
+    <p>
+        <md xml:id="star-123-311">
+            {\ast}\mathbf{123{\cdot}311}.\quad \vdash : \alpha, \beta \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \alpha \mathrel{\mathrm{sm}} \beta \qquad [{\ast}123{\cdot}31 \mathrel{.} {\ast}73{\cdot}31{\cdot}32]
+        </md>
+        <!-- XREF: *73·31, *73·32 (Volume I, not in this book) -->
+    </p>
+    <p>
+        It is not assumed here that <m>\alpha</m> and <m>\beta</m> are of the same type.
+    </p>
+    <!-- Original: *123·312 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-312">
+                &amp; {\ast}\mathbf{123{\cdot}312}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} S \in 1 \to 1 \mathrel{.}
+                \convdom\descf S = \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad S \mid R \mid \breve{S} \in 1 \to 1 \mathrel{.} \mathrm{D}\descf S
+                = \mathrm{D}\descf(S \mid R \mid \breve{S}) \mathrel{.} S\descf B\descf R = B\descf(S \mid R \mid \breve{S})
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}252 \mathrel{.} {\ast}122{\cdot}1 \mathrel{.} \qquad \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} S \mid R \mid \breve{S} \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}141 \mathrel{.} {\ast}37{\cdot}321 \mathrel{.} \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf(R \mid \breve{S}) = \mathrm{D}\descf R
+                = \convdom\descf S \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}323] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{D}\descf(S \mid R \mid \breve{S})
+                = \mathrm{D}\descf S \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}37{\cdot}32 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \convdom\descf(S \mid R \mid \breve{S}) = S\pldescf\convdom\descf R \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \overrightarrow{B}\descf(S \mid R \mid \breve{S}) = \mathrm{D}\descf S
+                - S\pldescf\convdom\descf R
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}25 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad
+                = S\pldescf\mathrm{D}\descf R - S\pldescf\convdom\descf R
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}381] &amp; \qquad\qquad\qquad\qquad = S\pldescf\overrightarrow{B}\descf R
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}11 \mathrel{.} {\ast}53{\cdot}31] &amp; \qquad\qquad\qquad\qquad
+                = \iota\descf S\descf B\descf R \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·1, *122·141, *122·11; *71·252, *37·321, *37·323, *37·32, *37·25, *71·381, *53·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·313 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-313">
+                &amp; {\ast}\mathbf{123{\cdot}313}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} S \in 1 \to 1 \mathrel{.}
+                \convdom\descf S = \mathrm{D}\descf R \mathrel{.} P = S \mid R \mid \breve{S} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{D}\descf P = \overleftarrow{P}_{\ast}\descf B\descf P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}36 \mathrel{.} {\ast}123{\cdot}312 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \convdom\descf P \subset \mathrm{D}\descf P \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}13] &amp; \qquad\qquad \supset \mathrel{.} \overleftarrow{P}_{\ast}\descf B\descf P
+                \subset \mathrm{D}\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}312 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} S\descf B\descf R \in \overleftarrow{P}_{\ast}\descf B\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}14 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                S\descf x \in \overleftarrow{P}_{\ast}\descf B\descf P \mathrel{.} x R y \mathrel{.} \supset \mathrel{.}
+                y \in \convdom\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}141 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                y \in \convdom\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}16] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{E}!\, S\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}32 \mathrel{.} {\ast}34{\cdot}1] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                S\descf x \,(S \mid R \mid \breve{S})\, S\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} S\descf x \mathrel{P} S\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}163] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} S\descf y \in
+                \overleftarrow{P}_{\ast}\descf B\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}90{\cdot}112 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : (B\descf R) \mathrel{R_{\ast}} x \mathrel{.} \supset \mathrel{.} S\descf x
+                \in \overleftarrow{P}_{\ast}\descf B\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}63] &amp; \qquad\qquad \supset : S\pldescf\overleftarrow{R}_{\ast}\descf B\descf R
+                \subset \overleftarrow{P}_{\ast}\descf B\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}1] &amp; \qquad\qquad \supset : S\pldescf\mathrm{D}\descf R \subset
+                \overleftarrow{P}_{\ast}\descf B\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}25 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad \supset : \mathrm{D}\descf S \subset
+                \overleftarrow{P}_{\ast}\descf B\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}312] &amp; \qquad\qquad \supset : \mathrm{D}\descf P \subset
+                \overleftarrow{P}_{\ast}\descf B\descf P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·141, *122·1; *34·36, *90·13, *33·14, *71·16, *30·32, *34·1, *90·163, *90·112, *37·63, *37·25 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-32">
+                &amp; {\ast}\mathbf{123{\cdot}32}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} S \in 1 \to 1 \mathrel{.}
+                \convdom\descf S = \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad S \mid R \mid \breve{S} \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf S
+                = \mathrm{D}\descf(S \mid R \mid \breve{S}) \mathrel{.} S\descf B\descf R = B\descf(S \mid R \mid \breve{S})
+                \qquad [{\ast}123{\cdot}312{\cdot}313]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 265 (PDF 301) -->
+    <!-- Original: *123·321 -->
+    <p>
+        <md xml:id="star-123-321">
+            {\ast}\mathbf{123{\cdot}321}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta
+            \mathrel{.} \supset \mathrel{.} \beta \in \aleph_0 \qquad [{\ast}123{\cdot}32]
+        </md>
+        <!-- A speck under the 3 of the number (PDF 301) is not transcribed. -->
+    </p>
+    <!-- Original: *123·322 -->
+    <p>
+        <md xml:id="star-123-322">
+            {\ast}\mathbf{123{\cdot}322}.\quad \vdash : \alpha \in \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \aleph_0 = \mathrm{Nc}\descf\alpha
+        </md>
+        <!-- A speck after the full stop of the number (PDF 301) is not transcribed. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}311{\cdot}321 \mathrel{.} \supset \vdash :\mathrel{.} \alpha \in \aleph_0
+                \mathrel{.} \supset : \beta \in \aleph_0 \mathrel{.} \equiv \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}100{\cdot}1 \mathrel{.} \quad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-100, *100·1 -->
+    </p>
+    <!-- Original: *123·323 -->
+    <p>
+        <md xml:id="star-123-323">
+            {\ast}\mathbf{123{\cdot}323}.\quad \vdash : R \in \mathrm{Prog} \mathrel{.} \supset \mathrel{.}
+            \aleph_0 = \mathrm{Nc}\descf\mathrm{D}\descf R \qquad [{\ast}123{\cdot}322]
+        </md>
+    </p>
+    <!-- Original: *123·33 -->
+    <p>
+        <md xml:id="star-123-33">
+            {\ast}\mathbf{123{\cdot}33}.\quad \vdash :\mathrel{.} \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset : \alpha \in \aleph_0
+            \mathrel{.} \equiv \mathrel{.} \alpha \mathrel{\mathrm{sm}} (\mathrm{NC\,induct} \cap t^3\descf x)
+            \qquad [{\ast}123{\cdot}26{\cdot}321{\cdot}31]
+        </md>
+    </p>
+    <!-- Original: *123·34 -->
+    <p>
+        <md xml:id="star-123-34">
+            {\ast}\mathbf{123{\cdot}34}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+            \aleph_0 = \mathrm{Nc}\descf(\mathrm{NC\,induct} \cap t^3\descf x) \qquad [{\ast}123{\cdot}33]
+        </md>
+    </p>
+    <!-- Original: *123·35 -->
+    <p>
+        <md xml:id="star-123-35">
+            {\ast}\mathbf{123{\cdot}35}.\quad \vdash : \exists !\, \aleph_0\,(x) \mathrel{.} \supset \mathrel{.}
+            \aleph_0\,(x) = \mathrm{Nc}\descf(\mathrm{NC\,induct} \cap t^3\descf x) \qquad [{\ast}123{\cdot}34{\cdot}18]
+        </md>
+    </p>
+    <!-- Original: *123·36 -->
+    <p>
+        <md xml:id="star-123-36">
+            {\ast}\mathbf{123{\cdot}36}.\quad \vdash \mathrel{.} \aleph_0 \in \mathrm{NC}
+            \qquad [{\ast}123{\cdot}35 \mathrel{.} {\ast}102{\cdot}74]
+        </md>
+        <!-- XREF: star-102, *102·74 -->
+    </p>
+    <!-- Original: *123·361 (printed "*123 361", the point not visible) -->
+    <p>
+        <md xml:id="star-123-361">
+            {\ast}\mathbf{123{\cdot}361}.\quad \vdash : \exists !\, \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \aleph_0 \mathrel{\sim\in} \mathrm{NC\,induct} \qquad [{\ast}123{\cdot}15{\cdot}322 \mathrel{.} {\ast}120{\cdot}211]
+        </md>
+        <!-- The page shows "*123 361", the point not visible; it is supplied. -->
+        <!-- XREF: star-120, *120·211 -->
+    </p>
+    <!-- Original: *123·37 -->
+    <p>
+        <md xml:id="star-123-37">
+            {\ast}\mathbf{123{\cdot}37}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \supset \mathrel{.}
+            \exists !\, \aleph_0\,(t^2\descf x) \mathrel{.} \aleph_0\,(t^2\descf x) \in \mathrm{N}_0\mathrm{C}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}301 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \nu \in \mathrm{NC\,induct} \mathrel{.} \supset_{\nu} \mathrel{.} \exists !\, \nu\,(x) :
+            </mrow>
+            <mrow>
+                [{\ast}65{\cdot}13] &amp; \qquad\qquad \supset : \nu \in \mathrm{NC\,induct} \mathrel{.} \supset_{\nu}
+                \mathrel{.} \exists !\, \nu \mathrel{.} \nu = \nu\,(x) :
+            </mrow>
+            <mrow>
+                [({\ast}65{\cdot}02)] &amp; \qquad\qquad \supset : \nu \in \mathrm{NC\,induct} \mathrel{.} \supset_{\nu}
+                \mathrel{.} \exists !\, \nu : \mathrm{NC\,induct} \subset t^3\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}34] &amp; \qquad\qquad \supset : \mathrm{NC\,induct} \in \aleph_0 \mathrel{.}
+                \mathrm{NC\,induct} \subset t^3\descf x :
+            </mrow>
+            <mrow>
+                [({\ast}65{\cdot}02)] &amp; \qquad\qquad \supset : \mathrm{NC\,induct} \in \aleph_0\,(t^2\descf x) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}103{\cdot}34 \mathrel{.} {\ast}123{\cdot}36 \mathrel{.} \supset \vdash
+                \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·301; star-103, *103·34; *65·13, *65·02 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·39 -->
+    <p>
+        <md xml:id="star-123-39">
+            {\ast}\mathbf{123{\cdot}39}.\quad \vdash \mathrel{.} (\aleph_0)_{\eta} = (\aleph_0 +_{\mathrm{c}} 1)_{\eta}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}118{\cdot}12 \mathrel{.} {\ast}117{\cdot}6 \mathrel{.} {\ast}123{\cdot}322 \mathrel{.}
+                \supset \vdash : (\aleph_0)_{\eta} = \Lambda \mathrel{.} \supset \mathrel{.} (\aleph_0 +_{\mathrm{c}} 1)_{\eta}
+                = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}13{\cdot}322 \mathrel{.} \qquad \supset \vdash : \exists !\,
+                (\aleph_0)_{\eta} \mathrel{.} \supset \mathrel{.} (\aleph_0)_{\eta} = (\aleph_0 +_{\mathrm{c}} 1)_{\eta} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-118, *118·12; star-117, *117·6 -->
+    </p>
+    <!-- Original: *123·4 -->
+    <p>
+        <md xml:id="star-123-4">
+            {\ast}\mathbf{123{\cdot}4}.\quad \vdash \mathrel{.} \aleph_0 = \aleph_0 +_{\mathrm{c}} 1 \qquad [{\ast}123{\cdot}39]
+        </md>
+    </p>
+    <!-- Original: *123·401 -->
+    <p>
+        <md xml:id="star-123-401">
+            {\ast}\mathbf{123{\cdot}401}.\quad \vdash : \exists !\, \aleph_0 \mathrel{.} \supset \mathrel{.}
+            \aleph_0 = \aleph_0 -_{\mathrm{c}} 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}124 \mathrel{.} {\ast}123{\cdot}36{\cdot}4 \mathrel{.} \supset \vdash :
+                \exists !\, \aleph_0 \mathrel{.} \supset \mathrel{.} \aleph_0 \in \mathrm{NC} - \iota\descf 0 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}414{\cdot}416] &amp; \qquad\qquad \supset \mathrel{.} (\aleph_0 -_{\mathrm{c}} 1)
+                +_{\mathrm{c}} 1 = \aleph_0
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}4] &amp; \qquad\qquad\qquad\qquad = \aleph_0 +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}311] &amp; \qquad\qquad \supset \mathrel{.} \aleph_0 -_{\mathrm{c}} 1 = \aleph_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}119{\cdot}11 \mathrel{.} \supset \vdash : (\aleph_0)_{\eta} = \Lambda \mathrel{.}
+                \supset \mathrel{.} (\aleph_0)_{\eta} = (\aleph_0 -_{\mathrm{c}} 1)_{\eta} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·124, *120·414, *120·416, *120·311; star-119, *119·11 -->
+    </p>
+    <!-- Original: *123·41 -->
+    <p>
+        <md xml:id="star-123-41">
+            {\ast}\mathbf{123{\cdot}41}.\quad \vdash : \nu \in \mathrm{NC\,induct} \mathrel{.} \supset \mathrel{.}
+            \aleph_0 = \aleph_0 +_{\mathrm{c}} \nu \qquad [{\ast}123{\cdot}4 \mathrel{.} {\ast}120{\cdot}11]
+        </md>
+        <!-- XREF: star-120, *120·11 -->
+    </p>
+    <!-- Original: *123·411 -->
+    <p>
+        <md xml:id="star-123-411">
+            {\ast}\mathbf{123{\cdot}411}.\quad \vdash : \nu \in \mathrm{NC\,induct} \mathrel{.} \supset \mathrel{.}
+            \aleph_0 = \aleph_0 -_{\mathrm{c}} \nu \qquad [{\ast}123{\cdot}401 \mathrel{.} {\ast}120{\cdot}11]
+        </md>
+        <!-- XREF: star-120, *120·11 -->
+    </p>
+    <!-- page 266 (PDF 302) -->
+    <!-- Original: *123·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-42">
+                &amp; {\ast}\mathbf{123{\cdot}42}.\quad \vdash : P \in \mathrm{Prog} \mathrel{.} Q = P^2 \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{Q}_{\ast}\descf 1_P, \overleftarrow{Q}_{\ast}\descf 2_P \in \aleph_0 \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \overleftarrow{Q}_{\ast}\descf 1_P \cap \overleftarrow{Q}_{\ast}\descf 2_P = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Note that <m>\overleftarrow{Q}_{\ast}\descf 1_P</m> is the odd terms and
+        <m>\overleftarrow{Q}_{\ast}\descf 2_P</m> the even terms of <m>\mathrm{D}\descf P</m>.
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}6 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \overleftarrow{Q}_{\ast}\descf 1_P \subset \overleftarrow{P}_{\ast}\descf 1_P \mathrel{.}
+                \overleftarrow{Q}_{\ast}\descf 2_P \subset \overleftarrow{P}_{\ast}\descf 2_P :
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}1] &amp; \qquad\qquad \supset : \overleftarrow{Q}_{\ast}\descf 1_P \subset \mathrm{D}\descf P :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}13] &amp; \qquad\qquad \supset : y \in \overleftarrow{Q}_{\ast}\descf 1_P \mathrel{.} \supset
+                \mathrel{.} (\exists z) \mathrel{.} y P z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}141] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists z, w) \mathrel{.} y P z
+                \mathrel{.} z P w \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp} \mathrel{.} {\ast}90{\cdot}163 \mathrel{.} {\ast}91{\cdot}503] &amp; \qquad\qquad\qquad\qquad
+                \supset \mathrel{.} (\exists w) \mathrel{.} y Q w \mathrel{.} w \in \overleftarrow{Q}_{\ast}\descf 1_P
+                \mathrel{.} y P_{\mathrm{po}} w :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad \supset : \overleftarrow{Q}_{\ast}\descf 1_P \subset
+                P_{\mathrm{po}}\pldescf\overleftarrow{Q}_{\ast}\descf 1_P :
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}19] &amp; \qquad\qquad \supset : \overleftarrow{Q}_{\ast}\descf 1_P \in \aleph_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \text{Similarly} \quad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{Q}_{\ast}\descf 2_P \in \aleph_0 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}601{\cdot}602 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} 1_P \mathrel{P} 2_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}16 \mathrel{.} {\ast}91{\cdot}52{\cdot}6] &amp; \qquad\qquad \supset \mathrel{.}
+                {\sim}(2_P \mathrel{Q_{\ast}} 1_P) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}602 \mathrel{.} {\ast}53{\cdot}31 \mathrel{.} {\ast}93{\cdot}1 \mathrel{.}
+                \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \overrightarrow{Q}\descf 2_P
+                = \overrightarrow{P}\descf 1_P = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}14] &amp; \qquad\qquad\qquad\qquad \supset : y Q z \mathrel{.} \supset \mathrel{.} z \neq 2_P :
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}542] &amp; \qquad\qquad\qquad\qquad \supset : 2_P \mathrel{Q_{\ast}} z \mathrel{.} y Q z
+                \mathrel{.} \supset \mathrel{.} 2_P \mathrel{Q_{\mathrm{po}}} z \mathrel{.} y Q z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}92{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} 2_P \mathrel{Q_{\ast}} y :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad \supset : {\sim}(2_P \mathrel{Q_{\ast}} y) \mathrel{.} y Q z
+                \mathrel{.} \supset \mathrel{.} {\sim}(2_P \mathrel{Q_{\ast}} z) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}90{\cdot}112 \mathrel{.} \supset \vdash :\mathrel{.}
+                \mathrm{Hp} \mathrel{.} \supset : 1_P \mathrel{Q_{\ast}} z \mathrel{.} \supset \mathrel{.}
+                {\sim}(2_P \mathrel{Q_{\ast}} z) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·1, *122·141, *122·16; star-121, *121·601, *121·602; *91·6, *33·13, *90·163, *91·503, *37·1, *91·52, *53·31, *93·1, *13·14, *91·542, *92·11, *90·112 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·421 -->
+    <p>
+        <md xml:id="star-123-421">
+            {\ast}\mathbf{123{\cdot}421}.\quad \vdash \mathrel{.} \aleph_0 = \aleph_0 +_{\mathrm{c}} \aleph_0
+            = 2 \times_{\mathrm{c}} \aleph_0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}42 \mathrel{.} \qquad \supset \vdash : \alpha \in \aleph_0 \mathrel{.}
+                \supset \mathrel{.} (\exists \beta, \gamma) \mathrel{.} \beta, \gamma \in \aleph_0 \mathrel{.} \beta \cap \gamma
+                = \Lambda \mathrel{.} \beta \cup \gamma \subset \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}32 \mathrel{.} {\ast}117{\cdot}22] &amp; \qquad\qquad \supset \mathrel{.}
+                \mathrm{Nc}\descf\alpha \geqslant \aleph_0 +_{\mathrm{c}} \aleph_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}117{\cdot}6{\cdot}23 \mathrel{.} \supset \vdash : \exists !\,
+                \aleph_0 \mathrel{.} \supset \mathrel{.} \aleph_0 = \aleph_0 +_{\mathrm{c}} \aleph_0 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}118{\cdot}12 \mathrel{.} {\ast}117{\cdot}6 \mathrel{.} \supset
+                \vdash \mathrel{.} \aleph_0 = \aleph_0 +_{\mathrm{c}} \aleph_0 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}113{\cdot}66 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·32; star-117, *117·22, *117·6, *117·23; star-118, *118·12; star-113, *113·66 -->
+    </p>
+    <!-- Original: *123·422 -->
+    <p>
+        <md xml:id="star-123-422">
+            {\ast}\mathbf{123{\cdot}422}.\quad \vdash : \nu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.} \supset
+            \mathrel{.} \nu \times_{\mathrm{c}} \aleph_0 = \aleph_0
+        </md>
+        <!-- A speck over the "=" (PDF 302) is not transcribed. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}113{\cdot}671 \mathrel{.} \supset \vdash : \nu \times_{\mathrm{c}} \aleph_0
+                = \aleph_0 \mathrel{.} \supset \mathrel{.} (\nu +_{\mathrm{c}} 1) \times_{\mathrm{c}} \aleph_0
+                = \aleph_0 +_{\mathrm{c}} \aleph_0
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}421] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = \aleph_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}120{\cdot}47 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-113, *113·671; star-120, *120·47 -->
+    </p>
+    <!-- Original: *123·43 -->
+    <p>
+        <md xml:id="star-123-43">
+            {\ast}\mathbf{123{\cdot}43}.\quad \vdash :\mathrel{.} \exists !\, \aleph_0 \mathrel{.} \supset : \nu \in
+            \mathrm{NC\,induct} \mathrel{.} \supset_{\nu} \mathrel{.} \aleph_0 \gt \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}18{\cdot}36{\cdot}361 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \aleph_0 \in \mathrm{NC} - \mathrm{NC\,induct} - \iota\descf\Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{NC\,induct} \subset -\iota\descf\Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}120{\cdot}49 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- After "⊢" the page has a colon followed by a dot set at mid-height (PDF 302); written ":." as three dots are printed. -->
+        <!-- XREF: star-120, *120·49 -->
+    </p>
+    <!-- page 267 (PDF 303) -->
+    <!-- Original: *123·44 -->
+    <p>
+        <md xml:id="star-123-44">
+            {\ast}\mathbf{123{\cdot}44}.\quad \vdash :\mathrel{.} \exists !\, \aleph_0 \mathrel{.} \supset : \nu \in
+            \mathrm{NC\,induct} \cup \iota\descf\aleph_0 \mathrel{.} \equiv \mathrel{.} \aleph_0 \geqslant \nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}322 \mathrel{.} \supset \vdash :\mathrel{.} \alpha \in \aleph_0 \mathrel{.}
+                \supset : \aleph_0 \geqslant \nu \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\alpha \geqslant \nu \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}117{\cdot}22{\cdot}104{\cdot}12] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\,
+                \nu \cap \mathrm{Cl}\descf\alpha \mathrel{.} \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}16] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, \nu \cap
+                (\mathrm{Cls\,induct} \cup \aleph_0) \mathrel{.} \nu \in \mathrm{N}_0\mathrm{C} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}26] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists \beta) \mathrel{.}
+                \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \beta \in \mathrm{Cls\,induct} \cup \aleph_0 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}120{\cdot}21 \mathrel{.} {\ast}103{\cdot}26] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \nu \in \mathrm{NC\,induct} \cup \iota\descf\aleph_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}123{\cdot}43 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The fourth hint is printed "[*103 26]", the point not visible; it is supplied. -->
+        <!-- XREF: star-117, *117·22; star-104, *104·12; star-103, *103·26; star-120, *120·21 -->
+    </p>
+    <!-- Original: *123·45 -->
+    <p>
+        <md xml:id="star-123-45">
+            {\ast}\mathbf{123{\cdot}45}.\quad \vdash :\mathrel{.} \exists !\, \aleph_0 \mathrel{.} \supset : \nu \in
+            \mathrm{NC\,induct} \mathrel{.} \equiv \mathrel{.} \aleph_0 \gt \nu \mathrel{.} \equiv \mathrel{.} \nu \lt \aleph_0
+            \qquad [{\ast}123{\cdot}43{\cdot}44]
+        </md>
+    </p>
+    <!-- Original: *123·46 -->
+    <p>
+        <md xml:id="star-123-46">
+            {\ast}\mathbf{123{\cdot}46}.\quad \vdash : \alpha \in \mathrm{Cls\,induct} \mathrel{.} \beta \in \aleph_0
+            \mathrel{.} \supset \mathrel{.} \alpha \cup \beta \in \aleph_0
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}110{\cdot}32 \mathrel{.} {\ast}22{\cdot}91 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Nc}\descf(\alpha \cup \beta) = \mathrm{Nc}\descf\beta +_{\mathrm{c}} \mathrm{Nc}\descf(\alpha - \beta)
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}120{\cdot}481{\cdot}21 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \mathrm{N}_0\mathrm{c}\descf(\alpha - \beta) \in \mathrm{NC\,induct} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}322 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
+                \mathrel{.} \aleph_0 = \mathrm{Nc}\descf\beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} ({\ast}110{\cdot}04) \mathrel{.} {\ast}123{\cdot}41
+                \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Nc}\descf\beta +_{\mathrm{c}}
+                \mathrm{Nc}\descf(\alpha - \beta) = \aleph_0 \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} {\ast}100{\cdot}44 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-110, *110·32, *110·04; star-120, *120·481, *120·21; star-100, *100·44; *22·91 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·47 (printed "*123 47", the point not visible) -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-47">
+                &amp; {\ast}\mathbf{123{\cdot}47}.\quad \vdash :\mathrel{.} \exists !\, \aleph_0 \mathrel{.} \supset : \alpha \in
+                \mathrm{Cls\,induct} \cup \aleph_0 \mathrel{.} \equiv \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \in \aleph_0
+                \mathrel{.} \alpha \subset \gamma \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} \mathrm{Nc}\descf\alpha \leqslant \aleph_0
+            </mrow>
+        </md>
+        <!-- The page shows "*123 47", the point not visible; it is supplied. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}46 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.}
+                \supset : \alpha \in \mathrm{Cls\,induct} \mathrel{.} \supset \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \in
+                \aleph_0 \mathrel{.} \alpha \subset \gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}42 \mathrel{.} \qquad \supset \vdash : \alpha \in \aleph_0 \mathrel{.}
+                \supset \mathrel{.} (\exists \gamma) \mathrel{.} \gamma \in \aleph_0 \mathrel{.} \alpha \subset \gamma \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}16 \mathrel{.} \qquad \supset \vdash : (\exists \gamma) \mathrel{.}
+                \gamma \in \aleph_0 \mathrel{.} \alpha \subset \gamma \mathrel{.} \supset \mathrel{.} \alpha \in
+                \mathrm{Cls\,induct} \cup \aleph_0 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \supset : \alpha \in \mathrm{Cls\,induct} \cup \aleph_0 \mathrel{.} \equiv \mathrel{.}
+                (\exists \gamma) \mathrel{.} \gamma \in \aleph_0 \mathrel{.} \alpha \subset \gamma \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}44{\cdot}322 \mathrel{.} \supset \vdash :\mathrel{.} \beta \in \aleph_0
+                \mathrel{.} \supset : \mathrm{N}_0\mathrm{c}\descf\alpha \in \mathrm{NC\,induct} \cup \iota\descf\aleph_0
+                \mathrel{.} \equiv \mathrel{.} \mathrm{N}_0\mathrm{c}\descf\alpha \leqslant \mathrm{N}_0\mathrm{c}\descf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}103{\cdot}26 \mathrel{.} {\ast}120{\cdot}21 \mathrel{.} {\ast}117{\cdot}107] &amp; \quad \supset :
+                \alpha \in \mathrm{Cls\,induct} \cup \aleph_0 \mathrel{.} \equiv \mathrel{.} \mathrm{Nc}\descf\alpha \leqslant
+                \mathrm{Nc}\descf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}123{\cdot}322] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} \mathrm{Nc}\descf\alpha
+                \leqslant \aleph_0 \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}10{\cdot}11{\cdot}23 \mathrel{.} \supset \vdash :\mathrel{.}
+                \exists !\, \aleph_0 \mathrel{.} \supset : \alpha \in \mathrm{Cls\,induct} \cup \aleph_0 \mathrel{.} \equiv
+                \mathrel{.} \mathrm{Nc}\descf\alpha \leqslant \aleph_0 \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-103, *103·26; star-120, *120·21; star-117, *117·107; *22·42, *10·11, *10·23 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following propositions are concerned in proving <m>\aleph_0^2 = \aleph_0</m>. The proof
+        given is roughly Cantor's. It consists in showing that the relation <m>R</m> defined
+        in the hypothesis of <xref ref="star-123-5" text="custom"><m>{\ast}123{\cdot}5</m></xref> is a progression.
+        <!-- A speck beside the exponent 2 (PDF 303) is not transcribed. -->
+    </p>
+    <!-- Original: *123·5 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-5">
+                &amp; {\ast}\mathbf{123{\cdot}5}.\quad \vdash : P, Q \in \mathrm{Prog} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad R = \hat{X}\hat{Y}\,[(\exists \mu, \nu) : X = \mu_P \downarrow \nu_Q \mathrel{.}
+                Y = (\mu +_{\mathrm{c}} 1)_P \downarrow (\nu -_{\mathrm{c}} 1)_Q \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad X = \mu_P \downarrow 1_Q \mathrel{.} Y = 1_P \downarrow (\mu +_{\mathrm{c}} 1)_Q]
+                \mathrel{.} \supset \mathrel{.} R \in 1 \to 1
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}34 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                X = \mu_P \downarrow \nu_Q \mathrel{.} Y = (\mu +_{\mathrm{c}} 1)_P \downarrow (\nu -_{\mathrm{c}} 1)_Q
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mu, \nu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.} \nu \neq 1 \tag{1}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·34 -->
+    </p>
+    <!-- page 268 (PDF 304) -->
+    <p>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
+                \mathrel{.} \supset : (\exists \mu, \nu) \mathrel{.} X = \mu_P \downarrow \nu_Q \mathrel{.}
+                Y = (\mu +_{\mathrm{c}} 1)_P \downarrow (\nu -_{\mathrm{c}} 1)_Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad {\sim}(\exists \mu) \mathrel{.} X = \mu_P \downarrow 1_Q \mathrel{.}
+                Y = 1_P \downarrow (\mu +_{\mathrm{c}} 1)_Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}123{\cdot}3 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} (\exists \mu, \nu) \mathrel{.}
+                X = \mu_P \downarrow \nu_Q \mathrel{.} Y = (\mu +_{\mathrm{c}} 1)_Q \downarrow (\nu -_{\mathrm{c}} 1)_Q :
+                X R Y' \mathrel{.} X' R Y : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad X = X' \mathrel{.} Y = Y' \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}123{\cdot}3 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} (\exists \mu) \mathrel{.} X = \mu_P \downarrow 1_Q
+                \mathrel{.} Y = 1_P \downarrow (\mu +_{\mathrm{c}} 1)_Q : X R Y' \mathrel{.} X' R Y : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad X = X' \mathrel{.} Y = Y' \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                R \in 1 \to 1 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The proof of *123·5 runs on from PDF 303; it is split into two displays at the page turn. -->
+        <!-- In line (3) the first subscript is printed Q, "(μ +c 1)_Q ↓ (ν −c 1)_Q" (PDF 304, checked at 600 dpi); -->
+        <!-- elsewhere the first member has P.  Kept as printed.  A speck over the 3 of "*123·3" before (4). -->
+    </p>
+    <!-- Original: *123·501 -->
+    <p>
+        <md xml:id="star-123-501">
+            {\ast}\mathbf{123{\cdot}501}.\quad \vdash : \mathrm{Hp}\, {\ast}123{\cdot}5 \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf R = \mathrm{D}\descf P \times \mathrm{D}\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}34 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mu, \nu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.} \nu \neq 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\mu_P \downarrow \nu_Q) \mathrel{R} \{(\mu +_{\mathrm{c}} 1)_P \downarrow
+                (\nu -_{\mathrm{c}} 1)_Q\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}122{\cdot}34 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\mu_P \downarrow 1_Q) \mathrel{R} \{1_P \downarrow (\mu +_{\mathrm{c}} 1)_Q\}
+                \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \quad \supset :
+                \mu, \nu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.} \supset \mathrel{.} \mu_P \downarrow \nu_Q \in
+                \mathrm{D}\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}341] &amp; \qquad\qquad \supset : x \in \mathrm{D}\descf P \mathrel{.} y \in \mathrm{D}\descf Q
+                \mathrel{.} \supset \mathrel{.} x \downarrow y \in \mathrm{D}\descf R \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                X \in \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.} (\exists \mu, \nu) \mathrel{.} X = \mu_P \downarrow \nu_Q
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}122{\cdot}341] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists x, y) \mathrel{.} x \in
+                \mathrm{D}\descf P \mathrel{.} y \in \mathrm{D}\descf Q \mathrel{.} X = x \downarrow y \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}113{\cdot}101 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·34, *122·341; star-113, *113·101; *21·33 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·502 -->
+    <p>
+        <md xml:id="star-123-502">
+            {\ast}\mathbf{123{\cdot}502}.\quad \vdash : \mathrm{Hp}\, {\ast}123{\cdot}5 \mathrel{.} \supset \mathrel{.}
+            \convdom\descf R \subset \mathrm{D}\descf R \mathrel{.} \overleftarrow{R}_{\ast}\descf(1_P \downarrow 1_Q)
+            \subset \mathrm{D}\descf R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                Y = (\mu +_{\mathrm{c}} 1)_P \downarrow (\nu -_{\mathrm{c}} 1)_Q \mathrel{.} \nu -_{\mathrm{c}} 1 \neq 1
+                \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad Y R \{(\mu +_{\mathrm{c}} 2)_P \downarrow
+                (\nu -_{\mathrm{c}} 2)_Q\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                Y = (\mu +_{\mathrm{c}} 1)_P \downarrow 1_Q \mathrel{.} \supset \mathrel{.} Y R \{1_P \downarrow
+                (\mu +_{\mathrm{c}} 2)_Q\} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                Y = 1_P \downarrow (\mu +_{\mathrm{c}} 1)_Q \mathrel{.} \supset \mathrel{.} Y R\, 2_P \downarrow \mu_Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \supset \mathrel{.} \convdom\descf R \subset \mathrm{D}\descf R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *21·33 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *123·503 -->
+    <p>
+        <md xml:id="star-123-503">
+            {\ast}\mathbf{123{\cdot}503}.\quad \vdash : \mathrm{Hp}\, {\ast}123{\cdot}5 \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\descf R \subset \overleftarrow{R}_{\ast}\descf(1_P \downarrow 1_Q)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}501 \mathrel{.} {\ast}122{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} 1_P \downarrow 1_Q \in \overleftarrow{R}_{\ast}\descf(1_P \downarrow 1_Q)
+                \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}90{\cdot}16 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                (1_P \downarrow 1_Q) \mathrel{R_{\ast}} (\mu_P \downarrow \nu_Q) \mathrel{.} \nu \neq 1 \mathrel{.} \supset
+                \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (1_P \downarrow 1_Q) \mathrel{R_{\ast}} \{(\mu +_{\mathrm{c}} 1)_P
+                \downarrow (\nu -_{\mathrm{c}} 1)_Q\} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}120{\cdot}47 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} (1_P \downarrow 1_Q) \mathrel{R_{\ast}} (\mu_P \downarrow \nu_Q)
+                \mathrel{.} \supset \mathrel{.} (1_P \downarrow 1_Q) \mathrel{R_{\ast}} \{(\mu +_{\mathrm{c}} \nu
+                -_{\mathrm{c}} 1)_P \downarrow 1_Q\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}16] &amp; \qquad\qquad \supset \mathrel{.} (1_P \downarrow 1_Q) \mathrel{R_{\ast}}
+                \{1_P \downarrow (\mu +_{\mathrm{c}} \nu)_Q\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [(2) \mathrel{.} {\ast}120{\cdot}47] &amp; \qquad\qquad \supset \mathrel{.} (1_P \downarrow 1_Q)
+                \mathrel{R_{\ast}} \{\mu_P \downarrow (\nu +_{\mathrm{c}} 1)_Q\} \mathrel{.} \tag{3}
+            </mrow>
+            <mrow>
+                [{\ast}90{\cdot}16] &amp; \qquad\qquad \supset \mathrel{.} (1_P \downarrow 1_Q) \mathrel{R_{\ast}}
+                \{(\mu +_{\mathrm{c}} 1)_P \downarrow \nu_Q\} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}120{\cdot}47 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mu, \nu \in \mathrm{NC\,induct} - \iota\descf 0
+                \mathrel{.} \supset \mathrel{.} (1_P \downarrow 1_Q) \mathrel{R_{\ast}} (\mu_P \downarrow \nu_Q) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}122{\cdot}341 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-122, *122·11, *122·341; star-120, *120·47; *90·16 (Volume I, not in this book) -->
+    </p>
+    <!-- page 269 (PDF 305) -->
+    <!-- Original: *123·504 -->
+    <p>
+        <md xml:id="star-123-504">
+            {\ast}\mathbf{123{\cdot}504}.\quad \vdash : \mathrm{Hp}\, {\ast}123{\cdot}5 \mathrel{.} \supset \mathrel{.}
+            B\descf R = 1_P \downarrow 1_Q \qquad [{\ast}123{\cdot}34 \mathrel{.} {\ast}120{\cdot}414]
+        </md>
+        <!-- XREF: star-120, *120·414 -->
+    </p>
+    <!-- Original: *123·51 -->
+    <p>
+        <md>
+            <mrow xml:id="star-123-51">
+                &amp; {\ast}\mathbf{123{\cdot}51}.\quad \vdash : \mathrm{Hp}\, {\ast}123{\cdot}5 \mathrel{.} \supset \mathrel{.}
+                R \in \mathrm{Prog} \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf P \times \mathrm{D}\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad [{\ast}123{\cdot}5{\cdot}501{\cdot}502{\cdot}503{\cdot}504]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *123·52 -->
+    <p>
+        <md xml:id="star-123-52">
+            {\ast}\mathbf{123{\cdot}52}.\quad \vdash \mathrel{.} \aleph_0 = \aleph_0 \times_{\mathrm{c}} \aleph_0 = \aleph_0^2
+            \qquad [{\ast}123{\cdot}51 \mathrel{.} {\ast}116{\cdot}34 \mathrel{.} {\ast}113{\cdot}25{\cdot}204]
+        </md>
+        <!-- XREF: star-116, *116·34; star-113, *113·25, *113·204 -->
+    </p>
+    <!-- Original: *123·53 -->
+    <p>
+        <md xml:id="star-123-53">
+            {\ast}\mathbf{123{\cdot}53}.\quad \vdash : \nu \in \mathrm{NC\,induct} - \iota\descf 0 \mathrel{.} \supset
+            \mathrel{.} \aleph_0^{\nu} = \aleph_0 \qquad [{\ast}123{\cdot}52 \mathrel{.} {\ast}116{\cdot}52]
+        </md>
+        <!-- XREF: star-116, *116·52 -->
+    </p>
+    <!-- Original: *123·7 -->
+    <p>
+        <md xml:id="star-123-7">
+            {\ast}\mathbf{123{\cdot}7}.\quad \vdash : \mathrm{Infin\,ax}\,(x) \mathrel{.} \mathrm{Mult\,ax} \mathrel{.} \supset
+            \mathrel{.} \exists !\, \aleph_0\,(t\descf x)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}123{\cdot}34 \mathrel{.} {\ast}120{\cdot}301 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \mathrm{NC\,induct}\,(t\descf x) \in \aleph_0 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}100{\cdot}43 \mathrel{.} {\ast}120{\cdot}301 \mathrel{.} \supset \vdash : \mathrm{Hp}
+                \mathrel{.} \supset \mathrel{.} \mathrm{NC\,induct}\,(t\descf x) \in \mathrm{Cls\,ex}^2\,\mathrm{excl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}88{\cdot}32 \mathrel{.} \quad \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{Prod}\descf\mathrm{NC\,induct}\,(t\descf x)
+                \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}115{\cdot}16 \mathrel{.} \quad \supset \vdash :
+                \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{NC\,induct}\,(t\descf x) \subset \aleph_0
+                \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}18 \mathrel{.} ({\ast}65{\cdot}02) \mathrel{.} \quad \supset \vdash :
+                \kappa \in \mathrm{Prod}\descf\mathrm{NC\,induct}\,(t\descf x) \mathrel{.} \supset \mathrel{.} \kappa \in
+                t\descf t\descf t\descf x \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} ({\ast}65{\cdot}02) \mathrel{.} \supset
+                \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-120, *120·301; star-100, *100·43; star-115, *115·16, *115·18; *88·32, *65·02 (Volume I, not in this book) -->
     </p>
 </chapter>
