@@ -1,0 +1,10 @@
+entry: star-202
+decisions:
+  - pdf_page: 553
+    where: "every \\sim in the entry (e.g. *202·5, ~(xPy))"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde of Principia, as in '~(xPy)' in *202·5 and '~ε 1' in *202·55. \\sim is the standard and only sensible transcription of it. The conventions do not need a rule for it because no other glyph could be confused with it."
+summary: "The Claude reviewer found no errors. The worker's check on \\sim was a false alarm: the page shows the usual negation tilde, which \\sim renders correctly. The transcription is unchanged."
