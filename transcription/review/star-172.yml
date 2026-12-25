@@ -1,0 +1,10 @@
+entry: star-172
+decisions:
+  - pdf_page: 454
+    where: "every \\sim in the entry (e.g. *172·181, *172·32 on PDF 454)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation sign of Principia as a plain tilde (Λ ∼ ε C‘P in *172·181, Z ∼ ε C‘P in *172·32, ∼{M (Π‘P) N}, ∼(N ⊂̇ B)); it can be read no other way and \\sim is its only natural form. That conventions.md does not list it is not an error; maintainers may add a rule naming \\sim for ∼ if they wish."
+summary: "The reviewer found nothing, and the one automatic check (the unlisted \\sim) is rejected: the scan shows the ordinary tilde negation sign, rightly transcribed as \\sim. The transcription is unchanged."
