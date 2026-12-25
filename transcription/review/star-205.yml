@@ -1,0 +1,17 @@
+entry: star-205
+decisions:
+  - pdf_page: 578
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation sign ∼ (e.g. 'x∼ε' and '∼(xPx)' on PDF 581). \\sim, with {\\sim}(…) and \\mathrel{\\sim\\in}, is how every other entry of the book writes it; no new rule is needed."
+  - pdf_page: 581
+    where: "*205·181, Dem., step (1), second ∪ in \"y ∈ P̆“(ι‘x ∪ ι‘y)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "At 300 dpi the mark over the second ∪ is an irregular, star-shaped speck sitting high and off-centre, not the round dot of a dotted ∪̇. The sense settles it too: ι‘x and ι‘y are classes, and ∪̇ (relational sum) would be the wrong type there, and the same expression has plain ∪ in the line itself and in steps (2) and (3). The file already reads plain ∪ and has a comment recording the blot."
+summary: "Two findings, both rejected: ∼ is the book's usual negation sign, written \\sim throughout, and the mark over ∪ in *205·181 (1) is a speck, which the existing comment already records. The transcription is unchanged."

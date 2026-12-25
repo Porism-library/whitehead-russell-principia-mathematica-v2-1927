@@ -2,7 +2,571 @@
 <!-- Original: *217. On segments of sums and converses -->
 <chapter xml:id="star-217" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On segments of sums and converses</title>
+    <!-- page 683 (PDF 719) -->
+    <!-- The heading is printed "*217. ON SEGMENTS OF SUMS AND CONVERSES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-217-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Notation: the sum of two relations (*160, + with an arrow up) is \relsum; the term added at -->
+    <!-- the end (*161, arrow crossed by a stroke) is \plusrarr; the relative product written as a -->
+    <!-- semicolon (*150) is \rsemi; the relative product bar (R|S) is \mathbin{|}; the restriction -->
+    <!-- with one barb (↾) is \upharpoonright; the field-limiting sign with barbs at top and foot is -->
+    <!-- \fieldlim; the reversed D (converse domain) is \convdom; the sigma-shaped s of ς‘P is -->
+    <!-- \varsigma; P with a small epsilon suffix is P_{\epsilon}; the dotted cap is \mathbin{\dot{\cap}}, -->
+    <!-- the dotted cup \mathbin{\dot{\cup}}, the inclusion with a dot inside \mathrel{\dot{\subset}}; -->
+    <!-- "(α ∪)" and "(C‘P −)" are the printed relations, written as printed. -->
+
+    <paragraphs xml:id="star-217-summary">
+        <title>Summary of <m>{\ast}217</m></title>
+        <p>
+            The purpose of the present number is to prove <xref ref="star-217-43" text="custom"><m>{\ast}217{\cdot}43</m></xref>, which is required
+            in the theory of real numbers (Part VI, Section A)<!-- XREF: Volume III, Part VI, Section A, not in this book -->, where <m>Q</m> will be the series
+            of positive ratios including zero, <m>P</m> will be the series of negative ratios in the
+            <!-- "excluded": the c is worn and looks like an e (OCR "exeluded"). -->
+            order from zero to <m>-\infty</m> (both excluded), <m>\alpha</m> the real number zero, and <m>Z</m> and <m>W</m>
+            two different series either of which may be taken as the series of negative and
+            positive real numbers. In virtue of <xref ref="star-217-43" text="custom"><m>{\ast}217{\cdot}43</m></xref>, these two series are ordinally
+            similar.
+        </p>
+    </paragraphs>
+    <!-- A short rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *217·1 -->
     <p>
-        Not yet transcribed (printed pages 683-686).
+        <md xml:id="star-217-1">
+            {\ast}\mathbf{217{\cdot}1}.\quad \vdash : \alpha \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} (P \relsum Q)\pldescf\alpha = P\pldescf\alpha \qquad [{\ast}160{\cdot}1]
+        </md>
+        <!-- XREF: star-160, *160·1 -->
+    </p>
+    <!-- Original: *217·11 -->
+    <p>
+        <md xml:id="star-217-11">
+            {\ast}\mathbf{217{\cdot}11}.\quad \vdash : \exists !\, \alpha \cap C\descf Q \mathrel{.} \supset \mathrel{.} (P \relsum Q)\pldescf\alpha = C\descf P \cup Q\pldescf\alpha \qquad [{\ast}160{\cdot}1]
+        </md>
+        <!-- XREF: star-160, *160·1 -->
+    </p>
+    <!-- Original: *217·12 -->
+    <p>
+        <md xml:id="star-217-12">
+            {\ast}\mathbf{217{\cdot}12}.\quad \vdash \mathrel{.} \mathrm{D}\descf(P \relsum Q)_{\epsilon} \subset \mathrm{D}\descf P_{\epsilon} \cup (C\descf P \cup)\pldescf\mathrm{D}\descf Q_{\epsilon} \quad [{\ast}217{\cdot}1{\cdot}11 \mathrel{.} {\ast}211{\cdot}11]
+        </md>
+        <!-- XREF: star-211, *211·11 -->
+    </p>
+    <!-- Original: *217·13 -->
+    <p>
+        <md xml:id="star-217-13">
+            {\ast}\mathbf{217{\cdot}13}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} P\pldescf\alpha = (P \relsum Q)\pldescf(\alpha - C\descf Q) \quad [{\ast}217{\cdot}1]
+        </md>
+    </p>
+    <!-- Original: *217·14 -->
+    <p>
+        <md xml:id="star-217-14">
+            {\ast}\mathbf{217{\cdot}14}.\quad \vdash : \exists !\, Q\pldescf\alpha \mathrel{.} \supset \mathrel{.} C\descf P \cup Q\pldescf\alpha = (P \relsum Q)\pldescf\alpha \qquad [{\ast}217{\cdot}11]
+        </md>
+        <!-- A speck stands above the full stop after the number ("*217·14."). -->
+    </p>
+    <!-- Original: *217·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-15">
+                &amp; {\ast}\mathbf{217{\cdot}15}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\epsilon} \cup (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda) \subset \mathrm{D}\descf(P \relsum Q)_{\epsilon}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}217{\cdot}13{\cdot}14]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *217·16 -->
+    <p>
+        <md xml:id="star-217-16">
+            {\ast}\mathbf{217{\cdot}16}.\quad \vdash :. C\descf P \cap C\descf Q = \Lambda : {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \vee \mathrel{.} \exists !\, \overrightarrow{B}\descf Q : \supset \mathrel{.} C\descf P \in \mathrm{D}\descf(P \relsum Q)_{\epsilon}
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}301 \mathrel{.} \quad \supset \vdash : {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \supset \mathrel{.} C\descf P \in \mathrm{D}\descf P_{\epsilon} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}217{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \supset \mathrel{.} C\descf P \in \mathrm{D}\descf(P \relsum Q)_{\epsilon} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}217{\cdot}11 \mathrel{.} \quad \supset \vdash : \exists !\, \overrightarrow{B}\descf Q \mathrel{.} \supset \mathrel{.} (P \relsum Q)\pldescf\overrightarrow{B}\descf Q = C\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·301 -->
+    </p>
+    <!-- Original: *217·17 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-17">
+                &amp; {\ast}\mathbf{217{\cdot}17}.\quad \vdash :. C\descf P \cap C\descf Q = \Lambda : {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \vee \mathrel{.} \exists !\, \overrightarrow{B}\descf Q : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{D}\descf(P \relsum Q)_{\epsilon} = \mathrm{D}\descf P_{\epsilon} \cup (C\descf P \cup)\pldescf\mathrm{D}\descf Q_{\epsilon} \quad [{\ast}217{\cdot}12{\cdot}15{\cdot}16]
+            </mrow>
+        </md>
+        <!-- The first 2 of the number is broken on the page (OCR "*2,17·17"). -->
+    </p>
+    <!-- Original: *217·18 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-18">
+                &amp; {\ast}\mathbf{217{\cdot}18}.\quad \vdash :. C\descf P \cap C\descf Q = \Lambda : {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \vee \mathrel{.} {\sim}\exists !\, \overrightarrow{B}\descf Q : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{D}\descf(P \relsum Q)_{\epsilon} = \mathrm{D}\descf P_{\epsilon} \cup (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda)
+            </mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}301 \mathrel{.} \supset \vdash : {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \supset \mathrel{.} (C\descf P \cup)\pldescf\iota\descf\Lambda \subset \mathrm{D}\descf P_{\epsilon} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}217{\cdot}17 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \mathrm{D}\descf(P \relsum Q)_{\epsilon} = \mathrm{D}\descf P_{\epsilon} \cup (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}217{\cdot}11 \mathrel{.} \quad \supset \vdash : {\sim}\exists !\, \overrightarrow{B}\descf Q \mathrel{.} \exists !\, \alpha \cap C\descf Q \mathrel{.} \supset \mathrel{.} \exists !\, (P \relsum Q)\pldescf\alpha \cap C\descf Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}217{\cdot}1 \mathrel{.} \quad \supset \vdash : {\sim}\exists !\, \overrightarrow{B}\descf Q \mathrel{.} \exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \alpha \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} (P \relsum Q)\pldescf\alpha \neq C\descf P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{B}\descf Q \mathrel{.} \exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \supset \mathrel{.} C\descf P \mathrel{{\sim}\in} \mathrm{D}\descf(P \relsum Q)_{\epsilon} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}217{\cdot}12{\cdot}15 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp}\,(5) \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf(P \relsum Q)_{\epsilon} = \mathrm{D}\descf P_{\epsilon} \cup (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·301 -->
+    </p>
+    <!-- page 684 (PDF 720) -->
+    <!-- Original: *217·2 -->
+    <p>
+        <md xml:id="star-217-2">
+            {\ast}\mathbf{217{\cdot}2}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\epsilon} \cap (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda) = \Lambda
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{D}\descf P_{\epsilon} \subset \mathrm{Cl}\descf C\descf P : \alpha \in (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda) \mathrel{.} \supset \mathrel{.} \exists !\, \alpha \cap C\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·11 -->
+    </p>
+    <!-- Original: *217·21 -->
+    <p>
+        <md xml:id="star-217-21">
+            {\ast}\mathbf{217{\cdot}21}.\quad \vdash : \exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\epsilon} \cap (C\descf P \cup)\pldescf\mathrm{D}\descf Q_{\epsilon} = \Lambda
+        </md>
+        <em>Dem.</em>
+        <md>
+            \vdash \mathrel{.} {\ast}211{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \supset \mathrel{.} \exists !\, C\descf P - \alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+        </md>
+        <!-- XREF: star-211, *211·11 -->
+    </p>
+    <!-- Original: *217·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-22">
+                &amp; {\ast}\mathbf{217{\cdot}22}.\quad \vdash : P, Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \exists !\, \overrightarrow{B}\descf Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \varsigma\descf(P \relsum Q) = \varsigma\descf P \relsum (C\descf P \cup) \rsemi \varsigma\descf Q
+            </mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}401 \mathrel{.} {\ast}202{\cdot}401 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P \relsum Q \in \mathrm{trans} \cap \mathrm{connex} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}212{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :. \alpha \,\{\varsigma\descf(P \relsum Q)\}\, \beta \mathrel{.} \equiv : \alpha, \beta \in \mathrm{D}\descf(P \relsum Q)_{\epsilon} \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta :
+            </mrow>
+            <mrow>
+                [{\ast}217{\cdot}17{\cdot}21] &amp; \equiv : \alpha, \beta \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta \mathrel{.} \vee \mathrel{.} \alpha \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \beta \in (C\descf P \cup)\pldescf\mathrm{D}\descf Q_{\epsilon} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \vee \mathrel{.} \alpha, \beta \in (C\descf P \cup)\pldescf\mathrm{D}\descf Q_{\epsilon} \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta :
+            </mrow>
+            <mrow>
+                [{\ast}212{\cdot}23] &amp; \equiv : \alpha \,(\varsigma\descf P)\, \beta \mathrel{.} \vee \mathrel{.} \alpha \in C\descf\varsigma\descf P \mathrel{.} \beta \in C\descf(C\descf P \cup) \rsemi \varsigma\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \vee \mathrel{.} \alpha \,\{(C\descf P \cup) \rsemi \varsigma\descf Q\}\, \beta :
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}11] &amp; \equiv : \alpha \,\{\varsigma\descf P \relsum (C\descf P \cup) \rsemi \varsigma\descf Q\}\, \beta :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck stands in the right margin after the tag (1), and another at the end of the -->
+        <!-- line bracketed [*217·17·21]; neither is part of the text. -->
+        <!-- XREF: star-201, *201·401; star-202, *202·401; star-212, *212·23; star-160, *160·11 -->
+    </p>
+    <!-- Original: *217·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-23">
+                &amp; {\ast}\mathbf{217{\cdot}23}.\quad \vdash :. P, Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} C\descf P \cap C\descf Q = \Lambda : {\sim}\exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \vee \mathrel{.} {\sim}\exists !\, \overrightarrow{B}\descf Q : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \varsigma\descf(P \relsum Q) = \varsigma\descf P \relsum (C\descf P \cup) \rsemi (\varsigma\descf Q) \fieldlim (-\iota\descf\Lambda)
+            </mrow>
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}401 \mathrel{.} {\ast}202{\cdot}401 \mathrel{.} {\ast}212{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :. \alpha \,\{\varsigma\descf(P \relsum Q)\}\, \beta \mathrel{.} \equiv : \alpha, \beta \in \mathrm{D}\descf(P \relsum Q)_{\epsilon} \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta :
+            </mrow>
+            <mrow>
+                [{\ast}217{\cdot}18{\cdot}2] &amp; \equiv : \alpha, \beta \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta \mathrel{.} \vee \mathrel{.} \alpha \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \beta \in (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \vee \mathrel{.} \alpha, \beta \in (C\descf P \cup)\pldescf(\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda) \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta :
+            </mrow>
+            <mrow>
+                [{\ast}212{\cdot}23 \mathrel{.} {\ast}160{\cdot}11] &amp; \equiv : \alpha \,\{\varsigma\descf P \relsum (C\descf P \cup) \rsemi (\varsigma\descf Q) \fieldlim (-\iota\descf\Lambda)\}\, \beta :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the line bracketed [*217·18·2] the inverted commas after "(C‘P ∪)" are smudged; -->
+        <!-- they are read as the usual double inverted commas. -->
+        <!-- XREF: star-201, *201·401; star-202, *202·401; star-212, *212·23; star-160, *160·11 -->
+    </p>
+    <!-- Original: *217·24 -->
+    <p>
+        <md xml:id="star-217-24">
+            {\ast}\mathbf{217{\cdot}24}.\quad \vdash : \alpha \cap \beta = \Lambda \mathrel{.} \supset \mathrel{.} (\alpha \cup) \upharpoonright \mathrm{Cl}\descf\beta \in 1 \to 1 \quad [{\ast}24{\cdot}481]
+        </md>
+        <!-- XREF: *24·481, Volume I, not in this book -->
+    </p>
+    <!-- Original: *217·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-25">
+                &amp; {\ast}\mathbf{217{\cdot}25}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} (C\descf P \cup) \upharpoonright C\descf\varsigma\descf Q \in \{(C\descf P \cup) \rsemi \varsigma\descf Q\} \mathrel{\overline{\mathrm{smor}}} (\varsigma\descf Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}217{\cdot}24]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *217·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-3">
+                &amp; {\ast}\mathbf{217{\cdot}3}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\epsilon} = \overrightarrow{P}\pldescf C\descf P \cup \mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I) - \convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}211{\cdot}32{\cdot}302{\cdot}41]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·32·302·41 -->
+    </p>
+    <!-- Original: *217·301 -->
+    <p>
+        <md xml:id="star-217-301">
+            {\ast}\mathbf{217{\cdot}301}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \gamma \in \mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I) - \convdom\descf\mathrm{seq}_P \mathrel{.} \supset \mathrel{.} \gamma = C\descf P - \breve{P}\pldescf(C\descf P - \gamma)
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}727 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} {\sim}\mathrm{E}!\, \mathrm{limin}_P\descf(C\descf P - \gamma) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}207{\cdot}44 \mathrel{.} {\ast}211{\cdot}7] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\descf P - \gamma \in \mathrm{sect}\descf\breve{P} - \convdom\descf\mathrm{min}_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}211{\cdot}41{\cdot}12] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\descf P - \gamma = \breve{P}\pldescf(C\descf P - \gamma) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·727, *211·7, *211·41·12; star-207, *207·44 -->
+    </p>
+    <!-- page 685 (PDF 721) -->
+    <!-- Original: *217·31 -->
+    <p>
+        <md xml:id="star-217-31">
+            {\ast}\mathbf{217{\cdot}31}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \gamma \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \supset \mathrel{.} (\exists \beta) \mathrel{.} \gamma = P\pldescf(C\descf P - \breve{P}\pldescf\beta)
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}53 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \gamma = \overrightarrow{P}\descf x \mathrel{.} \beta = \overleftarrow{P}_{\ast}\descf x \mathrel{.} \supset \mathrel{.} C\descf P - \breve{P}\pldescf\beta = \overrightarrow{P}_{\ast}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}53] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} P\pldescf(C\descf P - \breve{P}\pldescf\beta) = \gamma \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}217{\cdot}3{\cdot}301 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-201, *201·53 -->
+    </p>
+    <!-- Original: *217·32 -->
+    <p>
+        <md xml:id="star-217-32">
+            {\ast}\mathbf{217{\cdot}32}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf(\breve{P})_{\epsilon} = (\breve{P})_{\epsilon}\pldescf(C\descf P -)\pldescf\mathrm{D}\descf P_{\epsilon}
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}217{\cdot}31 \frac{\breve{P}}{P} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf(\breve{P})_{\epsilon} \subset (\breve{P})_{\epsilon}\pldescf(C\descf P -)\pldescf\mathrm{D}\descf P_{\epsilon} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}37{\cdot}16 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·16, Volume I, not in this book -->
+    </p>
+    <!-- Original: *217·33 -->
+    <p>
+        <md xml:id="star-217-33">
+            {\ast}\mathbf{217{\cdot}33}.\quad \vdash \mathrel{.} (\alpha -) \upharpoonright \mathrm{Cl}\descf\alpha \in 1 \to 1
+        </md>
+        <em>Dem.</em>
+        <md>
+            \vdash \mathrel{.} {\ast}24{\cdot}492 \mathrel{.} \supset \vdash : \beta \subset \alpha \mathrel{.} \gamma \subset \alpha \mathrel{.} \alpha - \beta = \alpha - \gamma \mathrel{.} \supset \mathrel{.} \beta = \gamma : \supset \vdash \mathrel{.} \mathrm{Prop}
+        </md>
+        <!-- XREF: *24·492, Volume I, not in this book -->
+    </p>
+    <!-- Original: *217·34 -->
+    <p>
+        <md xml:id="star-217-34">
+            {\ast}\mathbf{217{\cdot}34}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} P_{\epsilon} \upharpoonright (\mathrm{sect}\descf P - \convdom\descf\mathrm{lt}_P) \in 1 \to 1
+        </md>
+        <!-- Specks stand above the 2 of the number and after the 3 ("*217·3'4"). -->
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}1 \mathrel{.} \supset \vdash : \alpha, \beta \in \mathrm{sect}\descf P \mathrel{.} P\pldescf\alpha = P\pldescf\beta \mathrel{.} \exists !\, \beta - \alpha \mathrel{.} \supset \mathrel{.} \exists !\, \beta - P\pldescf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, \mathrm{max}_P\descf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}56 \mathrel{.} \qquad\qquad\quad \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \alpha \subset P\pldescf\beta \mathrel{.} \tag{3}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}111 \mathrel{.} (2)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \mathrm{max}_P\descf\beta \mathrel{{\sim}\in} \alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} \qquad\qquad\qquad\qquad\quad \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \alpha = P\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}22 \mathrel{.} (2) \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \alpha = \overrightarrow{P}\descf\mathrm{max}_P\descf\beta = P\pldescf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} {\ast}207{\cdot}232 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\beta = \mathrm{lt}_P\descf\alpha \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha, \beta \in \mathrm{sect}\descf P \mathrel{.} P\pldescf\alpha = P\pldescf\beta \mathrel{.} {\sim}\mathrm{E}!\, \mathrm{lt}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \beta \subset \alpha \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \text{Similarly} \qquad\qquad\quad \vdash : \mathrm{Hp} \mathrel{.} \alpha, \beta \in \mathrm{sect}\descf P \mathrel{.} P\pldescf\alpha = P\pldescf\beta \mathrel{.} {\sim}\mathrm{E}!\, \mathrm{lt}_P\descf\beta \mathrel{.} \supset \mathrel{.} \alpha \subset \beta \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (7) \mathrel{.} (8) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha, \beta \in \mathrm{sect}\descf P - \convdom\descf\mathrm{lt}_P \mathrel{.} P\pldescf\alpha = P\pldescf\beta \mathrel{.} \supset \mathrel{.} \alpha = \beta : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Step (1) cites "*211·1": a speck stands below the point (OCR "*211;1"). -->
+        <!-- Step (6) begins "⊢," on the page: the point after ⊢ is printed as a comma-like mark, -->
+        <!-- read as the usual point. -->
+        <!-- XREF: star-211, *211·1, *211·56; star-205, *205·111, *205·22; star-207, *207·232 -->
+    </p>
+    <!-- Original: *217·35 -->
+    <p>
+        <md xml:id="star-217-35">
+            {\ast}\mathbf{217{\cdot}35}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} (\breve{P})_{\epsilon} \mathbin{|} (C\descf P -) \upharpoonright \mathrm{D}\descf P_{\epsilon} \in 1 \to 1
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}217{\cdot}33 \mathrel{.} \supset \vdash \mathrel{.} (C\descf P -) \upharpoonright \mathrm{D}\descf P_{\epsilon} \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}76 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (C\descf P -)\pldescf\mathrm{D}\descf P_{\epsilon} = \mathrm{sect}\descf\breve{P} - \convdom\descf\mathrm{tl}_P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}217{\cdot}34] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\breve{P})_{\epsilon} \upharpoonright (C\descf P -)\pldescf\mathrm{D}\descf P_{\epsilon} \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·76 -->
+    </p>
+    <!-- Original: *217·36 -->
+    <p>
+        <md xml:id="star-217-36">
+            {\ast}\mathbf{217{\cdot}36}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \varsigma\descf\breve{P} = (\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf\varsigma\descf P
+        </md>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}212{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :. \mathrm{Hp} \mathrel{.} \supset : \beta \,(\varsigma\descf P)\, \alpha \mathrel{.} \gamma = \breve{P}\pldescf(C\descf P - \alpha) \mathrel{.} \delta = \breve{P}\pldescf(C\descf P - \beta) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \beta \subset \alpha \mathrel{.} \alpha \neq \beta \mathrel{.} C\descf P - \alpha \subset C\descf P - \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}2 \mathrel{.} {\ast}217{\cdot}35] &amp; \supset \mathrel{.} \gamma \subset \delta \mathrel{.} \gamma \neq \delta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}212{\cdot}23] &amp; \qquad\quad \supset \mathrel{.} \gamma \,(\varsigma\descf\breve{P})\, \delta \tag{1}
+            </mrow>
+            <!-- page 686 (PDF 722) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf\varsigma\descf P \mathrel{\dot{\subset}} \varsigma\descf\breve{P} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \delta \,(\varsigma\descf\breve{P})\, \gamma \mathrel{.} \gamma = \breve{P}\pldescf(C\descf P - \alpha) \mathrel{.} \delta = \breve{P}\pldescf(C\descf P - \beta) \mathrel{.} \alpha, \beta \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \supset \mathrel{.} \alpha \subset \beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}217{\cdot}35 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp}\,(3) \mathrel{.} \supset \mathrel{.} \alpha \neq \beta \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}212{\cdot}23 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(3) \mathrel{.} \supset \mathrel{.} \delta \,\{(\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf\varsigma\descf P\}\, \gamma \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}217{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \delta \,(\varsigma\descf\breve{P})\, \gamma \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists \alpha, \beta) \mathrel{.} \gamma = \breve{P}\pldescf(C\descf P - \alpha) \mathrel{.} \delta = \breve{P}\pldescf(C\descf P - \beta) \mathrel{.} \alpha, \beta \in \mathrm{D}\descf P_{\epsilon} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \varsigma\descf\breve{P} \mathrel{\dot{\subset}} (\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf\varsigma\descf P \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (7) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-212, *212·23; *37·2, Volume I, not in this book -->
+    </p>
+    <!-- Original: *217·37 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-37">
+                &amp; {\ast}\mathbf{217{\cdot}37}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} (\breve{P})_{\epsilon} \mathbin{|} (C\descf P -) \upharpoonright \mathrm{D}\descf P_{\epsilon} \in (\varsigma\descf\breve{P}) \mathrel{\overline{\mathrm{smor}}} (\mathrm{Cnv}\descf\varsigma\descf P)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}217{\cdot}35{\cdot}36]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *217·38 -->
+    <p>
+        <md xml:id="star-217-38">
+            {\ast}\mathbf{217{\cdot}38}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} (\varsigma\descf\breve{P}) \mathrel{\mathrm{smor}} (\mathrm{Cnv}\descf\varsigma\descf P) \quad [{\ast}217{\cdot}37]
+        </md>
+    </p>
+    <!-- Original: *217·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-4">
+                &amp; {\ast}\mathbf{217{\cdot}4}.\quad \vdash : P, Q \in \mathrm{Ser} \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.} \mathrm{E}!\, B\descf Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \varsigma\descf(\breve{P} \relsum Q) = (\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf\varsigma\descf P \relsum (C\descf P \cup) \rsemi \varsigma\descf Q \quad [{\ast}217{\cdot}22{\cdot}36]
+            </mrow>
+        </md>
+        <!-- A speck stands above the 1 of "*217·22·36" and another below it. -->
+    </p>
+    <!-- Original: *217·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-41">
+                &amp; {\ast}\mathbf{217{\cdot}41}.\quad \vdash :. P, Q \in \mathrm{Ser} \mathrel{.} C\descf P \cap C\descf Q = \Lambda : {\sim}\mathrm{E}!\, B\descf P \mathrel{.} \vee \mathrel{.} {\sim}\mathrm{E}!\, B\descf Q : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \varsigma\descf(\breve{P} \relsum Q) = (\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf\varsigma\descf P \relsum (C\descf P \cup) \rsemi (\varsigma\descf Q) \fieldlim (-\iota\descf\Lambda)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}217{\cdot}23{\cdot}36]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *217·411 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-411">
+                &amp; {\ast}\mathbf{217{\cdot}411}.\quad \vdash : \mathrm{Hp}\,{\ast}217{\cdot}41 \mathrel{.} \supset \mathrel{.} \{\varsigma\descf(\breve{P} \relsum Q)\} \fieldlim (-\iota\descf\Lambda) =
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf(\varsigma\descf P) \fieldlim (-\iota\descf\mathrm{D}\descf P) \relsum (C\descf P \cup) \rsemi (\varsigma\descf Q) \fieldlim (-\iota\descf\Lambda)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}217{\cdot}41]
+            </mrow>
+        </md>
+        <!-- The last Λ of the second line is broken on the page; read as Λ, as at the end of *217·41. -->
+    </p>
+    <!-- Original: *217·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-42">
+                &amp; {\ast}\mathbf{217{\cdot}42}.\quad \vdash : \mathrm{Hp}\,{\ast}217{\cdot}41 \mathrel{.} \supset \mathrel{.} \{\varsigma\descf(\breve{P} \relsum Q)\} \fieldlim \{-\iota\descf\Lambda - \iota\descf\mathrm{D}\descf(P \relsum Q)\} =
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\breve{P})_{\epsilon} \rsemi (C\descf P -) \rsemi \mathrm{Cnv}\descf(\varsigma\descf P) \fieldlim (-\iota\descf\Lambda - \iota\descf\mathrm{D}\descf P) \plusrarr \convdom\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \relsum (C\descf P \cup) \rsemi (\varsigma\descf Q) \fieldlim (-\iota\descf\Lambda - \iota\descf\mathrm{D}\descf Q) \quad [{\ast}217{\cdot}411]
+            </mrow>
+        </md>
+        <!-- As printed: "ι‘D‘(P ⨥ Q)" at the end of the first line has no breve over P, though the -->
+        <!-- left side has ς‘(P̆ ⨥ Q) and Z of *217·43 has ι‘D‘(P̆ ⨥ Q). -->
+    </p>
+    <!-- Original: *217·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-217-43">
+                &amp; {\ast}\mathbf{217{\cdot}43}.\quad \vdash :. P, Q \in \mathrm{Ser} \mathrel{.} C\descf P \cap C\descf Q = \Lambda : {\sim}\mathrm{E}!\, B\descf P \mathrel{.} \vee \mathrel{.} {\sim}\mathrm{E}!\, B\descf Q :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad X = (\varsigma\descf P) \fieldlim (-\iota\descf\Lambda - \iota\descf\mathrm{D}\descf P) \mathrel{.} Y = (\varsigma\descf Q) \fieldlim (-\iota\descf\Lambda - \iota\descf\mathrm{D}\descf Q) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad Z = \{\varsigma\descf(\breve{P} \relsum Q)\} \fieldlim \{-\iota\descf\Lambda - \iota\descf\mathrm{D}\descf(\breve{P} \relsum Q)\} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad W = \breve{X} \plusrarr \alpha \relsum Y \mathrel{.} \alpha \mathrel{{\sim}\in} C\descf X \cup C\descf Y \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\breve{P})_{\epsilon} \mathbin{|} (C\descf P -) \upharpoonright (\mathrm{D}\descf P_{\epsilon} - \iota\descf\Lambda - \iota\descf\mathrm{D}\descf P) \mathbin{\dot{\cup}} (\mathrm{D}\descf P) \downarrow \alpha
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad \mathbin{\dot{\cup}} (C\descf P \cup) \upharpoonright (\mathrm{D}\descf Q_{\epsilon} - \iota\descf\Lambda - \iota\descf\mathrm{D}\descf Q) \in Z \mathrel{\overline{\mathrm{smor}}} W \qquad [{\ast}217{\cdot}37{\cdot}25{\cdot}42]
+            </mrow>
+        </md>
     </p>
 </chapter>

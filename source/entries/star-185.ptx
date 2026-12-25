@@ -13,7 +13,7 @@
     <!-- product of relation-numbers) is \dot{\times}; the upward arrow crossed by a bar (sum of two -->
     <!-- relations, *160) is \relsum; +→ and ←+ (*161) are \plusrarr, \pluslarr; the C with a dot -->
     <!-- inside is \dot{\subset}; the semicolon of Π;P is \rsemi; the downward arrow with an arc over -->
-    <!-- it and ".," beneath it (*185·12, the sign of *182·44) is the new macro \frdown. -->
+    <!-- it and ".," beneath it (*185·12, the sign of *182·44) is the book macro \arcrdown. -->
 
     <paragraphs xml:id="star-185-summary">
         <title>Summary of <m>{\ast}185</m></title>
@@ -51,13 +51,13 @@
     <!-- Original: *185·12 -->
     <p>
         <md xml:id="star-185-12">
-            {\ast}\mathbf{185{\cdot}12}.\quad \vdash \mathrel{.} \Pi\mathrm{Nr}\descf P = \mathrm{Nr}\descf\mathrm{Prod}\descf \frdown \rsemi P
-            = \mathrm{Nr}\descf\Pi\descf \frdown \rsemi P
+            {\ast}\mathbf{185{\cdot}12}.\quad \vdash \mathrel{.} \Pi\mathrm{Nr}\descf P = \mathrm{Nr}\descf\mathrm{Prod}\descf \arcrdown \rsemi P
+            = \mathrm{Nr}\descf\Pi\descf \arcrdown \rsemi P
             \qquad [{\ast}182{\cdot}44]
         </md>
         <!-- XREF: star-182, *182·44 -->
         <!-- The sign after "Prod‘" and after "Π‘" is a downward arrow with an arc over it and a dot and -->
-        <!-- a comma beneath it; written \frdown (see the head comment). -->
+        <!-- a comma beneath it; written \arcrdown (see the head comment). -->
     </p>
     <!-- Original: *185·2 -->
     <p>

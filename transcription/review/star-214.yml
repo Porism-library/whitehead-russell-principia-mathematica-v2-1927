@@ -1,0 +1,17 @@
+entry: star-214
+decisions:
+  - pdf_page: 696
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "∼ is PM's ordinary negation sign, printed throughout (e.g. ∼E!, ∼∃!, ∼(xPx), ∼∈ on these pages) and written {\\sim} in every entry of the book; no new rule is needed."
+  - pdf_page: 699
+    where: "*214·54, Dem., step (4), last term"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints 'seq (P ∩̇ J)‘α' with no arrow (the arrow is only over the earlier max); the transcription had supplied one. Now \\mathrm{seq} as printed, with an XML comment marking the misprint."
+summary: "One real error: an arrow silently added over 'seq' in step (4) of *214·54, now kept as printed with a misprint comment. The worker's \\sim check is PM's standard negation sign and was rejected."

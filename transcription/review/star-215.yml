@@ -1,0 +1,10 @@
+entry: star-215
+decisions:
+  - pdf_page: 701
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation sign ∼ (e.g. PDF 707, *215·41 Dem: ∼(γ ⊂ P“β), ∼(zPy); *215·42: μ ∼ε 1). \\sim is that sign, and ∼ε as \\mathrel{{\\sim}\\in} is recorded in the entry's header comment; no other glyph is involved."
+summary: "The Claude reviewer found nothing. The single automated check (\\sim not named in the conventions) is rejected: the scan shows the ordinary negation tilde, correctly transcribed. The entry file is unchanged."

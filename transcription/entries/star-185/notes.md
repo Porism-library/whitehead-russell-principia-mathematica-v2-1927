@@ -48,3 +48,7 @@ None.
 ## References
 All references inside the mathematics are left as printed, with XREF comments to star-172, 182,
 165, 164, 176, 174, 173, 152, 163 and 115. The reference to *114 in the summary is an `xref` to `star-114`.
+
+## Macros, settled when main was merged in
+
+The macro `\frdown` this entry first added is now the book's `\arcrdown` (from *183), the same printed sign (PDF 517 and 526). This entry adds no macro. The names in the notes above and in the manifest are the ones first used.

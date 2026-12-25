@@ -1,0 +1,10 @@
+entry: star-231
+decisions:
+  - pdf_page: 736
+    where: "every \\sim in the entry (*231·24, *231·156, *231·251 and proofs)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde negation sign ∼ (e.g. '.∼{RQcn(P*‘x)}' in *231·24 on p. 700, and ∼ε 'is not a member of'); \\sim is the faithful LaTeX form of that glyph, not a substitute for another sign."
+summary: "The Claude reviewer found nothing. The single check finding, about \\sim, is rejected: the scan prints the negation sign ∼, which \\sim transcribes correctly. The transcription is unchanged."

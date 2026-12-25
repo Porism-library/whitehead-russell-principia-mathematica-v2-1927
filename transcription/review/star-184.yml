@@ -1,0 +1,11 @@
+entry: star-184
+decisions:
+  - pdf_page: 522
+    pdf_pages: [522, 523, 524, 525]
+    where: "every \\sim in the entry (*184·111, *184·31 step (1), *184·4 step (1), *184·41 steps (1)-(3), (5), *184·5 step (2))"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde of Principia (clear in *184·111 on PDF 522: '⊢ : ~(μ, ν ε N₀R)'), and also in the compound ~ε 'is not a member of'. \\sim is the standard transcription of that sign, and \\sim\\in is how the earlier entries write ~ε (see the header comment). Neither is a misread glyph. conventions.md does not list the sign, but since the reading is not in doubt, no new rule is needed for this entry."
+summary: "The single reviewer (claude) reported nothing. The one automatic check, about \\sim not being named in the conventions, is rejected: the page prints the ordinary negation tilde, which \\sim transcribes. The file is unchanged."
