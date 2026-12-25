@@ -14,6 +14,7 @@
     <!-- \neq; the dotted Λ (null relation) is \dot{\Lambda}; the addition of a term (*161, a horizontal arrow -->
     <!-- with a vertical stroke) is \addtermr / \addterml; the sum of two relations (*160, an upward arrow with -->
     <!-- a cross-stroke) is \sumrelup; T_ε, R_ε, D_ε (*37) are T_{\in}, R_{\in}, D_{\in}; the reversed D is \convdom. -->
+    <!-- The dotted existential sign (existence of a relation, as in "∃̇ ! P") is \dot{\exists}. -->
 
     <paragraphs xml:id="star-173-summary">
         <title>Summary of <m>{\ast}173</m></title>
@@ -31,7 +32,7 @@
             The properties of <m>\mathrm{Prod}\descf P</m> all result immediately from those of <m>\Pi\descf P</m>, and
             offer no difficulty of any kind. The most important of them are:
             <md>
-                {\ast}\mathbf{173{\cdot}14}.\quad \vdash : \exists !\, P \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+                {\ast}\mathbf{173{\cdot}14}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
                 C\descf\mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P
             </md>
         </p>
@@ -119,7 +120,7 @@
     <!-- Original: *173·13 -->
     <p>
         <md xml:id="star-173-13">
-            {\ast}\mathbf{173{\cdot}13}.\quad \vdash : \exists !\, P \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf P = \mathrm{D}\pldescf F_{\Delta}\descf C\descf P
+            {\ast}\mathbf{173{\cdot}13}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf P = \mathrm{D}\pldescf F_{\Delta}\descf C\descf P
             \qquad [{\ast}172{\cdot}17 \mathrel{.} {\ast}173{\cdot}121]
         </md>
         <!-- XREF: star-172, *172·17 -->
@@ -128,7 +129,7 @@
     <!-- Original: *173·14 -->
     <p>
         <md xml:id="star-173-14">
-            {\ast}\mathbf{173{\cdot}14}.\quad \vdash : \exists !\, P \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            {\ast}\mathbf{173{\cdot}14}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
             C\descf\mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P
         </md>
     </p>
@@ -199,7 +200,7 @@
     <p>
         <md>
             <mrow xml:id="star-173-161">
-                {\ast}\mathbf{173{\cdot}161}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \exists !\, P \mathrel{.} \supset \mathrel{.}
+                {\ast}\mathbf{173{\cdot}161}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
                 C\descf\mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P
             </mrow>
             <mrow>
@@ -211,7 +212,7 @@
     <!-- Original: *173·17 -->
     <p>
         <md xml:id="star-173-17">
-            {\ast}\mathbf{173{\cdot}17}.\quad \vdash : \exists !\, \mathrm{Prod}\descf P \mathrel{.} \supset \mathrel{.} s\descf C\descf\mathrm{Prod}\descf P = C\descf\Sigma\descf P
+            {\ast}\mathbf{173{\cdot}17}.\quad \vdash : \dot{\exists} !\, \mathrm{Prod}\descf P \mathrel{.} \supset \mathrel{.} s\descf C\descf\mathrm{Prod}\descf P = C\descf\Sigma\descf P
         </md>
     </p>
     <p>
@@ -243,7 +244,7 @@
     <!-- Original: *173·21 -->
     <p>
         <md xml:id="star-173-21">
-            {\ast}\mathbf{173{\cdot}21}.\quad \vdash : \exists !\, \mathrm{Prod}\descf P \mathrel{.} \equiv \mathrel{.} \exists !\, \Pi\descf P
+            {\ast}\mathbf{173{\cdot}21}.\quad \vdash : \dot{\exists} !\, \mathrm{Prod}\descf P \mathrel{.} \equiv \mathrel{.} \dot{\exists} !\, \Pi\descf P
             \qquad [{\ast}173{\cdot}1 \mathrel{.} {\ast}150{\cdot}24 \mathrel{.} {\ast}33{\cdot}12]
         </md>
         <!-- XREF: star-150, *150·24 -->
@@ -383,7 +384,7 @@
     <p>
         <md>
             <mrow xml:id="star-173-26">
-                {\ast}\mathbf{173{\cdot}26}.\quad \vdash : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \exists !\, P \mathrel{.} \exists !\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.}
+                {\ast}\mathbf{173{\cdot}26}.\quad \vdash : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\exists} !\, P \mathrel{.} \dot{\exists} !\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.}
                 C\descf\Sigma\descf P \cap C\descf\Sigma\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
