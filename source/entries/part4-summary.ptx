@@ -1,7 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part4-summary" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Summary of Part IV</title>
-    <p>
-        Not yet transcribed (printed pages 293-294).
+    <!-- page 293 (PDF 329) -->
+    <!-- The opening "The" is set in small capitals: typography. -->
+    <p xml:id="part4-summary-p1">
+        The subject to be treated in this Part is a general kind of arithmetic of
+        which ordinal arithmetic is a particular application. The form of arithmetic
+        to be treated in this Part is applicable to all relations, though its chief
+        importance is in regard to such relations as generate series. The analogy
+        with cardinal arithmetic is very close, and the reader will find that what
+        follows is much facilitated by bearing the analogy in mind.
+    </p>
+    <p xml:id="part4-summary-p2">
+        The outlines of relation-arithmetic are as follows. We first define a
+        relation between relations, which we shall call <em>ordinal similarity</em> or <em>likeness</em>,
+        and which plays the same part for relations as similarity plays for classes.
+        Likeness between <m>P</m> and <m>Q</m> is constituted by the fact that the fields of <m>P</m> and
+        <m>Q</m> can be so correlated by a one-one relation that if any two terms have the
+        relation <m>P</m>, their correlates have the relation <m>Q</m>, and vice versa. If <m>P</m> and <m>Q</m>
+        generate series, we may express this by saying that <m>P</m> and <m>Q</m> are like if their
+        fields can be correlated without change of order. Having defined likeness,
+        our next step is to define the <em>relation-number</em> of a relation <m>P</m> as the class of
+        relations which are like <m>P</m>, just as the cardinal number of a class <m>\alpha</m> is the
+        class of classes which are similar to <m>\alpha</m>. We then proceed to addition. The
+        ordinal sum of two relations <m>P</m> and <m>Q</m> is defined as the relation which holds
+        between <m>x</m> and <m>y</m> when <m>x</m> and <m>y</m> have the relation <m>P</m> or the relation <m>Q</m>, or when
+        <m>x</m> is a member of <m>C\descf P</m> and <m>y</m> is a member of <m>C\descf Q</m>. If <m>P</m> and <m>Q</m> generate series,
+        it will be seen that this defines the sum of <m>P</m> and <m>Q</m> as the series resulting
+        from adding the <m>Q</m>-series after the end of the <m>P</m>-series. The sum is thus not
+        commutative. The sum of the relation-numbers of <m>P</m> and <m>Q</m> is of course the
+        relation-number of their sum, provided <m>C\descf P</m> and <m>C\descf Q</m> have no common terms.
+    </p>
+    <p xml:id="part4-summary-p3">
+        The ordinal product of two relations <m>P</m> and <m>Q</m> is the relation between
+        two couples <m>z \downarrow x</m>, <m>w \downarrow y</m>, when <m>x</m>, <m>y</m> belong to <m>C\descf P</m> and <m>z</m>, <m>w</m> belong to <m>C\descf Q</m> and
+        either <m>xPy</m> or <m>x = y \mathrel{.} zQw</m>. Thus, for example, if the field of <m>P</m> consists of
+        <m>1_P</m>, <m>2_P</m>, <m>3_P</m>, and the field of <m>Q</m> consists of <m>1_Q</m>, <m>2_Q</m>, the relation <m>P \times Q</m> will hold
+        from any earlier to any later term of the following series:
+        <!-- The subscript of the fourth term's "2_Q" is worn (its tail is broken) on PDF 329; read as Q. -->
+        <md>
+            <mrow>1_Q \downarrow 1_P,\ 2_Q \downarrow 1_P,\ 1_Q \downarrow 2_P,\ 2_Q \downarrow 2_P,\ 1_Q \downarrow 3_P,\ 2_Q \downarrow 3_P.</mrow>
+        </md>
+        It is plain that, denoting the ordinal product of <m>P</m> and <m>Q</m> by <m>P \times Q</m>, we have
+        <md>
+            <mrow>C\descf(P \times Q) = C\descf P \times C\descf Q,</mrow>
+        </md>
+        where the second <q><m>\times</m></q> as standing between classes has the meaning defined
+        in <m>{\ast}113{\cdot}01</m><!-- XREF: star-113, *113·01 -->.
+    </p>
+    <p xml:id="part4-summary-p4">
+        Infinite ordinal sums and products will also be defined, but the definitions
+        are somewhat complicated.
+    </p>
+    <!-- page 294 (PDF 330) -->
+    <p xml:id="part4-summary-p5">
+        The arithmetic which results from the above definitions satisfies all those
+        of the formal laws which are satisfied in ordinal arithmetic, when this is
+        not confined to finite ordinals; that is to say, relation-numbers satisfy the
+        associative law for addition and for multiplication<fn xml:id="part4-summary-fn1">For the associative law of multiplication, a hypothesis is required as to the kind of relation
+        concerned. Cf. <m>{\ast}174{\cdot}241{\cdot}25</m><!-- XREF: star-174, *174·241·25 (that is, *174·241 and *174·25; ids star-174-241, star-174-25) -->.</fn>, they satisfy the
+        distributive law in the shape (where the <m>+</m> and <m>\times</m> are those appropriate to
+        relation-numbers)
+        <md>
+            <mrow>(\beta + \gamma) \times \alpha = (\beta \times \alpha) + (\gamma \times \alpha),</mrow>
+        </md>
+        and they satisfy the exponential laws
+        <md>
+            <mrow>\alpha^\beta \times \alpha^\gamma \amp = \alpha^{\beta + \gamma},</mrow>
+            <mrow>(\alpha^\beta)^\gamma \amp = \alpha^{\beta \times \gamma}.</mrow>
+        </md>
+        They do not in general satisfy the commutative law either in addition or in
+        multiplication, nor do they satisfy the distributive law in the form
+        <md>
+            <mrow>\alpha \times (\beta + \gamma) = (\alpha \times \beta) + (\alpha \times \gamma),</mrow>
+        </md>
+        nor the exponential law
+        <md>
+            <mrow>\alpha^\gamma \times \beta^\gamma = (\alpha \times \beta)^\gamma.</mrow>
+        </md>
+        But in the particular case in which the relations concerned are finite serial
+        relations, the corresponding relation-numbers do satisfy these additional
+        formal laws; hence the arithmetic of <em>finite</em> ordinals is exactly analogous
+        to that of inductive cardinals (cf. Part V, Section E<!-- XREF: Volume III, Part V, Section E, not in this book -->).
+    </p>
+    <p xml:id="part4-summary-p6">
+        If the relations concerned are limited to well-ordered relations, relation-arithmetic
+        becomes ordinal arithmetic as developed by Cantor; but many
+        of Cantor's propositions, as we shall see in this Part, do not require the
+        limitation to well-ordered relations.
     </p>
 </chapter>
