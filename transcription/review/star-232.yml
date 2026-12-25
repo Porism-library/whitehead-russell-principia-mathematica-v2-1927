@@ -1,0 +1,18 @@
+entry: star-232
+decisions:
+  - pdf_page: 744
+    where: "every \\sim in the entry (e.g. *232·14, ~ε 1)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints PM's tilde negation sign (~ε 1, ~E!); \\sim is its standard transcription, used consistently throughout the entry. No other glyph is involved, and it needs no new rule."
+  - pdf_page: 751
+    where: "*232·53, Dem., line (3), the second Q_* term"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\overleftarrow{Q_{\\ast}}", "\\overrightarrow{Q_{\\ast}}"]
+    note: "The page clearly prints a right-pointing arrow over Q_* before ‘z, and the proof needs it: (2) covers u before z and (3) covers u from z on, so the two together cover all of Q→‘x. It is not a misprint, so it is set as printed with no comment."
+summary: "One real error, fixed: the arrow over Q_* in line (3) of the proof of *232·53 had been set pointing the wrong way. The checks finding about \\sim was rejected, since that is PM's ordinary negation sign, transcribed correctly."
