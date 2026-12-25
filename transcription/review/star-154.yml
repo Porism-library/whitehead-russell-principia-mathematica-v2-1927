@@ -1,0 +1,17 @@
+entry: star-154
+decisions:
+  - pdf_page: 369
+    where: "*154·55, Λ ~ε NR^X(Y)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negated membership sign ~ε (tilde before ε) at *154·55; \\mathrel{\\sim\\in} is its form already used throughout the book (e.g. star-101). It is the only \\sim in the entry."
+  - pdf_page: 369
+    where: "*154·84, the proposition number"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The page prints '*154·84' with no full stop; the supplied stop is removed and the comment now says it is kept as printed (as for *112·12)."
+summary: "One real departure fixed: a full stop the page lacks after *154·84 was removed. The checks finding on \\sim was rejected because the page prints ~ε at *154·55, written the way the book's other entries write it."

@@ -764,10 +764,10 @@
     <!-- Original: *154·84 -->
     <p>
         <md xml:id="star-154-84">
-            {\ast}\mathbf{154{\cdot}84}.\quad \vdash : (\exists P) \mathrel{.} P \mathrel{\mathrm{smor}} X \mathrel{.} P \in t\descf X
+            {\ast}\mathbf{154{\cdot}84}\quad \vdash : (\exists P) \mathrel{.} P \mathrel{\mathrm{smor}} X \mathrel{.} P \in t\descf X
             \mathrel{.} Q \mathrel{\mathrm{smor}} P \mathrel{.} \equiv \mathrel{.} Q \mathrel{\mathrm{smor}} X
         </md>
-        <!-- The full stop after the number is not printed ("*154·84"); supplied like the others. -->
+        <!-- The page prints no full stop after the number "*154·84"; kept as printed. -->
     </p>
     <!-- Original: *154·85 -->
     <p>
