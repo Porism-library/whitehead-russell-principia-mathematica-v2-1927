@@ -179,9 +179,9 @@
     <p>
         <md xml:id="star-180-11">
             {\ast}\mathbf{180{\cdot}11}.\quad \vdash \mathrel{.} C\descf{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P \cap C\descf(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q = \Lambda
-            \quad [{\ast}180{\cdot}101 \mathrel{.} {\ast}110{\cdot}11]
+            \quad [{\ast}180\,101 \mathrel{.} {\ast}110{\cdot}11]
         </md>
-        <!-- The point of "*180·101" in the reference is not printed (the page shows "*180 101"); supplied. -->
+        <!-- Misprint kept as printed: the point of "*180·101" is missing on the page ("*180 101"). -->
         <!-- XREF: *110·11 (star-110, *110·11) -->
     </p>
     <!-- Original: *180·111 -->
@@ -286,6 +286,7 @@
                 &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Z = R \relsum S \mathrel{.} \supset \mathrel{.} Z \mathrel{\mathrm{smor}} (P \relsum Q) \tag{1}
             </mrow>
         </md>
+        <!-- XREF: *160·48 (star-160, *160·48) -->
     </p>
     <!-- page 464 (PDF 500) -->
     <p>
@@ -334,11 +335,11 @@
                 &amp; \qquad\qquad\qquad\qquad (\exists R, S) \mathrel{.} R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} Z = R \relsum S
             </mrow>
             <mrow>
-                &amp; \qquad\qquad [{\ast}180{\cdot}151{\cdot}11{\cdot}12]
+                &amp; \qquad\qquad [{\ast}180\,151{\cdot}11{\cdot}12]
             </mrow>
         </md>
-        <!-- The reference is printed "*180 151·11·12", without the first point, and with a speck over the -->
-        <!-- "1" of "12"; read as *180·151·11·12. -->
+        <!-- Misprint kept as printed: the reference is "*180 151·11·12", without the first point -->
+        <!-- (meaning *180·151·11·12); a speck over the "1" of "12" is not transcribed. -->
     </p>
     <!-- Original: *180·16 -->
     <p>

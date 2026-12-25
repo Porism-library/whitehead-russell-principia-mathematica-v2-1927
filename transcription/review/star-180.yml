@@ -1,0 +1,24 @@
+entry: star-180
+decisions:
+  - pdf_page: 499
+    where: "*180·11, reference in brackets"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints [*180 101 . *110·11] with no point in 180 101; the transcription had supplied it. Now kept as printed (*180\\,101) with a comment noting the misprint."
+  - pdf_page: 499
+    where: "*180·151, Dem., step (1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The display cites *160·48 but had no XREF comment after it; added <!-- XREF: *160·48 (star-160, *160·48) -->."
+  - pdf_page: 500
+    where: "*180·152, reference line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints [*180 151·11·12] without the first point; the transcription had supplied it. Now kept as printed (*180\\,151·11·12) with a comment noting the misprint."
+summary: "All three findings were real and are fixed: the two star-number references with a missing point (*180·11, *180·152) now keep the misprint as printed, with a comment, and the missing XREF comment for *160·48 in the proof of *180·151 is added."
