@@ -988,14 +988,14 @@
         <md>
             <mrow xml:id="star-176-42">
                 &amp; {\ast}\mathbf{176{\cdot}42}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \dot{\exists}!\, R \mathrel{.} C\descf Q \cap C\descf R = \Lambda \mathrel{.} \supset \mathrel{.}
-                P^Q \times P^R \mathrel{\mathrm{smor}} P^{Q \relsum R} \mathrel{.}
+                P^Q \times P^R \mathrel{\mathrm{smor}} P^{\relsum R} \mathrel{.}
             </mrow>
             <mrow>
                 &amp; \qquad\qquad (P \exp Q) \times (P \exp R) \mathrel{\mathrm{smor}} P \exp (Q \relsum R)
             </mrow>
         </md>
-        <!-- UNREADABLE: PDF page 487, *176·42: the Q of the exponent "Q ⤉ R" is not printed (an empty space before ⤉R, -->
-        <!-- 600 dpi); supplied from the same proposition in the summary (PDF 483) and from line (3) of the proof. -->
+        <!-- Misprint kept as printed: PDF page 487, *176·42: the Q of the exponent "Q ⤉ R" is not printed (an empty space -->
+        <!-- before ⤉R, 600 dpi); the summary (PDF 483) and line (3) of the proof print Q ⤉ R. -->
     </p>
     <p>
         <em>Dem.</em>
