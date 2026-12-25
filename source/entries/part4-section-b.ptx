@@ -1,7 +1,236 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part4-section-b" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section B: Addition of relations, and the product of two relations</title>
-    <p>
-        Not yet transcribed (printed pages 337-340).
-    </p>
+    <!-- page 337 (PDF 373) -->
+    <!-- The heading is printed in capitals on two lines: "SECTION B" and -->
+    <!-- "ADDITION OF RELATIONS, AND THE PRODUCT OF TWO RELATIONS". -->
+    <!-- Signs: the union of relations, printed as a cup with a dot inside, is \mathbin{\dot{\cup}}; the -->
+    <!-- union of classes (α ∪ ι‘x) is \cup.  \relsum is the sum of two relations of *160, \plusrarr and -->
+    <!-- \pluslarr the addition of a term of *161.  The down arrow with ".," beneath it (P ↓ ;Q) is -->
+    <!-- \rdown, the one with ",," beneath it (α ↓ “β) is \ddown, the plain arrow (x ↓ z, ↓ z ;P) is -->
+    <!-- \downarrow, as in star-165.  The domain-limiting sign (hook at the top only) is \upharpoonright; -->
+    <!-- the inclusion with a dot inside is \dot{\subset}. -->
+
+    <paragraphs xml:id="part4-section-b-summary">
+        <title>Summary of Section B</title>
+        <p>
+            In the present section, we have to consider the kind of addition of
+            relations which is required in ordinal arithmetic. In cardinal arithmetic,
+            if <m>\kappa</m> is a class of mutually exclusive classes, <m>s\descf\kappa</m> has the properties required of
+            their sum, and thus we do not require a new kind of logical addition before
+            dealing with arithmetical addition. But in ordinal arithmetic this is not so.
+            Suppose <m>P</m> and <m>Q</m> are the generating relations of two series, and we wish to
+            add the <m>Q</m>-series at the end of the <m>P</m>-series. Then we wish every term of the
+            <m>P</m>-series to precede every term of the <m>Q</m>-series; thus <m>P \mathbin{\dot{\cup}} Q</m> is not the
+            generating relation of the new series, since <m>P \mathbin{\dot{\cup}} Q</m> gives no relation between
+            the terms of the <m>P</m>-series and the terms of the <m>Q</m>-series. The relation we
+            want is
+            <md>
+                P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q,
+            </md>
+            since this makes every term of the <m>P</m>-series precede every term of the
+            <m>Q</m>-series. Hence we put
+            <md>
+                P \relsum Q = P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q \quad \mathrm{Df.}
+            </md>
+            It will be seen that <m>P \relsum Q</m> is in general different from <m>Q \relsum P</m>.
+        </p>
+        <p>
+            If <m>C\descf P</m> and <m>C\descf Q</m> have no common terms, the sum of the relation-numbers
+            of <m>P</m> and <m>Q</m> is the relation-number of <m>P \relsum Q</m>
+            (cf. <xref ref="star-180" text="custom"><m>{\ast}180</m></xref>).
+        </p>
+        <p>
+            The addition of a single term to a series requires a new definition, and
+            cannot be dealt with as a particular case of the addition of two relations. It
+            might be thought that, just as <m>\alpha \cup \iota\descf x</m> gives the result of adding the one term
+            <m>x</m> to the class <m>\alpha</m>, so <m>P \relsum (x \downarrow x)</m> would give the result of adding the one term <m>x</m>
+            to the series <m>P</m>. But this is not the case, since, when we add a term to a
+            series, we do not want this term to precede itself, whereas <m>P \relsum (x \downarrow x)</m> is
+            a relation which <m>x</m> has to itself. What we want is a relation which every
+            member of <m>C\descf P</m> has to <m>x</m> but which <m>x</m> does not have to itself; thus we take
+            <m>P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x</m> as our relation, and put
+            <!-- A speck stands in the right margin at the end of this line; not transcribed. -->
+            <md>
+                P \plusrarr x = P \mathbin{\dot{\cup}} C\descf P \uparrow \iota\descf x \quad \mathrm{Df.}
+            </md>
+            This definition defines the generating relation of the series obtained by
+            adding <m>x</m> at the <em>end</em> of the <m>P</m>-series; similarly for adding <m>x</m> at the <em>beginning</em>
+            we put
+            <md>
+                x \pluslarr P = \iota\descf x \uparrow C\descf P \mathbin{\dot{\cup}} P \quad \mathrm{Df.}
+            </md>
+            <!-- page 338 (PDF 374) -->
+            <!-- The next line is not indented on the page: the paragraph continues. -->
+            If <m>x</m> is not a member of <m>C\descf P</m>, the relation-number of <m>P \plusrarr x</m> is the sum of the
+            relation-number of <m>P</m> and the ordinal 1, which we represent by <m>\dot{1}</m>. (The
+            ordinal 1 has no meaning by itself, but only as a summand.)
+        </p>
+        <p>
+            The sum of a series of series is defined in the same way as the sum of
+            two series was defined. Let <m>P</m> be a serial relation whose field consists of
+            serial relations. Then the sum of all the series generated by members of
+            <m>C\descf P</m>, when these series are taken in the order generated by <m>P</m>, must be a
+            relation which holds between <m>x</m> and <m>y</m> whenever either (1) <m>x</m> and <m>y</m> both
+            belong to the field of one of the series, and <m>x</m> precedes <m>y</m> in this series, or
+            (2) <m>x</m> belongs to the field of an earlier series than that to which <m>y</m> belongs.
+            In the first case, we have <m>(\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} xQy</m>,
+            <em>i.e.</em> <m>x (\dot{s}\descf C\descf P) y</m>. In the second
+            case, we have <m>(\exists Q, R) \mathrel{.} QPR \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf R</m>,
+            <em>i.e.</em> <m>(\exists Q, R) \mathrel{.} QPR \mathrel{.} xFQ \mathrel{.} yFR</m>,
+            <em>i.e.</em> <m>x (F \rsemi P) y</m>. Hence the generating relation of the sum of all the series is
+            <m>\dot{s}\descf C\descf P \mathbin{\dot{\cup}} F \rsemi P</m>. Hence we put
+            <md>
+                \Sigma\descf P = \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F \rsemi P \quad \mathrm{Df.}
+            </md>
+            The relation <m>\Sigma\descf P</m> has all the properties which we should expect of the sum of
+            a series of series.
+        </p>
+        <p>
+            If a series is to result from the addition of a series of series, it is necessary
+            that no two of the series should have any common terms. For if we have
+            <md>
+                QPR \mathrel{.} x \in C\descf Q \cap C\descf R,
+            </md>
+            <!-- "we shall also have" is printed at the left of the next display's line. -->
+            we shall also have
+            <md>
+                x (\Sigma\descf P) x.
+            </md>
+            Hence instead of a series, we shall have cycles; for it is essential to a series
+            that no term should precede itself. (What seem to be series in which there
+            is repetition are always the result of a one-many correlation with series in
+            which there is no repetition, so that a term can be counted once as the
+            correlate of one term, and again as the correlate of a later term.) For this
+            reason, as well as for many others, it is important to consider relations
+            between mutually exclusive relations, <em>i.e.</em> between relations whose fields have
+            no common terms. We put
+            <md>
+                \mathrm{Rel}^2\,\mathrm{excl} = \hat{P}\{Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.}
+                C\descf Q \cap C\descf R = \Lambda\} \quad \mathrm{Df.}
+            </md>
+            Then <m>\mathrm{Rel}^2\,\mathrm{excl}</m> has much the same utility in relation-arithmetic as <m>\mathrm{Cls}^2\,\mathrm{excl}</m>
+            has in cardinal arithmetic. We have
+            <!-- As printed (checked at 600 dpi): R before the first "∈", P in "C‘P". -->
+            <md>
+                \vdash : R \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} F \upharpoonright C\descf P \in \mathrm{Cls} \to 1,
+            </md>
+            which is analogous to the proposition
+            (<m>{\ast}84{\cdot}14</m><!-- XREF: Volume I, *84·14, not in this book -->)
+            <md>
+                \vdash : \kappa \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} {\in} \upharpoonright \kappa \in \mathrm{Cls} \to 1.
+            </md>
+            It will be found that in relation-arithmetic the relation <m>F</m> often appears
+            where <m>\in</m> appears in the analogous proposition of cardinal arithmetic.
+        </p>
+        <p>
+            Analogous to <q><m>\mathrm{sm}\,\mathrm{sm}</m></q> is the relation of double ordinal similarity. This
+            holds between two relations <m>P</m> and <m>Q</m> when they are ordinally similar relations
+            between ordinally similar relations with known correlators, <em>i.e.</em> when, if <m>T</m> is
+            <!-- page 339 (PDF 375) -->
+            an ordinal correlator of <m>P</m> and <m>Q</m>, so that <m>P = T \rsemi Q</m>, then if <m>X</m> is a member of
+            <m>C\descf P</m>, and <m>Y</m> is the corresponding member of <m>C\descf Q</m>, so that <m>XTY</m>, we shall have
+            <m>X \mathrel{\mathrm{smor}} Y</m>, and shall be able to specify a member of <m>X \mathrel{\overline{\mathrm{smor}}} Y</m>. But as in
+            cardinals, so here, we have to frame our definition of double ordinal similarity
+            in such a way as to minimize the use of the multiplicative axiom. We therefore
+            take as our definition the following: <m>P</m> and <m>Q</m> are said to have double
+            ordinal similarity when there is a one-one relation <m>S</m> which has <m>C\descf\Sigma\descf Q</m> for its
+            converse domain, and is such that <m>P = S{\dagger} \rsemi Q</m>. A relation <m>S</m> which has these
+            properties is called a <em>double correlator</em> of <m>P</m> and <m>Q</m>, <em>i.e.</em> we put
+            <md>
+                P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q = (1 \to 1) \cap \overleftarrow{\convdom}\descf C\descf\Sigma\descf Q
+                \cap \hat{S}(P = S{\dagger} \rsemi Q) \quad \mathrm{Df,}
+            </md>
+            a definition which, as will be perceived, is closely analogous to that of
+            <m>\kappa \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} \lambda</m>
+            in <xref ref="star-111" text="custom"><m>{\ast}111</m></xref>. Two relations have double similarity when they have
+            a double correlator, <em>i.e.</em>
+            <md>
+                \mathrm{smor}\,\mathrm{smor} = \hat{P}\hat{Q}\{\exists!\, P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q\} \quad \mathrm{Df.}
+            </md>
+            <!-- The next line is not indented on the page: the paragraph continues. -->
+            <m>S</m> is a double correlator of <m>P</m> and <m>Q</m> when <m>S</m> is a correlator of <m>\Sigma\descf P</m> and <m>\Sigma\descf Q</m> and
+            <m>S{\dagger} \upharpoonright C\descf Q</m> is a correlator of <m>P</m> and <m>Q</m>. This might be taken as the definition of
+            a double correlator, since it is equivalent to the above definition.
+        </p>
+        <p>
+            If we assume the multiplicative axiom, we can prove that double similarity
+            holds between similar relations of mutually exclusive similar relations,
+            <em>i.e.</em> between two relations of mutually exclusive relations <m>P</m> and <m>Q</m> which have
+            a correlator <m>S</m> such that, if <m>Y \in C\descf Q</m>, then <m>Y</m> and <m>S\descf Y</m> are always similar. In
+            this case, <m>S \mathrel{\dot{\subset}} \mathrm{smor}</m>. Thus if we assume the multiplicative axiom we have, if
+            <m>P, Q \in \mathrm{Rel}^2\,\mathrm{excl}</m>,
+            <md>
+                P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.} \exists!\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor}.
+            </md>
+            In the particular case in which the fields of <m>P</m> and <m>Q</m> consist of <em>well-ordered</em>
+            relations (<em>i.e.</em> relations generating well-ordered series), this equivalence can
+            be proved without the use of the multiplicative axiom, because two similar
+            well-ordered relations have only one correlator, so that the difficulty of selecting
+            among correlators does not arise.
+        </p>
+        <p>
+            Double ordinal correlators have the same importance in proving the formal
+            laws of relation-arithmetic that double cardinal correlators have in cardinal
+            arithmetic. The construction of double correlators in various cases constitutes
+            a large part of relation-arithmetic.
+        </p>
+        <p>
+            In defining the ordinal product of two relation-numbers, and in defining
+            exponentiation, we use a relation which has properties analogous to those of
+            <m>\alpha \ddown \pldescf\beta</m>. This relation is <m>P \rdown \rsemi Q</m>, of which the structure is as follows: Let <m>z</m>, <m>w</m>
+            be two terms having the relation <m>Q</m>; then form the two relations <m>{\downarrow}\, z \rsemi P</m>,
+            <m>{\downarrow}\, w \rsemi P</m>. The relation <m>{\downarrow}\, z \rsemi P</m> holds between two couples <m>x \downarrow z</m> and <m>y \downarrow z</m> whenever
+            <m>xPy</m>; thus it arranges couples whose referents are members of <m>C\descf P</m>, and
+            whose relata are <m>z</m>, in an order similar to <m>P</m>. The relations <m>{\downarrow}\, z \rsemi P</m> and <m>{\downarrow}\, w \rsemi P</m>
+            <!-- page 340 (PDF 376) -->
+            are (by <m>{\ast}150{\cdot}03</m><!-- XREF: star-150, *150·03 -->) the same as <m>P \rdown z</m> and <m>P \rdown w</m>. Thus <m>P \rdown \rsemi Q</m> arranges such
+            relations as <m>{\downarrow}\, z \rsemi P</m> in an order similar to <m>Q</m>. Thus <m>P \rdown \rsemi Q</m> is similar to <m>Q</m>, and
+            every member of its field is similar to <m>P</m>. Thus the relation-number of <m>P \rdown \rsemi Q</m>
+            is <m>\mathrm{Nr}\descf Q</m>, and every member of its field has the relation-number <m>\mathrm{Nr}\descf P</m>. Moreover
+            <m>P \rdown \rsemi Q</m>, as it is easy to see, is a relation of mutually exclusive relations.
+            Hence it is suitable for defining the product of <m>Q</m> and <m>P</m>, and we put
+            <md>
+                Q \times P = \Sigma\descf P \rdown \rsemi Q \quad \mathrm{Df.}
+            </md>
+            In the <xref ref="part4-section-c" text="custom">next section</xref>, after we have defined the product of a relation of relations,
+            we shall use the same relation <m>P \rdown \rsemi Q</m> for the definition of exponentiation,
+            putting
+            <md>
+                P \exp Q = \mathrm{Prod}\descf P \rdown \rsemi Q \quad \mathrm{Df.}
+            </md>
+            These two definitions should be compared with those in
+            <xref ref="star-113" text="custom"><m>{\ast}113</m></xref> and
+            <xref ref="star-116" text="custom"><m>{\ast}116</m></xref>.
+        </p>
+        <p>
+            In virtue of the definition of <m>\Sigma</m>, the relation <m>\Sigma\descf P \rdown \rsemi Q</m> holds between terms
+            which either have one of the relations of the form <m>P \rdown z</m>, or belong respectively
+            to the fields of two relations <m>P \rdown z</m>, <m>P \rdown w</m>, where <m>zQw</m>. Thus the relation
+            <m>\Sigma\descf P \rdown \rsemi Q</m> holds between <m>x \downarrow z</m> and <m>y \downarrow z</m> whenever <m>xPy</m> and <m>z \in C\descf Q</m>, and also
+            between <m>x \downarrow z</m> and <m>y \downarrow w</m> whenever <m>x, y \in C\descf P \mathrel{.} zQw</m>. Thus if, for the sake of
+            illustration, <m>P</m> and <m>Q</m> generate finite series, so that their fields are
+            <md>
+                <mrow>1_P, 2_P, \ldots, \mu_P,</mrow>
+                <mrow>1_Q, 2_Q, \ldots, \nu_Q,</mrow>
+            </md>
+            then the field of <m>\Sigma\descf P \rdown \rsemi Q</m> will consist of the couples
+            <!-- The third line is a row of dots across the display. -->
+            <md>
+                <mrow>1_P \downarrow 1_Q,\ 2_P \downarrow 1_Q,\ \ldots,\ \mu_P \downarrow 1_Q;</mrow>
+                <mrow>1_P \downarrow 2_Q,\ 2_P \downarrow 2_Q,\ \ldots,\ \mu_P \downarrow 2_Q;</mrow>
+                <mrow>\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots\ldots</mrow>
+                <mrow>1_P \downarrow \nu_Q,\ 2_P \downarrow \nu_Q,\ \ldots,\ \mu_P \downarrow \nu_Q;</mrow>
+            </md>
+            and their order as arranged by <m>\Sigma\descf P \rdown \rsemi Q</m> is that in which they are written
+            above. Thus the above couples in the above order constitute the series <m>Q \times P</m>,
+            and it is evident that this series has <m>\nu \times \mu</m> terms.
+        </p>
+        <p>
+            When the factors of a product are not enumerated, but are given as the
+            field of a relation, a new definition of multiplication is required. This definition,
+            which has the advantage of being applicable to infinite products, will be
+            dealt with in the <xref ref="part4-section-c" text="custom">following section</xref>.
+        </p>
+    </paragraphs>
 </chapter>
