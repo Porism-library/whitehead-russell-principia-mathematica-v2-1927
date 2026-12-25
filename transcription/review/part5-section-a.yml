@@ -1,0 +1,10 @@
+entry: part5-section-a
+decisions:
+  - pdf_page: 537
+    where: "every \\sim in the entry (¶ 3: '~(yPx)', three times)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation sign ~ (a tilde) before (yPx) each time, which is Principia's usual negation. \\sim is the right reading. The conventions leave it out only because nothing else looks like it, so no new rule is needed."
+summary: "The Claude reviewer found no errors. The one automated check (the unnamed \\sim) was rejected after checking the page image: the page prints the tilde negation sign. No changes were made to the transcription."
