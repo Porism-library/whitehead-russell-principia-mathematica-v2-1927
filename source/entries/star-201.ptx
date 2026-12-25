@@ -2,7 +2,1150 @@
 <!-- Original: *201. Transitive relations -->
 <chapter xml:id="star-201" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Transitive relations</title>
+    <!-- page 508 (PDF 544) -->
+    <!-- The heading is printed "*201. TRANSITIVE RELATIONS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-201-NNN; PreTeXt numbers none of them. -->
+    <!-- References inside the mathematics cannot be links; each display that cites propositions -->
+    <!-- of other entries of this volume is followed by an XREF comment. -->
+    <!-- Signs: the dotted horseshoe (relational inclusion) is \dot{\subset}; dotted cup, cap and -->
+    <!-- minus (relations) are \dot{\cup}, \dot{\cap}, \dot{-}; undotted ones are of classes.  The -->
+    <!-- sign with a barb at the top and at the foot (P limited to the field alpha, *36) is \fieldlim; -->
+    <!-- the single-barbed sign of I restricted to C'P (*35) is \upharpoonright.  The semicolon of -->
+    <!-- S;Q and F;P is \rsemi; the plus with an upward arrow (P plus Q, *160) is \relsum; "P +-> x" -->
+    <!-- and "x <-+ P" (*161) are \plusrarr and \pluslarr.  The intervals P(x |-| y) and P(x - y) of -->
+    <!-- *121 are \intcc and \intoo.  The barred = is \neq. -->
+
+    <paragraphs xml:id="star-201-summary">
+        <title>Summary of <m>{\ast}201</m></title>
+        <p>
+            There are two main varieties of transitive relations, namely those that
+            are symmetrical (<m>P = \breve{P}</m>), and those that are asymmetrical
+            (<m>P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda}</m>).
+            Transitive <em>symmetrical</em> relations have the formal properties of equality;
+            examples of such relations have occurred above, <em>e.g.</em> identity, similarity, and
+            likeness. The propositions of the present number, however, are rather such
+            as will be useful in connection with transitive <em>asymmetrical</em> relations, since
+            they are intended to be applied to series.
+            <!-- A speck below the line after "be" (OCR "be,") is not a comma. -->
+        </p>
+        <p>
+            We denote the class of transitive relations by <q>trans</q>; thus
+            <md>
+                \mathrm{trans} = \hat{P}\,(P^2 \mathrel{\dot{\subset}} P) \quad \mathrm{Df.}
+            </md>
+            Many propositions of this number are analogous to propositions whose
+            numbers have the same decimal part in <xref ref="star-200" text="custom"><m>{\ast}200</m></xref>.
+            Such are: If <m>P</m> is transitive,
+            so is its converse (<xref ref="star-201-11" text="custom"><m>{\ast}201{\cdot}11</m></xref>),
+            and so is any relation which is like <m>P</m>
+            (<xref ref="star-201-211" text="custom"><m>{\ast}201{\cdot}211</m></xref>);
+            <m>\dot{\Lambda}</m> and <m>x \downarrow y</m> are transitive
+            (<xref ref="star-201-3" text="custom"><m>{\ast}201{\cdot}3</m></xref><xref ref="star-201-31" text="custom"><m>{\cdot}31</m></xref>);
+            if <m>P</m> is transitive, so is <m>P \fieldlim \alpha</m>
+            (<xref ref="star-201-33" text="custom"><m>{\ast}201{\cdot}33</m></xref>).
+            The propositions <xref ref="star-201-4" text="custom"><m>{\ast}201{\cdot}4</m></xref><mdash/><xref ref="star-201-42" text="custom"><m>{\cdot}42</m></xref>,
+            which deal with the ideas of relation-arithmetic,
+            are also analogous to <m>{\ast}200{\cdot}4</m><!-- XREF: star-200, *200·4 --><mdash/><m>{\cdot}42</m><!-- XREF: star-200, *200·42 -->.
+        </p>
+        <p>
+            Most of the other propositions of this number, however, have no analogues
+            in <xref ref="star-200" text="custom"><m>{\ast}200</m></xref>. Among the most important of these are the following:
+            <md>
+                {\ast}\mathbf{201{\cdot}14}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} xPy \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P}\descf x \subset \overrightarrow{P}\descf y
+            </md>
+            <md>
+                {\ast}\mathbf{201{\cdot}15}.\quad \vdash \mathrel{.} R_{\ast} \in \mathrm{trans}
+            </md>
+            <md>
+                {\ast}\mathbf{201{\cdot}18}.\quad \vdash : P^2 \mathrel{\dot{\subset}} P \mathrel{.} \supset \mathrel{.}
+                P_{\mathrm{po}} = P \mathrel{.} P_{\ast} = P \mathbin{\dot{\cup}} I \upharpoonright C\descf P
+            </md>
+        </p>
+        <p>
+            This proposition is very important, since it effects an immense simplification
+            in the use of all propositions involving <m>P_{\mathrm{po}}</m> or <m>P_{\ast}</m>, when these propositions
+            are to be applied to transitive relations. Owing to the above proposition,
+            <m>P_{\mathrm{po}}</m> drops out where transitive relations are concerned. <m>P_{\ast}</m>, on the other
+            hand, remains useful: if <m>y \in C\descf P</m>, <q><m>xP_{\ast}y</m></q> will mean <q><m>x</m> precedes or is <m>y</m>,</q>
+            which, if <m>P</m> generates a series of which <m>x</m> and <m>y</m> are members, is equivalent to
+            <q><m>x</m> does not follow <m>y</m>.</q>
+        </p>
+        <p>
+            We have a series of propositions
+            (<xref ref="star-201-5" text="custom"><m>{\ast}201{\cdot}5</m></xref><mdash/><xref ref="star-201-56" text="custom"><m>{\cdot}56</m></xref>)
+            on <m>P\pldescf\alpha</m> and <m>p\descf\overrightarrow{P}\pldescf\alpha</m>. The
+            chief of these are
+            <md>
+                {\ast}\mathbf{201{\cdot}5}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+                P\pldescf P\pldescf\alpha \subset P\pldescf\alpha
+            </md>
+            <md>
+                {\ast}\mathbf{201{\cdot}501}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+                P\pldescf\overrightarrow{P}\descf x \subset \overrightarrow{P}\descf x
+            </md>
+        </p>
+        <p>
+            These two propositions express the fact that a predecessor of a predecessor
+            is a predecessor.
+        </p>
+        <!-- page 509 (PDF 545) -->
+        <p>
+            <md>
+                {\ast}\mathbf{201{\cdot}52}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+                P_{\ast}\pldescf\alpha = P\pldescf\alpha \cup (\alpha \cap C\descf P)
+            </md>
+        </p>
+        <p>
+            Thus if <m>\alpha \subset C\descf P</m>, <m>P_{\ast}\pldescf\alpha</m> consists of <m>\alpha</m> together with the predecessors of its
+            members.
+            <md>
+                {\ast}\mathbf{201{\cdot}521}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P}_{\ast}\descf x = \overrightarrow{P}\descf x \cup \iota\descf x
+            </md>
+            <md>
+                {\ast}\mathbf{201{\cdot}55}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+                P\pldescf(\alpha \cup P\pldescf\alpha) = P\pldescf\alpha
+            </md>
+        </p>
+        <p>
+            We have next a set of important propositions on <m>P \mathbin{\dot{-}} P^2</m> and <m>P_1</m>. The
+            chief are
+            <md>
+                {\ast}\mathbf{201{\cdot}63}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{Rl}\descf J \mathrel{.} \supset \mathrel{.}
+                P_1 = P \mathbin{\dot{-}} P^2
+            </md>
+            <md>
+                {\ast}\mathbf{201{\cdot}65}.\quad \vdash :\mathrel{.} P \in \mathrm{trans} \cap \mathrm{Rl}\descf J \mathrel{.} \supset :
+                P_1 = \dot{\Lambda} \mathrel{.} \equiv \mathrel{.} P^2 = P
+            </md>
+        </p>
+        <p>
+            On these two propositions, see the notes appended to them below.
+        </p>
+    </paragraphs>
+    <!-- A rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *201·01 -->
     <p>
-        Not yet transcribed (printed pages 508-515).
+        <md xml:id="star-201-01">
+            {\ast}\mathbf{201{\cdot}01}.\quad \mathrm{trans} = \hat{P}\,(P^2 \mathrel{\dot{\subset}} P) \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *201·1 -->
+    <p>
+        <md xml:id="star-201-1">
+            {\ast}\mathbf{201{\cdot}1}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.} P^2 \mathrel{\dot{\subset}} P
+            \qquad [({\ast}201{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *201·11 -->
+    <p>
+        <md xml:id="star-201-11">
+            {\ast}\mathbf{201{\cdot}11}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.} \breve{P} \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} {\ast}31{\cdot}4 \mathrel{.} \supset \vdash : P \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.}
+                \mathrm{Cnv}\descf P^2 \mathrel{\dot{\subset}} \breve{P} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}63 \mathrel{.} {\ast}201{\cdot}1] &amp; \qquad\qquad\qquad \equiv \mathrel{.} \breve{P} \in \mathrm{trans} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·12 -->
+    <p>
+        <md xml:id="star-201-12">
+            {\ast}\mathbf{201{\cdot}12}.\quad \vdash :\mathrel{.} P \in \mathrm{trans} \mathrel{.} \supset : P \mathrel{\dot{\subset}} J \mathrel{.} \equiv \mathrel{.}
+            P^2 \mathrel{\dot{\subset}} J \mathrel{.} \equiv \mathrel{.} P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda}
+            \qquad [{\ast}50{\cdot}47]
+        </md>
+    </p>
+    <p>
+        In virtue of this proposition, being contained in diversity is equivalent
+        (where transitive relations are concerned) to asymmetry. This is not in
+        general the case with relations which are not transitive; thus <em>e.g.</em> diversity
+        itself is contained in diversity, but is symmetrical.
+    </p>
+    <!-- Original: *201·13 -->
+    <p>
+        <md xml:id="star-201-13">
+            {\ast}\mathbf{201{\cdot}13}.\quad \vdash \mathrel{.} \mathrm{Rl}\descf I \subset \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}34 \mathrel{.} \supset \vdash : R \mathrel{\dot{\subset}} I \mathrel{.} \supset \mathrel{.}
+                R^2 \mathrel{\dot{\subset}} R \mid I \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}50{\cdot}4] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} R^2 \mathrel{\dot{\subset}} R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·14 -->
+    <p>
+        <md xml:id="star-201-14">
+            {\ast}\mathbf{201{\cdot}14}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} xPy \mathrel{.} \supset \mathrel{.}
+            \overrightarrow{P}\descf x \subset \overrightarrow{P}\descf y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} zPx \mathrel{.} \supset \mathrel{.} zPy \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}32{\cdot}18 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following propositions
+        (<xref ref="star-201-15" text="custom"><m>{\ast}201{\cdot}15</m></xref><mdash/><xref ref="star-201-19" text="custom"><m>{\cdot}19</m></xref>)
+        are concerned with <m>R_{\ast}</m> and <m>R_{\mathrm{po}}</m>.
+    </p>
+    <!-- Original: *201·15 -->
+    <p>
+        <md xml:id="star-201-15">
+            {\ast}\mathbf{201{\cdot}15}.\quad \vdash \mathrel{.} R_{\ast} \in \mathrm{trans} \qquad [{\ast}90{\cdot}17]
+        </md>
+    </p>
+    <!-- Original: *201·16 -->
+    <p>
+        <md xml:id="star-201-16">
+            {\ast}\mathbf{201{\cdot}16}.\quad \vdash \mathrel{.} R_{\mathrm{po}} \in \mathrm{trans} \qquad [{\ast}91{\cdot}56]
+        </md>
+    </p>
+    <p>
+        This proposition is important, since it often happens that a series is given
+        as defined by a one-one relation <m>R</m>, as in <xref ref="star-122" text="custom"><m>{\ast}122</m></xref> for example, and in such cases
+        <m>R_{\mathrm{po}}</m> is a serial relation in our present sense. By the above proposition, <m>R_{\mathrm{po}}</m>
+        <!-- page 510 (PDF 546) -->
+        is always transitive; by <m>{\ast}96{\cdot}421</m><!-- XREF: Volume I, *96·421, not in this book -->,
+        <m>R_{\mathrm{po}}</m> is connected when confined to the
+        posterity of a given term, provided <m>R \in \mathrm{Cls} \to 1</m>;
+        by <m>{\ast}96{\cdot}23</m><!-- XREF: Volume I, *96·23, not in this book -->, if <m>R \in 1 \to \mathrm{Cls}</m>
+        and <m>xBR</m>, <m>R_{\mathrm{po}}</m> is contained in diversity throughout the posterity of <m>x</m>. Thus
+        if <m>R</m> is a one-one, <m>R_{\mathrm{po}}</m> confined to any family which has a beginning will be
+        a serial relation.
+    </p>
+    <!-- Original: *201·17 -->
+    <p>
+        <md xml:id="star-201-17">
+            {\ast}\mathbf{201{\cdot}17}.\quad \vdash : P^2 \mathrel{\dot{\subset}} P \mathrel{.} Q \in \mathrm{Pot}\descf P \mathrel{.} \supset \mathrel{.}
+            Q \mathrel{\dot{\subset}} P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}34 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                S \mathrel{\dot{\subset}} P \mathrel{.} \supset_S \mathrel{.} S \mid P \mathrel{\dot{\subset}} P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}91{\cdot}171 \frac{S \mathrel{\dot{\subset}} P}{\phi S} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} Q \in \mathrm{Pot}\descf P : S \mathrel{\dot{\subset}} P \mathrel{.} \supset_S \mathrel{.}
+                S \mid P \mathrel{\dot{\subset}} P : P \mathrel{\dot{\subset}} P : \supset \mathrel{.} Q \mathrel{\dot{\subset}} P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}23{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·18 -->
+    <p>
+        <md xml:id="star-201-18">
+            {\ast}\mathbf{201{\cdot}18}.\quad \vdash : P^2 \mathrel{\dot{\subset}} P \mathrel{.} \supset \mathrel{.}
+            P_{\mathrm{po}} = P \mathrel{.} P_{\ast} = P \mathbin{\dot{\cup}} I \upharpoonright C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}17 \mathrel{.} {\ast}41{\cdot}151 \mathrel{.} ({\ast}91{\cdot}05) \mathrel{.}
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}91{\cdot}502 \mathrel{.} \qquad\qquad\qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P_{\mathrm{po}} = P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}91{\cdot}54 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        This proposition is important, since it simplifies all propositions concerning
+        <m>P_{\mathrm{po}}</m> and <m>P_{\ast}</m> in case <m>P</m> is transitive. The following proposition is an
+        instance of this simplification.
+    </p>
+    <!-- Original: *201·19 -->
+    <p>
+        <md xml:id="star-201-19">
+            {\ast}\mathbf{201{\cdot}19}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P\,(x \intoo y) = \overleftarrow{P}\descf x \cap \overrightarrow{P}\descf y
+            \qquad [{\ast}201{\cdot}18 \mathrel{.} ({\ast}121{\cdot}01)]
+        </md>
+        <!-- XREF: star-121, *121·01 -->
+    </p>
+    <p>
+        The following propositions
+        (<xref ref="star-201-2" text="custom"><m>{\ast}201{\cdot}2</m></xref><mdash/><xref ref="star-201-22" text="custom"><m>{\cdot}22</m></xref>)
+        are concerned in proving that
+        transitiveness is unaffected by likeness-transformations, and therefore belongs
+        to every member of a relation-number or to none.
+    </p>
+    <!-- Original: *201·2 -->
+    <p>
+        <md xml:id="star-201-2">
+            {\ast}\mathbf{201{\cdot}2}.\quad \vdash : S \in \mathrm{Cls} \to 1 \mathrel{.} \convdom\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+            (S \rsemi Q)^2 = S \rsemi Q^2
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
+                (S \rsemi Q)^2 = S \mid Q \mid \breve{S} \mid S \mid Q \mid \breve{S} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}601 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                Q \mid \breve{S} \mid S = Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (S \rsemi Q)^2 = S \mid Q^2 \mid \breve{S} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·1 -->
+    </p>
+    <!-- Original: *201·201 -->
+    <p>
+        <md>
+            <mrow xml:id="star-201-201">
+                {\ast}\mathbf{201{\cdot}201}.\quad \vdash : S \in \mathrm{Cls} \to 1 \mathrel{.} \mathrm{D}\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
+                (S \rsemi Q)^2 = S \rsemi Q^2
+            </mrow>
+            <mrow>
+                \qquad\qquad [\text{Proof as in } {\ast}201{\cdot}2]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·21 -->
+    <p>
+        <md xml:id="star-201-21">
+            {\ast}\mathbf{201{\cdot}21}.\quad \vdash : S \in \mathrm{Cls} \to 1 \mathrel{.} Q \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            S \rsemi Q \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}36 \mathrel{.} {\ast}35{\cdot}452 \mathrel{.} \supset \vdash \mathrel{.}
+                S \rsemi Q = S \rsemi Q \fieldlim \convdom\descf S \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}201{\cdot}2 \mathrel{.} \qquad\qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (S \rsemi Q)^2 = S \rsemi (Q \fieldlim \convdom\descf S)^2 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}31 \mathrel{.} {\ast}201{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} (S \rsemi Q)^2 \mathrel{\dot{\subset}} S \rsemi Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·36 -->
+        <!-- XREF: star-150, *150·31 -->
+    </p>
+    <!-- Original: *201·211 -->
+    <p>
+        <md xml:id="star-201-211">
+            {\ast}\mathbf{201{\cdot}211}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} Q \mathrel{\mathrm{smor}} P \mathrel{.} \supset \mathrel{.}
+            Q \in \mathrm{trans} \qquad [{\ast}201{\cdot}21 \mathrel{.} {\ast}151{\cdot}1]
+        </md>
+        <!-- XREF: star-151, *151·1 -->
+    </p>
+    <p>
+        This shows that transitiveness is a property which is unchanged by
+        likeness-transformations. Hence
+        <!-- Original: *201·212 (it follows "Hence" in the same paragraph) -->
+        <md xml:id="star-201-212">
+            {\ast}\mathbf{201{\cdot}212}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nr}\descf P \subset \mathrm{trans} \qquad [{\ast}201{\cdot}211]
+        </md>
+    </p>
+    <!-- page 511 (PDF 547) -->
+    <!-- Original: *201·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-201-22">
+                {\ast}\mathbf{201{\cdot}22}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.}
+                \mathrm{N}_0\mathrm{r}\descf P \subset \mathrm{trans} \mathrel{.} \equiv \mathrel{.}
+                \exists !\, \mathrm{N}_0\mathrm{r}\descf P \cap \mathrm{trans}
+            </mrow>
+            <mrow>
+                \qquad\qquad [\text{Proof as in } {\ast}200{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·22 -->
+    </p>
+    <!-- Original: *201·3 -->
+    <p>
+        <md xml:id="star-201-3">
+            {\ast}\mathbf{201{\cdot}3}.\quad \vdash \mathrel{.} \dot{\Lambda} \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}32 \mathrel{.} \qquad \supset \vdash \mathrel{.} \dot{\Lambda}^2 = \dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}23{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.}
+                \dot{\Lambda}^2 \mathrel{\dot{\subset}} \dot{\Lambda} \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·31 -->
+    <p>
+        <md xml:id="star-201-31">
+            {\ast}\mathbf{201{\cdot}31}.\quad \vdash \mathrel{.} x \downarrow y \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}13 \mathrel{.} \supset \vdash : z\,(x \downarrow y)^2 w \mathrel{.} \equiv \mathrel{.}
+                (\exists u) \mathrel{.} z = x \mathrel{.} u = y \mathrel{.} u = x \mathrel{.} w = y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}35] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} z = x \mathrel{.} w = y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}13] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} z\,(x \downarrow y)\, w : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        Unless <m>x = y</m>, <m>(x \downarrow y)^2 = \dot{\Lambda}</m>. A relation whose square is <m>\dot{\Lambda}</m> is transitive,
+        because <m>\dot{\Lambda}</m> is contained in every relation.
+    </p>
+    <!-- Original: *201·32 -->
+    <p>
+        <md xml:id="star-201-32">
+            {\ast}\mathbf{201{\cdot}32}.\quad \vdash \mathrel{.} \alpha \uparrow \beta \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}103 \mathrel{.} \supset \vdash : x\,(\alpha \uparrow \beta)^2 z \mathrel{.} \equiv \mathrel{.}
+                (\exists y) \mathrel{.} x \in \alpha \mathrel{.} y \in \beta \mathrel{.} y \in \alpha \mathrel{.} z \in \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}35] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} x \in \alpha \mathrel{.} z \in \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}103] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} x\,(\alpha \uparrow \beta)\, z : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·33 -->
+    <p>
+        <md xml:id="star-201-33">
+            {\ast}\mathbf{201{\cdot}33}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} P \fieldlim \alpha \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}36{\cdot}13 \mathrel{.} \supset \vdash : x\,(P \fieldlim \alpha)^2 z \mathrel{.} \equiv \mathrel{.}
+                (\exists y) \mathrel{.} x, y, z \in \alpha \mathrel{.} xPy \mathrel{.} yPz \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x\,(P \fieldlim \alpha)^2 z \mathrel{.} \supset \mathrel{.}
+                (\exists y) \mathrel{.} x, y, z \in \alpha \mathrel{.} xPz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}35 \mathrel{.} {\ast}36{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} x\,(P \fieldlim \alpha)\, z :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following propositions
+        (<xref ref="star-201-4" text="custom"><m>{\ast}201{\cdot}4</m></xref><mdash/><xref ref="star-201-42" text="custom"><m>{\cdot}42</m></xref>)
+        are concerned with the ideas of relation-arithmetic.
+    </p>
+    <!-- Original: *201·4 -->
+    <p>
+        <md xml:id="star-201-4">
+            {\ast}\mathbf{201{\cdot}4}.\quad \vdash : P, Q \in \mathrm{trans} \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+            P \relsum Q \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}51 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (P \relsum Q)^2 = P^2 \mathbin{\dot{\cup}} Q^2 \mathbin{\dot{\cup}} \mathrm{D}\descf P \uparrow C\descf Q
+                \mathbin{\dot{\cup}} C\descf P \uparrow \convdom\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} P \mathrel{.} Q^2 \mathrel{\dot{\subset}} Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}35{\cdot}432{\cdot}82 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{D}\descf P \uparrow C\descf Q \mathrel{\dot{\subset}} C\descf P \uparrow C\descf Q \mathrel{.}
+                C\descf P \uparrow \convdom\descf Q \mathrel{\dot{\subset}} C\descf P \uparrow C\descf Q \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (P \relsum Q)^2 \mathrel{\dot{\subset}} P \mathbin{\dot{\cup}} Q \mathbin{\dot{\cup}} C\descf P \uparrow C\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-160, *160·51 -->
+    </p>
+    <!-- Original: *201·401 -->
+    <p>
+        <md xml:id="star-201-401">
+            {\ast}\mathbf{201{\cdot}401}.\quad \vdash :\mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset :
+            P \relsum Q \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.} P, Q \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}51 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : P \relsum Q \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.}
+                P^2 \mathbin{\dot{\cup}} Q^2 \mathbin{\dot{\cup}} \mathrm{D}\descf P \uparrow C\descf Q \mathbin{\dot{\cup}}
+                C\descf P \uparrow \convdom\descf Q \mathrel{\dot{\subset}} P \relsum Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad\qquad\qquad \equiv \mathrel{.} P^2 \mathbin{\dot{\cup}} Q^2 \mathrel{\dot{\subset}} P \relsum Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}5] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                (P^2 \mathbin{\dot{\cup}} Q^2) \fieldlim C\descf P \mathrel{\dot{\subset}} P \mathrel{.}
+                (P^2 \mathbin{\dot{\cup}} Q^2) \fieldlim C\descf Q \mathrel{\dot{\subset}} Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}36{\cdot}4 \mathrel{.} {\ast}34{\cdot}56] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} P \mathrel{.} Q^2 \mathrel{\dot{\subset}} Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}201{\cdot}4 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-160, *160·51 -->
+        <!-- XREF: star-160, *160·1 -->
+        <!-- XREF: star-160, *160·5 -->
+    </p>
+    <!-- page 512 (PDF 548) -->
+    <!-- Original: *201·41 -->
+    <p>
+        <md xml:id="star-201-41">
+            {\ast}\mathbf{201{\cdot}41}.\quad \vdash :\mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.} \supset :
+            P \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.} P \plusrarr x \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.}
+            x \pluslarr P \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}301 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (C\descf P \uparrow \iota\descf x) \mid P = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}1] &amp; \qquad\qquad\qquad \supset \mathrel{.} (P \plusrarr x)^2 = P^2 \mathbin{\dot{\cup}}
+                (C\descf P \uparrow \iota\descf x)^2 \mathbin{\dot{\cup}} P \mid (C\descf P \uparrow \iota\descf x)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}881] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = P^2 \mathbin{\dot{\cup}}
+                (C\descf P \uparrow \iota\descf x)^2 \mathbin{\dot{\cup}} (\mathrm{D}\descf P \uparrow \iota\descf x)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}895] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = P^2 \mathbin{\dot{\cup}}
+                (\mathrm{D}\descf P \uparrow \iota\descf x) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (P \plusrarr x) \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.}
+                P^2 \mathbin{\dot{\cup}} (\mathrm{D}\descf P \uparrow \iota\descf x) \mathrel{\dot{\subset}}
+                P \mathbin{\dot{\cup}} (C\descf P \uparrow \iota\descf x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}432{\cdot}82] &amp; \qquad\qquad\qquad \equiv \mathrel{.} P^2 \mathrel{\dot{\subset}}
+                P \mathbin{\dot{\cup}} (C\descf P \uparrow \iota\descf x) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}33 \mathrel{.} {\ast}34{\cdot}56 \mathrel{.} {\ast}35{\cdot}86 \mathrel{.}
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P^2 \mathbin{\dot{\cap}} (C\descf P \uparrow \iota\descf x) = \dot{\Lambda} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}25{\cdot}49 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                P \plusrarr x \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.} P^2 \mathrel{\dot{\subset}} P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \equiv \mathrel{.} P \in \mathrm{trans} \tag{4}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad\qquad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                x \pluslarr P \in \mathrm{trans} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{trans} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·1 -->
+        <!-- In the [*161·1] line the second dotted cup ("∪·P") has its dot printed low and to the right; read as a dotted cup like the others. -->
+        <!-- In the [*35·432·82] line the equivalence sign has a speck above it; read as ≡. -->
+    </p>
+    <!-- Original: *201·411 -->
+    <p>
+        <md xml:id="star-201-411">
+            {\ast}\mathbf{201{\cdot}411}.\quad \vdash : z \neq x \mathrel{.} z \neq y \mathrel{.} \supset \mathrel{.}
+            x \downarrow y \plusrarr z \in \mathrm{trans} \qquad [{\ast}201{\cdot}41{\cdot}31]
+        </md>
+    </p>
+    <!-- Original: *201·42 -->
+    <p>
+        <md xml:id="star-201-42">
+            {\ast}\mathbf{201{\cdot}42}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+            C\descf P \subset \mathrm{trans} \mathrel{.} \supset \mathrel{.} \Sigma\descf P \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (\Sigma\descf P)^2 = (\dot{s}\descf C\descf P)^2 \mathbin{\dot{\cup}} (F \rsemi P)^2
+                \mathbin{\dot{\cup}} (\dot{s}\descf C\descf P) \mid (F \rsemi P) \mathbin{\dot{\cup}} (F \rsemi P) \mid (\dot{s}\descf C\descf P) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}11 \mathrel{.} \supset \vdash : x\,(\dot{s}\descf C\descf P)^2 z \mathrel{.} \equiv \mathrel{.}
+                (\exists Q, R, y) \mathrel{.} Q, R \in C\descf P \mathrel{.} xQy \mathrel{.} yRz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}17] &amp; \quad \equiv \mathrel{.} (\exists Q, R, y) \mathrel{.} Q, R \in C\descf P \mathrel{.}
+                xQy \mathrel{.} yRz \mathrel{.} \exists !\, C\descf Q \cap C\descf R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}163{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x\,(\dot{s}\descf C\descf P)^2 z \mathrel{.} \supset \mathrel{.}
+                (\exists Q, R, y) \mathrel{.} Q, R \in C\descf P \mathrel{.} xQy \mathrel{.} yRz \mathrel{.} Q = R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} xQ^2 z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}1 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} xQz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}11] &amp; \qquad\qquad\qquad \supset \mathrel{.} x\,(\dot{s}\descf C\descf P)\, z \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}21 \mathrel{.} {\ast}163{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (F \rsemi P)^2 \mathrel{\dot{\subset}} F \rsemi P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}1 \mathrel{.} {\ast}41{\cdot}11 \mathrel{.} {\ast}150{\cdot}52 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : x\,(\dot{s}\descf C\descf P) \mid (F \rsemi P)\, z \mathrel{.} \supset \mathrel{.}
+                (\exists Q, R, S, y) \mathrel{.} Q \in C\descf P \mathrel{.} xQy \mathrel{.} RPS \mathrel{.} y \in C\descf R \mathrel{.} z \in C\descf S \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}163{\cdot}11 \mathrel{.} {\ast}13{\cdot}195 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x\,(\dot{s}\descf C\descf P) \mid (F \rsemi P)\, z \mathrel{.} \supset \mathrel{.}
+                (\exists Q, S, y) \mathrel{.} Q \in C\descf P \mathrel{.} xQy \mathrel{.} QPS \mathrel{.} z \in C\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}17 \mathrel{.} {\ast}150{\cdot}52] &amp; \qquad\qquad\qquad \supset \mathrel{.} x\,(F \rsemi P)\, z \tag{6}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \quad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x\,(F \rsemi P) \mid (\dot{s}\descf C\descf P)\, z \mathrel{.}
+                \supset \mathrel{.} x\,(F \rsemi P)\, z \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\Sigma\descf P)^2 \mathrel{\dot{\subset}}
+                \dot{s}\descf C\descf P \mathbin{\dot{\cup}} F \rsemi P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·1 -->
+        <!-- XREF: star-163, *163·11 -->
+        <!-- XREF: star-163, *163·12 -->
+        <!-- XREF: star-150, *150·52 -->
+    </p>
+    <p>
+        The following propositions
+        (<xref ref="star-201-5" text="custom"><m>{\ast}201{\cdot}5</m></xref><mdash/><xref ref="star-201-56" text="custom"><m>{\cdot}56</m></xref>)
+        are concerned with <m>P\pldescf\alpha</m> and
+        <m>p\descf\overrightarrow{P}\pldescf\alpha</m>, <em>i.e.</em> with the predecessors of some part of a class and the predecessors
+        of the whole of a class.
+    </p>
+    <!-- Original: *201·5 -->
+    <p>
+        <md xml:id="star-201-5">
+            {\ast}\mathbf{201{\cdot}5}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P\pldescf P\pldescf\alpha \subset P\pldescf\alpha \qquad [{\ast}37{\cdot}33{\cdot}201]
+        </md>
+    </p>
+    <!-- page 513 (PDF 549) -->
+    <!-- Original: *201·501 -->
+    <p>
+        <md xml:id="star-201-501">
+            {\ast}\mathbf{201{\cdot}501}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P\pldescf\overrightarrow{P}\descf x \subset \overrightarrow{P}\descf x \qquad [{\ast}53{\cdot}301 \mathrel{.} {\ast}201{\cdot}5]
+        </md>
+    </p>
+    <!-- Original: *201·51 -->
+    <p>
+        <md xml:id="star-201-51">
+            {\ast}\mathbf{201{\cdot}51}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P\pldescf p\descf\overrightarrow{P}\pldescf\alpha \subset p\descf\overrightarrow{P}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} {\ast}40{\cdot}51 \mathrel{.} \supset \vdash :\mathrel{.}
+                x \in P\pldescf p\descf\overrightarrow{P}\pldescf\alpha \mathrel{.} \equiv : (\exists y) : z \in \alpha \mathrel{.}
+                \supset_z \mathrel{.} yPz : xPy :
+            </mrow>
+            <mrow>
+                [{\ast}5{\cdot}31] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset : z \in \alpha \mathrel{.} \supset_z \mathrel{.} xP^2 z \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                x \in P\pldescf p\descf\overrightarrow{P}\pldescf\alpha \mathrel{.} \supset : z \in \alpha \mathrel{.} \supset_z \mathrel{.} xPz :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}51] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset :
+                x \in p\descf\overrightarrow{P}\pldescf\alpha :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·52 -->
+    <p>
+        <md xml:id="star-201-52">
+            {\ast}\mathbf{201{\cdot}52}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P_{\ast}\pldescf\alpha = P\pldescf\alpha \cup (\alpha \cap C\descf P) \qquad [{\ast}91{\cdot}543 \mathrel{.} {\ast}201{\cdot}18]
+        </md>
+    </p>
+    <!-- Original: *201·521 -->
+    <p>
+        <md xml:id="star-201-521">
+            {\ast}\mathbf{201{\cdot}521}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.}
+            \overrightarrow{P}_{\ast}\descf x = \overrightarrow{P}\descf x \cup \iota\descf x \qquad [{\ast}201{\cdot}52 \mathrel{.} {\ast}53{\cdot}301]
+        </md>
+        <!-- A speck over the iota (OCR "i") is not part of the sign; the summary on PDF 545 prints the same formula with a plain iota. -->
+    </p>
+    <!-- Original: *201·53 -->
+    <p>
+        <md xml:id="star-201-53">
+            {\ast}\mathbf{201{\cdot}53}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P_{\ast}\pldescf P\pldescf\alpha = P\pldescf\alpha \qquad [{\ast}201{\cdot}5{\cdot}52 \mathrel{.} {\ast}37{\cdot}265]
+        </md>
+    </p>
+    <!-- Original: *201·54 -->
+    <p>
+        <md xml:id="star-201-54">
+            {\ast}\mathbf{201{\cdot}54}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P_{\ast}\pldescf p\descf\overrightarrow{P}\pldescf\alpha \subset p\descf\overrightarrow{P}\pldescf\alpha \qquad [{\ast}201{\cdot}51{\cdot}52]
+        </md>
+    </p>
+    <!-- Original: *201·55 -->
+    <p>
+        <md xml:id="star-201-55">
+            {\ast}\mathbf{201{\cdot}55}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P\pldescf(\alpha \cup P\pldescf\alpha) = P\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}5 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P\pldescf\alpha = P\pldescf\alpha \cup P\pldescf P\pldescf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = P\pldescf(\alpha \cup P\pldescf\alpha) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following proposition is a lemma which is used in
+        <m>{\ast}205{\cdot}192</m><!-- XREF: star-205, *205·192 --> and
+        <m>{\ast}206{\cdot}24</m><!-- XREF: star-206, *206·24 -->.
+    </p>
+    <!-- Original: *201·56 -->
+    <p>
+        <md>
+            <mrow xml:id="star-201-56">
+                {\ast}\mathbf{201{\cdot}56}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \beta \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad P\pldescf(\alpha \cup \beta) = P\pldescf\alpha \mathrel{.}
+                p\descf\overleftarrow{P}\pldescf\{(\alpha \cup \beta) \cap C\descf P\} =
+                p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.}
+                P\pldescf(\alpha \cup \beta) = P\pldescf\alpha \cup P\pldescf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P\pldescf\beta \subset P\pldescf P\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}5] &amp; \qquad\qquad\qquad \supset \mathrel{.} P\pldescf\beta \subset P\pldescf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P\pldescf(\alpha \cup \beta) = P\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}51 \mathrel{.} {\ast}37{\cdot}265 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} z \in p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.}
+                x \in \beta \cap C\descf P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} yPz :
+                (\exists y) \mathrel{.} y \in \alpha \cap C\descf P \mathrel{.} xPy :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}56] &amp; \qquad\qquad\qquad \supset : (\exists y) \mathrel{.} xPy \mathrel{.} yPz :
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}5 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad \supset : xPz \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}40{\cdot}51 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \subset p\descf\overleftarrow{P}\pldescf(\beta \cap C\descf P) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}621] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)
+                \cap p\descf\overleftarrow{P}\pldescf(\beta \cap C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}18 \mathrel{.} {\ast}37{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = p\descf\overleftarrow{P}\pldescf\{(\alpha \cup \beta) \cap C\descf P\} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the second line of the Dem. ("⊢ . *37·2") a faint speck stands above the dot after ⊢; read as a single dot. -->
+        <!-- In the line "⊢ :: Hp . ⊃ :. z ∈ ... (α ∩ C'P) . x ∈ β ∩ C'P" a faint speck stands above the dot after "(α ∩ C'P)"; read as a single dot. -->
+    </p>
+    <p>
+        The following propositions, to the end of the number, are concerned with
+        the relation <m>P_1</m> defined in <xref ref="star-121" text="custom"><m>{\ast}121</m></xref>.
+        We may regard <m>P_1</m> as meaning <q>immediately
+        precedes.</q>
+        <xref ref="star-201-6" text="custom"><m>{\ast}201{\cdot}6</m></xref><xref ref="star-201-61" text="custom"><m>{\cdot}61</m></xref><xref ref="star-201-62" text="custom"><m>{\cdot}62</m></xref>
+        are lemmas for <xref ref="star-201-63" text="custom"><m>{\ast}201{\cdot}63</m></xref>.
+    </p>
+    <!-- page 514 (PDF 550) -->
+    <!-- Original: *201·6 -->
+    <p>
+        <md xml:id="star-201-6">
+            {\ast}\mathbf{201{\cdot}6}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} {\sim}(xPx) \mathrel{.} {\sim}(yPy) \mathrel{.} xP_1y \mathrel{.}
+            \supset \mathrel{.} x\,(P \mathbin{\dot{-}} P^2)\, y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}32{\cdot}242 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P\,(x \intcc y) = \iota\descf x \cup \iota\descf y \cup P\,(x \intoo y)
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}19] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \iota\descf x \cup \iota\descf y \cup \overleftarrow{P}\descf x \cap \overrightarrow{P}\descf y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}321 \mathrel{.} {\ast}201{\cdot}18 \mathrel{.} \qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} xPy \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}13{\cdot}14 \mathrel{.} \qquad\qquad\qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} x \neq y \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} {\ast}54{\cdot}53 \mathrel{.} {\ast}121{\cdot}11 \mathrel{.}
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{P}\descf x \cap \overrightarrow{P}\descf y \subset \iota\descf x \cup \iota\descf y \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}32{\cdot}18{\cdot}181 \mathrel{.} \qquad\qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                x \mathrel{\sim\in} \overleftarrow{P}\descf x \mathrel{.} y \mathrel{\sim\in} \overrightarrow{P}\descf y \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \qquad\qquad\qquad\qquad
+                \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{P}\descf x \cap \overrightarrow{P}\descf y = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} {\sim}(xP^2y) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·32 -->
+        <!-- XREF: star-121, *121·242 -->
+        <!-- XREF: star-121, *121·321 -->
+        <!-- XREF: star-121, *121·11 -->
+    </p>
+    <!-- Original: *201·61 -->
+    <p>
+        <md xml:id="star-201-61">
+            {\ast}\mathbf{201{\cdot}61}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            P \mathbin{\dot{-}} P^2 \mathrel{\dot{\subset}} P_1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}242 \mathrel{.} {\ast}90{\cdot}151 \mathrel{.} \supset \vdash : xPy \mathrel{.} \supset \mathrel{.}
+                P\,(x \intcc y) = \iota\descf x \cup \iota\descf y \cup P\,(x \intoo y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}201{\cdot}19 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                xPy \mathrel{.} \supset \mathrel{.} P\,(x \intcc y) = \iota\descf x \cup \iota\descf y \cup
+                (\overleftarrow{P}\descf x \cap \overrightarrow{P}\descf y) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}11 \mathrel{.} \qquad\qquad
+                \supset \vdash : {\sim}(xP^2y) \mathrel{.} \supset \mathrel{.} \overleftarrow{P}\descf x \cap \overrightarrow{P}\descf y = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}54 \mathrel{.} \qquad\qquad
+                \supset \vdash : xPy \mathrel{.} {\sim}(xP^2y) \mathrel{.} \supset \mathrel{.} x \neq y \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                xPy \mathrel{.} {\sim}(xP^2y) \mathrel{.} \supset \mathrel{.} P\,(x \intcc y) = \iota\descf x \cup \iota\descf y \mathrel{.} x \neq y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}54{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} P\,(x \intcc y) \in 2 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}121{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} xP_1y :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·242 -->
+        <!-- XREF: star-121, *121·11 -->
+    </p>
+    <!-- Original: *201·62 -->
+    <p>
+        <md>
+            <mrow xml:id="star-201-62">
+                {\ast}\mathbf{201{\cdot}62}.\quad \vdash :\mathrel{.} P \in \mathrm{trans} \mathrel{.} {\sim}(xPx) \mathrel{.} {\sim}(yPy) \mathrel{.} \supset :
+                xP_1y \mathrel{.} \equiv \mathrel{.} x\,(P \mathbin{\dot{-}} P^2)\, y
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}201{\cdot}6{\cdot}61]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·63 -->
+    <p>
+        <md xml:id="star-201-63">
+            {\ast}\mathbf{201{\cdot}63}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{Rl}\descf J \mathrel{.} \supset \mathrel{.}
+            P_1 = P \mathbin{\dot{-}} P^2 \qquad [{\ast}201{\cdot}62]
+        </md>
+    </p>
+    <p>
+        The above proposition is of fundamental importance. The relation <m>P_1</m>
+        (defined in <xref ref="star-121" text="custom"><m>{\ast}121</m></xref>) plays a great part in the theory of series. It is the relation
+        <q>immediately preceding.</q> Its domain consists of those terms which have
+        immediate successors; its converse domain, of those that have immediate
+        predecessors. In well-ordered series, <m>\mathrm{D}\descf P_1 = \mathrm{D}\descf P</m>,
+        while <m>\convdom\descf P_1</m> consists of all
+        terms (except the first) which do not belong to the first derivative
+        (cf. <xref ref="star-216" text="custom"><m>{\ast}216</m></xref>).
+        In any series, <m>\convdom\descf P - \convdom\descf P_1</m> consists of all the terms which are limits of
+        ascending series, and <m>\mathrm{D}\descf P - \mathrm{D}\descf P_1</m> consists of all the terms which are limits of
+        descending series.
+    </p>
+    <!-- Original: *201·64 -->
+    <p>
+        <md xml:id="star-201-64">
+            {\ast}\mathbf{201{\cdot}64}.\quad \vdash :\mathrel{.} P \in \mathrm{trans} \mathrel{.} \supset :
+            P \mathbin{\dot{-}} P^2 = \dot{\Lambda} \mathrel{.} \equiv \mathrel{.} P^2 = P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}23{\cdot}41 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                P^2 = P \mathrel{.} \equiv \mathrel{.} P \mathrel{\dot{\subset}} P^2 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}25{\cdot}3] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} P \mathbin{\dot{-}} P^2 = \dot{\Lambda} :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *201·65 -->
+    <p>
+        <md xml:id="star-201-65">
+            {\ast}\mathbf{201{\cdot}65}.\quad \vdash :\mathrel{.} P \in \mathrm{trans} \cap \mathrm{Rl}\descf J \mathrel{.} \supset :
+            P_1 = \dot{\Lambda} \mathrel{.} \equiv \mathrel{.} P^2 = P \qquad [{\ast}201{\cdot}64{\cdot}63]
+        </md>
+    </p>
+    <!-- page 515 (PDF 551) -->
+    <p>
+        When <m>P</m> is a series, <m>P^2 = P</m> is the condition for its being a <em>compact</em> series,
+        <em>i.e.</em> one in which there are terms between any two. In virtue of
+        <xref ref="star-201-65" text="custom"><m>{\ast}201{\cdot}65</m></xref>,
+        this condition is equivalent to <m>P_1 = \dot{\Lambda}</m>, which states that no term has an
+        immediate predecessor.
+    </p>
+    <p>
+        The following proposition is first used in
+        <m>{\ast}253{\cdot}521</m><!-- XREF: Volume III, *253·521, not in this book -->.
+    </p>
+    <!-- Original: *201·66 -->
+    <p>
+        <md xml:id="star-201-66">
+            {\ast}\mathbf{201{\cdot}66}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \mathrm{E}!\, P\descf x \mathrel{.} P\descf x \neq x \mathrel{.}
+            \supset \mathrel{.} (P\descf x)\, P_1 x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}521 \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (P\descf x)\, P_1 x \mathrel{.} \equiv \mathrel{.}
+                (\iota\descf P\descf x \cup \overleftarrow{P}\descf P\descf x) \cap (\iota\descf x \cup \overrightarrow{P}\descf x) \in 2 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}53{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; (\iota\descf P\descf x \cup \overleftarrow{P}\descf P\descf x) \cap (\iota\descf x \cup \overrightarrow{P}\descf x) =
+                (\iota\descf P\descf x \cup \overleftarrow{P}\descf P\descf x) \cap (\iota\descf x \cup \iota\descf P\descf x)
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}32 \mathrel{.} {\ast}22{\cdot}68] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                = \iota\descf x \cup \iota\descf P\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}54{\cdot}26 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\iota\descf x \cup \iota\descf P\descf x) \in 2 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·11 -->
+    </p>
+    <!-- Original: *201·661 -->
+    <p>
+        <md xml:id="star-201-661">
+            {\ast}\mathbf{201{\cdot}661}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \convdom\descf P \in 1 \mathrel{.}
+            \exists !\, \mathrm{D}\descf P - \convdom\descf P \mathrel{.} \supset \mathrel{.} \convdom\descf P \subset \convdom\descf P_1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}151{\cdot}4 \mathrel{.} {\ast}60{\cdot}38 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} y \in \mathrm{D}\descf P - \convdom\descf P \mathrel{.} \supset \mathrel{.}
+                \overleftarrow{P}\descf y \in 1 \mathrel{.} y \mathrel{\sim\in} \overleftarrow{P}\descf y \mathrel{.}
+                \overleftarrow{P}\descf y = \convdom\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}3] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{E}!\, \breve{P}\descf y \mathrel{.}
+                y \neq \breve{P}\descf y \mathrel{.} \iota\descf\breve{P}\descf y = \convdom\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}66{\cdot}11 \mathrel{.} {\ast}121{\cdot}26] &amp; \qquad \supset \mathrel{.} yP_1(\breve{P}\descf y) \mathrel{.}
+                \iota\descf\breve{P}\descf y = \convdom\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-121, *121·26 -->
+    </p>
+    <p>
+        The above proposition is a lemma for the following.
+    </p>
+    <!-- Original: *201·662 -->
+    <p>
+        <md>
+            <mrow xml:id="star-201-662">
+                {\ast}\mathbf{201{\cdot}662}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \exists !\, \overrightarrow{B}\descf P \mathrel{.}
+                \exists !\, \convdom\descf P - \convdom\descf P_1 \mathrel{.} \supset \mathrel{.} \convdom\descf P \mathrel{\sim\in} 1
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}201{\cdot}661 \mathrel{.} \mathrm{Transp}]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        This proposition is first used in
+        <m>{\ast}253{\cdot}521</m><!-- XREF: Volume III, *253·521, not in this book -->.
     </p>
 </chapter>
