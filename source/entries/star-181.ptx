@@ -2,7 +2,761 @@
 <!-- Original: *181. On the addition of unity to a relation-number -->
 <chapter xml:id="star-181" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the addition of unity to a relation-number</title>
+    <!-- page 467 (PDF 503) -->
+    <!-- The heading is printed "*181. ON THE ADDITION OF UNITY TO A RELATION-NUMBER", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-181-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Notation: \dotplus is the dotted plus of *180 (sum of relation-numbers); \dot{1} the relation- -->
+    <!-- number 1 with a dot over it; \dplusrarr is P +→ x with a dot over the plus (*181·01) and -->
+    <!-- \dpluslarr x ←+ P with a dot over the plus (*181·011); \plusrarr, \pluslarr the undotted signs -->
+    <!-- of *161; \relsum the sum of two relations (*160); \rsemi the semicolon of ↓Λx;ι;P; \convdom -->
+    <!-- the reversed D; the barred = is \neq. -->
+
+    <paragraphs xml:id="star-181-summary">
+        <title>Summary of <m>{\ast}181</m></title>
+        <p>
+            The relation-number <m>\dot{1}</m> has, according to our definitions, no meaning in
+            isolation, because our definitions are framed with a view to series, and a series
+            cannot consist of one term. But we can <em>add</em> one term to a series; hence <m>\dot{1}</m> is
+            required as an addendum. In order to get our definitions in the most manageable
+            form, we first construct a relation, which we call <m>P \dplusrarr x</m>, which is such
+            that, whenever <m>P</m> exists, <m>P \dplusrarr x</m> has one more term in its field than <m>P</m>; the
+            relation-number of this relation is then defined as <m>\mathrm{Nr}\descf P \dotplus \dot{1}</m>. We add also a
+            definition
+            <md>
+                \dot{1} \dotplus \dot{1} = 2_r \quad \mathrm{Df}
+            </md>
+            which is purely formal, and serves to minimize exceptions to the associative
+            law of addition.
+        </p>
+        <p>
+            The definitions are closely analogous to those of <xref ref="star-180" text="custom"><m>{\ast}180</m></xref>. We put
+            <md>
+                P \dplusrarr x = {\downarrow}\Lambda_x \rsemi \iota \rsemi P \plusrarr (\Lambda \cap C\descf P) \downarrow \iota\descf x
+                \quad \mathrm{Df}
+            </md>
+            with a similar definition for <m>x \dpluslarr P</m>. <m>x</m> and <m>P</m> may be of any relative types,
+            and we have always
+            <!-- A speck stands below "may" in the line above; not transcribed. -->
+            <md>
+                {\downarrow}\Lambda_x \rsemi \iota \rsemi P \mathrel{\mathrm{smor}} P \mathrel{.}
+                (\Lambda \cap C\descf P) \downarrow \iota\descf x \mathrel{\sim\in} C\descf {\downarrow}\Lambda_x \rsemi \iota \rsemi P
+                \quad ({\ast}181{\cdot}11{\cdot}12).
+            </md>
+            We put
+            <md>
+                \mu \dotplus \dot{1} = \hat{R}\,\{(\exists P, x) \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.}
+                R \mathrel{\mathrm{smor}} (P \dplusrarr x)\} \quad \mathrm{Df}
+            </md>
+            with a similar definition for <m>\dot{1} \dotplus \mu</m>. We also introduce definitions analogous
+            to <m>{\ast}180{\cdot}03{\cdot}031</m><!-- XREF: star-180, *180·03, *180·031 -->.
+        </p>
+        <p>
+            The principal propositions of this number are
+            <md>
+                {\ast}\mathbf{181{\cdot}3}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P \dotplus \dot{1} =
+                \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1} = \mathrm{Nr}\descf(P \dplusrarr x)
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nr}\descf P \dotplus \dot{1} = \mathrm{Nr}\descf Q \dotplus \dot{1}
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}32}.\quad \vdash : x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nr}\descf P \dotplus \dot{1} = \mathrm{Nr}\descf(P \plusrarr x)
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}33}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{NR} \mathrel{.} \exists !\, \mu \dotplus \dot{1} \mathrel{.}
+                \supset : \mu = \nu \mathrel{.} \equiv \mathrel{.} \mu \dotplus \dot{1} = \nu \dotplus \dot{1} \mathrel{.} \equiv \mathrel{.}
+                \dot{1} \dotplus \mu = \dot{1} \dotplus \nu
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}4}.\quad \vdash : \exists !\, \mu \dotplus \dot{1} \mathrel{.} \supset \mathrel{.}
+                \mu \in \mathrm{NR} - \iota\descf\Lambda \mathrel{.} \mu \in \mathrm{N}_0\mathrm{R}
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}42}.\quad \vdash \mathrel{.} \mu \dotplus \dot{1} \in \mathrm{NR}
+            </md>
+        </p>
+        <p>
+            The following propositions are formally forms of the associative law, but
+            they need separate proof on account of the peculiarity of <m>\dot{1}</m>.
+            <md>
+                {\ast}\mathbf{181{\cdot}54}.\quad \vdash : \nu \neq 0_r \mathrel{.} \supset \mathrel{.}
+                (\mu \dotplus \nu) \dotplus \dot{1} = \mu \dotplus (\nu \dotplus \dot{1})
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}56}.\quad \vdash : \mu \neq 0_r \mathrel{.} \supset \mathrel{.}
+                (\mu \dotplus \dot{1}) \dotplus \dot{1} = \mu \dotplus (\dot{1} \dotplus \dot{1}) = \mu \dotplus 2_r
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}58}.\quad \vdash : \mu \neq 0_r \mathrel{.} \nu \neq 0_r \mathrel{.} \supset \mathrel{.}
+                (\mu \dotplus \dot{1}) \dotplus \nu = \mu \dotplus (\dot{1} \dotplus \nu)
+            </md>
+            <!-- page 468 (PDF 504) -->
+            <md>
+                {\ast}\mathbf{181{\cdot}59}.\quad \vdash : \mu \neq 0_r \mathrel{.} \nu \neq 0_r \mathrel{.} \supset \mathrel{.}
+                (\mu \dotplus \dot{1}) \dotplus (\dot{1} \dotplus \nu) = \mu \dotplus 2_r \dotplus \nu
+            </md>
+        </p>
+        <p>
+            The hypotheses in the above propositions are essential.
+            <md>
+                {\ast}\mathbf{181{\cdot}6}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                C\pldescf\mathrm{Nr}\descf(P \dplusrarr x) = \mathrm{Nc}\descf C\descf P +_{\mathrm{c}} 1
+            </md>
+            <md>
+                {\ast}\mathbf{181{\cdot}62}.\quad \vdash : \mu \in \mathrm{NR} - \iota\descf 0_r \mathrel{.} \supset \mathrel{.}
+                C\pldescf(\mu \dotplus \dot{1}) = C\pldescf(\dot{1} \dotplus \mu) = C\pldescf\mu +_{\mathrm{c}} 1
+            </md>
+            These propositions give the connection with cardinals.
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *181·01 -->
     <p>
-        Not yet transcribed (printed pages 467-471).
+        <md xml:id="star-181-01">
+            {\ast}\mathbf{181{\cdot}01}.\quad P \dplusrarr x = {\downarrow}\Lambda_x \rsemi \iota \rsemi P \plusrarr
+            (\Lambda \cap C\descf P) \downarrow \iota\descf x \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *181·011 -->
+    <p>
+        <md xml:id="star-181-011">
+            {\ast}\mathbf{181{\cdot}011}.\quad x \dpluslarr P = (\iota\descf x) \downarrow (\Lambda \cap C\descf P) \pluslarr
+            \Lambda_x{\downarrow} \rsemi \iota \rsemi P \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *181·02 -->
+    <p>
+        <md xml:id="star-181-02">
+            {\ast}\mathbf{181{\cdot}02}.\quad \mu \dotplus \dot{1} = \hat{R}\,\{(\exists P, x) \mathrel{.}
+            \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.} R \mathrel{\mathrm{smor}} (P \dplusrarr x)\} \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *181·021 -->
+    <p>
+        <md xml:id="star-181-021">
+            {\ast}\mathbf{181{\cdot}021}.\quad \dot{1} \dotplus \mu = \hat{R}\,\{(\exists P, x) \mathrel{.}
+            \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.} R \mathrel{\mathrm{smor}} (x \dpluslarr P)\} \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *181·03 -->
+    <p>
+        <md xml:id="star-181-03">
+            {\ast}\mathbf{181{\cdot}03}.\quad \mathrm{Nr}\descf P \dotplus \dot{1} = \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1}
+            \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *181·031 -->
+    <p>
+        <md xml:id="star-181-031">
+            {\ast}\mathbf{181{\cdot}031}.\quad \dot{1} \dotplus \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{N}_0\mathrm{r}\descf P
+            \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *181·04 -->
+    <p>
+        <md xml:id="star-181-04">
+            {\ast}\mathbf{181{\cdot}04}.\quad \dot{1} \dotplus \dot{1} = 2_r \quad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        Propositions concerning <m>x \dpluslarr P</m> are omitted in what follows, since they
+        are proved exactly as the analogous propositions concerning <m>P \dplusrarr x</m> are
+        proved.
+    </p>
+    <!-- Original: *181·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-181-1">
+                &amp; {\ast}\mathbf{181{\cdot}1}.\quad \vdash :\mathrel{.} R\,(P \dplusrarr x)\,S \mathrel{.} \equiv : (\exists y, z) \mathrel{.} yPz \mathrel{.}
+                R = (\iota\descf y) \downarrow \Lambda_x \mathrel{.} S = (\iota\descf z) \downarrow \Lambda_x \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists y) \mathrel{.} y \in C\descf P \mathrel{.} R = (\iota\descf y) \downarrow \Lambda_x \mathrel{.}
+                S = (\Lambda \cap C\descf P) \downarrow \iota\descf x \qquad [({\ast}181{\cdot}01)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *181·11 -->
+    <p>
+        <md xml:id="star-181-11">
+            {\ast}\mathbf{181{\cdot}11}.\quad \vdash \mathrel{.} (\Lambda \cap C\descf P) \downarrow \iota\descf x \mathrel{\sim\in}
+            C\descf {\downarrow}\Lambda_x \rsemi \iota \rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \qquad \supset \vdash \mathrel{.} C\descf {\downarrow}\Lambda_x \rsemi \iota \rsemi P =
+                {\downarrow}\Lambda_x \pldescf \iota \pldescf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}15] &amp; \qquad\qquad\qquad \supset \vdash : Q \in C\descf {\downarrow}\Lambda_x \rsemi \iota \rsemi P \mathrel{.} \supset_Q \mathrel{.}
+                \convdom\descf Q = \iota\descf\Lambda_x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \qquad \supset \vdash \mathrel{.} \convdom\descf(\Lambda \cap C\descf P) \downarrow \iota\descf x =
+                \iota\descf\iota\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}51{\cdot}161 \mathrel{.} \supset \vdash : Q \in C\descf {\downarrow}\Lambda_x \rsemi \iota \rsemi P \mathrel{.}
+                \supset_Q \mathrel{.} \convdom\descf Q \neq \convdom\descf(\Lambda \cap C\descf P) \downarrow \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset_Q \mathrel{.}
+                Q \neq (\Lambda \cap C\descf P) \downarrow \iota\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}196] &amp; \qquad\qquad\qquad \supset \vdash \mathrel{.} (\Lambda \cap C\descf P) \downarrow \iota\descf x \mathrel{\sim\in}
+                C\descf {\downarrow}\Lambda_x \rsemi \iota \rsemi P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22 -->
+        <!-- XREF: *55·15, *51·161, *30·37, *13·196 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *181·12 -->
+    <p>
+        <md xml:id="star-181-12">
+            {\ast}\mathbf{181{\cdot}12}.\quad \vdash \mathrel{.} {\downarrow}\Lambda_x \rsemi \iota \rsemi P \mathrel{\mathrm{smor}} P
+            \qquad [{\ast}151{\cdot}61{\cdot}65]
+        </md>
+        <!-- XREF: star-151, *151·61, *151·65 -->
+    </p>
+    <!-- Original: *181·13 -->
+    <p>
+        <md xml:id="star-181-13">
+            {\ast}\mathbf{181{\cdot}13}.\quad \vdash : Q \mathrel{\mathrm{smor}} P \mathrel{.} y \mathrel{\sim\in} C\descf Q \mathrel{.} \supset \mathrel{.}
+            Q \plusrarr y \mathrel{\mathrm{smor}} P \dplusrarr x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                Q \mathrel{\mathrm{smor}} {\downarrow}\Lambda_x \rsemi \iota \rsemi P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}161{\cdot}31 \mathrel{.} {\ast}181{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·31 -->
+    </p>
+    <!-- Original: *181·2 -->
+    <p>
+        <md xml:id="star-181-2">
+            {\ast}\mathbf{181{\cdot}2}.\quad \vdash : Z \in \mu \dotplus \dot{1} \mathrel{.} \equiv \mathrel{.} (\exists P, x) \mathrel{.}
+            \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} Z \mathrel{\mathrm{smor}} (P \dplusrarr x) \qquad [({\ast}181{\cdot}02)]
+        </md>
+    </p>
+    <!-- Original: *181·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-181-21">
+                &amp; {\ast}\mathbf{181{\cdot}21}.\quad \vdash :\mathrel{.} \mu \in \mathrm{NR} \mathrel{.} \supset : Z \in \mu \dotplus \dot{1} \mathrel{.} \equiv \mathrel{.}
+                (\exists P, x) \mathrel{.} P \in \mu \mathrel{.} Z \mathrel{\mathrm{smor}} (P \dplusrarr x)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}181{\cdot}2 \mathrel{.} {\ast}155{\cdot}26]
+            </mrow>
+        </md>
+        <!-- The dot after "(∃P, x)" carries two small marks above it, like a broken quotation mark; -->
+        <!-- read as a single dot. -->
+        <!-- XREF: star-155, *155·26 -->
+    </p>
+
+    <!-- page 469 (PDF 505) -->
+    <!-- Original: *181·22 -->
+    <p>
+        <md xml:id="star-181-22">
+            {\ast}\mathbf{181{\cdot}22}.\quad \vdash \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1} = \mathrm{Nr}\descf(P \dplusrarr x)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}21 \mathrel{.} \supset \vdash : Z \in \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1} \mathrel{.} \equiv \mathrel{.}
+                (\exists Q, y) \mathrel{.} Q \in \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} Z \mathrel{\mathrm{smor}} (Q \dplusrarr y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}155{\cdot}12 \mathrel{.} {\ast}152{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.}
+                \mathrm{Nr}\descf(P \dplusrarr x) \subset \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}12{\cdot}11 \mathrel{.} {\ast}161{\cdot}31 \mathrel{.} \supset \vdash : Q \in \mathrm{N}_0\mathrm{r}\descf P \mathrel{.}
+                Z \mathrel{\mathrm{smor}} (Q \dplusrarr y) \mathrel{.} \supset \mathrel{.} Z \mathrel{\mathrm{smor}} (P \dplusrarr x) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} {\ast}152{\cdot}11 \mathrel{.} \qquad \supset \vdash : Z \in \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1} \mathrel{.}
+                \supset \mathrel{.} Z \in \mathrm{Nr}\descf(P \dplusrarr x) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-155, *155·12 -->
+        <!-- XREF: star-152, *152·11 -->
+        <!-- XREF: star-161, *161·31 -->
+    </p>
+    <!-- Original: *181·24 -->
+    <p>
+        <md xml:id="star-181-24">
+            {\ast}\mathbf{181{\cdot}24}.\quad \vdash : P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1} = \mathrm{N}_0\mathrm{r}\descf Q \dotplus \dot{1}
+            \qquad [{\ast}181{\cdot}22{\cdot}12{\cdot}11 \mathrel{.} {\ast}161{\cdot}31]
+        </md>
+        <!-- XREF: star-161, *161·31 -->
+    </p>
+    <!-- Original: *181·3 -->
+    <p>
+        <md xml:id="star-181-3">
+            {\ast}\mathbf{181{\cdot}3}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P \dotplus \dot{1} =
+            \mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1} = \mathrm{Nr}\descf(P \dplusrarr x)
+            \qquad [{\ast}181{\cdot}22 \mathrel{.} ({\ast}181{\cdot}03)]
+        </md>
+    </p>
+    <!-- Original: *181·31 -->
+    <p>
+        <md xml:id="star-181-31">
+            {\ast}\mathbf{181{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nr}\descf P \dotplus \dot{1} = \mathrm{Nr}\descf Q \dotplus \dot{1}
+            \qquad [{\ast}181{\cdot}3{\cdot}24]
+        </md>
+    </p>
+    <!-- Original: *181·32 -->
+    <p>
+        <md xml:id="star-181-32">
+            {\ast}\mathbf{181{\cdot}32}.\quad \vdash : x \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nr}\descf P \dotplus \dot{1} = \mathrm{Nr}\descf(P \plusrarr x)
+            \qquad [{\ast}181{\cdot}3{\cdot}13]
+        </md>
+    </p>
+    <!-- Original: *181·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-181-33">
+                &amp; {\ast}\mathbf{181{\cdot}33}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{NR} \mathrel{.} \exists !\, \mu \dotplus \dot{1} \mathrel{.}
+                \supset : \mu = \nu \mathrel{.} \equiv \mathrel{.} \mu \dotplus \dot{1} = \nu \dotplus \dot{1} \mathrel{.} \equiv \mathrel{.}
+                \dot{1} \dotplus \mu = \dot{1} \dotplus \nu
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}161{\cdot}33 \mathrel{.} {\ast}181{\cdot}3{\cdot}11{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·33 -->
+    </p>
+    <p>
+        The above proposition is used in
+        <m>{\ast}253{\cdot}23{\cdot}571</m><!-- XREF: Volume III, *253·23, *253·571, not in this book -->.
+    </p>
+    <!-- Original: *181·4 -->
+    <p>
+        <md xml:id="star-181-4">
+            {\ast}\mathbf{181{\cdot}4}.\quad \vdash : \exists !\, \mu \dotplus \dot{1} \mathrel{.} \supset \mathrel{.}
+            \mu \in \mathrm{NR} - \iota\descf\Lambda \mathrel{.} \mu \in \mathrm{N}_0\mathrm{R}
+            \qquad [{\ast}181{\cdot}2 \mathrel{.} {\ast}155{\cdot}22]
+        </md>
+        <!-- XREF: star-155, *155·22 -->
+    </p>
+    <!-- Original: *181·42 -->
+    <p>
+        <md xml:id="star-181-42">
+            {\ast}\mathbf{181{\cdot}42}.\quad \vdash \mathrel{.} \mu \dotplus \dot{1} \in \mathrm{NR}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}3 \mathrel{.} \supset \vdash : \mu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.}
+                (\exists P, x) \mathrel{.} \mu \dotplus \dot{1} = \mathrm{Nr}\descf(P \dplusrarr x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \dotplus 1 \in \mathrm{NR} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}4 \mathrel{.} \supset \vdash : \mu \mathrel{\sim\in} \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.}
+                \mu \dotplus 1 = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}154{\cdot}242] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \dotplus 1 \in \mathrm{NR} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed: in lines (1) and (2) and the line before (2), the 1 after the dotted plus has no dot. -->
+        <!-- XREF: star-152, *152·4 -->
+        <!-- XREF: star-154, *154·242 -->
+    </p>
+    <!-- Original: *181·43 -->
+    <p>
+        <md xml:id="star-181-43">
+            {\ast}\mathbf{181{\cdot}43}.\quad \vdash : \mu \dotplus 1 = \mathrm{N}_0\mathrm{r}\descf Z \mathrel{.} \equiv \mathrel{.}
+            Z \in \mu \dotplus 1 \qquad [{\ast}155{\cdot}26 \mathrel{.} {\ast}181{\cdot}42]
+        </md>
+        <!-- As printed: both 1's have no dot. -->
+        <!-- XREF: star-155, *155·26 -->
+    </p>
+    <p>
+        The following propositions are concerned with the associative law when
+        <m>\dot{1}</m> is one of the addenda.
+    </p>
+    <!-- Original: *181·53 -->
+    <p>
+        <md xml:id="star-181-53">
+            {\ast}\mathbf{181{\cdot}53}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} x \neq y \mathrel{.} \supset \mathrel{.}
+            (P \dplusrarr x) \dplusrarr y \mathrel{\mathrm{smor}} P + (x \downarrow y)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}13{\cdot}15 \mathrel{.} ({\ast}181{\cdot}01) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (P \dplusrarr x) \dplusrarr y = {\downarrow}\Lambda_y \rsemi \iota \rsemi
+                \{{\downarrow}\Lambda_x \rsemi \iota \rsemi P \plusrarr (\Lambda \cap C\descf P) \downarrow \iota\descf x\}
+                \plusrarr \{\Lambda \cap C\descf(P \dplusrarr x)\} \downarrow \iota\descf y
+            </mrow>
+            <mrow>
+                [{\ast}161{\cdot}4] &amp; = {\downarrow}\Lambda_y \rsemi \iota \rsemi {\downarrow}\Lambda_x \rsemi \iota \rsemi P \plusrarr
+                {\downarrow}\Lambda_y \descf \iota \descf (\Lambda \cap C\descf P) \downarrow \iota\descf x
+                \plusrarr \{\Lambda \cap C\descf(P \dplusrarr x)\} \downarrow \iota\descf y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}161{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (P \dplusrarr x) \dplusrarr y
+            </mrow>
+            <mrow>
+                &amp; \quad = {\downarrow}\Lambda_y \rsemi \iota \rsemi {\downarrow}\Lambda_x \rsemi \iota \rsemi P \relsum
+                \{{\downarrow}\Lambda_y \descf \iota \descf (\Lambda \cap C\descf P) \downarrow \iota\descf x\}
+                \downarrow [\{\Lambda \cap C\descf(P \dplusrarr x)\} \downarrow \iota\descf y] \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}13 \mathrel{.} {\ast}181{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} {\downarrow}\Lambda_y \rsemi \iota \rsemi {\downarrow}\Lambda_x \rsemi \iota \rsemi P \relsum
+                \{{\downarrow}\Lambda_y \descf \iota \descf (\Lambda \cap C\descf P) \downarrow \iota\descf x\}
+                \downarrow [\{\Lambda \cap C\descf(P \dplusrarr x)\} \downarrow \iota\descf y]
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrel{\mathrm{smor}} P + (x \downarrow y) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *13·15 (Volume I, not in this book) -->
+        <!-- XREF: star-161, *161·4, *161·22 -->
+        <!-- XREF: star-180, *180·13 -->
+    </p>
+
+    <!-- page 470 (PDF 506) -->
+    <!-- Original: *181·54 -->
+    <p>
+        <md xml:id="star-181-54">
+            {\ast}\mathbf{181{\cdot}54}.\quad \vdash : \nu \neq 0_r \mathrel{.} \supset \mathrel{.}
+            (\mu \dotplus \nu) \dotplus \dot{1} = \mu \dotplus (\nu \dotplus \dot{1})
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}2 \mathrel{.} {\ast}180{\cdot}2 \mathrel{.} \supset \vdash :
+                Y \in (\mu \dotplus \nu) \dplusrarr \dot{1} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists P, Q, R, x) \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.} \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.}
+                R \mathrel{\mathrm{smor}} P + Q \mathrel{.} Y \mathrel{\mathrm{smor}} R \dplusrarr x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}181{\cdot}22{\cdot}31] &amp; \equiv \mathrel{.} (\exists P, Q, x) \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.}
+                \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.} Y \mathrel{\mathrm{smor}} (P + Q) \dplusrarr x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}14 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.} \supset \mathrel{.} \dot{\exists}!\, Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}44 \mathrel{.} ({\ast}180{\cdot}01 \mathrel{.} {\ast}181{\cdot}01) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : P' = {\downarrow}\Lambda_x \rsemi \iota \rsemi {\downarrow}\Lambda_{C\descf Q} \rsemi \iota \rsemi P \mathrel{.}
+                Q' = {\downarrow}\Lambda_x \rsemi \iota \rsemi \Lambda_{C\descf P}{\downarrow} \rsemi \iota \rsemi Q \mathrel{.}
+                X = \{\Lambda \cap C\descf(P + Q)\} \downarrow \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \supset \mathrel{.} P' \relsum Q' = {\downarrow}\Lambda_x \rsemi \iota \rsemi (P + Q) \mathrel{.}
+                (P' \relsum Q') \plusrarr X = (P + Q) \dplusrarr x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}12 \mathrel{.} {\ast}181{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(3) \mathrel{.} \supset \mathrel{.}
+                P' \mathrel{\mathrm{smor}} P \mathrel{.} Q' \mathrel{\mathrm{smor}} Q \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}11 \mathrel{.} {\ast}72{\cdot}411 \mathrel{.} {\ast}181{\cdot}11 \mathrel{.} (3) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp}\,(3) \mathrel{.} \supset \mathrel{.} C\descf P' \cap C\descf Q' = \Lambda \mathrel{.}
+                X \mathrel{\sim\in} C\descf P' \mathrel{.} X \mathrel{\sim\in} C\descf Q' \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}23 \mathrel{.} (4) \mathrel{.} \supset \vdash : \mathrm{Hp}\,(3) \mathrel{.} \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.}
+                (P' \relsum Q') \plusrarr X = P' \relsum (Q' \plusrarr X) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}13 \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash : \mathrm{Hp}\,(3) \mathrel{.} \supset \mathrel{.}
+                Q' \plusrarr X \mathrel{\mathrm{smor}} (Q \dplusrarr x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}180{\cdot}13 \mathrel{.} (4) \mathrel{.} (5)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                P' \relsum (Q' \plusrarr X) \mathrel{\mathrm{smor}} P + (Q \dplusrarr x) \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(3) \mathrel{.} \supset :
+                Y \in (\mu \dotplus \nu) \dotplus \dot{1} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists P, Q, x) \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.} \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.}
+                Y \mathrel{\mathrm{smor}} P + (Q \dplusrarr x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}180{\cdot}3 \mathrel{.} {\ast}181{\cdot}3] &amp; \equiv \mathrel{.} (\exists P, Q, x) \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.}
+                \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.} Y \in \mathrm{N}_0\mathrm{r}\descf P \dotplus (\mathrm{N}_0\mathrm{r}\descf Q \dotplus 1) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193 \mathrel{.} {\ast}155{\cdot}2] &amp; \equiv \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{R} \mathrel{.}
+                Y \in \mu \dotplus (\nu \dotplus \dot{1}) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}181{\cdot}4 \mathrel{.} {\ast}180{\cdot}4] &amp; \equiv \mathrel{.} Y \in \mu \dotplus (\nu \dotplus \dot{1}) \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (8) \mathrel{.} {\ast}13{\cdot}19 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed: the first line has "(μ ∔ ν) +→ 1" with the dotted arrow sign of *181·01, not ∔, -->
+        <!-- and the line [*180·3.*181·3] has "N₀r‘Q ∔ 1" with an undotted 1. -->
+        <!-- XREF: star-180, *180·2, *180·01, *180·12, *180·11, *180·13, *180·3, *180·4 -->
+        <!-- XREF: star-153, *153·14 -->
+        <!-- XREF: star-160, *160·44 -->
+        <!-- XREF: star-161, *161·23 -->
+        <!-- XREF: star-155, *155·2 -->
+        <!-- XREF: *72·411, *13·193, *13·19 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *181·55 -->
+    <p>
+        <md xml:id="star-181-55">
+            {\ast}\mathbf{181{\cdot}55}.\quad \vdash : \mu \neq 0_r \mathrel{.} \supset \mathrel{.}
+            \dot{1} \dotplus (\mu \dotplus \nu) = (\dot{1} \dotplus \mu) \dotplus \nu
+            \qquad [\text{Proof as in } {\ast}181{\cdot}54]
+        </md>
+    </p>
+    <!-- Original: *181·56 -->
+    <p>
+        <md xml:id="star-181-56">
+            {\ast}\mathbf{181{\cdot}56}.\quad \vdash : \mu \neq 0_r \mathrel{.} \supset \mathrel{.}
+            (\mu \dotplus \dot{1}) \dotplus \dot{1} = \mu \dotplus (\dot{1} \dotplus \dot{1}) = \mu \dotplus 2_r
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}2 \mathrel{.} {\ast}180{\cdot}2 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : Z \in \mu \dotplus 2_r \mathrel{.} \equiv \mathrel{.} (\exists P, x, y) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.}
+                x \neq y \mathrel{.} Z \mathrel{\mathrm{smor}} P + (x \downarrow y) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}181{\cdot}53 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \quad Z \in \mu \dotplus 2_r \mathrel{.} \equiv \mathrel{.} (\exists P, x, y) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.}
+                x \neq y \mathrel{.} Z \mathrel{\mathrm{smor}} (P \dplusrarr x) \dplusrarr y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}181{\cdot}22] &amp; \qquad \equiv \mathrel{.} (\exists P, x, y) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.}
+                x \neq y \mathrel{.} Z \in (\mathrm{N}_0\mathrm{r}\descf P \dotplus \dot{1}) \dotplus \dot{1} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}181{\cdot}4] &amp; \qquad \equiv \mathrel{.} (\exists x, y) \mathrel{.} x \neq y \mathrel{.}
+                Z \in (\mu \dotplus \dot{1}) \dotplus \dot{1} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}1] &amp; \qquad \equiv \mathrel{.} Z \in (\mu \dotplus \dot{1}) \dotplus \dot{1} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} ({\ast}181{\cdot}04) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-153, *153·2 -->
+        <!-- XREF: star-180, *180·2 -->
+        <!-- XREF: *24·1 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The last line in the above proof, in which <m>{\ast}24{\cdot}1</m><!-- XREF: *24·1, Volume I, not in this book --> is used, is legitimate
+        because <m>x</m> and <m>y</m> may be of any type whatever, and therefore the fact that
+        <m>\Lambda \neq \mathrm{V}</m> is sufficient to establish <m>(\exists x, y) \mathrel{.} x \neq y</m> in the sense wanted.
+    </p>
+    <!-- Original: *181·561 -->
+    <p>
+        <md xml:id="star-181-561">
+            {\ast}\mathbf{181{\cdot}561}.\quad \mu \dotplus \dot{1} \dotplus \dot{1} = \mu \dotplus (\dot{1} \dotplus \dot{1})
+            \quad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        This definition adopts the opposite convention to that usually adopted.
+        But it is convenient to have <m>0_r \dotplus \dot{1} \dotplus \dot{1} = 2_r</m>, and also to have as much similarity
+        as possible between the results of adding <m>\dot{1}</m> at the beginning and end
+        of a relation. Both reasons lead to the adoption of the above convention.
+        (Cf. <xref ref="star-181-57" text="custom"><m>{\ast}181{\cdot}57</m></xref><xref ref="star-181-571" text="custom"><m>{\cdot}571</m></xref>, below.)
+    </p>
+
+    <!-- page 471 (PDF 507) -->
+    <!-- Original: *181·57 -->
+    <p>
+        <md>
+            <mrow xml:id="star-181-57">
+                &amp; {\ast}\mathbf{181{\cdot}57}.\quad \vdash : \mu \neq 0_r \mathrel{.} \supset \mathrel{.}
+                \dot{1} \dotplus (\dot{1} \dotplus \mu) = (\dot{1} \dotplus \dot{1}) \dotplus \mu = 2_r \dotplus \mu
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}181{\cdot}56]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *181·571 -->
+    <p>
+        <md xml:id="star-181-571">
+            {\ast}\mathbf{181{\cdot}571}.\quad \dot{1} \dotplus \dot{1} \dotplus \mu = (\dot{1} \dotplus \dot{1}) \dotplus \mu
+            \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *181·58 -->
+    <p>
+        <md xml:id="star-181-58">
+            {\ast}\mathbf{181{\cdot}58}.\quad \vdash : \mu \neq 0_r \mathrel{.} \nu \neq 0_r \mathrel{.} \supset \mathrel{.}
+            (\mu \dotplus \dot{1}) \dotplus \nu = \mu \dotplus (\dot{1} \dotplus \nu)
+            \qquad [{\ast}161{\cdot}232]
+        </md>
+        <!-- XREF: star-161, *161·232 -->
+    </p>
+    <p>
+        The proof proceeds in the same way as that of <xref ref="star-181-54" text="custom"><m>{\ast}181{\cdot}54</m></xref>.
+    </p>
+    <!-- Original: *181·59 -->
+    <p>
+        <md xml:id="star-181-59">
+            {\ast}\mathbf{181{\cdot}59}.\quad \vdash : \mu \neq 0_r \mathrel{.} \nu \neq 0_r \mathrel{.} \supset \mathrel{.}
+            (\mu \dotplus \dot{1}) \dotplus (\dot{1} \dotplus \nu) = \mu \dotplus 2_r \dotplus \nu
+            \qquad [{\ast}161{\cdot}25]
+        </md>
+        <!-- XREF: star-161, *161·25 -->
+    </p>
+    <p>
+        The above propositions show that, except when one of the summands is
+        zero, the associative law holds for <m>\dot{1}</m> just as if it were a relation-number.
+    </p>
+    <p>
+        The following propositions are concerned with relations to cardinal
+        addition.
+    </p>
+    <!-- Original: *181·6 -->
+    <p>
+        <md xml:id="star-181-6">
+            {\ast}\mathbf{181{\cdot}6}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            C\pldescf\mathrm{Nr}\descf(P \dplusrarr x) = \mathrm{Nc}\descf C\descf P +_{\mathrm{c}} 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}7 \mathrel{.} \qquad \supset \vdash \mathrel{.}
+                C\pldescf\mathrm{Nr}\descf(P \dplusrarr x) = \mathrm{Nc}\descf C\descf(P \dplusrarr x) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}161{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\pldescf\mathrm{Nr}\descf(P \dplusrarr x)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad = \mathrm{Nc}\descf[{\downarrow}\Lambda_x \pldescf \iota \pldescf C\descf P \cup
+                \iota\descf\{(\Lambda \cap C\descf P) \downarrow \iota\descf x\}]
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}13{\cdot}3 \mathrel{.} {\ast}181{\cdot}11 \mathrel{.} {\ast}110{\cdot}12] &amp; =
+                \mathrm{Nc}\descf C\descf P +_{\mathrm{c}} 1 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- As printed: the first line carries no label "(1)", though the next line cites (1). -->
+        <!-- XREF: star-152, *152·7 -->
+        <!-- XREF: star-161, *161·14 -->
+        <!-- XREF: star-110, *110·13, *110·3, *110·12 -->
+    </p>
+    <!-- Original: *181·61 -->
+    <p>
+        <md>
+            <mrow xml:id="star-181-61">
+                &amp; {\ast}\mathbf{181{\cdot}61}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                C\pldescf\mathrm{Nr}\descf(x \dpluslarr P) = 1 +_{\mathrm{c}} \mathrm{Nc}\descf C\descf P =
+                \mathrm{Nc}\descf C\descf P +_{\mathrm{c}} 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}181{\cdot}6]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *181·62 -->
+    <p>
+        <md xml:id="star-181-62">
+            {\ast}\mathbf{181{\cdot}62}.\quad \vdash : \mu \in \mathrm{NR} - \iota\descf 0_r \mathrel{.} \supset \mathrel{.}
+            C\pldescf(\mu \dotplus \dot{1}) = C\pldescf(\dot{1} \dotplus \mu) = C\pldescf\mu +_{\mathrm{c}} 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}16 \mathrel{.} {\ast}152{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists P) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.} \dot{\exists}!\, P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}181{\cdot}3{\cdot}6] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists P) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.}
+                C\pldescf(\mathrm{Nr}\descf P \dotplus \dot{1}) = \mathrm{Nc}\descf C\descf P +_{\mathrm{c}} 1
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}7] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = C\pldescf\mathrm{Nr}\descf P +_{\mathrm{c}} 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} C\pldescf(\mu \dotplus \dot{1}) = C\pldescf\mu +_{\mathrm{c}} 1 \tag{1}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\pldescf(1 \dotplus \mu) = 1 +_{\mathrm{c}} C\pldescf\mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}110{\cdot}51 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck stands over the "=" of "μ = Nr‘P" in the second line; read as "=". -->
+        <!-- As printed: in line (2), "C“(1 ∔ μ)" has an undotted 1. -->
+        <!-- XREF: star-153, *153·16 -->
+        <!-- XREF: star-152, *152·4, *152·7 -->
+        <!-- XREF: *13·193 (Volume I, not in this book) -->
+        <!-- XREF: star-110, *110·51 -->
     </p>
 </chapter>

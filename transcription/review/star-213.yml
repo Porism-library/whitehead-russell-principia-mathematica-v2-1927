@@ -1,0 +1,31 @@
+entry: star-213
+decisions:
+  - pdf_page: 682
+    where: "every \\sim in the entry (e.g. *213·125 and its Dem.)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the book's tilde-shaped negation sign (∼ε 1 in *213·125 (1), (4)), which is \\sim; no other glyph is involved, so no new rule is needed."
+  - pdf_page: 687
+    where: "*213·18, Dem., line (4): citation *40·69"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Zoomed at 300 dpi: printed '*40 69' with the raised point dropped. That is a printing defect in a printed number, not another number. The file keeps *40·69 and its comment records what the page shows. *218 243 in the summary differs because its digit is wrong as well."
+  - pdf_page: 689
+    where: "label of *213·25"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "Printed '*213 25.' with the point dropped (300 dpi). It is the proposition's own number: the same page cites it as *213·25 in the Dem. of *213·251, and the existing comment records what the page shows."
+  - pdf_page: 691
+    where: "*213·51, Dem., line (2)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: mended
+    note: "The last term is printed (P +→ α), clearly unlike the x earlier in the line. The transcription had silently corrected it to x. It is now kept as printed, with a misprint comment."
+summary: "One real error: a misprinted α in *213·51 (2) had been silently corrected to x. It is now restored as printed, with a comment. The two missing raised points (*40·69, *213·25) are already handled with comments, and \\sim is the page's negation sign."

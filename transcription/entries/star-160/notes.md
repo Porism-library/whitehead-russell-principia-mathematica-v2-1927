@@ -85,3 +85,7 @@ None.
 - Two-line propositions are aligned with `\qquad\qquad` on the continuation line, and in the
   Dem. lines `=` signs are placed with `\qquad` runs. These are approximations of the printed
   alignment.
+
+## Macros, settled when main was merged in
+
+`\relsum` is the definition already in main.ptx (from *161), a plus with an arrow-head built from TeX pieces, instead of the character ⤉, so the font question above no longer arises. `\ddrelsum` puts ,, beneath that same `\relsum`. It is the only new macro. The names in the notes above and in the manifest are the ones first used.

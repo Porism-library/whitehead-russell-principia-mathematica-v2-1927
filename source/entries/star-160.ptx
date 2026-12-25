@@ -9,7 +9,7 @@
     <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
     <!-- propositions outside this entry is followed by an XREF comment listing them. -->
     <!-- Notation: the sign of the sum of two relations (a plus whose upright stroke ends in an arrow-head) is -->
-    <!-- \relsum, and the same sign with a double comma beneath it is \ddrelsum (both added to main.ptx); the -->
+    <!-- \relsum, and the same sign with a double comma beneath it is \ddrelsum; the -->
     <!-- dotted cup and cap (relations) are \dot{\cup}, \dot{\cap}, the plain ones (classes) \cup, \cap; the -->
     <!-- dotted inclusion of relations is \dot{\subset}; the dotted existence sign is \dot{\exists}; the -->
     <!-- limited-domain sign is \upharpoonright and the field-limiting sign of *36 (in *160.5, .52) \fieldlim; -->

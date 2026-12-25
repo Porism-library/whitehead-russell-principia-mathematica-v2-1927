@@ -1,0 +1,10 @@
+entry: star-161
+decisions:
+  - pdf_page: 383
+    where: "every \\sim in the entry (*161·15, *161·16, *161·161, *161·31 and proofs)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde negation sign of Principia (x ∼ε C‘P in *161·15, *161·31); \\sim is its direct rendering and the form used throughout the book's other entries. No other glyph is involved, so no new rule is needed."
+summary: "The reviewer found nothing, and the one automatic check (the unnamed \\sim) turns out to be the printed tilde negation sign, already transcribed correctly. The transcription is unchanged."

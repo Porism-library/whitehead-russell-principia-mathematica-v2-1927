@@ -1,7 +1,658 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part3-section-a" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section A: Definition and logical properties of cardinal numbers</title>
-    <p>
-        Not yet transcribed (printed pages 4-12).
-    </p>
+    <!-- page 4 (PDF 40) -->
+    <!-- The heading is printed in capitals on two lines: "SECTION A" and -->
+    <!-- "DEFINITION AND LOGICAL PROPERTIES OF CARDINAL NUMBERS". -->
+    <!-- The whole entry is the summary of the Section; its italic heading "Summary of Section A." -->
+    <!-- is the title of the paragraphs below.  epsilon_Delta is \epsilon_{\Delta} as in star-114; -->
+    <!-- "≠" (= with a stroke) is \neq. -->
+
+    <paragraphs xml:id="part3-section-a-summary">
+        <title>Summary of Section A</title>
+        <p xml:id="part3-section-a-p1">
+            The Cardinal Number of a class <m>\alpha</m>, which we will denote by
+            <q><m>\mathrm{Nc}\descf\alpha</m>,</q> is defined as the class of all classes
+            similar to <m>\alpha</m>, <em>i.e.</em> as
+            <m>\hat{\beta}\,(\beta \mathrel{\mathrm{sm}} \alpha)</m>. This definition is due to
+            Frege, and was first published in his <pubtitle>Grundlagen der
+            Arithmetik</pubtitle><fn xml:id="part3-section-a-fn1">Breslau, 1884. Cf. especially pp. 79, 80.</fn>;
+            its symbolic expression and use are to be found in his <pubtitle>Grundgesetze der
+            Arithmetik</pubtitle><fn xml:id="part3-section-a-fn2">Jena, Vol. I. 1893, Vol. II. 1903. Cf. Vol. I.
+            §§ 40<mdash/>42, pp. 57, 58. The grounds in favour of this definition will be found
+            at length in <pubtitle>Principles of Mathematics</pubtitle>, Part II.</fn>.
+            The chief merits of this definition are (1) that the formal properties which we
+            expect cardinal numbers to have result from it; (2) that unless we adopt this
+            definition or some more complicated and practically equivalent definition, it is
+            necessary to regard the cardinal number of a class as an indefinable. Hence the
+            above definition avoids a useless indefinable with its attendant primitive
+            propositions.
+        </p>
+        <p xml:id="part3-section-a-p2">
+            It will be observed that, if <m>x</m> is any object, 1 is not the cardinal number
+            of <m>x</m>, but that of <m>\iota\descf x</m>. This obviates a confusion which
+            otherwise is liable to arise in dealing with classes. Suppose we have a class
+            <m>\alpha</m> consisting of many terms; we say, nevertheless, that it is
+            <em>one</em> class. Thus it seems to be at once one and many. But in fact it is
+            <m>\alpha</m> that is many, and <m>\iota\descf\alpha</m> that is one. In regard to
+            zero, the analogous point is still clearer. Suppose we say <q>there are no Kings
+            of France.</q> This is equivalent to <q>the class of Kings of France has no
+            members,</q> or, in our language, <q>the class of Kings of France is a member of
+            the class 0.</q> It is obvious that we cannot say <q>the King of France is a
+            member of the class 0,</q> because there is no King of France. Thus in the case
+            of 0 and 1, as more evidently in all other cases, a cardinal number appertains to
+            a class, not to the members of the class.
+        </p>
+        <p xml:id="part3-section-a-p3">
+            For the purposes of formal definition, we subject the formula
+            <md>
+                \mathrm{Nc}\descf\alpha = \hat{\beta}\,(\beta \mathrel{\mathrm{sm}} \alpha)
+            </md>
+            to some simplification. It will be seen that, according to this formula,
+            <q>Nc</q> is a relation, namely the relation of a cardinal number to any class of
+            which it is the number. Thus for example 1 has to <m>\iota\descf x</m> the relation
+            Nc; so has 2 to <m>\iota\descf x \cup \iota\descf y</m>, provided <m>x \neq y</m>.
+            The relation Nc is, in fact, the relation <m>\overrightarrow{\mathrm{sm}}</m>; for
+            <m>\overrightarrow{\mathrm{sm}}\descf\alpha = \hat{\beta}\,(\beta \mathrel{\mathrm{sm}} \alpha)</m>.
+            Hence for formal purposes of definition we put
+            <md>
+                \mathrm{Nc} = \overrightarrow{\mathrm{sm}} \qquad \mathrm{Df.}
+            </md>
+        </p>
+
+        <!-- page 5 (PDF 41) -->
+        <p xml:id="part3-section-a-p4">
+            The class of cardinal numbers is the class of objects which are the cardinal
+            numbers of something or other, <em>i.e.</em> of objects which, for some
+            <m>\alpha</m>, are equal to <m>\mathrm{Nc}\descf\alpha</m>. We call the class of
+            cardinal numbers NC; thus we have
+            <md>
+                \mathrm{NC} = \hat{\mu}\,\{(\exists \alpha) \mathrel{.} \mu = \mathrm{Nc}\descf\alpha\}.
+            </md>
+        </p>
+        <p xml:id="part3-section-a-p5">
+            For purposes of formal definition, we replace this by the simpler formula
+            <md>
+                \mathrm{NC} = \mathrm{D}\descf\mathrm{Nc} \qquad \mathrm{Df.}
+            </md>
+        </p>
+        <p xml:id="part3-section-a-p6">
+            In the present section, we shall be concerned with what we may call the purely
+            logical properties of cardinal numbers, namely those which do not depend upon the
+            arithmetical operations of addition, multiplication and exponentiation, nor upon
+            the distinction of finite and infinite<fn xml:id="part3-section-a-fn3">The definitions of the
+            arithmetical operations, and of finite and infinite, are really just as purely
+            logical as what precedes them; but if we are to draw a line between logic and
+            arithmetic somewhere, the arithmetical operations seem the natural point at which
+            to place the beginning of arithmetic.</fn>. The chief point to be dealt with, as
+            regards both importance and difficulty, is the relation of a cardinal number in
+            one type to the same or an associated cardinal number in another type. When a
+            symbol is ambiguous as to type, we will call it <em>typically ambiguous</em>;
+            when, either always or in a given context, it is unambiguous as to type, we will
+            call it <em>typically definite</em>. Now the symbol <q>sm</q> is typically
+            ambiguous; the only limitation on its type is that its domain and converse domain
+            must both consist of classes. When we have <m>\alpha \mathrel{\mathrm{sm}} \beta</m>,
+            <m>\alpha</m> and <m>\beta</m> need not be of the same type, in fact, in any type of
+            classes, there are classes similar to some of the classes of any other type of
+            classes. For example, we have
+            <m>\iota\descf x \mathrel{\mathrm{sm}} \iota\descf y</m>, whatever types <m>x</m>
+            and <m>y</m> may belong to. This ambiguity of <q>sm</q> is derived from that of
+            <m>1 \to 1</m>, which in turn is derived from that of 1. We denote
+            (cf. <m>{\ast}65{\cdot}01</m><!-- XREF: *65·01 (Volume I, not in this book) -->) by
+            <q><m>1_\alpha</m></q> all the unit classes which are of the same type as
+            <m>\alpha</m>. Then (according to the definition
+            <m>{\ast}70{\cdot}01</m><!-- XREF: *70·01 (Volume I, not in this book) -->)
+            <m>1_\alpha \to 1_\beta</m> will be the class of those one-one relations whose
+            domain is of the same type as <m>\alpha</m> and whose converse domain is of the
+            same type as <m>\beta</m>. Thus <q><m>1_\alpha \to 1_\beta</m></q> is typically
+            definite as soon as <m>\alpha</m> and <m>\beta</m> are given. Suppose now, instead
+            of having merely <m>\gamma \mathrel{\mathrm{sm}} \delta</m>, we have
+            <md>
+                (\exists R) \mathrel{.} R \in 1_\alpha \to 1_\beta \mathrel{.} \mathrm{D}\descf R = \gamma
+                \mathrel{.} \convdom\descf R = \delta;
+            </md>
+            then we know not only that <m>\gamma \mathrel{\mathrm{sm}} \delta</m>, but also that
+            <m>\gamma</m> belongs to the same type as <m>\alpha</m>, and <m>\delta</m> belongs
+            to the same type as <m>\beta</m>. When the ambiguous symbol <q>sm</q> is rendered
+            typically definite by having its domain defined as being of the same type as
+            <m>\alpha</m>, and its converse domain defined as being of the same type as
+            <m>\beta</m>, we write it <q><m>\mathrm{sm}_{(\alpha,\beta)}</m>,</q> because
+            generally, in accordance with
+            <m>{\ast}65{\cdot}1</m><!-- XREF: *65·1 (Volume I, not in this book) -->, if
+            <m>R</m> is a typically ambiguous relation, we write <m>R_{(\alpha,\beta)}</m> for
+            the typically definite relation that results when the domain of <m>R</m> is to
+            consist of terms of the same type as <m>\alpha</m>, and the converse domain is to
+            consist of terms of the same type as <m>\beta</m>. Thus we have
+            <md>
+                \gamma \mathrel{\mathrm{sm}_{(\alpha,\beta)}} \delta \mathrel{.} \equiv \mathrel{.}
+                (\exists R) \mathrel{.} R \in 1_\alpha \to 1_\beta \mathrel{.} \gamma = \mathrm{D}\descf R
+                \mathrel{.} \delta = \convdom\descf R.
+            </md>
+            Here everything is typically definite if <m>\alpha</m> and <m>\beta</m> (or their
+            types) are given.
+        </p>
+
+        <!-- page 6 (PDF 42) -->
+        <p xml:id="part3-section-a-p7">
+            Passing now to the relation <q>Nc,</q> it will be seen that it shares the typical
+            ambiguity of <q>sm.</q> In order to render it typically definite, we must derive
+            it from a typically definite <q>sm.</q> So long as nothing is added to give typical
+            definiteness, <q><m>\mathrm{Nc}\descf\gamma</m></q> will mean all the classes
+            belonging to some one (unspecified) type and similar to <m>\gamma</m>. If
+            <m>\alpha</m> is a member of the type to which these classes are to belong, then
+            <m>\mathrm{Nc}\descf\gamma</m> is contained in the type of <m>\alpha</m>. For this
+            case, it is convenient to introduce the following two notations, already defined
+            in <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->. When a typically
+            ambiguous relation <m>R</m> is to be rendered typically definite as to its domain
+            only, by deciding that every member of the domain is to be <em>contained in</em>
+            the type of <m>\alpha</m>, we write <q><m>R\,(\alpha)</m></q> in place of
+            <m>R</m>. When we further wish to determine <m>R</m> as having members of the
+            converse domain <em>contained in</em> the type of <m>\beta</m>, we write
+            <q><m>R\,(\alpha, \beta)</m></q> in place of <m>R</m>; and when we wish members of
+            the converse domain to be <em>members of</em> the type of <m>\beta</m>, we write
+            <q><m>R\,(\alpha_\beta)</m></q> in place of <m>R</m>. Thus
+            <md>
+                \mathrm{sg}\descf\{R_{(\alpha,\beta)}\} = \{\mathrm{sg}\descf R\}\,(\alpha_\beta)
+            </md>
+            (cf. <m>{\ast}65{\cdot}2</m><!-- XREF: *65·2 (Volume I, not in this book) -->), and
+            in particular, since <m>\mathrm{Nc} = \overrightarrow{\mathrm{sm}}</m>,
+            <md>
+                \mathrm{Nc}\,(\alpha_\beta) = \mathrm{sg}\descf\mathrm{sm}_{(\alpha,\beta)}.
+            </md>
+            Thus <q><m>\mathrm{Nc}\,(\alpha_\beta)\descf\gamma</m></q> is only significant when
+            <m>\gamma</m> is of the same type as <m>\beta</m>, and then it means <q>classes of
+            the same type as <m>\alpha</m> and similar to <m>\gamma</m> (which is of the same
+            type as <m>\beta</m>).</q>
+        </p>
+        <p xml:id="part3-section-a-p8">
+            <q><m>\mathrm{Nc}\,(\alpha)\descf\gamma</m></q> will mean <q>classes of the same
+            type as <m>\alpha</m> and similar to <m>\gamma</m>.</q> As soon as the types of
+            <m>\alpha</m> and <m>\gamma</m> are known, this is a typically definite symbol,
+            being in fact equal to <m>\mathrm{Nc}\,(\alpha_\gamma)\descf\gamma</m>. Hence so
+            long as we only wish to consider <q><m>\mathrm{Nc}\descf\gamma</m>,</q> typical
+            definiteness is secured by writing <q><m>\mathrm{Nc}\,(\alpha)</m></q> in place of
+            <q>Nc.</q>
+        </p>
+        <p xml:id="part3-section-a-p9">
+            When we come to the consideration of NC, <q><m>\mathrm{Nc}\,(\alpha)</m></q> is no
+            longer a sufficient determination, although it suffices to determine the type.
+            Suppose we put
+            <md>
+                \mathrm{NC}^{\beta}\,(\alpha) = \mathrm{D}\descf\mathrm{Nc}\,(\alpha_\beta) \qquad \mathrm{Df}\,;
+            </md>
+            we have also, in virtue of the definitions in
+            <m>{\ast}65</m><!-- XREF: *65 (Volume I, not in this book) -->,
+            <md>
+                \mathrm{NC}\,(\alpha) = \mathrm{NC} \cap t^{2}\descf\alpha = \mathrm{D}\descf\mathrm{Nc}\,(\alpha).
+            </md>
+            Thus <m>\mathrm{NC}\,(\alpha)</m> is definite as to type, but is the domain of a
+            relation whose converse domain is ambiguous as to type; and it will appear that
+            there are some propositions about <m>\mathrm{NC}\,(\alpha)</m> whose truth or
+            falsehood depends upon the determination chosen for the converse domain of
+            <m>\mathrm{Nc}\,(\alpha)</m>. Hence if we wish to have a symbol which is completely
+            definite, we must write <q><m>\mathrm{NC}^{\beta}\,(\alpha)</m>.</q>
+        </p>
+        <p xml:id="part3-section-a-p10">
+            This point is important in connection with the contradictions as to the maximum
+            cardinal. The following remarks will illustrate it further.
+        </p>
+        <p xml:id="part3-section-a-p11">
+            Cantor has shown that, if <m>\beta</m> is any class, no class contained in
+            <m>\beta</m> is similar to <m>\mathrm{Cl}\descf\beta</m>. Hence in particular if
+            <m>\beta</m> is a type, no class contained in <m>\beta</m> is similar
+            <!-- page 7 (PDF 43) -->
+            to <m>\mathrm{Cl}\descf\beta</m>, which is the next type above <m>\beta</m>.
+            Consequently, if <m>\beta = \alpha \cup -\alpha</m>, where <m>\alpha</m> is any
+            class, we have
+            <md>
+                \sim(\exists \gamma) \mathrel{.} \gamma \subset \alpha \cup -\alpha \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} \mathrm{Cl}\descf(\alpha \cup -\alpha).
+            </md>
+        </p>
+        <p xml:id="part3-section-a-p12">
+            Now (cf. <m>{\ast}63</m><!-- XREF: *63 (Volume I, not in this book) -->) we put
+            <md>
+                t_0\descf\alpha = \alpha \cup -\alpha \qquad \mathrm{Df},
+            </md>
+            and we have <m>t\descf\alpha = \mathrm{Cl}\descf(\alpha \cup -\alpha)</m>. Thus we
+            find
+            <md>
+                \sim(\exists \gamma) \mathrel{.} \gamma \subset t_0\descf\alpha \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} t\descf\alpha.
+            </md>
+            Hence
+            <md>
+                \mathrm{Nc}\,(\alpha_{t\descf\alpha})\descf t\descf\alpha = \Lambda.
+            </md>
+            That is to say, no class of the same type as <m>\alpha</m> has as many members as
+            <m>t\descf\alpha</m> has. Hence also
+            <md>
+                \Lambda \in \mathrm{NC}^{t\descf\alpha}\,(\alpha).
+            </md>
+            But
+            <md>
+                \gamma \subset t_0\descf\alpha \mathrel{.} \supset \mathrel{.} \gamma \in
+                \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma \mathrel{.} \supset \mathrel{.}
+                \exists !\, \mathrm{Nc}\,(\alpha_\alpha)\descf\gamma,
+            </md>
+            and <q><m>\mathrm{Nc}\,(\alpha_\alpha)\descf\gamma</m></q> is only significant when
+            <m>\gamma \subset t_0\descf\alpha</m>; hence
+            <md>
+                \mu \in \mathrm{NC}^{\alpha}\,(\alpha) \mathrel{.} \supset_\mu \mathrel{.} \exists !\, \mu
+            </md>
+            and
+            <md>
+                \Lambda \mathrel{\sim\in} \mathrm{NC}^{\alpha}\,(\alpha).
+            </md>
+        </p>
+        <p xml:id="part3-section-a-p13">
+            Now the notation <q><m>\mathrm{NC}\,(\alpha)</m></q> will apply with equal justice
+            to <m>\mathrm{NC}^{\alpha}\,(\alpha)</m> or to
+            <m>\mathrm{NC}^{t\descf\alpha}\,(\alpha)</m>; but we have just seen that in the
+            first case we shall have <m>\Lambda \mathrel{\sim\in} \mathrm{NC}\,(\alpha)</m>, and
+            in the second we shall have <m>\Lambda \in \mathrm{NC}\,(\alpha)</m>. Consequently
+            <q><m>\mathrm{NC}\,(\alpha)</m></q> has not sufficient definiteness to prevent
+            practically important differences between the various determinations of which it
+            is capable.
+        </p>
+        <p xml:id="part3-section-a-p14">
+            A converse procedure to the above yields similar results. Let <m>\alpha</m> be a
+            class of classes; then <m>s\descf\alpha</m> is of lower type than <m>\alpha</m>.
+            Let us consider <m>\mathrm{NC}^{s\descf\alpha}\,(\alpha)</m>. In accordance with
+            <m>{\ast}63</m><!-- XREF: *63 (Volume I, not in this book) -->, we write
+            <m>t_1\descf\alpha</m> for the type containing <m>s\descf\alpha</m>, <em>i.e.</em>
+            for <m>s\descf\alpha \cup -s\descf\alpha</m>. Then the greatest number in the class
+            <m>\mathrm{NC}^{s\descf\alpha}\,(\alpha)</m> will be
+            <m>\mathrm{Nc}\,(\alpha)\descf t_1\descf\alpha</m>; but neither this nor any lesser
+            member of the class will be equal to <m>\mathrm{Nc}\,(\alpha)\descf t_0\descf\alpha</m>,
+            because, as before,
+            <md>
+                \sim(\exists \gamma) \mathrel{.} \gamma \subset t_1\descf\alpha \mathrel{.}
+                \gamma \mathrel{\mathrm{sm}} t_0\descf\alpha.
+            </md>
+            Hence <m>\mathrm{Nc}\,(\alpha)\descf t_0\descf\alpha</m>, which is a member of
+            <m>\mathrm{NC}^{\alpha}\,(\alpha)</m>, is not a member of
+            <m>\mathrm{NC}^{s\descf\alpha}\,(\alpha)</m>; but <m>\mathrm{NC}^{\alpha}\,(\alpha)</m>
+            and <m>\mathrm{NC}^{s\descf\alpha}\,(\alpha)</m> have an equal right to be called
+            <m>\mathrm{NC}\,(\alpha)</m>. Hence again <q><m>\mathrm{NC}\,(\alpha)</m></q> is a
+            symbol not sufficiently definite for many of our purposes.
+        </p>
+        <p xml:id="part3-section-a-p15">
+            The solution of the paradox concerning the maximum cardinal is evident in view of
+            what has been said. This paradox is as follows: It results from a theorem of
+            Cantor's that there is no maximum cardinal, since, for all values of <m>\alpha</m>,
+            <md>
+                \mathrm{Nc}\descf\mathrm{Cl}\descf\alpha > \mathrm{Nc}\descf\alpha.
+            </md>
+            But at first sight it would seem that the class which contains everything must be
+            the greatest possible class, and must therefore contain the greatest possible
+            number of terms. We have seen, however, that a class <m>\alpha</m> must always be
+            contained within some one type; hence all that is proved is that there are greater
+            classes in the next type, which is that of <m>\mathrm{Cl}\descf\alpha</m>. Since
+            there is always a next higher type, we thus have a maximum cardinal in each type,
+            without
+            <!-- page 8 (PDF 44) -->
+            having any absolutely maximum cardinal. The maximum cardinal in the type of
+            <m>\alpha</m> is
+            <md>
+                \mathrm{Nc}\,(\alpha)\descf(\alpha \cup -\alpha).
+            </md>
+            But if we take the corresponding cardinal in the next type, <em>i.e.</em>
+            <md>
+                \mathrm{Nc}\,(\mathrm{Cl}\descf\alpha)\descf(\alpha \cup -\alpha),
+            </md>
+            this is not as great as
+            <m>\mathrm{Nc}\,(\mathrm{Cl}\descf\alpha)\descf\mathrm{Cl}\descf(\alpha \cup -\alpha)</m>,
+            and is therefore not the maximum cardinal of its type. This gives the complete
+            solution of the paradox.
+        </p>
+        <p xml:id="part3-section-a-p16">
+            For most purposes, what we wish to know in order to have a sufficient amount of
+            typical definiteness is not the absolute types of <m>\alpha</m> and <m>\beta</m>,
+            as above, but merely what we may call their <em>relative</em> types. Thus, for
+            example, <m>\alpha</m> and <m>\beta</m> may be of the same type; in that case,
+            <m>\mathrm{Nc}\,(\alpha_\beta)</m> and <m>\mathrm{NC}^{\beta}\,(\alpha)</m> are
+            respectively equal to <m>\mathrm{Nc}\,(\alpha_\alpha)</m> and
+            <m>\mathrm{NC}^{\alpha}\,(\alpha)</m>. We will call cardinals which, for some
+            <m>\alpha</m>, are members of the class <m>\mathrm{NC}^{\alpha}\,(\alpha)</m>,
+            <em>homogeneous</em> cardinals, because the <q>sm</q> from which they are derived
+            is a homogeneous relation. We shall denote the homogeneous cardinal of
+            <m>\alpha</m> by <q><m>\mathrm{N}_0\mathrm{c}\descf\alpha</m>,</q> and we shall
+            denote the class of homogeneous cardinals (in an unspecified type) by
+            <q><m>\mathrm{N}_0\mathrm{C}</m></q>; thus we put
+            <md>
+                <mrow>\mathrm{N}_0\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf\alpha \amp\amp \mathrm{Df},</mrow>
+                <mrow>\mathrm{N}_0\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}_0\mathrm{c} \amp\amp \mathrm{Df.}</mrow>
+            </md>
+        </p>
+        <p xml:id="part3-section-a-p17">
+            Almost all the properties of <m>\mathrm{N}_0\mathrm{C}</m> are the same in different
+            types. When further typical definiteness is required, it can be secured by writing
+            <m>\mathrm{N}_0\mathrm{c}\,(\alpha)</m>, <m>\mathrm{N}_0\mathrm{C}\,(\alpha)</m> in
+            place of <m>\mathrm{N}_0\mathrm{c}</m>, <m>\mathrm{N}_0\mathrm{C}</m>. For although
+            <m>\mathrm{Nc}\,(\alpha)</m> and <m>\mathrm{NC}\,(\alpha)</m> were not wholly
+            definite, <m>\mathrm{N}_0\mathrm{c}\,(\alpha)</m> and
+            <m>\mathrm{N}_0\mathrm{C}\,(\alpha)</m> are wholly definite. Apart from the fact of
+            being of different types, the only property in which
+            <m>\mathrm{N}_0\mathrm{C}\,(\alpha)</m> and <m>\mathrm{N}_0\mathrm{C}\,(\beta)</m>
+            differ when <m>\alpha</m> and <m>\beta</m> are of different types is in regard to
+            the magnitude of the cardinals belonging to them. Thus suppose the whole universe
+            consisted (as monists aver) of a single individual. Let us call the type of this
+            individual <q>Indiv.</q> Then <m>\mathrm{N}_0\mathrm{C}\,(\mathrm{Indiv})</m> will
+            consist of 0 and 1, <em>i.e.</em>
+            <md>
+                \mathrm{N}_0\mathrm{C}\,(\mathrm{Indiv}) = \iota\descf 0 \cup \iota\descf 1.
+            </md>
+            But in the next higher type, there will be two members, namely <m>\Lambda</m> and
+            Indiv. Thus
+            <md>
+                \mathrm{N}_0\mathrm{C}\,(t\descf\mathrm{Indiv}) = \iota\descf 0 \cup \iota\descf 1 \cup \iota\descf 2.
+            </md>
+            Similarly
+            <md>
+                \mathrm{N}_0\mathrm{C}\,(t\descf t\descf\mathrm{Indiv}) = \iota\descf 0 \cup \iota\descf 1
+                \cup \iota\descf 2 \cup \iota\descf 3 \cup \iota\descf 4,
+            </md>
+            the members of <m>t\descf t\descf\mathrm{Indiv}</m> being
+            <m>\Lambda \cap t\descf\mathrm{Indiv}</m>, <m>\iota\descf\Lambda</m>,
+            <m>\iota\descf\mathrm{Indiv}</m>, <m>\iota\descf\Lambda \cup \iota\descf\mathrm{Indiv}</m>;
+            and so on. (The greatest cardinal in any except the lowest type is always a power
+            of 2.)
+        </p>
+        <p xml:id="part3-section-a-p18">
+            The maximum of <m>\mathrm{N}_0\mathrm{C}\,(\alpha)</m> is
+            <m>\mathrm{N}_0\mathrm{c}\descf t_0\descf\alpha</m>; but apart from this difference
+            of maximum and its consequences, <m>\mathrm{N}_0\mathrm{C}\,(\alpha)</m> and
+            <m>\mathrm{N}_0\mathrm{C}\,(\beta)</m> do not differ in any important properties.
+            Hence for most purposes <m>\mathrm{N}_0\mathrm{C}</m> and
+            <m>\mathrm{N}_0\mathrm{c}</m> have as much typical definiteness as is necessary.
+        </p>
+        <p xml:id="part3-section-a-p19">
+            Among cardinals which are not homogeneous we shall consider three kinds. The first
+            of these we shall call <em>ascending</em> cardinals. A cardinal
+            <m>\mathrm{NC}^{\beta}\,(\alpha)</m> is
+            <!-- page 9 (PDF 45) -->
+            called an <em>ascending</em> cardinal if the type of <m>\beta</m> is
+            <m>t\descf\alpha</m> or <m>t\descf t\descf\alpha</m> or
+            <m>t\descf t\descf t\descf\alpha</m> or etc. We write <m>t^{2}\descf\alpha</m> for
+            <m>t\descf t\descf\alpha</m>, <m>t^{3}\descf\alpha</m> for
+            <m>t\descf t\descf t\descf\alpha</m>, and so on. We put
+            <md>
+                <mrow>\mathrm{N}^1\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf t\descf\alpha \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}^2\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf t^{2}\descf\alpha \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}^3\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf t^{3}\descf\alpha \amp\amp \mathrm{Df}\quad \text{and so on,}</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\mathrm{N}^1\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}^1\mathrm{c} \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}^2\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}^2\mathrm{c} \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}^3\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}^3\mathrm{c} \amp\amp \mathrm{Df}\quad \text{and so on.}</mrow>
+            </md>
+            We then have obviously
+            <md>
+                \mathrm{N}^1\mathrm{C}\,(t\descf\alpha) \subset \mathrm{N}_0\mathrm{C}\,(t\descf\alpha).
+            </md>
+            We also have (by what was said earlier)
+            <md>
+                \mathrm{N}_0\mathrm{c}\descf t\descf\alpha \mathrel{\sim\in} \mathrm{N}^1\mathrm{C}\,(t\descf\alpha).
+            </md>
+            Hence
+            <md>
+                \exists !\, \mathrm{N}_0\mathrm{C}\,(t\descf\alpha) - \mathrm{N}^1\mathrm{C}\,(t\descf\alpha).
+            </md>
+            The members of <m>\mathrm{N}_0\mathrm{C}\,(t\descf\alpha) - \mathrm{N}^1\mathrm{C}\,(t\descf\alpha)</m>
+            will be all cardinals which exceed <m>\mathrm{Nc}\descf t_0\descf\alpha</m> but do
+            not exceed <m>\mathrm{Nc}\descf t\descf\alpha</m>.
+        </p>
+        <p xml:id="part3-section-a-p20">
+            Let us recur in illustration to our previous hypothesis of the universe consisting
+            of a single individual. Then <m>\mathrm{N}^1\mathrm{c}\descf\mathrm{Indiv}</m> will
+            consist of those classes which are similar to <q>Indiv</q> but of the next higher
+            type. These are <m>\iota\descf\Lambda</m> and <m>\iota\descf\mathrm{Indiv}</m>. In
+            our case we had <m>\mathrm{N}_0\mathrm{c}\descf\mathrm{Indiv} = 1</m>. This leads
+            <!-- The "t" of "to" is broken in the print (it reads "co"); the word is "to". -->
+            to
+            <md>
+                \mathrm{N}^1\mathrm{c}\descf\mathrm{Indiv} = 1 \mathrel{.}
+                \mathrm{N}^2\mathrm{c}\descf\mathrm{Indiv} = 1 \quad \text{etc.}
+            </md>
+            or, introducing typical definiteness,
+            <md>
+                \mathrm{N}^1\mathrm{c}\descf\mathrm{Indiv} = 1\,(t\descf\mathrm{Indiv}) \mathrel{.}
+                \mathrm{N}^2\mathrm{c}\descf\mathrm{Indiv} = 1\,(t^{2}\descf\mathrm{Indiv}) \quad \text{etc.}
+            </md>
+            We have then
+            <m>1\,(t\descf\mathrm{Indiv}) \in \mathrm{N}^1\mathrm{C}\,(t\descf t\descf\mathrm{Indiv})</m>.
+            Also
+            <md>
+                1\,(t\descf\mathrm{Indiv}) \in \mathrm{N}_0\mathrm{C}\,(t\descf t\descf\mathrm{Indiv}).
+            </md>
+            And in the case supposed, <m>1\,(t\descf\mathrm{Indiv})</m> is the maximum of
+            <m>\mathrm{N}^1\mathrm{C}\,(t\descf t\descf\mathrm{Indiv})</m>, but
+            <m>2\,(t\descf\mathrm{Indiv}) \in \mathrm{N}_0\mathrm{C}\,(t\descf t\descf\mathrm{Indiv})</m>.
+            Hence
+            <md>
+                \mathrm{N}_0\mathrm{C}\,(t\descf t\descf\mathrm{Indiv}) - \mathrm{N}^1\mathrm{C}\,(t\descf t\descf\mathrm{Indiv})
+                = \iota\descf 2.
+            </md>
+            Generalizing, we see that <m>\mathrm{N}^1\mathrm{C}\,(t\descf\alpha)</m> consists of
+            the same numbers as <m>\mathrm{N}_0\mathrm{C}\,(\alpha)</m> each raised one degree in
+            type. Similar propositions hold of <m>\mathrm{N}^2\mathrm{C}\,(t^{2}\descf\alpha)</m>,
+            <m>\mathrm{N}^3\mathrm{C}\,(t^{3}\descf\alpha)</m> etc.
+        </p>
+        <p xml:id="part3-section-a-p21">
+            It is often useful to have a notation for what we may call <q>the same cardinal in
+            another type.</q> Suppose <m>\mu</m> is a typically definite cardinal; then we will
+            denote by <m>\mu^{(1)}</m> the same cardinal
+            <!-- A speck between "cardinal" and "in" (a raised point) is not a mark of the text. -->
+            in the next type, <em>i.e.</em>
+            <md>
+                \mathrm{sm}\pldescf\mu \cap t\descf\mu.
+            </md>
+            Note that, if <m>\mu</m> is a cardinal,
+            <m>\mathrm{sm}\pldescf\mu \cap \mu = \mu</m>; and whether <m>\mu</m> is a typically
+            definite cardinal or not,
+            <md>
+                \mathrm{sm}\pldescf\mu \cap t\descf\alpha
+            </md>
+            is a cardinal in a definite type. If <m>\mu</m> is typically definite, then
+            <m>\mathrm{sm}\pldescf\mu \cap t\descf\alpha</m> is wholly definite; if <m>\mu</m>
+            is typically ambiguous, <m>\mathrm{sm}\pldescf\mu \cap t\descf\alpha</m> has the
+            same kind of
+            <!-- page 10 (PDF 46) -->
+            indefiniteness as belongs to <m>\mathrm{NC}\,(\alpha)</m>. The most important case
+            is when <m>\mu</m> is typically definite and <m>\alpha</m> has an assigned relation
+            of type to <m>\mu</m>. We then put, as observed above,
+            <md>
+                <mrow>\mu^{(1)} \amp = \mathrm{sm}\pldescf\mu \cap t\descf\mu \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mu^{(2)} \amp = \mathrm{sm}\pldescf\mu \cap t^{2}\descf\mu \amp\amp \mathrm{Df}\quad \text{etc.}</mrow>
+            </md>
+            If <m>\mu</m> is an <m>\mathrm{N}_0\mathrm{C}</m>, <m>\mu^{(1)}</m> is an
+            <m>\mathrm{N}^1\mathrm{C}</m> and <m>\mu^{(2)}</m> is an
+            <m>\mathrm{N}^2\mathrm{C}</m> and so on. <m>\mathrm{N}^1\mathrm{C}\,(t\descf\alpha)</m>
+            will consist of all numbers which are of the form <m>\mu^{(1)}</m> for some
+            <m>\mu</m> which is a member of <m>\mathrm{N}_0\mathrm{C}\,(\alpha)</m>;
+            <em>i.e.</em>
+            <md>
+                \mathrm{N}^1\mathrm{C}\,(t\descf\alpha) = \hat{\nu}\,\{(\exists \mu) \mathrel{.}
+                \mu \in \mathrm{N}_0\mathrm{C}\,(\alpha) \mathrel{.} \nu = \mu^{(1)}\}.
+            </md>
+        </p>
+        <p xml:id="part3-section-a-p22">
+            The second kind of non-homogeneous cardinals to be considered is called the class
+            of <q>descending cardinals.</q> These are such as go into a lower type;
+            <em>i.e.</em> <m>\mathrm{Nc}\,(\alpha)\descf\beta</m> is a descending cardinal if
+            <m>\alpha</m> is of a lower type than <m>\beta</m>. We put
+            <md>
+                <mrow>\mathrm{N}_1\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf t_1\descf\alpha \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}_2\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf t_2\descf\alpha \amp\amp \mathrm{Df}\quad \text{etc.}</mrow>
+                <mrow>\mathrm{N}_1\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}_1\mathrm{c} \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}_2\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}_2\mathrm{c} \amp\amp \mathrm{Df}\quad \text{etc.}</mrow>
+                <mrow>\mu_{(1)} \amp = \mathrm{sm}\pldescf\mu \cap t_1\descf\mu \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mu_{(2)} \amp = \mathrm{sm}\pldescf\mu \cap t_2\descf\mu \amp\amp \mathrm{Df}\quad \text{etc.}</mrow>
+            </md>
+            We have obviously
+            <md>
+                \mathrm{N}_0\mathrm{c}\descf\alpha = \mathrm{N}_1\mathrm{c}\descf\iota\pldescf\alpha.
+            </md>
+            Hence
+            <md>
+                \mathrm{N}_0\mathrm{C}\,(\alpha) \subset \mathrm{N}_1\mathrm{C}\,(\alpha).
+            </md>
+            Also
+            <md>
+                \gamma \in \mathrm{N}_1\mathrm{c}\descf\delta \mathrel{.} \supset \mathrel{.}
+                \mathrm{N}_1\mathrm{c}\descf\delta = \mathrm{N}_0\mathrm{c}\descf\gamma,
+            </md>
+            whence
+            <md>
+                \exists !\, \mathrm{N}_1\mathrm{c}\descf\delta \mathrel{.} \supset \mathrel{.}
+                \mathrm{N}_1\mathrm{c}\descf\delta \in \mathrm{N}_0\mathrm{C},
+            </md>
+            whence
+            <md>
+                \mathrm{N}_1\mathrm{C} - \iota\descf\Lambda \subset \mathrm{N}_0\mathrm{C}.
+            </md>
+            Since also <m>\Lambda \mathrel{\sim\in} \mathrm{N}_0\mathrm{C}\,(\alpha)</m>, we find
+            <md>
+                \mathrm{N}_0\mathrm{C} = \mathrm{N}_1\mathrm{C} - \iota\descf\Lambda,
+            </md>
+            this proposition not requiring any further typical definiteness, since it holds
+            however such definiteness may be introduced, remembering that such definiteness is
+            necessarily so introduced as to secure significance. Further, in virtue of the fact
+            that no class contained in <m>t_0\descf\alpha</m> is similar to
+            <m>t\descf\alpha</m>, we have
+            <md>
+                \Lambda \in \mathrm{N}_1\mathrm{C}\,(\alpha).
+            </md>
+            Consequently
+            <md>
+                \mathrm{N}_1\mathrm{C} = \mathrm{N}_0\mathrm{C} \cup \iota\descf\Lambda.
+            </md>
+            We can prove in just the same way
+            <md>
+                \mathrm{N}_2\mathrm{C} = \mathrm{N}_0\mathrm{C} \cup \iota\descf\Lambda.
+            </md>
+            Hence
+            <md>
+                \mathrm{N}_1\mathrm{C} = \mathrm{N}_2\mathrm{C},
+            </md>
+            and this result can obviously be extended to all descending cardinals.
+        </p>
+        <p xml:id="part3-section-a-p23">
+            The third kind of non-homogeneous cardinals to be considered may be called
+            <q>relational cardinals.</q> They are those applicable to classes of relations
+            having a given relation of type to a given class. Consider for example
+            <m>\mathrm{Nc}\descf\epsilon_{\Delta}\descf\kappa</m>. (We shall take this as the
+            definition of the product of the numbers of the
+            <!-- page 11 (PDF 47) -->
+            members of <m>\kappa</m>.) Suppose now that <m>\kappa</m> consists of a single
+            term: we want to be able to say
+            <md>
+                \mathrm{Nc}\descf\epsilon_{\Delta}\descf\kappa = \mathrm{Nc}\descf\breve{\iota}\descf\kappa.
+            </md>
+            We have in this case, if <m>\kappa = \iota\descf\alpha</m>,
+            <!-- The kappa of the next display is damaged in the print (it looks like a script kappa); read as kappa. -->
+            <md>
+                \epsilon_{\Delta}\descf\kappa = \downarrow\alpha\pldescf\alpha,
+            </md>
+            and we know that <m>\downarrow\alpha\pldescf\alpha \mathrel{\mathrm{sm}} \alpha</m>.
+            But if we put simply
+            <md>
+                \mathrm{Nc}\descf\downarrow\alpha\pldescf\alpha = \mathrm{Nc}\descf\alpha,
+            </md>
+            our proposition, though not mistaken, requires care in interpretation. Just as we
+            put <m>\iota\pldescf\alpha \in \mathrm{N}^1\mathrm{c}\descf\alpha</m>, so we want a
+            notation giving typical definiteness to the proposition
+            <m>\downarrow\alpha\pldescf\alpha \in \mathrm{Nc}\descf\alpha</m>. This is provided
+            as follows.
+        </p>
+        <p xml:id="part3-section-a-p24">
+            Using the notation of <m>{\ast}64</m><!-- XREF: *64 (Volume I, not in this book) -->, put
+            <md>
+                <mrow>\mathrm{N}_{00}\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf t_{00}\descf\alpha \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}_0^1\mathrm{c}\descf\alpha \amp = \mathrm{Nc}\descf\alpha \cap t\descf t_0^1\descf\alpha \amp\amp \mathrm{Df}\quad \text{etc.}</mrow>
+                <mrow>\mathrm{N}_{00}\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}_{00}\mathrm{c} \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{N}_0^1\mathrm{C} \amp = \mathrm{D}\descf\mathrm{N}_0^1\mathrm{c} \amp\amp \mathrm{Df}\quad \text{etc.}</mrow>
+                <mrow>\mu_{(00)} \amp = \mathrm{sm}\pldescf\mu \cap t\descf t_{00}\descf t_1\descf\mu \amp\amp \mathrm{Df}\quad \text{etc.}</mrow>
+            </md>
+            Then we have, for example,
+            <md>
+                \downarrow\alpha\pldescf\alpha \subset t_0^1\descf\alpha, \quad \textit{i.e.}\quad
+                \downarrow\alpha\pldescf\alpha \in t\descf t_0^1\descf\alpha.
+            </md>
+            Hence <m>\downarrow\alpha\pldescf\alpha \in \mathrm{N}_0^1\mathrm{c}\descf\alpha</m>,
+            where <m>\mathrm{N}_0^1\mathrm{c}\descf\alpha = \mathrm{Nc}\descf\alpha \cap t\descf t_0^1\descf\alpha</m>.
+            Similarly
+            <md>
+                x \in t\descf\alpha \mathrel{.} \supset \mathrel{.} \downarrow x\pldescf\alpha \in
+                \mathrm{N}_{00}\mathrm{c}\descf\alpha.
+            </md>
+            Thus the above definitions give us what is required.
+        </p>
+        <p xml:id="part3-section-a-p25">
+            In order to complete our notation for types, we should need to be able to express
+            the type of the domain or converse domain of <m>R</m>, or of any relation whose
+            domain and converse domain have respectively given relations of type to the domain
+            and converse domain of <m>R</m>. Thus we might put
+            <!-- A dot is printed under the converse-domain sign of the second line; taken for a speck. -->
+            <md>
+                <mrow>\mathrm{d}_0\descf R \amp = t_0\descf\mathrm{D}\descf R \amp\amp \mathrm{Df}</mrow>
+                <mrow>\mathrm{b}_0\descf R \amp = t_0\descf\convdom\descf R \amp\amp \mathrm{Df}</mrow>
+            </md>
+            (<q>b</q> appears here as <q>d</q> written backwards)
+            <md>
+                <mrow>\mathrm{d}_{00}\descf R \amp = t\descf(\mathrm{d}_0\descf R \uparrow \mathrm{b}_0\descf R) \amp\amp \mathrm{Df}</mrow>
+                <mrow>\amp = t\descf R \amp\amp</mrow>
+                <mrow>\mathrm{d}^{mn}\descf R \amp = t\descf(t^{m}\descf\mathrm{d}_0\descf R \uparrow t^{n}\descf\mathrm{b}_0\descf R) \amp\amp \mathrm{Df}\quad \text{and so on.}</mrow>
+            </md>
+        </p>
+        <p xml:id="part3-section-a-p26">
+            This notation would enable us to deal with descending relational cardinals. But it
+            is not required in the present work, and is therefore not introduced among the
+            numbered propositions.
+        </p>
+        <p xml:id="part3-section-a-p27">
+            When a typically ambiguous symbol, such as <q>sm</q> or <q>Nc,</q> occurs more than
+            once in a given context, it must not be assumed, unless required by the conditions
+            of significance, that it is to receive the same typical determination in each case.
+            Thus <em>e.g.</em> we shall write
+            <q><m>\alpha \mathrel{\mathrm{sm}} \beta \mathrel{.} \supset \mathrel{.} \beta \mathrel{\mathrm{sm}} \alpha</m>,</q>
+            although, if <m>\alpha</m> and <m>\beta</m> are of different types, the two symbols
+            <q>sm</q> must receive different typical determinations.
+        </p>
+
+        <!-- page 12 (PDF 48) -->
+        <p xml:id="part3-section-a-p28">
+            Formulae which are typically ambiguous, or only partially definite as to type, must
+            not be admitted unless every significant interpretation is true. Thus for example
+            we may admit
+            <!-- The quotation marks around this display and the next are printed; inside mathematics -->
+            <!-- they cannot be markup, so they are written as text characters. -->
+            <md>
+                \text{“}\vdash \mathrel{.} \alpha \in \mathrm{Nc}\descf\alpha\text{”}
+            </md>
+            because here <q>Nc</q> must mean <q><m>\mathrm{Nc}\,(\alpha_\alpha)</m>,</q> so that
+            the only ambiguity remaining is as to the type of <m>\alpha</m>, and the formula
+            holds whatever type <m>\alpha</m> may belong to, provided
+            <q><m>\mathrm{Nc}\descf\alpha</m></q> is significant, <em>i.e.</em> provided
+            <m>\alpha</m> is a class. But we must not, from
+            <q><m>\alpha \in \mathrm{Nc}\descf\alpha</m>,</q> allow ourselves to infer
+            <md>
+                \text{“}\exists !\, \mathrm{Nc}\descf\alpha.\text{”}
+            </md>
+            For here the conditions of significance no longer demand that <q>Nc</q> should mean
+            <q><m>\mathrm{Nc}\,(\alpha_\alpha)</m></q>: it might just as well mean
+            <q><m>\mathrm{Nc}\,(\beta_\alpha)</m>.</q> And as we saw, if <m>\beta</m> is a lower
+            type than <m>\alpha</m>, and <m>\alpha</m> is sufficiently large of its type, we may
+            have
+            <md>
+                \mathrm{Nc}\,(\beta_\alpha)\descf\alpha = \Lambda,
+            </md>
+            so that <q><m>\exists !\, \mathrm{Nc}\descf\alpha</m></q> is not admissible without
+            qualification. Nevertheless, as we shall see in
+            <xref ref="star-100" text="custom"><m>{\ast}100</m></xref>, there are a certain
+            number of propositions to be made about a wholly ambiguous Nc or NC.
+        </p>
+    </paragraphs>
 </chapter>

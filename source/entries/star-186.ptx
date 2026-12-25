@@ -2,7 +2,433 @@
 <!-- Original: *186. Powers of relation-numbers -->
 <chapter xml:id="star-186" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Powers of relation-numbers</title>
+    <!-- page 492 (PDF 528) -->
+    <!-- The heading is printed "*186. POWERS OF RELATION-NUMBERS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-186-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Signs: "exp" with suffix r (relational powers, defined here) is \exp_r, and "exp" of *176 -->
+    <!-- (P exp Q) is \exp; the ordinal product, a x with a dot over it, is \dot{\times}; the -->
+    <!-- ordinal sum, a + with a dot over it, is \dotplus; the dotted 1 is \dot{1}; "=" with a stroke -->
+    <!-- (not equal) is \neq; the arrow with ".," beneath (P ↓ x, the relational sign of *165) is -->
+    <!-- \rdown, the plain arrow \downarrow; the + with an arrow through it (Q +→ z, *161) is -->
+    <!-- \plusrarr; the raised semicolon is \rsemi; the inverted commas are \descf and \pldescf. -->
+
+    <paragraphs xml:id="star-186-summary">
+        <title>Summary of <m>{\ast}186</m></title>
+        <p>
+            For <q><m>\mu</m> to the <m>\nu</m>th power,</q> where ordinal powers are concerned, we use
+            the notation <q><m>\mu \exp_r \nu</m>.</q> We cannot use <q><m>\mu^{\nu}</m></q> or <q><m>\mu \exp \nu</m></q> because these
+            have been already used for cardinals and classes
+            (<xref ref="star-116" text="custom"><m>{\ast}116</m></xref>). We therefore put
+            a suffix <m>r</m> to <q>exp</q> to show that it is <em>relational</em> powers that we are dealing
+            with. We put
+            <md>
+                \mu \exp_r \nu = \hat{R}\,\{(\exists P, Q) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} R \mathrel{\mathrm{smor}} (P \exp Q)\} \qquad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            The following are the principal propositions of this number:
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}2}.\quad \vdash : \mu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.} 0_r \exp_r \mu = 0_r \mathrel{.} \mu \exp_r 0_r = 0_r
+            </md>
+        </p>
+        <p>
+            We do not have <m>\mu \exp_r 0_r = 1</m>, because there is no ordinal 1.
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}21}.\quad \vdash \mathrel{.} \mu \exp_r 2_r = \mu \mathbin{\dot{\times}} \mu
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}22}.\quad \vdash \mathrel{.} \alpha \exp_r (\beta \dotplus \dot{1}) = (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}23}.\quad \vdash \mathrel{.} \alpha \exp_r (\dot{1} \dotplus \beta) = \alpha \mathbin{\dot{\times}} (\alpha \exp_r \beta)
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}14}.\quad \vdash : \nu \neq 0_r \mathrel{.} \varpi \neq 0_r \mathrel{.} \supset \mathrel{.} \mu \exp_r (\nu \dotplus \varpi) = (\mu \exp_r \nu) \mathbin{\dot{\times}} (\mu \exp_r \varpi)
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}15}.\quad \vdash : \varpi \subset \mathrm{Rl}\descf J \mathrel{.} \supset \mathrel{.} \mu \exp_r (\varpi \mathbin{\dot{\times}} \nu) = (\mu \exp_r \nu) \exp_r \varpi
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{186{\cdot}31}.\quad \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : \mu, \nu \in \mathrm{NR} - \iota\descf\Lambda \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mu \mathrel{.} C\descf P \subset \nu \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\mathrm{Nr}\descf P = \mu \exp_r \nu
+                </mrow>
+            </md>
+        </p>
+        <p>
+            which connects exponentiation with multiplication.
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}4}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P_{\mathrm{df}} = 2_r \exp_r (\mathrm{Nr}\descf P) \quad (\text{cf. } {\ast}177)
+            </md>
+            <!-- XREF: star-177 (the whole entry *177) -->
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{186{\cdot}5}.\quad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \nu \neq 0_r \mathrel{.} \supset \mathrel{.} C\pldescf(\mu \exp_r \nu) = (C\pldescf\mu)^{C\pldescf\nu}
+            </md>
+        </p>
+        <p>
+            which connects ordinal and cardinal exponentiation.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *186·01 -->
     <p>
-        Not yet transcribed (printed pages 492-494).
+        <md xml:id="star-186-01">
+            {\ast}\mathbf{186{\cdot}01}.\quad \mu \exp_r \nu = \hat{R}\,\{(\exists P, Q) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} R \mathrel{\mathrm{smor}} (P \exp Q)\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *186·02 -->
+    <p>
+        <md xml:id="star-186-02">
+            {\ast}\mathbf{186{\cdot}02}.\quad (\mathrm{Nr}\descf P) \exp_r \nu = (\mathrm{N}_0\mathrm{r}\descf P) \exp_r \nu \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *186·03 -->
+    <p>
+        <md xml:id="star-186-03">
+            {\ast}\mathbf{186{\cdot}03}.\quad \mu \exp_r (\mathrm{Nr}\descf Q) = \mu \exp_r (\mathrm{N}_0\mathrm{r}\descf Q) \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *186·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-186-1">
+                &amp; {\ast}\mathbf{186{\cdot}1}.\quad \vdash : R \in \mu \exp_r \nu \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} R \mathrel{\mathrm{smor}} (P \exp Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [({\ast}186{\cdot}01)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *186·11 -->
+    <p>
+        <md xml:id="star-186-11">
+            {\ast}\mathbf{186{\cdot}11}.\quad \vdash \mathrel{.} \exists !\, \mu \exp_r \nu \mathrel{.} \supset \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \mu, \nu \in \mathrm{NR} - \iota\descf\Lambda
+        </md>
+    </p>
+    <!-- Original: *186·111 -->
+    <p>
+        <md xml:id="star-186-111">
+            {\ast}\mathbf{186{\cdot}111}.\quad \vdash : {\sim}(\mu, \nu \in \mathrm{N}_0\mathrm{R}) \mathrel{.} \supset \mathrel{.} \mu \exp_r \nu = \Lambda
+        </md>
+    </p>
+    <!-- Original: *186·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-186-12">
+                &amp; {\ast}\mathbf{186{\cdot}12}.\quad \vdash : R \in \mu \exp_r \nu \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} R \mathrel{\mathrm{smor}} P^Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}176{\cdot}181 \mathrel{.} {\ast}186{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *176·181 (star-176, *176·181) -->
+    </p>
+    <!-- page 493 (PDF 529) -->
+    <!-- Original: *186·13 -->
+    <p>
+        <md>
+            <mrow xml:id="star-186-13">
+                &amp; {\ast}\mathbf{186{\cdot}13}.\quad \vdash \mathrel{.} (\mathrm{Nr}\descf P) \exp_r (\mathrm{Nr}\descf Q) = (\mathrm{N}_0\mathrm{r}\descf P) \exp_r (\mathrm{Nr}\descf Q) = (\mathrm{Nr}\descf P) \exp_r (\mathrm{N}_0\mathrm{r}\descf Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad = (\mathrm{N}_0\mathrm{r}\descf P) \exp_r (\mathrm{N}_0\mathrm{r}\descf Q) = \mathrm{Nr}\descf(P \exp Q) = \mathrm{Nr}\descf(P^Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [\text{Proof as in } {\ast}180{\cdot}3]
+            </mrow>
+        </md>
+        <!-- XREF: *180·3 (star-180, *180·3) -->
+    </p>
+    <!-- Original: *186·14 -->
+    <p>
+        <md xml:id="star-186-14">
+            {\ast}\mathbf{186{\cdot}14}.\quad \vdash : \nu \neq 0_r \mathrel{.} \varpi \neq 0_r \mathrel{.} \supset \mathrel{.} \mu \exp_r (\nu \dotplus \varpi) = (\mu \exp_r \nu) \mathbin{\dot{\times}} (\mu \exp_r \varpi)
+        </md>
+        <!-- A speck is printed above the "=" of this line; it is a plain "=" (as in the summary). -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}4 \mathrel{.} {\ast}186{\cdot}111 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : {\sim}(\mu, \nu, \varpi \in \mathrm{N}_0\mathrm{R}) \mathrel{.} \supset \mathrel{.} \mu \exp_r (\nu \dotplus \varpi) = \Lambda \mathrel{.} (\mu \exp_r \nu) \mathbin{\dot{\times}} (\mu \exp_r \varpi) = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}186{\cdot}13 \mathrel{.} {\ast}180{\cdot}3 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} \varpi = \mathrm{N}_0\mathrm{r}\descf R \mathrel{.} \supset \mathrel{.} \mu \exp_r (\nu \dotplus \varpi) = \mathrm{Nr}\descf P^{Q + R} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}176{\cdot}42 \mathrel{.} {\ast}180{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P^{Q + R} = \mathrm{Nr}\descf(P^{{\downarrow}\,(\Lambda \cap C\descf P) \rsemi \iota \rsemi Q} \times P^{(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi R})
+            </mrow>
+            <mrow>
+                [{\ast}180{\cdot}12 \mathrel{.} {\ast}176{\cdot}22 \mathrel{.} {\ast}166{\cdot}23] &amp; \qquad = \mathrm{Nr}\descf(P^Q \times P^R)
+            </mrow>
+            <mrow>
+                [{\ast}186{\cdot}13 \mathrel{.} {\ast}184{\cdot}13] &amp; \qquad = (\mu \exp_r \nu) \mathbin{\dot{\times}} (\mu \exp_r \varpi) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}155{\cdot}2 \mathrel{.} \supset \vdash : \mu, \nu, \varpi \in \mathrm{N}_0\mathrm{R} \mathrel{.} \nu \neq 0_r \mathrel{.} \varpi \neq 0_r \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu \exp_r (\nu \dotplus \varpi) = (\mu \exp_r \nu) \mathbin{\dot{\times}} (\mu \exp_r \varpi) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The two superscripts after (2) both print "C‘P" (Λ ∩ C‘P), checked at 800 dpi; kept as printed. -->
+        <!-- XREF: *180·4, *180·3, *180·11, *180·12 (star-180, *180·4, *180·3, *180·11, *180·12); *176·42, *176·22 (star-176, *176·42, *176·22); *166·23 (star-166, *166·23); *184·13 (star-184, *184·13); *155·2 (star-155, *155·2) -->
+    </p>
+    <!-- Original: *186·15 -->
+    <p>
+        <md xml:id="star-186-15">
+            {\ast}\mathbf{186{\cdot}15}.\quad \vdash : \varpi \subset \mathrm{Rl}\descf J \mathrel{.} \supset \mathrel{.} \mu \exp_r (\varpi \mathbin{\dot{\times}} \nu) = (\mu \exp_r \nu) \exp_r \varpi
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}186{\cdot}111 \mathrel{.} {\ast}184{\cdot}111 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : {\sim}(\mu, \nu, \varpi \in \mathrm{N}_0\mathrm{R}) \mathrel{.} \supset \mathrel{.} \mu \exp_r (\varpi \mathbin{\dot{\times}} \nu) = \Lambda \mathrel{.} (\mu \exp_r \nu) \exp_r \varpi = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}186{\cdot}13 \mathrel{.} {\ast}184{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} \varpi = \mathrm{N}_0\mathrm{r}\descf R \mathrel{.} \supset \mathrel{.} \mu \exp_r (\varpi \mathbin{\dot{\times}} \nu) = \mathrm{Nr}\descf(P^{R \times Q}) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}176{\cdot}57 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf(P^{R \times Q}) = \mathrm{Nr}\descf(P^Q)^R
+            </mrow>
+            <mrow>
+                [{\ast}186{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \{(\mathrm{N}_0\mathrm{r}\descf P) \exp_r (\mathrm{N}_0\mathrm{r}\descf Q)\} \exp_r (\mathrm{N}_0\mathrm{r}\descf R)
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad = (\mu \exp_r \nu) \exp_r \varpi \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}155{\cdot}2 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mu, \nu, \varpi \in \mathrm{N}_0\mathrm{R} \mathrel{.} \varpi \subset \mathrm{Rl}\descf J \mathrel{.} \supset \mathrel{.} \mu \exp_r (\varpi \mathbin{\dot{\times}} \nu) = (\mu \exp_r \nu) \exp_r \varpi \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *184·111, *184·13 (star-184, *184·111, *184·13); *176·57 (star-176, *176·57); *155·2 (star-155, *155·2) -->
+    </p>
+    <!-- Original: *186·2 -->
+    <p>
+        <md xml:id="star-186-2">
+            {\ast}\mathbf{186{\cdot}2}.\quad \vdash : \mu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.} 0_r \exp_r \mu = 0_r \mathrel{.} \mu \exp_r 0_r = 0_r \quad [{\ast}176{\cdot}151]
+        </md>
+        <!-- XREF: *176·151 (star-176, *176·151) -->
+    </p>
+    <!-- Original: *186·21 -->
+    <p>
+        <md xml:id="star-186-21">
+            {\ast}\mathbf{186{\cdot}21}.\quad \vdash \mathrel{.} \mu \exp_r 2_r = \mu \mathbin{\dot{\times}} \mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}186{\cdot}111 \mathrel{.} {\ast}184{\cdot}111 \mathrel{.} \supset \vdash : \mu \mathrel{\sim\in} \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.} \mu \exp_r 2_r = \Lambda \mathrel{.} \mu \mathbin{\dot{\times}} \mu = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}186{\cdot}13 \mathrel{.} {\ast}176{\cdot}1 \mathrel{.} \supset \vdash : \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} x \neq y \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \mu \exp_r 2_r = \mathrm{Nr}\descf\mathrm{Prod}\descf P \rdown \rsemi (x \downarrow y)
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}71] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nr}\descf\mathrm{Prod}\descf\{(P \rdown x) \downarrow (P \rdown y)\}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}24 \mathrel{.} {\ast}165{\cdot}211 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nr}\descf\{(P \rdown x) \times (P \rdown y)\}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}251 \mathrel{.} {\ast}166{\cdot}23] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nr}\descf(P \times P)
+            </mrow>
+            <mrow>
+                [{\ast}184{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mu \mathbin{\dot{\times}} \mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}155{\cdot}2 \mathrel{.} {\ast}24{\cdot}1 \mathrel{.} \supset \vdash : \mu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.} \mu \exp_r 2_r = \mu \mathbin{\dot{\times}} \mu \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *184·111, *184·13 (star-184, *184·111, *184·13); *176·1 (star-176, *176·1); *150·71 (star-150, *150·71); *173·24 (star-173, *173·24); *165·211, *165·251 (star-165, *165·211, *165·251); *166·23 (star-166, *166·23); *155·2 (star-155, *155·2); *24·1 (Volume I, not in this book) -->
+    </p>
+    <!-- page 494 (PDF 530) -->
+    <!-- Original: *186·22 -->
+    <p>
+        <md xml:id="star-186-22">
+            {\ast}\mathbf{186{\cdot}22}.\quad \vdash \mathrel{.} \alpha \exp_r (\beta + \dot{1}) = (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha
+        </md>
+        <!-- As printed: the + of this heading has no dot over it (checked at 800 dpi), though the summary -->
+        <!-- and the proof below print the dotted +. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}186{\cdot}111 \mathrel{.} {\ast}181{\cdot}4 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : {\sim}(\alpha, \beta \in \mathrm{N}_0\mathrm{R}) \mathrel{.} \supset \mathrel{.} \alpha \exp_r (\beta \dotplus \dot{1}) = \Lambda \mathrel{.} (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}186{\cdot}13 \mathrel{.} {\ast}181{\cdot}22 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \alpha = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \beta = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} \supset \mathrel{.} \alpha \exp_r (\beta \dotplus \dot{1}) = \mathrm{Nr}\descf\{P \exp (Q \plusrarr z)\} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha = \mathrm{Nr}\descf(P \exp Q) \mathbin{\dot{\times}} \mathrm{Nr}\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}176{\cdot}151 \mathrel{.} {\ast}166{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp}\,(2) \mathrel{.} P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \alpha \exp_r (\beta \dotplus \dot{1}) = 0_r \mathrel{.} (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha = 0_r \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}2 \mathrel{.} {\ast}161{\cdot}4 \mathrel{.} {\ast}176{\cdot}1 \mathrel{.} ({\ast}181{\cdot}01) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} \mathrm{Nr}\descf\{P \exp (Q \plusrarr z)\} = \mathrm{Nr}\descf\mathrm{Prod}\descf[P \rdown \rsemi {\downarrow}\,\Lambda_x \rsemi \iota \rsemi Q \plusrarr P \rdown \{(\Lambda \cap C\descf P) \downarrow \iota\descf x\}] \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}221{\cdot}222 \mathrel{.} {\ast}181{\cdot}11 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} P \rdown \{(\Lambda \cap C\descf P) \downarrow \iota\descf x\} \mathrel{\sim\in} C\descf P \rdown \rsemi {\downarrow}\,\Lambda_x \rsemi \iota \rsemi Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad C\descf P \rdown \{(\Lambda \cap C\descf P) \downarrow \iota\descf x\} \cap C\descf\Sigma\descf P \rdown \rsemi {\downarrow}\,\Lambda_x \rsemi \iota \rsemi Q = \Lambda \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} {\ast}165{\cdot}21 \mathrel{.} {\ast}173{\cdot}25 \mathrel{.} \supset \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad \mathrm{Nr}\descf\{P \exp (Q \plusrarr z)\} = \mathrm{Nr}\descf[(\mathrm{Prod}\descf P \rdown \rsemi {\downarrow}\,\Lambda_x \rsemi \iota \rsemi Q) \times P \rdown \{(\Lambda \cap C\descf P) \downarrow \iota\descf x\}]
+            </mrow>
+            <mrow>
+                [{\ast}181{\cdot}12 \mathrel{.} {\ast}165{\cdot}251 \mathrel{.} {\ast}176{\cdot}1{\cdot}22 \mathrel{.} {\ast}184{\cdot}13] &amp; = \mathrm{Nr}\descf(P \exp Q) \mathbin{\dot{\times}} \mathrm{Nr}\descf P \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.} \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} \alpha \exp_r (\beta \dotplus \dot{1}) = (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} (7) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *181·4, *181·22, *181·01, *181·11, *181·12 (star-181, *181·4, *181·22, *181·01, *181·11, *181·12); *176·151, *176·1, *176·1·22 (star-176, *176·151, *176·1, *176·22); *166·13 (star-166, *166·13); *165·2, *165·221·222, *165·21, *165·251 (star-165, *165·2, *165·221, *165·222, *165·21, *165·251); *161·4 (star-161, *161·4); *162·22 (star-162, *162·22); *173·25 (star-173, *173·25); *184·13 (star-184, *184·13) -->
+    </p>
+    <!-- Original: *186·23 -->
+    <p>
+        <md xml:id="star-186-23">
+            {\ast}\mathbf{186{\cdot}23}.\quad \vdash \mathrel{.} \alpha \exp_r (\dot{1} \dotplus \beta) = \alpha \mathbin{\dot{\times}} (\alpha \exp_r \beta) \quad [\text{Proof as in } {\ast}186{\cdot}22]
+        </md>
+    </p>
+    <!-- Original: *186·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-186-3">
+                &amp; {\ast}\mathbf{186{\cdot}3}.\quad \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Nr}\descf R \mathrel{.} C\descf P \subset \mathrm{Nr}\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\mathrm{Nr}\descf P = (\mathrm{Nr}\descf P) \exp_r (\mathrm{Nr}\descf S) \quad [{\ast}185{\cdot}29]
+            </mrow>
+        </md>
+        <!-- As printed: "(Nr‘P) exp_r (Nr‘S)", checked at 800 dpi; the hypothesis concerns Nr‘R. -->
+        <!-- XREF: *185·29 (star-185, *185·29) -->
+    </p>
+    <!-- Original: *186·31 -->
+    <p>
+        <md>
+            <mrow xml:id="star-186-31">
+                &amp; {\ast}\mathbf{186{\cdot}31}.\quad \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : \mu, \nu \in \mathrm{NR} - \iota\descf\Lambda \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mu \mathrel{.} C\descf P \subset \nu \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\mathrm{Nr}\descf P = \mu \exp_r \nu \quad [{\ast}186{\cdot}3]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *186·4 -->
+    <p>
+        <md xml:id="star-186-4">
+            {\ast}\mathbf{186{\cdot}4}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P_{\mathrm{df}} = 2_r \exp_r (\mathrm{Nr}\descf P) \quad [{\ast}177{\cdot}13]
+        </md>
+        <!-- XREF: *177·13 (star-177, *177·13) -->
+    </p>
+    <!-- Original: *186·5 -->
+    <p>
+        <md xml:id="star-186-5">
+            {\ast}\mathbf{186{\cdot}5}.\quad \vdash : \mu, \nu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \nu \neq 0_r \mathrel{.} \supset \mathrel{.} C\pldescf(\mu \exp_r \nu) = (C\pldescf\mu)^{C\pldescf\nu}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}7 \mathrel{.} {\ast}186{\cdot}13 \mathrel{.} \supset \vdash : \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad C\pldescf(\mu \exp_r \nu) = \mathrm{Nc}\descf C\descf(P \exp Q) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}176{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \nu \neq 0_r \mathrel{.} \supset \mathrel{.} C\pldescf(\mu \exp_r \nu) = \mathrm{Nc}\descf\{(C\descf P) \exp (C\descf Q)\}
+            </mrow>
+            <mrow>
+                [{\ast}116{\cdot}222] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\mathrm{N}_0\mathrm{c}\descf C\descf P)^{\mathrm{N}_0\mathrm{c}\descf C\descf Q}
+            </mrow>
+            <mrow>
+                [{\ast}155{\cdot}6] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (C\pldescf\mathrm{N}_0\mathrm{r}\descf P)^{C\pldescf\mathrm{N}_0\mathrm{r}\descf Q}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (C\pldescf\mu)^{C\pldescf\nu} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *152·7 (star-152, *152·7); *176·14 (star-176, *176·14); *116·222 (star-116, *116·222); *155·6 (star-155, *155·6) -->
     </p>
 </chapter>

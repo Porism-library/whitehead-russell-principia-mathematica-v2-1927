@@ -1,0 +1,31 @@
+entry: star-211
+decisions:
+  - pdf_page: 639
+    where: "Summary of *211, display after 'The class of complements of sections is'"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: added
+    note: "The page prints (C‘P −)“sect‘P with no breve over P; the only breve belongs to sect‘P̆ in the next line. Breve removed."
+  - pdf_page: 641
+    where: "every \\sim in the entry (e.g. *211·728, *211·451)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The sign is the negation tilde ∼ of Principia (e.g. '∼∃ !' in *211·21 on PDF 644, '∼E !' in *211·713 on PDF 657). No other sign looks like it, so \\sim is the right reading. A maintainer may still add a rule for it to conventions.md."
+  - pdf_page: 644
+    where: "*211·22, Dem., second line"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "The last term is P⃗‘seq_P‘α, with the arrow over P only (as in *211·23 on the same page). The arrow over seq was removed."
+  - pdf_page: 657
+    where: "*211·713, Dem., line (1)"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints a comma after *211·24 ('*211·24 , Transp'). It is now kept as printed, with a comment marking it as a misprint."
+summary: "All three reviewer findings were real and are fixed: a breve added in the summary display, an arrow added over seq in the proof of *211·22, and a printed comma mended to a dot in the proof of *211·713. The check's \\sim finding is rejected because \\sim is the book's negation sign."
