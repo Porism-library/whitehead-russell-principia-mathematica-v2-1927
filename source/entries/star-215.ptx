@@ -2,7 +2,1135 @@
 <!-- Original: *215. Stretches -->
 <chapter xml:id="star-215" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Stretches</title>
+    <!-- page 665 (PDF 701) -->
+    <!-- The heading is printed "*215. STRETCHES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-215-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags; the bracketed margin citations are row labels. -->
+    <!-- References inside the mathematics cannot be links; each display that cites propositions -->
+    <!-- outside this entry is followed by an XREF comment. -->
+    <!-- Signs: str, sect, max, min, seq, prec, lt, limax, limin, Ser, trans, connex, Cl excl are roman; -->
+    <!-- an arrow printed over the letters only (the suffix outside it) is \overrightarrow{\mathrm{max}}_P; -->
+    <!-- an arrow over P is \overrightarrow{P} / \overleftarrow{P}; the breve is \breve{P}; the intervals -->
+    <!-- P(x ⟼ y), P(x ⊢ y), P(x ⊣ y), P(x − y) are \intcc, \intco, \intoc, \intoo; the field-limiting -->
+    <!-- sign (P_lc ⥏ μ) is \fieldlim; the dotted inclusion (P² ⋐ J) is \mathrel{\dot{\subset}}; the cap -->
+    <!-- with a double inverted comma under it (*215·16) is \ddcap; ∼ε is \mathrel{{\sim}\in}. -->
+
+    <paragraphs xml:id="star-215-summary">
+        <title>Summary of <m>{\ast}215</m></title>
+        <!-- The heading prints "Summary of *215. ." with a second dot after the full stop. -->
+        <p>
+            A <em>stretch</em> of a series is any piece taken out of it, and not having any gaps;
+            that is, it is a class contained in the series, and containing all terms which
+            come between any two of its terms. Thus it is defined as
+            <md>
+                \hat{\alpha}\,(\alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \cap \breve{P}\pldescf\alpha \subset \alpha).
+            </md>
+            We denote the class of stretches by <q><m>\mathrm{str}\descf P</m>,</q> where <q>str</q> stands for <q>stretch</q>
+            or <q>Strecke.</q> A stretch which has no predecessors is a section of <m>P</m>; one
+            which has no successors is a section of <m>\breve{P}</m>. The properties of stretches are
+            chiefly important in connection with compact series. In discrete series,
+            stretches are the same as intervals.
+        </p>
+        <p>
+            If <m>P</m> is transitive, stretches of <m>P</m> are the products of sections of <m>P</m> and
+            sections of <m>\breve{P}</m>, <em>i.e.</em> of upper and lower sections of <m>P</m> (<xref ref="star-215-16" text="custom"><m>{\ast}215{\cdot}16</m></xref>). If <m>P</m> is
+            connected, and <m>\alpha</m> is a lower section, <m>\beta</m> an upper section, then if the two have
+            a stretch <m>\alpha \cap \beta</m> in common, we have
+            <md>
+                \alpha = P\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta) \mathrel{.} \beta = \breve{P}\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta) \qquad ({\ast}215{\cdot}161).
+            </md>
+            A slightly more general form of this proposition is
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{215{\cdot}165}.\quad \vdash : P_{\mathrm{po}} \in \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \quad \alpha = P_{\ast}\pldescf(\alpha \cap \beta) \mathrel{.} \beta = \breve{P}_{\ast}\pldescf(\alpha \cap \beta) \mathrel{.} P\pldescf\alpha = P_{\mathrm{po}}\pldescf(\alpha \cap \beta) \mathrel{.} \breve{P}\pldescf\beta = \breve{P}_{\mathrm{po}}\pldescf(\alpha \cap \beta)
+                </mrow>
+            </md>
+            A specially important case is when <m>\alpha</m> and <m>\beta</m> have just one term in common.
+            In this case we have
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{215{\cdot}166}.\quad \vdash : P_{\mathrm{po}} \in \mathrm{Ser} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \alpha \cap \beta \in 1 \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha \cap \beta = \iota\descf\mathrm{max}_P\descf\alpha = \iota\descf\mathrm{min}_P\descf\beta
+                </mrow>
+            </md>
+        </p>
+        <p>
+            When <m>\alpha \cap \beta</m> has more than one term, if the upper limit or maximum of <m>\alpha</m>
+            and the lower limit or minimum of <m>\beta</m> both exist, the latter precedes the former
+            (<xref ref="star-215-52" text="custom"><m>{\ast}215{\cdot}52</m></xref>); if <m>\alpha</m> and <m>\beta</m> have no common part, but together exhaust the field
+            of <m>P</m>, we have either <m>\mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf\beta</m> or <m>\mathrm{limax}_P\descf\alpha \, P_1 \, \mathrm{limin}_P\descf\beta</m>, assuming
+            <m>\mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{limin}_P\descf\beta</m> (<xref ref="star-215-54" text="custom"><m>{\ast}215{\cdot}54</m></xref>). Hence if <m>\mathrm{limax}_P\descf\alpha</m> has no immediate
+            successor, it must be identical with <m>\mathrm{limin}_P\descf\beta</m>. Thus we have
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{215{\cdot}543}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \alpha \cup \beta = C\descf P \mathrel{.} \alpha \cap \beta \in 0 \cup 1 \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad \mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \mathrm{limax}_P\descf\alpha \mathrel{{\sim}\in} \mathrm{D}\descf P_1 \mathrel{.} \supset \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf\beta
+                </mrow>
+            </md>
+            The above propositions will be useful in <xref ref="part5-section-c" text="custom">Section C</xref> (<xref ref="star-231" text="custom"><m>{\ast}231</m></xref> and <xref ref="star-233" text="custom"><m>{\ast}233</m></xref>).
+        </p>
+    </paragraphs>
+    <!-- A rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *215·01 -->
     <p>
-        Not yet transcribed (printed pages 665-673).
+        <!-- The page prints "α (α ⊂ ..." here with no circumflex over the first α (600 dpi), though the -->
+        <!-- summary's display of the same definition has α̂. Kept as printed. -->
+        <md xml:id="star-215-01">
+            {\ast}\mathbf{215{\cdot}01}.\quad \mathrm{str}\descf P = \alpha\,(\alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \cap \breve{P}\pldescf\alpha \subset \alpha) \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *215·1 -->
+    <p>
+        <md xml:id="star-215-1">
+            {\ast}\mathbf{215{\cdot}1}.\quad \vdash : \alpha \in \mathrm{str}\descf P \mathrel{.} \equiv \mathrel{.} \alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \cap \breve{P}\pldescf\alpha \subset \alpha \qquad [({\ast}215{\cdot}01)]
+        </md>
+    </p>
+    <!-- page 666 (PDF 702) -->
+    <!-- Original: *215·11 -->
+    <p>
+        <md xml:id="star-215-11">
+            {\ast}\mathbf{215{\cdot}11}.\quad \vdash \mathrel{.} \mathrm{str}\descf P = \mathrm{str}\descf\breve{P} \qquad [({\ast}215{\cdot}01) \mathrel{.} {\ast}33{\cdot}22]
+        </md>
+        <!-- XREF: *33·22, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·13 -->
+    <p>
+        <md xml:id="star-215-13">
+            {\ast}\mathbf{215{\cdot}13}.\quad \vdash \mathrel{.} \mathrm{sect}\descf P \subset \mathrm{str}\descf P \mathrel{.} \mathrm{sect}\descf\breve{P} \subset \mathrm{str}\descf P \qquad [{\ast}215{\cdot}1 \mathrel{.} {\ast}211{\cdot}1]
+        </md>
+        <!-- XREF: star-211, *211·1 -->
+    </p>
+    <!-- Original: *215·14 -->
+    <p>
+        <md xml:id="star-215-14">
+            {\ast}\mathbf{215{\cdot}14}.\quad \vdash : \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \supset \mathrel{.} \alpha \cap \beta \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \subset \alpha \mathrel{.} \breve{P}\pldescf\beta \subset \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}43 \mathrel{.} {\ast}37{\cdot}21] &amp; \qquad\qquad \supset \mathrel{.} \alpha \cap \beta \subset C\descf P \mathrel{.} P\pldescf(\alpha \cap \beta) \subset \alpha \mathrel{.} \breve{P}\pldescf(\alpha \cap \beta) \subset \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}49] &amp; \qquad\qquad \supset \mathrel{.} \alpha \cap \beta \subset C\descf P \mathrel{.} P\pldescf(\alpha \cap \beta) \cap \breve{P}\pldescf(\alpha \cap \beta) \subset \alpha \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} \alpha \cap \beta \in \mathrm{str}\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·1 -->
+        <!-- XREF: *22·43, *37·21, *22·49, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-15">
+                &amp; {\ast}\mathbf{215{\cdot}15}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \alpha \in \mathrm{str}\descf P \mathrel{.} \supset \mathrel{.} \alpha \cup P\pldescf\alpha \in \mathrm{sect}\descf P \mathrel{.} \alpha \cup \breve{P}\pldescf\alpha \in \mathrm{sect}\descf\breve{P} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha = (\alpha \cup P\pldescf\alpha) \cap (\alpha \cup \breve{P}\pldescf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}27 \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \cup P\pldescf\alpha \in \mathrm{sect}\descf P \mathrel{.} \alpha \cup \breve{P}\pldescf\alpha \in \mathrm{sect}\descf\breve{P} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} {\ast}22{\cdot}62 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha = \alpha \cup (P\pldescf\alpha \cap \breve{P}\pldescf\alpha)
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}69] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = (\alpha \cup P\pldescf\alpha) \cap (\alpha \cup \breve{P}\pldescf\alpha) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·27 -->
+        <!-- XREF: *22·62, *22·69, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·16 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-16">
+                &amp; {\ast}\mathbf{215{\cdot}16}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} \mathrm{str}\descf P = \hat{\gamma}\,\{(\exists \alpha, \beta) \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \gamma = \alpha \cap \beta\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = s\descf\{(\mathrm{sect}\descf P) \ddcap \pldescf\mathrm{sect}\descf\breve{P}\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}215{\cdot}14{\cdot}15 \mathrel{.} {\ast}40{\cdot}7]
+            </mrow>
+        </md>
+        <!-- XREF: *40·7, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·161 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-161">
+                &amp; {\ast}\mathbf{215{\cdot}161}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \alpha = P\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta) \mathrel{.} \beta = \breve{P}\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}1 \mathrel{.} {\ast}37{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta) \subset \alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}702 \mathrel{.} \qquad \supset \vdash :. \mathrm{Hp} \mathrel{.} x \in \alpha - \beta \mathrel{.} \supset : y \in \beta \mathrel{.} \supset \mathrel{.} xPy :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : \exists !\, (\alpha \cap \beta) \mathrel{.} \supset \mathrel{.} x \in P\pldescf(\alpha \cap \beta) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} x \in \alpha \mathrel{.} \supset \mathrel{.} x \in P\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha = P\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \frac{\breve{P}}{P} \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \beta = \breve{P}\pldescf(\alpha \cap \beta) \cup (\alpha \cap \beta) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·1, *211·702 -->
+        <!-- XREF: *37·2, *37·1, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·162 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-162">
+                &amp; {\ast}\mathbf{215{\cdot}162}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad P\pldescf\alpha = P\pldescf(\alpha \cap \beta) \mathrel{.} \breve{P}\pldescf\beta = \breve{P}\pldescf(\alpha \cap \beta)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}161 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P\pldescf\alpha = P\pldescf P\pldescf(\alpha \cap \beta) \cup P\pldescf(\alpha \cap \beta)
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = P\pldescf(\alpha \cap \beta) \tag{1}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \breve{P}\pldescf\beta = \breve{P}\pldescf(\alpha \cap \beta) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-201, *201·5 -->
+    </p>
+    <!-- page 667 (PDF 703) -->
+    <!-- Original: *215·163 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-163">
+                &amp; {\ast}\mathbf{215{\cdot}163}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad p\descf\overleftarrow{P}\pldescf\alpha = p\descf\overleftarrow{P}\pldescf(\alpha \cap \beta)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}16 \mathrel{.} \qquad\quad \supset \vdash \mathrel{.} p\descf\overleftarrow{P}\pldescf\alpha \subset p\descf\overleftarrow{P}\pldescf(\alpha \cap \beta) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}10{\cdot}56 \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \supset \vdash :. \mathrm{Hp} : y \in \alpha \cap \beta \mathrel{.} \supset_y \mathrel{.} yPx : z \in P\pldescf(\alpha \cap \beta) : \supset \mathrel{.} zPx \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}215{\cdot}161 \mathrel{.} \supset \vdash :. \mathrm{Hp} : y \in \alpha \cap \beta \mathrel{.} \supset_y \mathrel{.} yPx : \supset : z \in \alpha \mathrel{.} \supset_z \mathrel{.} zPx \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·16, *10·56, *37·1, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·164 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-164">
+                &amp; {\ast}\mathbf{215{\cdot}164}.\quad \vdash : \mathrm{Hp}\,{\ast}215{\cdot}162 \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\beta = \overrightarrow{\mathrm{min}}_P\descf(\alpha \cap \beta) \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{\mathrm{max}}_P\descf(\alpha \cap \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cap \beta) \mathrel{.} \overrightarrow{\mathrm{prec}}_P\descf\beta = \overrightarrow{\mathrm{prec}}_P\descf(\alpha \cap \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \overrightarrow{\mathrm{lt}}_P\descf\alpha = \overrightarrow{\mathrm{lt}}_P\descf(\alpha \cap \beta) \mathrel{.} \overrightarrow{\mathrm{limax}}_P\descf\alpha = \overrightarrow{\mathrm{limax}}_P\descf(\alpha \cap \beta)
+            </mrow>
+        </md>
+        <!-- A speck sits under the last "∩" of the third line; ignored. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}162 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \alpha - P\pldescf(\alpha \cap \beta)
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}161] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \alpha \cap \beta - P\pldescf(\alpha \cap \beta)
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}111] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{max}}_P\descf(\alpha \cap \beta) \tag{1}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad\qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\beta = \overrightarrow{\mathrm{min}}_P\descf(\alpha \cap \beta) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}163 \mathrel{.} {\ast}206{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{seq}}_P\descf(\alpha \cap \beta) \tag{3}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad\qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{prec}}_P\descf\beta = \overrightarrow{\mathrm{prec}}_P\descf(\alpha \cap \beta) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} {\ast}207{\cdot}11{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{lt}}_P\descf\alpha = \overrightarrow{\mathrm{lt}}_P\descf(\alpha \cap \beta) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} {\ast}207{\cdot}45 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{limax}}_P\descf\alpha = \overrightarrow{\mathrm{limax}}_P\descf(\alpha \cap \beta) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Step (3) cites "*215·163" with a speck after the first 1 (reads like "*215·1·63"); read as *215·163. -->
+        <!-- XREF: star-205, *205·111 -->
+        <!-- XREF: star-206, *206·13 -->
+        <!-- XREF: star-207, *207·11, *207·12, *207·45 -->
+    </p>
+    <!-- Original: *215·165 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-165">
+                &amp; {\ast}\mathbf{215{\cdot}165}.\quad \vdash : P_{\mathrm{po}} \in \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \quad \alpha = P_{\ast}\pldescf(\alpha \cap \beta) \mathrel{.} \beta = \breve{P}_{\ast}\pldescf(\alpha \cap \beta) \mathrel{.} P\pldescf\alpha = P_{\mathrm{po}}\pldescf(\alpha \cap \beta) \mathrel{.} \breve{P}\pldescf\beta = \breve{P}_{\mathrm{po}}\pldescf(\alpha \cap \beta)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}17 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \in \mathrm{sect}\descf P_{\mathrm{po}} \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P}_{\mathrm{po}} \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}161] &amp; \qquad\qquad \supset \mathrel{.} \alpha = P_{\ast}\pldescf(\alpha \cap \beta) \mathrel{.} \beta = \breve{P}_{\ast}\pldescf(\alpha \cap \beta) \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}91{\cdot}52] &amp; \qquad\qquad \supset \mathrel{.} P\pldescf\alpha = P_{\mathrm{po}}\pldescf(\alpha \cap \beta) \mathrel{.} \breve{P}\pldescf\beta = \breve{P}_{\mathrm{po}}\pldescf(\alpha \cap \beta) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·17 -->
+        <!-- XREF: *91·52, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·166 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-166">
+                &amp; {\ast}\mathbf{215{\cdot}166}.\quad \vdash : P_{\mathrm{po}} \in \mathrm{Ser} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \alpha \cap \beta \in 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha \cap \beta = \iota\descf\mathrm{max}_P\descf\alpha = \iota\descf\mathrm{min}_P\descf\beta
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}161 \mathrel{.} {\ast}211{\cdot}17 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha = (\alpha \cap \beta) \cup P_{\mathrm{po}}\pldescf(\alpha \cap \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}165] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \alpha - P\pldescf\alpha = (\alpha \cap \beta) - P_{\mathrm{po}}\pldescf(\alpha \cap \beta) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{\mathrm{max}}\,(P_{\mathrm{po}})\descf(\alpha \cap \beta)
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}17] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \alpha \cap \beta \tag{1}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad\qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\beta = \alpha \cap \beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·17 -->
+        <!-- XREF: star-205, *205·11, *205·17 -->
+    </p>
+    <!-- page 668 (PDF 704) -->
+    <!-- Original: *215·17 -->
+    <p>
+        <!-- The statement prints "P“α ∩ P“β" with no breve over either P (600 dpi), though step (1) of -->
+        <!-- the proof has P“β ∈ sect‘P . P̆“α ∈ sect‘P̆. Kept as printed. -->
+        <md xml:id="star-215-17">
+            {\ast}\mathbf{215{\cdot}17}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} P\pldescf\alpha \cap P\pldescf\beta \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}15{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P\pldescf\beta \in \mathrm{sect}\descf P \mathrel{.} \breve{P}\pldescf\alpha \in \mathrm{sect}\descf\breve{P} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}215{\cdot}14 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·15, *211·11 -->
+    </p>
+    <!-- Original: *215·18 -->
+    <p>
+        <md xml:id="star-215-18">
+            {\ast}\mathbf{215{\cdot}18}.\quad \vdash \mathrel{.} P\,(x \intcc y),\ P\,(x \intco y),\ P\,(x \intoc y),\ P\,(x \intoo y) \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}13{\cdot}3 \mathrel{.} \supset \vdash \mathrel{.} \overrightarrow{P}_{\ast}\descf y \in \mathrm{sect}\descf P \mathrel{.} \overleftarrow{P}_{\ast}\descf x \in \mathrm{sect}\descf\breve{P} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}16 \mathrel{.} \quad \supset \vdash \mathrel{.} \overrightarrow{P}_{\mathrm{po}}\descf y \in \mathrm{sect}\descf P \mathrel{.} \overleftarrow{P}_{\mathrm{po}}\descf x \in \mathrm{sect}\descf\breve{P} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}215{\cdot}14 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·13, *211·3, *211·16 -->
+    </p>
+    <!-- Original: *215·19 -->
+    <p>
+        <md xml:id="star-215-19">
+            {\ast}\mathbf{215{\cdot}19}.\quad \vdash : P^2 \mathrel{\dot{\subset}} J \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.} \iota\descf x \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}53{\cdot}301 \mathrel{.} \quad \supset \vdash \mathrel{.} P\pldescf\iota\descf x \cap \breve{P}\pldescf\iota\descf x = \overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}50{\cdot}43 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P\pldescf\iota\descf x \cap \breve{P}\pldescf\iota\descf x = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *53·301, *50·43, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·2 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-2">
+                &amp; {\ast}\mathbf{215{\cdot}2}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \alpha \in \mathrm{str}\descf P \mathrel{.} x \in \alpha \mathrel{.} \supset \mathrel{.} P\pldescf\alpha = \alpha - \overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \breve{P}\pldescf\alpha = \alpha - \overrightarrow{\mathrm{min}}_P\descf\alpha \cup \overleftarrow{P}\descf x
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} \supset \vdash \mathrel{.} \alpha - \overrightarrow{\mathrm{max}}_P\descf\alpha \subset P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}18 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x \subset P\pldescf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha - \overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{P}\descf x \subset P\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} y \in P\pldescf\alpha \mathrel{.} \supset : y \in \overrightarrow{P}\descf x \cup \iota\descf x \cup \overleftarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}181] &amp; \qquad\qquad\qquad\qquad\qquad \supset : y \in \overrightarrow{P}\descf x \cup \iota\descf x \mathrel{.} \vee \mathrel{.} y \in \breve{P}\pldescf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}4{\cdot}73] &amp; \qquad\qquad\qquad\qquad\qquad \supset : y \in \overrightarrow{P}\descf x \cup \iota\descf x \mathrel{.} \vee \mathrel{.} y \in P\pldescf\alpha \cap \breve{P}\pldescf\alpha :
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad \supset : y \in \overrightarrow{P}\descf x \cup \iota\descf x \cup \alpha :
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad \supset : y \in \overrightarrow{P}\descf x \cup \alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} \supset \vdash \mathrel{.} y \in P\pldescf\alpha \mathrel{.} \supset \mathrel{.} y \mathrel{{\sim}\in} \overrightarrow{\mathrm{max}}_P\descf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} y \in P\pldescf\alpha \mathrel{.} \supset \mathrel{.} y \in \alpha - \overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{P}\descf x \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (6) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P\pldescf\alpha = \alpha - \overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{P}\descf x \tag{7}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \quad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \breve{P}\pldescf\alpha = \alpha - \overrightarrow{\mathrm{min}}_P\descf\alpha \cup \overleftarrow{P}\descf x \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (7) \mathrel{.} (8) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-205, *205·111 -->
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: *37·18, *37·181, *4·73, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·21 -->
+    <p>
+        <md xml:id="star-215-21">
+            {\ast}\mathbf{215{\cdot}21}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \alpha, \beta \in \mathrm{str}\descf P \mathrel{.} \exists !\, \alpha \cap \beta \mathrel{.} \supset \mathrel{.} \alpha \cap \beta \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists x) \mathrel{.} x \in \alpha \cap \beta \mathrel{.} P\pldescf\alpha \subset \alpha \cup \overrightarrow{P}\descf x \mathrel{.} P\pldescf\beta \subset \beta \cup \overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \breve{P}\pldescf\alpha \subset \alpha \cup \overleftarrow{P}\descf x \mathrel{.} \breve{P}\pldescf\beta \subset \beta \cup \overleftarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <!-- page 669 (PDF 705) -->
+            <mrow>
+                [{\ast}22{\cdot}68] &amp; \supset \mathrel{.} (\exists x) \mathrel{.} x \in \alpha \cap \beta \mathrel{.} P\pldescf\alpha \cap P\pldescf\beta \subset (\alpha \cap \beta) \cup \overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\quad \breve{P}\pldescf\alpha \cap \breve{P}\pldescf\beta \subset (\alpha \cap \beta) \cup \overleftarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}21] &amp; \supset \mathrel{.} (\exists x) \mathrel{.} x \in \alpha \cap \beta \mathrel{.} P\pldescf(\alpha \cap \beta) \subset (\alpha \cap \beta) \cup \overrightarrow{P}\descf x \mathrel{.} \breve{P}\pldescf(\alpha \cap \beta) \subset (\alpha \cap \beta) \cup \overleftarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}69] &amp; \supset \mathrel{.} (\exists x) \mathrel{.} x \in \alpha \cap \beta \mathrel{.} P\pldescf(\alpha \cap \beta) \cap \breve{P}\pldescf(\alpha \cap \beta) \subset (\alpha \cap \beta) \cup (\overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}18 \mathrel{.} \supset \vdash : x \in \alpha \cap \beta \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x \subset P\pldescf\alpha \cap P\pldescf\beta \mathrel{.} \overleftarrow{P}\descf x \subset \breve{P}\pldescf\alpha \cap \breve{P}\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}49] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x \subset P\pldescf\alpha \cap \breve{P}\pldescf\alpha \cap P\pldescf\beta \cap \breve{P}\pldescf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : x \in \alpha \cap \beta \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x \subset \alpha \cap \beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists x) \mathrel{.} x \in \alpha \cap \beta \mathrel{.} P\pldescf(\alpha \cap \beta) \cap \breve{P}\pldescf(\alpha \cap \beta) \subset \alpha \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \alpha \cap \beta \in \mathrm{str}\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the [*22·68] line a blot sits on the arrow over the first P‘x; read as the arrow. -->
+        <!-- XREF: *22·68, *37·21, *22·69, *37·18, *22·49, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·22 -->
+    <p>
+        <md xml:id="star-215-22">
+            {\ast}\mathbf{215{\cdot}22}.\quad \vdash : \alpha, \beta \in \mathrm{str}\descf P \mathrel{.} \supset \mathrel{.} \alpha \cap \beta \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \subset C\descf P \mathrel{.} \beta \subset C\descf P \mathrel{.} P\pldescf\alpha \cap \breve{P}\pldescf\alpha \subset \alpha \mathrel{.} P\pldescf\beta \cap \breve{P}\pldescf\beta \subset \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}47{\cdot}49] &amp; \qquad\qquad \supset \mathrel{.} \alpha \cap \beta \subset C\descf P \mathrel{.} P\pldescf\alpha \cap P\pldescf\beta \cap \breve{P}\pldescf\alpha \cap \breve{P}\pldescf\beta \subset \alpha \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}21] &amp; \qquad\qquad \supset \mathrel{.} \alpha \cap \beta \subset C\descf P \mathrel{.} P\pldescf(\alpha \cap \beta) \cap \breve{P}\pldescf(\alpha \cap \beta) \subset \alpha \cap \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} \alpha \cap \beta \in \mathrm{str}\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks: in the first line's "*215·1" and under the 9 of "[*22·47·49]"; ignored. -->
+        <!-- XREF: *22·47, *22·49, *37·21, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·23 -->
+    <p>
+        <md xml:id="star-215-23">
+            {\ast}\mathbf{215{\cdot}23}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mu \subset \mathrm{str}\descf P \mathrel{.} \exists !\, p\descf\mu \mathrel{.} \supset \mathrel{.} s\descf\mu \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}2 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} x \in p\descf\mu \mathrel{.} \supset : \alpha \in \mu \mathrel{.} \supset_\alpha \mathrel{.} P\pldescf\alpha \subset \alpha \cup \overrightarrow{P}\descf x \mathrel{.} \breve{P}\pldescf\alpha \subset \alpha \cup \overleftarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}13] &amp; \qquad\qquad\qquad\qquad \supset : \alpha \in \mu \mathrel{.} \supset_\alpha \mathrel{.} P\pldescf\alpha \subset s\descf\mu \cup \overrightarrow{P}\descf x \mathrel{.} \breve{P}\pldescf\alpha \subset s\descf\mu \cup \overleftarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}43{\cdot}38] &amp; \qquad\qquad\qquad\qquad \supset : P\pldescf s\descf\mu \subset s\descf\mu \cup \overrightarrow{P}\descf x \mathrel{.} \breve{P}\pldescf s\descf\mu \subset s\descf\mu \cup \overleftarrow{P}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}49{\cdot}69] &amp; \qquad\qquad\qquad\qquad \supset : P\pldescf s\descf\mu \cap \breve{P}\pldescf s\descf\mu \subset s\descf\mu \cup (\overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x \in p\descf\mu \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.} x \in \alpha \mathrel{.} \alpha \in \mathrm{str}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}18] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x \subset P\pldescf\alpha \cap \breve{P}\pldescf\alpha \mathrel{.} \alpha \in \mathrm{str}\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x \subset \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}13] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{P}\descf x \cap \overleftarrow{P}\descf x \subset s\descf\mu \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.} P\pldescf s\descf\mu \cap \breve{P}\pldescf s\descf\mu \subset s\descf\mu \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} \supset \vdash : \mu = \Lambda \mathrel{.} \supset \mathrel{.} P\pldescf s\descf\mu \cap \breve{P}\pldescf s\descf\mu \subset s\descf\mu \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks over the 0 of the first "[*40·13]" and in "[*22·49·69]", and a mark after (1); ignored. -->
+        <!-- XREF: *40·13, *40·43, *40·38, *22·49, *22·69, *40·14, *37·18, *37·29, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·24 -->
+    <p>
+        <md xml:id="star-215-24">
+            {\ast}\mathbf{215{\cdot}24}.\quad \vdash : \mu \subset \mathrm{str}\descf P \mathrel{.} \supset \mathrel{.} C\descf P \cap p\descf\mu \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}265 \mathrel{.} \supset \vdash \mathrel{.} P\pldescf(p\descf\mu \cap C\descf P) \cap \breve{P}\pldescf(p\descf\mu \cap C\descf P) = P\pldescf p\descf\mu \cap \breve{P}\pldescf p\descf\mu \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}2 \mathrel{.} \quad \supset \vdash : \alpha \in \mu \mathrel{.} \supset \mathrel{.} P\pldescf p\descf\mu \cap \breve{P}\pldescf p\descf\mu \subset P\pldescf\alpha \cap \breve{P}\pldescf\alpha \tag{2}
+            </mrow>
+            <!-- page 670 (PDF 706) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha \in \mu \mathrel{.} \supset \mathrel{.} P\pldescf p\descf\mu \cap \breve{P}\pldescf p\descf\mu \subset \alpha :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}15] &amp; \qquad\qquad\qquad\qquad\qquad \supset : P\pldescf p\descf\mu \cap \breve{P}\pldescf p\descf\mu \subset p\descf\mu \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The "1" of "*215·1" in the third line is broken (it looks like "?"); read as *215·1. -->
+        <!-- XREF: *37·265, *37·2, *40·15, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·25 -->
+    <p>
+        <md xml:id="star-215-25">
+            {\ast}\mathbf{215{\cdot}25}.\quad \vdash : \mu \subset \mathrm{str}\descf P \mathrel{.} \exists !\, \mu \mathrel{.} \supset \mathrel{.} p\descf\mu \in \mathrm{str}\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}24 \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} p\descf\mu \subset C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}215{\cdot}24 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·24, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-3">
+                &amp; {\ast}\mathbf{215{\cdot}3}.\quad \vdash :. P \in \mathrm{connex} \mathrel{.} \alpha, \beta \in \mathrm{str}\descf P - \iota\descf\Lambda \mathrel{.} \alpha \cap \beta = \Lambda \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \alpha \subset P\pldescf\beta \mathrel{.} \equiv \mathrel{.} \alpha \subset p\descf\overrightarrow{P}\pldescf\beta \mathrel{.} \equiv \mathrel{.} \beta \subset p\descf\overleftarrow{P}\pldescf\alpha \mathrel{.} \equiv \mathrel{.} \beta \subset \breve{P}\pldescf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \subset C\descf P - \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}48 \mathrel{.} \supset \vdash : \alpha \subset P\pldescf\beta \mathrel{.} \supset \mathrel{.} \alpha \cap \breve{P}\pldescf\beta \subset P\pldescf\beta \cap \breve{P}\pldescf\beta :
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \subset P\pldescf\beta \mathrel{.} \supset \mathrel{.} \alpha \cap \breve{P}\pldescf\beta \subset \beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}621 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \alpha \cap \breve{P}\pldescf\beta = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \subset P\pldescf\beta \mathrel{.} \supset \mathrel{.} \alpha \subset C\descf P - \beta - \breve{P}\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}501] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \alpha \subset p\descf\overrightarrow{P}\pldescf\beta \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}61 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \alpha \subset p\descf\overrightarrow{P}\pldescf\beta \mathrel{.} \supset \mathrel{.} \alpha \subset P\pldescf\beta \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha \subset P\pldescf\beta \mathrel{.} \equiv \mathrel{.} \alpha \subset p\descf\overrightarrow{P}\pldescf\beta \mathrel{.} \tag{5}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}67] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} \beta \subset p\descf\overleftarrow{P}\pldescf\alpha \mathrel{.} \tag{6}
+            </mrow>
+            <mrow>
+                \left[(5) \frac{\breve{P}}{P}\right] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} \beta \subset \breve{P}\pldescf\alpha \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The label (6) is printed with a damaged 6 that looks like "β"; read as (6), which the last line cites. -->
+        <!-- XREF: star-202, *202·501 -->
+        <!-- XREF: *22·48, *22·621, *40·61, *40·67, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·31 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-31">
+                &amp; {\ast}\mathbf{215{\cdot}31}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \alpha \in \mathrm{str}\descf P \mathrel{.} \mathrm{E}\,!\,\mathrm{min}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha = P\,(\mathrm{min}_P\descf\alpha \intcc \mathrm{max}_P\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}2 \mathrel{.} {\ast}90{\cdot}15{\cdot}151 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} y \in \alpha \mathrel{.} \supset \mathrel{.} \mathrm{min}_P\descf\alpha \, P_{\ast} \, y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \frac{\breve{P}}{P} \mathrel{.} {\ast}205{\cdot}102 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} y \in \alpha \mathrel{.} \supset \mathrel{.} y \, P_{\ast} \, \mathrm{max}_P\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}121{\cdot}103 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \subset P\,(\mathrm{min}_P\descf\alpha \intcc \mathrm{max}_P\descf\alpha) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}121{\cdot}242 \mathrel{.} {\ast}201{\cdot}19 \mathrel{.} {\ast}205{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad P\,(\mathrm{min}_P\descf\alpha \intcc \mathrm{max}_P\descf\alpha) = \iota\descf\mathrm{min}_P\descf\alpha \cup (\overleftarrow{P}\descf\mathrm{min}_P\descf\alpha \cap \overrightarrow{P}\descf\mathrm{max}_P\descf\alpha) \cup \iota\descf\mathrm{max}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}18] &amp; \qquad\qquad\qquad \subset \iota\descf\mathrm{min}_P\descf\alpha \cup (\breve{P}\pldescf\alpha \cap P\pldescf\alpha) \cup \iota\descf\mathrm{max}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}11{\cdot}111 \mathrel{.} {\ast}215{\cdot}1] &amp; \qquad\qquad\qquad \subset \alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-205, *205·2, *205·102, *205·11, *205·111 -->
+        <!-- XREF: star-121, *121·103, *121·242 -->
+        <!-- XREF: star-201, *201·19 -->
+        <!-- XREF: *90·15, *90·151, *37·18, Volume I, not in this book -->
+    </p>
+    <!-- page 671 (PDF 707) -->
+    <!-- Original: *215·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-32">
+                &amp; {\ast}\mathbf{215{\cdot}32}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \alpha \in \mathrm{str}\descf P \mathrel{.} \mathrm{E}\,!\,\mathrm{min}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \alpha = P\,(\mathrm{min}_P\descf\alpha \intco \mathrm{seq}_P\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}211 \mathrel{.} {\ast}205{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \subset \overleftarrow{P}_{\ast}\descf\mathrm{min}_P\descf\alpha \cap \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}22 \mathrel{.} {\ast}205{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overleftarrow{P}\descf\mathrm{min}_P\descf\alpha \cap \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha = \breve{P}\pldescf\alpha \cap (\alpha \cup P\pldescf\alpha)
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \subset \alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}19 \mathrel{.} {\ast}121{\cdot}241] &amp; \qquad\qquad\qquad \supset \mathrel{.} P\,(\mathrm{min}_P\descf\alpha \intco \mathrm{seq}_P\descf\alpha) \subset \alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-206, *206·211, *206·22 -->
+        <!-- XREF: star-205, *205·2, *205·22 -->
+        <!-- XREF: star-201, *201·19 -->
+        <!-- XREF: star-121, *121·241 -->
+    </p>
+    <!-- Original: *215·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-33">
+                &amp; {\ast}\mathbf{215{\cdot}33}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \alpha \in \mathrm{str}\descf P \mathrel{.} \mathrm{E}\,!\,\mathrm{prec}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{seq}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \alpha = P\,(\mathrm{prec}_P\descf\alpha \intoo \mathrm{seq}_P\descf\alpha) \qquad [{\ast}206{\cdot}22 \mathrel{.} {\ast}215{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: star-206, *206·22 -->
+    </p>
+    <!-- Original: *215·4 -->
+    <p>
+        <md xml:id="star-215-4">
+            {\ast}\mathbf{215{\cdot}4}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mu \in \mathrm{Cl\,excl}\descf(\mathrm{str}\descf P - \iota\descf\Lambda) \mathrel{.} \supset \mathrel{.} P_{\mathrm{cl}} \fieldlim \mu = P_{\mathrm{lc}} \fieldlim \mu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}84{\cdot}12 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha, \beta \in \mu \mathrel{.} \alpha \neq \beta \mathrel{.} \supset \mathrel{.} \alpha \cap \beta = \Lambda : \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}170{\cdot}1] &amp; \qquad\qquad \supset : \alpha \, (P_{\mathrm{cl}} \fieldlim \mu) \, \beta \mathrel{.} \equiv \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \exists !\, \alpha - \breve{P}\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}3 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \exists !\, \beta - P\pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}170{\cdot}102] &amp; \qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \alpha \, P_{\mathrm{lc}} \, \mu :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The last line prints "α P_lc μ" (600 dpi), where "α P_lc β" might be expected. Kept as printed. -->
+        <!-- Specks on the H of the first "Hp", by the 1 of "[*170·1]", and on the 0 of "*170·102"; ignored. -->
+        <!-- XREF: star-170, *170·1, *170·102 -->
+        <!-- XREF: *84·12, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·41 -->
+    <p>
+        <md xml:id="star-215-41">
+            {\ast}\mathbf{215{\cdot}41}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mu \in \mathrm{Cl\,excl}\descf(\mathrm{str}\descf P - \iota\descf\Lambda) \mathrel{.} \supset \mathrel{.} P_{\mathrm{lc}} \fieldlim \mu \in \mathrm{Ser}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}84{\cdot}12 \mathrel{.} {\ast}170{\cdot}102 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha \, (P_{\mathrm{lc}} \fieldlim \mu) \, \beta \mathrel{.} \equiv \mathrel{.} \exists !\, \beta - P\pldescf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}3 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \alpha \subset P\pldescf\beta \mathrel{.} \beta \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha \subset P\pldescf\beta \mathrel{.} \alpha \subset \breve{P}\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}215{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \alpha \subset \beta \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \quad \vdash : \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \beta \subset \alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \supset :. \alpha \subset P\pldescf\beta \mathrel{.} \beta \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \alpha = \beta :.
+            </mrow>
+            <mrow>
+                [\mathrm{Transp} \mathrel{.} (1)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :. \alpha \neq \beta \mathrel{.} \supset : \alpha \, (P_{\mathrm{lc}} \fieldlim \mu) \, \beta \mathrel{.} \vee \mathrel{.} \beta \, (P_{\mathrm{lc}} \fieldlim \mu) \, \alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \beta \cap \gamma = \Lambda \mathrel{.} {\sim}(\gamma \subset P\pldescf\beta) \mathrel{.} \supset :. (\exists z) : z \in \gamma : y \in \beta \mathrel{.} \supset_y \mathrel{.} {\sim}(zPy) \mathrel{.} z \neq y :.
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}103] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :. (\exists z) : z \in \gamma : y \in \beta \mathrel{.} \supset_y \mathrel{.} yPz :.
+            </mrow>
+            <mrow>
+                [{\ast}11{\cdot}61] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :. y \in \beta \mathrel{.} \supset_y \mathrel{.} (\exists z) \mathrel{.} z \in \gamma \mathrel{.} yPz :.
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :. \beta \subset P\pldescf\gamma :.
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}5 \mathrel{.} {\ast}37{\cdot}2] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :. \gamma \subset P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \beta \subset P\pldescf\alpha :.
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset :. \exists !\, \beta - P\pldescf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \gamma - P\pldescf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (1) \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha \, (P_{\mathrm{lc}} \fieldlim \mu) \, \beta \mathrel{.} \beta \, (P_{\mathrm{lc}} \fieldlim \mu) \, \gamma \mathrel{.} \supset \mathrel{.} \alpha \, (P_{\mathrm{lc}} \fieldlim \mu) \, \gamma \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (6) \mathrel{.} {\ast}170{\cdot}17 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks: after the number "*215·41", on the 2 of "[*215·1]", under the a of "[Transp.(1)]"; ignored. -->
+        <!-- XREF: star-170, *170·102, *170·17 -->
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: star-201, *201·5 -->
+        <!-- XREF: *84·12, *37·1, *11·61, *37·2, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-42">
+                &amp; {\ast}\mathbf{215{\cdot}42}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \mu \in \mathrm{Cl\,excl}\descf(\mathrm{str}\descf P - \iota\descf\Lambda) \mathrel{.} \mu \mathrel{{\sim}\in} 1 \mathrel{.} \supset \mathrel{.} C\descf P_{\mathrm{lc}} \fieldlim \mu = \mu
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}202{\cdot}55 \mathrel{.} {\ast}215{\cdot}41]
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·55 -->
+    </p>
+    <!-- Original: *215·5 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-5">
+                &amp; {\ast}\mathbf{215{\cdot}5}.\quad \vdash :. P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad \exists !\, \alpha \cap \beta \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf\beta \mathrel{.} \supset \mathrel{.} \alpha \cap \beta \in 1 \qquad [{\ast}207{\cdot}71 \mathrel{.} {\ast}215{\cdot}164]
+            </mrow>
+        </md>
+        <!-- XREF: star-207, *207·71 -->
+    </p>
+    <!-- page 672 (PDF 708) -->
+    <!-- Original: *215·51 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-51">
+                &amp; {\ast}\mathbf{215{\cdot}51}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \alpha \cap \beta \in 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf\beta = \breve{\iota}\descf(\alpha \cap \beta) \qquad [{\ast}207{\cdot}72 \mathrel{.} {\ast}215{\cdot}164]
+            </mrow>
+        </md>
+        <!-- XREF: star-207, *207·72 -->
+    </p>
+    <!-- Original: *215·52 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-52">
+                &amp; {\ast}\mathbf{215{\cdot}52}.\quad \vdash : \mathrm{Hp}\,{\ast}215{\cdot}5 \mathrel{.} \alpha \cap \beta \mathrel{{\sim}\in} 0 \cup 1 \mathrel{.} \mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{limin}_P\descf\beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limin}_P\descf\beta \, P \, \mathrm{limax}_P\descf\alpha
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}215{\cdot}164 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \mathrm{limax}_P\descf\alpha = \mathrm{max}_P\descf(\alpha \cap \beta) \mathrel{.} \vee \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{seq}_P\descf(\alpha \cap \beta) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \mathrm{limin}_P\descf\beta = \mathrm{min}_P\descf(\alpha \cap \beta) \mathrel{.} \vee \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{prec}_P\descf(\alpha \cap \beta) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}732 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{max}_P\descf(\alpha \cap \beta) \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{min}_P\descf(\alpha \cap \beta) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limin}_P\descf\beta \, P \, \mathrm{limax}_P\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}15 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{seq}_P\descf(\alpha \cap \beta) \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{min}_P\descf(\alpha \cap \beta) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limin}_P\descf\beta \, P \, \mathrm{limax}_P\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \frac{\breve{P}, \beta, \alpha}{P, \alpha, \beta} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{max}_P\descf(\alpha \cap \beta) \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{prec}_P\descf(\alpha \cap \beta) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limin}_P\descf\beta \, P \, \mathrm{limax}_P\descf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}73 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{seq}_P\descf(\alpha \cap \beta) \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{prec}_P\descf(\alpha \cap \beta) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limin}_P\descf\beta \, P \, \mathrm{limax}_P\descf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The label (3) is printed with a speck on the 3; specks after step (4) and in step (5); ignored. -->
+        <!-- XREF: star-205, *205·732 -->
+        <!-- XREF: star-206, *206·15, *206·73 -->
+    </p>
+    <!-- Original: *215·53 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-53">
+                &amp; {\ast}\mathbf{215{\cdot}53}.\quad \vdash : \mathrm{Hp}\,{\ast}215{\cdot}5 \mathrel{.} \alpha \cap \beta = \Lambda \mathrel{.} \mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{limin}_P\descf\beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha \, P_{\ast} \, \mathrm{limin}_P\descf\beta
+            </mrow>
+        </md>
+        <!-- A speck stands above the β of "α ∩ β = Λ"; ignored. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}207{\cdot}2 \mathrel{.} {\ast}205{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf\mathrm{limax}_P\descf\alpha \subset P\pldescf\alpha \mathrel{.} \overleftarrow{P}\descf\mathrm{limin}_P\descf\beta \subset \breve{P}\pldescf\beta \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}211{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{P}\descf\mathrm{limax}_P\descf\alpha \subset P\pldescf\alpha \mathrel{.} \overleftarrow{P}\descf\mathrm{limin}_P\descf\beta \subset \beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}37{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{limin}_P\descf\beta \, P \, \mathrm{limax}_P\descf\alpha \mathrel{.} \supset \mathrel{.} (\exists x) \mathrel{.} x \in \alpha \mathrel{.} \mathrm{limin}_P\descf\beta \, Px \mathrel{.}
+            </mrow>
+            <mrow>
+                [(1)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \exists !\, \alpha \cap \beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Step (1) prints "P→‘limax_P‘α ⊂ P“α" again, as in the line above (600 dpi). Kept as printed. -->
+        <!-- XREF: star-207, *207·2 -->
+        <!-- XREF: star-205, *205·22 -->
+        <!-- XREF: star-211, *211·1 -->
+        <!-- XREF: *37·1, Volume I, not in this book -->
+    </p>
+    <!-- Original: *215·54 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-54">
+                &amp; {\ast}\mathbf{215{\cdot}54}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \alpha \cap \beta = \Lambda \mathrel{.} \alpha \cup \beta = C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{limin}_P\descf\beta \mathrel{.} \supset : \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf\beta \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha \, P_1 \, \mathrm{limin}_P\descf\beta
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}726 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}\,!\,\mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{E}\,!\,\mathrm{min}_P\descf\beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{seq}_P\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{limax}_P\descf\alpha \, P_1 \, \mathrm{limin}_P\descf\beta \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}726 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\mathrm{E}\,!\,\mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{min}_P\descf\beta \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{min}_P\descf\beta \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}726 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\mathrm{E}\,!\,\mathrm{min}_P\descf\beta \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{limin}_P\descf\beta = \mathrm{max}_P\descf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In step (2) the n of the first "min_P‘β" is damaged (OCR "miop"); read as min. -->
+        <!-- XREF: star-211, *211·726 -->
+        <!-- XREF: star-206, *206·5 -->
+    </p>
+    <!-- page 673 (PDF 709) -->
+    <!-- Original: *215·541 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-541">
+                &amp; {\ast}\mathbf{215{\cdot}541}.\quad \vdash :: P \in \mathrm{Ser} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \alpha \cup \beta = C\descf P \mathrel{.} \supset :.
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \alpha \cap \beta \in 0 \cup 1 \mathrel{.} \supset : \mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \equiv \mathrel{.} \mathrm{E}\,!\,\mathrm{limin}_P\descf\beta
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}211{\cdot}727 \mathrel{.} {\ast}215{\cdot}51]
+            </mrow>
+        </md>
+        <!-- A speck stands under the "≡"; ignored. -->
+        <!-- XREF: star-211, *211·727 -->
+    </p>
+    <!-- Original: *215·542 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-542">
+                &amp; {\ast}\mathbf{215{\cdot}542}.\quad \vdash : \mathrm{Hp}\,{\ast}215{\cdot}541 \mathrel{.} \alpha \cap \beta = \Lambda \mathrel{.} \mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \mathrm{limax}_P\descf\alpha \mathrel{{\sim}\in} \mathrm{D}\descf P_1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf\beta
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}215{\cdot}54 \mathrel{.} {\ast}211{\cdot}727]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·727 -->
+    </p>
+    <!-- Original: *215·543 -->
+    <p>
+        <md>
+            <mrow xml:id="star-215-543">
+                &amp; {\ast}\mathbf{215{\cdot}543}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \beta \in \mathrm{sect}\descf\breve{P} \mathrel{.} \alpha \cup \beta = C\descf P \mathrel{.} \alpha \cap \beta \in 0 \cup 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{E}\,!\,\mathrm{limax}_P\descf\alpha \mathrel{.} \mathrm{limax}_P\descf\alpha \mathrel{{\sim}\in} \mathrm{D}\descf P_1 \mathrel{.} \supset \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf\beta
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}215{\cdot}542{\cdot}51]
+            </mrow>
+        </md>
     </p>
 </chapter>

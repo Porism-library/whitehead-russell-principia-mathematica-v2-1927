@@ -38,6 +38,7 @@
             \newcommand{\arcrdown}{\mathord{\overset{\frown}{\underset{.,}{\downarrow}}}}
             \newcommand{\hrdown}{\mathord{\hat{\underset{.,}{\downarrow}}}}
             \newcommand{\hddown}{\mathord{\hat{\underset{,,}{\downarrow}}}}
+            \newcommand{\ddcap}{\mathbin{\underset{,,}{\cap}}}
             \newcommand{\segser}{\mathbf{s}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
