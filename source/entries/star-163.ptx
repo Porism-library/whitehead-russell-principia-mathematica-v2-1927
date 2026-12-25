@@ -2,7 +2,861 @@
 <!-- Original: *163. Relations of mutually exclusive relations -->
 <chapter xml:id="star-163" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Relations of mutually exclusive relations</title>
+    <!-- page 358 (PDF 394) -->
+    <!-- The heading is printed "*163. RELATIONS OF MUTUALLY EXCLUSIVE RELATIONS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-163-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: the "not equal" sign printed as = with a vertical stroke is \neq; the dotted cap and the -->
+    <!-- dotted Λ (null relation) are \dot{\cap}, \dot{\Lambda}; the dotted inclusion (printed as ⊂ with a dot -->
+    <!-- inside) is \dot{\subset}; the sum of two relations (*160, an upward arrow with a cross-stroke) is -->
+    <!-- \sumrelup; the addition of a term to a relation (*161, a horizontal arrow with a vertical stroke) -->
+    <!-- is \addtermr (pointing right) and \addterml (pointing left); the arrow over B covers the letter only. -->
+
+    <paragraphs xml:id="star-163-summary">
+        <title>Summary of <m>{\ast}163</m></title>
+        <p>
+            In the present number we have to define mutually exclusive relations,
+            and to give a few of their properties. Mutually exclusive relations play
+            much the same part in relation-arithmetic as mutually exclusive classes play
+            in cardinal arithmetic. <em>Prima facie</em>, there are various ways in which we
+            might define them. We might define <m>P</m> as a relation of mutually exclusive
+            relations when
+            <md>
+                QPR \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} Q \mathbin{\dot{\cap}} R = \dot{\Lambda},
+            </md>
+            or when
+            <md>
+                Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} Q \mathbin{\dot{\cap}} R = \dot{\Lambda},
+            </md>
+            or when
+            <md>
+                Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} \mathrm{D}\descf Q \cap \mathrm{D}\descf R = \Lambda
+                \mathrel{.} \convdom\descf Q \cap \convdom\descf R = \Lambda,
+            </md>
+            or in several other ways. But in fact the most useful property to choose
+            is the property that any two members of the field have mutually exclusive
+            fields, <em>i.e.</em>
+            <md>
+                Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda.
+            </md>
+        </p>
+        <p>
+            The principal applications of the subjects studied in this Part are to series,
+            and in series it is always the <em>fields</em> of the relations that are important. We
+            want, for instance, to define relations of mutually exclusive relations in such
+            a way that, if <m>P</m> is a serial relation, and every member of <m>C\descf P</m> is a serial
+            relation, then <m>\Sigma\descf P</m> is a serial relation. For this purpose it is necessary that <m>\Sigma\descf P</m>
+            should be contained in diversity, which requires that <m>F \rsemi P</m> should be contained
+            in diversity, <em>i.e.</em> that
+            <md>
+                QPR \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda.
+            </md>
+            If <m>P</m> is a serial relation, as we are supposing, this is equivalent to
+            <md>
+                Q, R \in C\descf P \mathrel{.} Q \neq P \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda.
+            </md>
+            <!-- The page prints "Q ≠ P", not "Q ≠ R", here (kept as printed). -->
+        </p>
+        <p>
+            Again we want to define relations of mutually exclusive relations in such
+            a way that, if <m>P</m> and <m>Q</m> are two such relations, and <m>P</m> and <m>Q</m> have double
+            likeness (cf. <xref ref="star-164" text="custom"><m>{\ast}164</m></xref>), then <m>\Sigma\descf P</m> is like <m>\Sigma\descf Q</m>; <em>i.e.</em> if we are given a correlator <m>S</m> of
+            <m>P</m> and <m>Q</m>, and for every <m>M</m> and <m>N</m> which <m>S</m> correlates, we are again given
+            a correlator, then <m>\Sigma\descf P</m> is to be like <m>\Sigma\descf Q</m>. That is, if <m>\lambda</m> is the class of relations
+            which correlate pairs of relations <m>M</m> and <m>N</m>, where <m>N \in C\descf Q \mathrel{.} MSN</m>, we want
+            <m>\dot{s}\descf\lambda</m> to be a correlator of <m>P</m> and <m>Q</m>. Now this requires that <m>\dot{s}\descf\lambda</m> should be
+            a one-one relation, which requires
+            <md>
+                M, M' \in C\descf P \mathrel{.} M \neq M' \mathrel{.} \supset_{M, M'} \mathrel{.} \mathrm{D}\descf M \cap \mathrm{D}\descf M' = \Lambda
+                \mathrel{.} \convdom\descf M \cap \convdom\descf M' = \Lambda.
+            </md>
+            This is secured by
+            <md>
+                M, M' \in C\descf P \mathrel{.} M \neq M' \mathrel{.} \supset_{M, M'} \mathrel{.} C\descf M \cap C\descf M' = \Lambda,
+            </md>
+            but except for special classes of relations it is not secured by
+            <md>
+                MPM' \mathrel{.} \supset_{M, M'} \mathrel{.} C\descf M \cap C\descf M' = \Lambda,
+            </md>
+            <!-- page 359 (PDF 395) -->
+            since there may be two relations <m>M</m> and <m>M'</m> which both belong to the
+            field of <m>P</m>, but of which neither has the relation <m>P</m> to the other. Again, the
+            analogy with cardinal arithmetic fails at many points unless, when <m>P</m> is
+            a relation of mutually exclusive relations, <m>C\pldescf C\descf P</m> is a class of mutually
+            exclusive classes. But this is not secured by any of the other possible
+            definitions we have been considering. There are further reasons, connected
+            with the arithmetical product of a relation of relations, for choosing as the
+            definition
+            <md>
+                Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda.
+            </md>
+        </p>
+        <p>
+            From a technical point of view, the properties of a <m>\mathrm{Cls}^2\,\mathrm{excl}</m> depend mainly
+            upon the fact that when <m>\kappa</m> is such a class,
+            <m>{\in} \upharpoonright \kappa \in \mathrm{Cls} \to 1</m>
+            (<m>{\ast}84{\cdot}14</m><!-- XREF: *84·14, Volume I, not in this book -->); in like
+            manner the properties of a <m>\mathrm{Rel}^2\,\mathrm{excl}</m> depend upon
+            <md>
+                F \upharpoonright C\descf P \in \mathrm{Cls} \to 1,
+            </md>
+            which requires our definition, and is equivalent to it
+            (<xref ref="star-163-12" text="custom"><m>{\ast}163{\cdot}12</m></xref>). We thus
+            become able to use the propositions of <m>{\ast}81</m><!-- XREF: *81, Volume I, not in this book --> on selections from many-one
+            relations, which would not otherwise be the case.
+        </p>
+        <p>
+            It should be observed that
+            <md>
+                Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda
+            </md>
+            is not equivalent to
+            <md>
+                C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl},
+            </md>
+            though it implies this. The converse implication will fail if <m>C\descf P</m> contains
+            two different relations with the same field. <em>E.g.</em> take a relation <m>P</m> whose
+            field consists of the four relations <m>S</m>, <m>\breve{S}</m>, <m>T</m>, <m>\breve{T}</m>, and suppose <m>C\descf S \cap C\descf T = \Lambda</m>.
+            Then <m>C\pldescf C\descf P = \iota\descf C\descf S \cup \iota\descf C\descf T</m>, and <m>C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl}</m>. But unless <m>S = \breve{S}</m> and
+            <m>T = \breve{T}</m> we shall not have
+            <md>
+                Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda.
+            </md>
+        </p>
+        <p>
+            The property by which we define relations of mutually exclusive relations
+            is a property which only depends on the field, so that we might equally
+            well put
+            <md>
+                (\mathrm{Cl}\descf\mathrm{Rel})\,\mathrm{excl} = \hat{\lambda}\,\{Q, R \in \lambda \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.}
+                C\descf Q \cap C\descf R = \Lambda\} \qquad \mathrm{Df}.
+            </md>
+            But for our purposes this would be less convenient than the definition of
+            <m>\mathrm{Rel}^2\,\mathrm{excl}</m>.
+        </p>
+        <p>
+            We thus put
+            <md>
+                {\ast}\mathbf{163{\cdot}01}.\quad \mathrm{Rel}^2\,\mathrm{excl} = \hat{P}\,\{Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.}
+                \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda\} \qquad \mathrm{Df}
+            </md>
+        </p>
+        <p>
+            We have
+            <md>
+                <mrow>
+                    {\ast}\mathbf{163{\cdot}11}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv : Q, R \in C\descf P \mathrel{.}
+                    \exists !\, C\descf Q \cap C\descf R \mathrel{.} \supset_{Q, R} \mathrel{.} Q = R
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{163{\cdot}12}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                    F \upharpoonright C\descf P \in \mathrm{Cls} \to 1
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{163{\cdot}17}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                    C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Any of the above might have been used to define <m>\mathrm{Rel}^2\,\mathrm{excl}</m>. The following
+            propositions are important.
+            <!-- page 360 (PDF 396) -->
+            <md>
+                {\ast}\mathbf{163{\cdot}3}.\quad \vdash : Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} S \in \mathrm{Cls} \to 1 \mathrel{.} \supset \mathrel{.}
+                S{\dagger} \rsemi Q \in \mathrm{Rel}^2\,\mathrm{excl}
+            </md>
+        </p>
+        <p>
+            This is the analogue of <m>{\ast}84{\cdot}53</m><!-- XREF: *84·53, Volume I, not in this book -->.
+            <md>
+                <mrow>
+                    {\ast}\mathbf{163{\cdot}4{\cdot}41}.\quad \vdash \mathrel{.} \dot{\Lambda}, P \downarrow P \in \mathrm{Rel}^2\,\mathrm{excl}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{163{\cdot}441}.\quad \vdash : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                    C\descf\Sigma\descf P \cap C\descf\Sigma\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} P \sumrelup Q \in \mathrm{Rel}^2\,\mathrm{excl}
+                </mrow>
+                <mrow>
+                    {\ast}\mathbf{163{\cdot}451}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                    C\descf\Sigma\descf P \cap C\descf R = \Lambda \mathrel{.} \supset \mathrel{.} P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl}
+                </mrow>
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *163·01 -->
     <p>
-        Not yet transcribed (printed pages 358-364).
+        <md xml:id="star-163-01">
+            {\ast}\mathbf{163{\cdot}01}.\quad \mathrm{Rel}^2\,\mathrm{excl} = \hat{P}\,\{Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.}
+            \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *163·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-1">
+                {\ast}\mathbf{163{\cdot}1}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv : Q, R \in C\descf P \mathrel{.}
+                Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda
+            </mrow>
+            <mrow>
+                \qquad\qquad [({\ast}163{\cdot}01)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *163·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-11">
+                {\ast}\mathbf{163{\cdot}11}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv : Q, R \in C\descf P \mathrel{.}
+                \exists !\, C\descf Q \cap C\descf R \mathrel{.} \supset_{Q, R} \mathrel{.} Q = R
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}1 \mathrel{.} \mathrm{Transp}]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *163·12 -->
+    <p>
+        <md xml:id="star-163-12">
+            {\ast}\mathbf{163{\cdot}12}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+            F \upharpoonright C\descf P \in \mathrm{Cls} \to 1 \qquad [{\ast}163{\cdot}1 \mathrel{.} {\ast}74{\cdot}632]
+        </md>
+        <!-- XREF: *74·632, Volume I, not in this book -->
+    </p>
+    <p>
+        For many purposes, this proposition gives the most useful equivalent of
+        <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>.
+    </p>
+    <p>
+        Instead of the above proof, we may use <m>{\ast}74{\cdot}62</m><!-- XREF: *74·62, Volume I, not in this book -->, which gives us the result
+        in virtue of <m>{\ast}33{\cdot}5</m><!-- XREF: *33·5, Volume I, not in this book -->.
+    </p>
+    <!-- Original: *163·13 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-13">
+                {\ast}\mathbf{163{\cdot}13}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                \qquad\qquad Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} \mathrm{D}\descf Q \cap \mathrm{D}\descf R = \Lambda
+                \mathrel{.} \convdom\descf Q \cap \convdom\descf R = \Lambda
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}24{\cdot}402 \mathrel{.} {\ast}163{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *24·402, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·14 -->
+    <p>
+        <md xml:id="star-163-14">
+            {\ast}\mathbf{163{\cdot}14}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            C \upharpoonright C\descf P \in 1 \to 1 \qquad [{\ast}163{\cdot}12 \mathrel{.} {\ast}74{\cdot}32 \mathrel{.} {\ast}33{\cdot}5]
+        </md>
+        <!-- XREF: *74·32, *33·5, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·15 -->
+    <p>
+        <md xml:id="star-163-15">
+            {\ast}\mathbf{163{\cdot}15}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \mathrm{D} \upharpoonright C\descf P, \convdom \upharpoonright C\descf P \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}74{\cdot}63 \mathrel{.} {\ast}163{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                ({\in} \mid \mathrm{D}) \upharpoonright C\descf P \in \mathrm{Cls} \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}74{\cdot}32] &amp; \qquad\qquad \supset \mathrel{.} \overrightarrow{{\in} \mid \mathrm{D}} \upharpoonright C\descf P \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}27] &amp; \qquad\qquad \supset \mathrel{.} \mathrm{D} \upharpoonright C\descf P \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \convdom \upharpoonright C\descf P \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *74·63, *74·32, *72·27 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·16 -->
+    <p>
+        <md xml:id="star-163-16">
+            {\ast}\mathbf{163{\cdot}16}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl} \qquad [{\ast}84{\cdot}51 \mathrel{.} {\ast}33{\cdot}5 \mathrel{.} {\ast}163{\cdot}12]
+        </md>
+        <!-- XREF: *84·51, *33·5, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·17 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-17">
+                {\ast}\mathbf{163{\cdot}17}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl}
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}12 \mathrel{.} {\ast}84{\cdot}522 \mathrel{.} {\ast}33{\cdot}5]
+            </mrow>
+        </md>
+        <!-- XREF: *84·522, *33·5, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·2 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-2">
+                {\ast}\mathbf{163{\cdot}2}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D} \upharpoonright F_{\Delta}\descf C\descf P \in 1 \to 1 \mathrel{.} F_{\Delta}\descf C\descf P \subset 1 \to 1
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}81{\cdot}21{\cdot}1 \mathrel{.} {\ast}163{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: *81·21·1, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·21 -->
+    <p>
+        <md xml:id="star-163-21">
+            {\ast}\mathbf{163{\cdot}21}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \mathrm{D}\pldescf F_{\Delta}\descf C\descf P = \mathrm{Prod}\descf C\pldescf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}85{\cdot}1 \frac{F, C\descf P}{Q, \lambda} \mathrel{.} {\ast}163{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\pldescf F_{\Delta}\descf C\descf P = \mathrm{D}\pldescf {\in}_{\Delta}\descf \overrightarrow{F}\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}115{\cdot}1 \mathrel{.} {\ast}33{\cdot}5] &amp; \qquad\qquad\qquad\qquad = \mathrm{Prod}\descf C\pldescf C\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-115, *115·1 -->
+        <!-- XREF: *85·1, *33·5 (Volume I, not in this book) -->
+    </p>
+    <!-- page 361 (PDF 397) -->
+    <p>
+        This proposition is important in connection with the multiplication of
+        relations, for we shall define as the product of a relation <m>P</m> (whose field
+        consists of relations) a relation whose field is <m>\mathrm{D}\pldescf F_{\Delta}\descf C\descf P</m>. Thus by the above
+        proposition, whenever <m>P</m> is a <m>\mathrm{Rel}^2\,\mathrm{excl}</m>, the field of its product is the product
+        (in the cardinal sense) of the fields of its field, just as the field of its sum is
+        (by <m>{\ast}162{\cdot}22</m><!-- XREF: star-162, *162·22 -->) the sum of the fields of its field.
+    </p>
+    <!-- Original: *163·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-22">
+                {\ast}\mathbf{163{\cdot}22}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\Lambda} \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad \overrightarrow{B}\descf\Sigma\descf P = B\pldescf\overrightarrow{B}\descf P \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf\Sigma\descf P = B\pldescf\mathrm{Cnv}\pldescf\overrightarrow{B}\descf\breve{P}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}23{\cdot}213 \mathrel{.} {\ast}93{\cdot}103 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{B}\descf\Sigma\descf P = F\pldescf C\descf P - s\descf C\pldescf\convdom\descf P - s\descf\convdom\pldescf\overrightarrow{B}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}56] &amp; \qquad\qquad\qquad\qquad = F\pldescf C\descf P - F\pldescf\convdom\descf P - s\descf\convdom\pldescf\overrightarrow{B}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}381 \mathrel{.} {\ast}37{\cdot}421 \mathrel{.} {\ast}163{\cdot}12] &amp; \qquad\qquad\qquad\qquad = F\pldescf(C\descf P - \convdom\descf P) - s\descf\convdom\pldescf\overrightarrow{B}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}56 \mathrel{.} {\ast}93{\cdot}103] &amp; \qquad\qquad\qquad\qquad = s\descf C\pldescf\overrightarrow{B}\descf P - s\descf\convdom\pldescf\overrightarrow{B}\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}11 \mathrel{.} \supset \vdash \mathrel{::} \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} Q \in \overrightarrow{B}\descf P \mathrel{.} x \in C\descf Q \mathrel{.} \supset :
+                R \in \overrightarrow{B}\descf P \mathrel{.} x \in \convdom\descf R \mathrel{.} \supset \mathrel{.} R = Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} x \in \convdom\descf Q :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}4] &amp; \qquad\qquad\qquad\qquad \supset : x \in s\descf\convdom\pldescf\overrightarrow{B}\descf P \mathrel{.} \supset \mathrel{.} x \in \convdom\descf Q :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}13] &amp; \qquad\qquad\qquad\qquad \supset : x \in s\descf\convdom\pldescf\overrightarrow{B}\descf P \mathrel{.} \equiv \mathrel{.} x \in \convdom\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}5{\cdot}32 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q \in \overrightarrow{B}\descf P \mathrel{.} x \in C\descf Q \mathrel{.}
+                x \mathrel{\sim\in} s\descf\convdom\pldescf\overrightarrow{B}\descf P \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad Q \in \overrightarrow{B}\descf P \mathrel{.} x \in C\descf Q \mathrel{.} x \mathrel{\sim\in} \convdom\descf Q :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}281 \mathrel{.} {\ast}40{\cdot}4 \mathrel{.} {\ast}93{\cdot}103] &amp; \supset : x \in s\descf C\pldescf\overrightarrow{B}\descf P - s\descf\convdom\pldescf\overrightarrow{B}\descf P \mathrel{.} \equiv \mathrel{.}
+                (\exists Q) \mathrel{.} Q \in \overrightarrow{B}\descf P \mathrel{.} xBQ \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} x \in B\pldescf\overrightarrow{B}\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{B}\descf\Sigma\descf P = B\pldescf\overrightarrow{B}\descf P \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}162{\cdot}2 \mathrel{.} {\ast}33{\cdot}22 \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{B}\descf\mathrm{Cnv}\descf\Sigma\descf P = B\pldescf\overrightarrow{B}\descf\mathrm{Cnv} \rsemi \breve{P}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}6{\cdot}5] &amp; \qquad\qquad\qquad\qquad = B\pldescf\mathrm{Cnv}\pldescf\overrightarrow{B}\descf\breve{P} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·23·213 -->
+        <!-- XREF: star-162, *162·2 -->
+        <!-- XREF: star-151, *151·6·5 -->
+        <!-- XREF: *93·103, *40·56, *71·381, *37·421, *13·12, *40·4, *40·13, *5·32, *10·281, *37·1, *33·22 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·3 -->
+    <p>
+        <md xml:id="star-163-3">
+            {\ast}\mathbf{163{\cdot}3}.\quad \vdash : Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} S \in \mathrm{Cls} \to 1 \mathrel{.} \supset \mathrel{.}
+            S{\dagger} \rsemi Q \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}421 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M, N \in C\descf Q \mathrel{.}
+                \exists !\, S\pldescf C\descf M \cap S\pldescf C\descf N \mathrel{.} \supset \mathrel{.} \exists !\, C\descf M \cap C\descf N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} M = N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} S{\dagger}M = S{\dagger}N \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}150{\cdot}202 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad M, N \in C\descf Q \mathrel{.} \exists !\, C\descf(S{\dagger}M) \cap C\descf(S{\dagger}N) \mathrel{.} \supset \mathrel{.} S{\dagger}M = S{\dagger}N \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}163{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·202 -->
+        <!-- XREF: *72·421, *30·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·31 -->
+    <p>
+        <md xml:id="star-163-31">
+            {\ast}\mathbf{163{\cdot}31}.\quad \vdash :\mathrel{.} C\descf P = C\descf Q \mathrel{.} \supset : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+            Q \in \mathrm{Rel}^2\,\mathrm{excl} \qquad [{\ast}163{\cdot}1 \mathrel{.} {\ast}13{\cdot}12]
+        </md>
+        <!-- XREF: *13·12, Volume I, not in this book -->
+    </p>
+    <!-- page 362 (PDF 398) -->
+    <!-- Original: *163·311 -->
+    <p>
+        <md xml:id="star-163-311">
+            {\ast}\mathbf{163{\cdot}311}.\quad \vdash :\mathrel{.} C\descf Q = \mathrm{Cnv}\pldescf C\descf P \mathrel{.} \supset : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+            Q \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}513 \mathrel{.} \supset \vdash \mathrel{::} \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} M, N \in C\descf P \mathrel{.} \equiv \mathrel{.}
+                \breve{M}, \breve{N} \in C\descf Q :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}31{\cdot}32] &amp; \qquad \supset :\mathrel{.} M, N \in C\descf P \mathrel{.} M \neq N \mathrel{.} \equiv \mathrel{.}
+                \breve{M}, \breve{N} \in C\descf Q \mathrel{.} \breve{M} \neq \breve{N} :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}22] &amp; \qquad \supset :\mathrel{.} M, N \in C\descf P \mathrel{.} M \neq N \mathrel{.} \supset \mathrel{.}
+                C\descf M \cap C\descf N = \Lambda : \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \breve{M}, \breve{N} \in C\descf Q \mathrel{.} \breve{M} \neq \breve{N} \mathrel{.} \supset \mathrel{.}
+                C\descf\breve{M} \cap C\descf\breve{N} = \Lambda :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}11{\cdot}33 \mathrel{.} {\ast}163{\cdot}1] &amp; \qquad \supset :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \breve{M}, \breve{N} \in C\descf Q \mathrel{.} \breve{M} \neq \breve{N} \mathrel{.} \supset_{M, N} \mathrel{.}
+                C\descf\breve{M} \cap C\descf\breve{N} = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}31{\cdot}51] &amp; \qquad\qquad \equiv : M, N \in C\descf Q \mathrel{.} M \neq N \mathrel{.} \supset_{M, N} \mathrel{.}
+                C\descf M \cap C\descf N = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}1] &amp; \qquad\qquad \equiv : Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{::} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *72·513, *31·32, *33·22, *11·33, *31·51 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-32">
+                {\ast}\mathbf{163{\cdot}32}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} \breve{P} \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                \mathrm{Cnv} \rsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad \mathrm{Cnv} \rsemi \breve{P} \in \mathrm{Rel}^2\,\mathrm{excl}
+                \qquad [{\ast}163{\cdot}31{\cdot}311 \mathrel{.} {\ast}33{\cdot}22 \mathrel{.} {\ast}150{\cdot}22{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22·12 -->
+        <!-- XREF: *33·22, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·33 -->
+    <p>
+        <md xml:id="star-163-33">
+            {\ast}\mathbf{163{\cdot}33}.\quad \vdash : P \sumrelup Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+            Q \sumrelup P \in \mathrm{Rel}^2\,\mathrm{excl} \qquad [{\ast}163{\cdot}31 \mathrel{.} {\ast}160{\cdot}14]
+        </md>
+        <!-- XREF: star-160, *160·14 -->
+    </p>
+    <!-- Original: *163·331 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-331">
+                {\ast}\mathbf{163{\cdot}331}.\quad \vdash : P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                R \addterml P \in \mathrm{Rel}^2\,\mathrm{excl}
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}31 \mathrel{.} {\ast}161{\cdot}14{\cdot}2{\cdot}201]
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·14·2·201 -->
+    </p>
+    <!-- Original: *163·4 -->
+    <p>
+        <md xml:id="star-163-4">
+            {\ast}\mathbf{163{\cdot}4}.\quad \vdash \mathrel{.} \dot{\Lambda} \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} {\ast}24{\cdot}105 \mathrel{.} \supset \vdash \mathrel{.} (Q) \mathrel{.} Q \mathrel{\sim\in} C\descf\dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}11{\cdot}57] &amp; \qquad \supset \vdash \mathrel{.} (Q, R) \mathrel{.} Q, R \mathrel{\sim\in} C\descf\dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}11{\cdot}63] &amp; \qquad \supset \vdash : Q, R \in C\descf\dot{\Lambda} \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.}
+                C\descf Q \cap C\descf R = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The first ⊢ of this proof has a speck above it on the page. -->
+        <!-- XREF: *33·241, *24·105, *11·57, *11·63 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·41 -->
+    <p>
+        <md xml:id="star-163-41">
+            {\ast}\mathbf{163{\cdot}41}.\quad \vdash \mathrel{.} P \downarrow P \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}54{\cdot}25 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.} C\descf(P \downarrow P) \in 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}52{\cdot}41 \mathrel{.} \mathrm{Transp}] &amp; \qquad \supset \vdash \mathrel{.} {\sim}(\exists Q, R) \mathrel{.} Q, R \in C\descf(P \downarrow P) \mathrel{.} Q \neq R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}11{\cdot}63] &amp; \qquad \supset \vdash : Q, R \in C\descf(P \downarrow P) \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.}
+                C\descf Q \cap C\descf R = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *54·25, *55·15, *52·41, *11·63 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·42 -->
+    <p>
+        <md xml:id="star-163-42">
+            {\ast}\mathbf{163{\cdot}42}.\quad \vdash :\mathrel{.} P \downarrow Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv : P = Q \mathrel{.} \vee \mathrel{.}
+            C\descf P \cap C\descf Q = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} P \downarrow Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv : M, N \in \iota\descf P \cup \iota\descf Q \mathrel{.}
+                M \neq N \mathrel{.} \supset_{M, N} \mathrel{.} C\descf M \cap C\descf N = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}54{\cdot}441] &amp; \qquad\qquad \equiv : P = Q \mathrel{.} \vee \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.}
+                C\descf Q \cap C\descf P = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}51] &amp; \qquad\qquad \equiv : P = Q \mathrel{.} \vee \mathrel{.} C\descf P \cap C\descf Q = \Lambda :\mathrel{.}
+                \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·15, *54·441, *22·51 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition is used in <m>{\ast}251{\cdot}22</m><!-- XREF: *251·22, Volume III, not in this book -->.
+    </p>
+    <!-- page 363 (PDF 399) -->
+    <!-- Original: *163·43 -->
+    <p>
+        <md xml:id="star-163-43">
+            {\ast}\mathbf{163{\cdot}43}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} Q \mathrel{\dot{\subset}} P \mathrel{.} \supset \mathrel{.}
+            Q \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}265 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M, N \in C\descf Q \mathrel{.} \supset \mathrel{.}
+                M, N \in C\descf P :
+            </mrow>
+            <mrow>
+                [\mathrm{Fact}] &amp; \qquad \supset : M, N \in C\descf Q \mathrel{.} M \neq N \mathrel{.} \supset \mathrel{.} M, N \in C\descf P \mathrel{.} M \neq N :
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}1 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} C\descf M \cap C\descf N = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·265, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·431 -->
+    <p>
+        <md xml:id="star-163-431">
+            {\ast}\mathbf{163{\cdot}431}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \mathrm{Rl}\descf P \subset \mathrm{Rel}^2\,\mathrm{excl} \qquad [{\ast}163{\cdot}43]
+        </md>
+    </p>
+    <!-- Original: *163·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-44">
+                {\ast}\mathbf{163{\cdot}44}.\quad \vdash : P \sumrelup Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} s\descf C\pldescf C\descf P \cap s\descf C\pldescf(C\descf Q - C\descf P) = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}12 \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \supset \vdash : P \sumrelup Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                F \upharpoonright (C\descf P \cup C\descf Q) \in \mathrm{Cls} \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}74{\cdot}821] &amp; \qquad \equiv \mathrel{.} F \upharpoonright C\descf P, F \upharpoonright C\descf Q \in \mathrm{Cls} \to 1 \mathrel{.}
+                F\pldescf C\descf P \cap F\pldescf(C\descf Q - C\descf P) = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}12 \mathrel{.} {\ast}40{\cdot}56] &amp; \equiv \mathrel{.} P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                s\descf C\pldescf C\descf P \cap s\descf C\pldescf(C\descf Q - C\descf P) = \Lambda : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck above the dot after "Cls → 1" in the first line of the proof; read as a single dot. -->
+        <!-- XREF: star-160, *160·14 -->
+        <!-- XREF: *74·821, *40·56 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·441 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-441">
+                {\ast}\mathbf{163{\cdot}441}.\quad \vdash : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                C\descf\Sigma\descf P \cap C\descf\Sigma\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} P \sumrelup Q \in \mathrm{Rel}^2\,\mathrm{excl}
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}44 \mathrel{.} {\ast}162{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·22 -->
+    </p>
+    <p>
+        The above proposition is used in <m>{\ast}173{\cdot}26</m><!-- XREF: star-173, *173·26 -->.
+    </p>
+    <!-- Original: *163·442 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-442">
+                {\ast}\mathbf{163{\cdot}442}.\quad \vdash :\mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad P \sumrelup Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                C\descf\Sigma\descf P \cap C\descf\Sigma\descf Q = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}24{\cdot}313 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf Q - C\descf P = C\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}163{\cdot}44 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·22 -->
+        <!-- XREF: *24·313, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·45 -->
+    <p>
+        <md xml:id="star-163-45">
+            {\ast}\mathbf{163{\cdot}45}.\quad \vdash : P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+            s\descf C\pldescf(C\descf P - \iota\descf R) \cap C\descf R = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}14 \mathrel{.} {\ast}163{\cdot}12 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \dot{\exists} !\, P \mathrel{.} \supset : P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                F \upharpoonright (C\descf P \cup \iota\descf R) \in \mathrm{Cls} \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}74{\cdot}821 \mathrel{.} {\ast}53{\cdot}301 \mathrel{.} {\ast}33{\cdot}5] &amp;
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \equiv \mathrel{.} F \upharpoonright C\descf P, F \upharpoonright \iota\descf R \in \mathrm{Cls} \to 1 \mathrel{.}
+                F\pldescf(C\descf P - \iota\descf R) \cap C\descf R = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}101 \mathrel{.} {\ast}71{\cdot}171] &amp; \qquad\qquad \equiv \mathrel{.} F \upharpoonright C\descf P \in \mathrm{Cls} \to 1 \mathrel{.}
+                F\pldescf(C\descf P - \iota\descf R) \cap C\descf R = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}12 \mathrel{.} {\ast}40{\cdot}56] &amp; \qquad\qquad \equiv : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                s\descf C\pldescf(C\descf P - \iota\descf R) \cap C\descf R = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} {\ast}163{\cdot}4 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.}
+                P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} {\ast}40{\cdot}21 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.}
+                s\descf C\pldescf(C\descf P - \iota\descf R) \cap C\descf R = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \mathrm{Comp} \mathrel{.} {\ast}5{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} P = \dot{\Lambda} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                s\descf C\pldescf(C\descf P - \iota\descf R) \cap C\descf R = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·14 -->
+        <!-- XREF: star-161, *161·2 -->
+        <!-- XREF: *74·821, *53·301, *33·5, *35·101, *71·171, *40·56, *33·241, *37·29, *40·21, *5·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *163·451 -->
+    <!-- The point in the number is not visible on the page ("*163 451"); read as *163·451. -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-451">
+                {\ast}\mathbf{163{\cdot}451}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                C\descf\Sigma\descf P \cap C\descf R = \Lambda \mathrel{.} \supset \mathrel{.} P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl}
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}45 \mathrel{.} {\ast}162{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·22 -->
+    </p>
+    <p>
+        The above proposition is used in <m>{\ast}173{\cdot}25</m><!-- XREF: star-173, *173·25 -->.
+    </p>
+    <!-- page 364 (PDF 400) -->
+    <!-- Original: *163·452 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-452">
+                {\ast}\mathbf{163{\cdot}452}.\quad \vdash :\mathrel{.} R \mathrel{\sim\in} C\descf P \mathrel{.} \supset : P \addtermr R \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} C\descf\Sigma\descf P \cap C\descf R = \Lambda
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}51{\cdot}222 \mathrel{.} {\ast}163{\cdot}45 \mathrel{.} {\ast}162{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·22 -->
+        <!-- XREF: *51·222, Volume I, not in this book -->
+    </p>
+    <!-- Original: *163·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-46">
+                {\ast}\mathbf{163{\cdot}46}.\quad \vdash : R \addterml P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                s\descf C\pldescf(C\descf P - \iota\descf R) \cap C\descf R = \Lambda
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}45{\cdot}331]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *163·461 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-461">
+                {\ast}\mathbf{163{\cdot}461}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                C\descf\Sigma\descf P \cap C\descf R = \Lambda \mathrel{.} \supset \mathrel{.} R \addterml P \in \mathrm{Rel}^2\,\mathrm{excl}
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}451{\cdot}331]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *163·462 -->
+    <p>
+        <md>
+            <mrow xml:id="star-163-462">
+                {\ast}\mathbf{163{\cdot}462}.\quad \vdash :\mathrel{.} R \mathrel{\sim\in} C\descf P \mathrel{.} \supset : R \addterml P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \equiv \mathrel{.}
+                P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} C\descf\Sigma\descf P \cap C\descf R = \Lambda
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}163{\cdot}452{\cdot}331]
+            </mrow>
+        </md>
     </p>
 </chapter>
