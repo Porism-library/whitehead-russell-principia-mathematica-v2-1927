@@ -1630,12 +1630,13 @@
                 [{\ast}161{\cdot}11] &amp; \equiv : Q \, \{P_{\varsigma} \plusrarr (P \plusrarr x)\} \, R \tag{1}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}213{\cdot}3 \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} (P \plusrarr x)_{\varsigma} = \dot{\Lambda} \mathrel{.} P_{\varsigma} \plusrarr (P \plusrarr x) = \dot{\Lambda} \tag{2}
+                &amp; \vdash \mathrel{.} {\ast}213{\cdot}3 \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} (P \plusrarr x)_{\varsigma} = \dot{\Lambda} \mathrel{.} P_{\varsigma} \plusrarr (P \plusrarr \alpha) = \dot{\Lambda} \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
+        <!-- Misprint kept as printed: the last term of (2) is printed "(P +→ α)", for (P +→ x). -->
         <!-- XREF: star-211, *211·83, *211·1 -->
         <!-- XREF: star-161, *161·11, *161·2 -->
         <!-- XREF: *36·4, Volume I, not in this book -->
