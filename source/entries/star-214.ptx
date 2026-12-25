@@ -697,8 +697,9 @@
             <mrow>
                 [{\ast}206{\cdot}17] &amp; \qquad \supset : x \mathrel{\mathrm{seq}\,(P \mathbin{\dot{\cap}} J)} \alpha \tag{3}
             </mrow>
+            <!-- Misprint kept as printed: the page prints no arrow over the last "seq" in (4), though the sense calls for one. -->
             <mrow>
-                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \tag{4}
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{seq}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \tag{4}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}214{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
