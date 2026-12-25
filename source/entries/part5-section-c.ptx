@@ -1,7 +1,256 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part5-section-c" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section C: On convergence, and the limits of functions</title>
-    <p>
-        Not yet transcribed (printed pages 687-691).
-    </p>
+    <!-- page 687 (PDF 723) -->
+    <!-- The heading is printed in capitals on two lines: "SECTION C" and -->
+    <!-- "ON CONVERGENCE, AND THE LIMITS OF FUNCTIONS". -->
+    <!-- Signs, as in star-230 to star-234: R Q-bar-cn alpha is R\overline{Q}_{\mathrm{cn}}\alpha, the relation -->
+    <!-- Q_cn is \mathrel{Q_{\mathrm{cn}}}; the limiting section P R-bar-sc Q is P\overline{R}_{\mathrm{sc}}Q, the -->
+    <!-- ultimate oscillation P\overline{R}_{\mathrm{os}}Q; an arrow printed over a letter with a suffix stands -->
+    <!-- over the letter (\overleftarrow{Q}_{\ast}).  The field-limiting sign, with a barb at the top and at -->
+    <!-- the foot (P ⥏ D‘R on page 687, Q ⥏ α on page 690), is \fieldlim; the reversed D is \convdom; -->
+    <!-- the inverted commas are \descf, \pldescf and \tpldescf; R;Q is R \rsemi Q. -->
+
+    <paragraphs xml:id="part5-section-c-summary">
+        <title>Summary of Section C</title>
+        <p>
+            The purpose of this section is to express in a general form the definitions
+            of convergence, the limits of functions, the continuity of functions, and
+            kindred notions, and to give such elementary consequences of these definitions
+            as may seem illustrative.
+        </p>
+        <p>
+            In the definitions usually given in treatises on analysis, it is assumed that
+            both the arguments and the values of the function are numbers of some kind,
+            generally real numbers, and limits are taken with respect to the order of
+            magnitude. There is, however, nothing essential in the definitions to demand
+            so narrow a hypothesis. What is essential is that the arguments should be
+            given as belonging to a series, and that the values should also be given as
+            belonging to a series, which need not be the same series as that to which the
+            arguments belong. In what follows, therefore, we assume that all the possible
+            arguments to our function, or at any rate all the arguments which we
+            consider, belong to the field of a certain relation <m>Q</m>, which, in cases where our
+            definitions are useful, will be a serial relation; we assume similarly that the
+            values of our function, at least for arguments belonging to <m>C\descf Q</m>, belong to the
+            field of a relation <m>P</m>, which, in all important cases, will be a serial relation.
+            The function itself we represent by the relation of the value to the argument;
+            that is, the relation of <m>f(x)</m> to <m>x</m> is to be <m>R</m>, so that, if the function is one-valued,
+            <m>f(x) = R\descf x</m>. (If the function is not one-valued, <m>f(x)</m> is any member
+            of <m>\overrightarrow{R}\descf x</m>.) Thus we may speak of <m>R</m> as the function, <m>Q</m> as the argument-series,
+            and <m>P</m> as the value-series.
+        </p>
+        <p>
+            To take an illustration: Suppose we are given a set of real numbers
+            <m>x_1, x_2, \ldots x_\nu, \ldots</m>, where <m>\nu</m> may be any finite integer. Here <m>x_\nu</m> is a function
+            of <m>\nu</m>; the argument-series is that of the finite integers in order of magnitude,
+            the value-series is that of the real numbers (or any part of this series which
+            contains all the values <m>x_1, x_2, \ldots x_\nu, \ldots</m>). The function <m>R</m> is the relation of
+            <m>x_\nu</m> to <m>\nu</m>, so that <m>x_\nu = R\descf\nu</m>. In this case, calling the argument-series <m>Q</m> and
+            the value-series <m>P</m> (as will be done throughout this section), we have
+            <m>\convdom\descf R = C\descf Q =</m> the finite integers, <m>R\pldescf C\descf Q = \mathrm{D}\descf R =</m> the <em>class</em> <m>x_1, x_2, \ldots x_\nu, \ldots</m>,
+            and <m>R \rsemi Q =</m> the <em>series</em> <m>x_1, x_2, \ldots x_\nu, \ldots</m>. The series which arranges <m>x_1, x_2, \ldots
+            x_\nu, \ldots</m> in the order of their own magnitudes, instead of the order of magnitude
+            of their suffixes, is <m>P \fieldlim \mathrm{D}\descf R</m> or <m>P \fieldlim R\pldescf C\descf Q</m>. This will not be equal to <m>R \rsemi Q</m>
+            unless the function is one which continually increases, <em>i.e.</em> one for which
+            <m>\mu \lt \nu \mathrel{.} \supset \mathrel{.} x_\mu \lt x_\nu</m>.
+        </p>
+        <!-- page 688 (PDF 724) -->
+        <p>
+            In general, the propositions of the present section are only important
+            when <m>P</m> and <m>Q</m> are series. If our assertions are not to be trivial, we must
+            have <m>\exists !\, C\descf Q \cap \convdom\descf R</m> and <m>\exists !\, C\descf P \cap R\pldescf C\descf Q</m>, <em>i.e.</em> there must be arguments in
+            <m>C\descf Q</m> which lead to values in <m>C\descf P</m>. It will also generally happen that the
+            function is one-valued, <em>i.e.</em> that <m>R \in 1 \rightarrow \mathrm{Cls}</m>. But the above conditions,
+            though necessary to the <em>importance</em> of our propositions, are in general much
+            narrower than the hypotheses that are necessary for the <em>truth</em> of our
+            propositions.
+        </p>
+        <p>
+            The present section is wholly self-contained, that is to say, its propositions
+            are not referred to in the sequel. We have, in this section, carried the
+            subject as far as seemed suitable for the present work; its further development
+            belongs to treatises on analysis.
+        </p>
+        <p>
+            We begin (<xref ref="star-230" text="custom"><m>{\ast}230</m></xref>) with a general conception which is involved in the
+            notion of convergency. We shall say that the values of a function converge
+            (or, simply, that the function itself converges) into the class <m>\alpha</m>, if for late
+            enough arguments the values always belong to the class <m>\alpha</m>, <em>i.e.</em> if there is a
+            term <m>y</m> such that, if <m>y \mathrel{Q_{\ast}} z</m>, <m>R\descf z \in \alpha</m>, or, to avoid assuming that <m>R</m> is one-valued,
+            <m>\overrightarrow{R}\descf z \subset \alpha</m>. Thus the values of the function converge into the class <m>\alpha</m> if:
+            <!-- Only a raised dot is visible after "if" (the upper dot of a colon?); read as a colon. -->
+            <md>
+                (\exists y) \mathrel{.} y \in C\descf Q \cap \convdom\descf R \mathrel{.} R\pldescf\overleftarrow{Q}_{\ast}\descf y \subset \alpha.
+            </md>
+            If a term <m>y</m> is one such that, from <m>y</m> onward, all values belong to <m>\alpha</m>, we write
+            <m>y \in R\overline{Q}_{\mathrm{cn}}\alpha</m> (where <q>cn</q> stands for <q>convergent</q>), <em>i.e.</em> we put
+            <md>
+                R\overline{Q}_{\mathrm{cn}}\alpha = \hat{y}\,\{y \in C\descf Q \cap \convdom\descf R \mathrel{.} R\pldescf\overleftarrow{Q}_{\ast}\descf y \subset \alpha\} \quad \mathrm{Df.}
+            </md>
+            When there is such a <m>y</m>, <em>i.e.</em> when the function converges into the class <m>\alpha</m>, we
+            write <q><m>R \mathrel{Q_{\mathrm{cn}}} \alpha</m>,</q> <em>i.e.</em> we put
+            <!-- A speck stands before "we" at the end of the line ("α, ,we"); not transcribed. -->
+            <md>
+                Q_{\mathrm{cn}} = \hat{R}\hat{\alpha}\,(\exists !\, R\overline{Q}_{\mathrm{cn}}\alpha) \quad \mathrm{Df.}
+            </md>
+            <q><m>R \mathrel{Q_{\mathrm{cn}}} \alpha</m></q> may be read <q><m>R</m> is <m>Q</m>-convergent into <m>\alpha</m>.</q> This means that for
+            arguments sufficiently late in the <m>Q</m>-series, the value of the function is always
+            a member of <m>\alpha</m>. Thus <em>e.g.</em> if <m>R\descf x = 1/x</m>, and <m>\alpha = \hat{y}\,(y \lt 1)</m>, <m>R \mathrel{Q_{\mathrm{cn}}} \alpha</m>, and if
+            <m>z \gt 1</m>, <m>z \in R\overline{Q}_{\mathrm{cn}}\alpha</m>.
+        </p>
+        <p>
+            We next consider (<xref ref="star-231" text="custom"><m>{\ast}231</m></xref>) <em>limiting sections</em> and <em>ultimate oscillations</em> of
+            functions. For this purpose, we proceed as follows. If <m>R \mathrel{Q_{\mathrm{cn}}} \alpha</m>, then <m>P_{\ast}\pldescf\alpha</m>
+            <!-- A speck stands after "functions." on the page; not transcribed. -->
+            is a section of the <m>P</m>-series such that, for sufficiently late arguments, the
+            values of the function must belong to <m>P_{\ast}\pldescf\alpha</m>. Hence if we take all possible
+            values of <m>\alpha</m> for which <m>R \mathrel{Q_{\mathrm{cn}}} \alpha</m>, and take the logical product of all the resulting
+            sections <m>P_{\ast}\pldescf\alpha</m>, we get a section containing all the <q>ultimate</q> values of the
+            function; moreover this is obviously the smallest section which has this
+            property, because, if we take any section <m>\beta</m> which contains all the <q>ultimate</q>
+            values, we have <m>R \mathrel{Q_{\mathrm{cn}}} \beta</m>, and <m>P_{\ast}\pldescf\beta = \beta</m>, and therefore the logical product in
+            question is contained in <m>\beta</m>. The logical product in question is
+            <md>
+                p\descf P_{\ast}\tpldescf\overleftarrow{Q}_{\mathrm{cn}}\descf R.
+            </md>
+            <!-- page 689 (PDF 725) -->
+            In order to avoid trivial exceptions which arise when <m>C\descf Q \cap \convdom\descf R = \Lambda</m>, we
+            define the <q>limiting section</q> as
+            <md>
+                p\descf P_{\ast}\tpldescf\overleftarrow{Q}_{\mathrm{cn}}\descf R \cap C\descf P.
+            </md>
+            This <q>limiting section</q> we denote by <m>P\overline{R}_{\mathrm{sc}}Q</m>, where the letters <q>sc</q> stand
+            for <q>section.</q> Thus we put
+            <md>
+                P\overline{R}_{\mathrm{sc}}Q = p\descf P_{\ast}\tpldescf\overleftarrow{Q}_{\mathrm{cn}}\descf R \cap C\descf P \quad \mathrm{Df.}
+            </md>
+        </p>
+        <p>
+            <m>P\overline{R}_{\mathrm{sc}}Q</m> is the class of those members <m>x</m> of the series <m>P</m> which are such
+            that, given any argument however late, there are still arguments as late
+            or later for which the value of the function is not less than <m>x</m>. In like
+            manner, <m>\breve{P}\overline{R}_{\mathrm{sc}}Q</m>, which we will call the <q>limiting upper section,</q> consists of
+            those members <m>x</m> of the series <m>P</m> which are such that, given any argument
+            however late, there are still arguments as late or later for which the value of
+            the function is not greater than <m>x</m>. Thus the product of <m>P\overline{R}_{\mathrm{sc}}Q</m> and <m>\breve{P}\overline{R}_{\mathrm{sc}}Q</m>
+            is the smallest stretch which contains all the <q>ultimate</q> values of the
+            function, <em>i.e.</em> it is the stretch consisting of those terms <m>x</m> which are such that,
+            however late an argument we take, there are arguments as late or later for
+            which the value of the function is not greater than <m>x</m>, and also arguments
+            for which it is not less than <m>x</m>. Thus the product of <m>P\overline{R}_{\mathrm{sc}}Q</m> and <m>\breve{P}\overline{R}_{\mathrm{sc}}Q</m>
+            represents what we may call the <q>ultimate oscillation</q> of the function. We
+            shall denote it by <m>P\overline{R}_{\mathrm{os}}Q</m>, putting
+            <!-- Specks before "the smallest stretch" and after "however" in this paragraph; not transcribed. -->
+            <md>
+                P\overline{R}_{\mathrm{os}}Q = P\overline{R}_{\mathrm{sc}}Q \cap \breve{P}\overline{R}_{\mathrm{sc}}Q \quad \mathrm{Df.}
+            </md>
+            We may express <m>P\overline{R}_{\mathrm{sc}}Q</m> in a form not involving <m>Q_{\mathrm{cn}}</m>, namely (<xref ref="star-231-12" text="custom"><m>{\ast}231{\cdot}12</m></xref>)
+            <md>
+                P\overline{R}_{\mathrm{sc}}Q = p\descf P_{\ast}\tpldescf R\tpldescf\overleftarrow{Q}_{\ast}\pldescf(C\descf Q \cap \convdom\descf R) \cap C\descf P.
+            </md>
+        </p>
+        <p>
+            This formula for <m>P\overline{R}_{\mathrm{sc}}Q</m> may be elucidated by the following considerations.
+            If <m>y</m> is any member of <m>C\descf Q</m>, then <m>\convdom\descf R \cap \overleftarrow{Q}_{\ast}\descf y</m> consists of all arguments
+            <!-- A speck after the y of "If y is" looks like a prime ("y'"); read as y. -->
+            from <m>y</m> onwards. Hence <m>R\pldescf(\convdom\descf R \cap \overleftarrow{Q}_{\ast}\descf y)</m>, <em>i.e.</em> <m>R\pldescf\overleftarrow{Q}_{\ast}\descf y</m>, consists of all values
+            of the function for arguments from <m>y</m> onwards. Hence <m>P_{\ast}\pldescf R\pldescf\overleftarrow{Q}_{\ast}\descf y</m> consists
+            of all members of the <m>P</m>-series which are equalled or surpassed by values of
+            the function for arguments equal to or later than <m>y</m>. Now if a term <m>x</m> belongs
+            <!-- A speck after "term" on the page; not transcribed. -->
+            to the class <m>P_{\ast}\pldescf R\pldescf\overleftarrow{Q}_{\ast}\descf y</m> for every argument <m>y</m>, it is a term such that,
+            however far up the argument-series <m>Q</m> we go, we shall still find values as
+            great as or greater than <m>x</m>. When this is the case, we may say that <m>x</m> is
+            <m>P</m>-persistent. In this case, <m>x</m> may be regarded as not greater than the
+            <q>ultimate</q> values of the function. Now the class of arguments concerned
+            is <m>C\descf Q \cap \convdom\descf R</m>. Hence the class of <m>P</m>-persistent terms is
+            <md>
+                p\descf P_{\ast}\tpldescf R\tpldescf\overleftarrow{Q}_{\ast}\pldescf(C\descf Q \cap \convdom\descf R),
+            </md>
+            where the factor <m>C\descf P</m> may be added in order to accommodate the formula to
+            the trivial case where <m>C\descf Q \cap \convdom\descf R = \Lambda</m> (the only case in which the factor <m>C\descf P</m>
+            <!-- page 690 (PDF 726) -->
+            makes any difference). Thus the class of <m>P</m>-persistent terms is the limiting
+            section. Similarly the <m>\breve{P}</m>-persistent terms are the limiting upper section.
+            These are the terms which are not less than the <q>ultimate</q> values of the
+            function. Thus the product <m>P\overline{R}_{\mathrm{os}}Q</m> is the terms which are neither greater
+            than all ultimate values, nor less; hence it is the class of ultimate values,
+            which may be appropriately called the <q>ultimate oscillation.</q>
+        </p>
+        <p>
+            It will be seen that <m>P\overline{R}_{\mathrm{os}}Q</m>, being the product of an upper and lower
+            section, is itself a stretch: we may call it (alternatively) the <q>limiting
+            stretch.</q> It consists of all members <m>x</m> of the <m>P</m>-series such that the function
+            does not, however great we make the argument, become and remain less
+            than <m>x</m>, nor yet become and remain greater than <m>x</m>. If <m>P\overline{R}_{\mathrm{os}}Q</m> consists of a
+            single term, that term is the limit of the function as the argument travels up
+            the series <m>Q</m>. (This is, of course, in general different from the limit of the
+            values of the function considered simply as a class of members of <m>C\descf P</m>, <em>i.e.</em> it
+            is different from <m>\mathrm{lt}_P\descf R\pldescf C\descf Q</m>.) If <m>P\overline{R}_{\mathrm{os}}Q</m> does not consist of a single term or
+            <!-- A speck stands between "term" and "or" at mid-height; not transcribed. -->
+            none, we shall have two limits to consider, namely <m>\mathrm{limax}_P\descf P\overline{R}_{\mathrm{os}}Q</m> and
+            <m>\mathrm{limin}_P\descf P\overline{R}_{\mathrm{os}}Q</m>, which give the two boundaries of the ultimate values of the
+            function. When the class <m>P\overline{R}_{\mathrm{os}}Q</m> is null, the function may be regarded as
+            having a definite limit: in this case, <m>P\overline{R}_{\mathrm{sc}}Q</m> and <m>\breve{P}\overline{R}_{\mathrm{sc}}Q</m> are the two parts of
+            an <q>irrational</q> Dedekind cut, <em>i.e.</em> a cut in which the first portion has no
+            maximum and the second no minimum. Thus <m>P\overline{R}_{\mathrm{os}}Q \in 0 \cup 1</m> is the condition
+            for a definite limit of the function as the argument grows indefinitely.
+        </p>
+        <p>
+            The above gives the generalization of the limit of a function when the
+            argument may be any member of <m>C\descf Q \cap \convdom\descf R</m>. In order to obtain limits for
+            other classes of arguments, it is only necessary, as a rule, to limit the field of
+            <m>Q</m> to the class of arguments in question, <em>i.e.</em> to replace <m>Q</m> by <m>Q \fieldlim \alpha</m> (cf. <xref ref="star-232" text="custom"><m>{\ast}232</m></xref>).
+            In order, however, to avoid vexatious and trivial exceptions arising when <m>\alpha \in 1</m>,
+            <!-- A speck stands above the α of "α ∈ 1"; not transcribed. -->
+            it is more convenient to replace <m>Q</m> by <m>Q_{\ast} \fieldlim \alpha</m>. Thus the section of <m>P</m> defined
+            by the class of arguments <m>\alpha</m> is <m>P\overline{R}_{\mathrm{sc}}\,(Q_{\ast} \fieldlim \alpha)</m>. We put
+            <md>
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = P\overline{R}_{\mathrm{sc}}\,(Q_{\ast} \fieldlim \alpha) \quad \mathrm{Df.}
+            </md>
+            This definition is useful because we very often wish to be able to exhibit the
+            limiting section defined by <m>\alpha</m> as a function of <m>\alpha</m>. The section <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> is
+            such that, if <m>x</m> is any member of it, and <m>y</m> is any argument belonging to <m>\alpha</m>,
+            there is in <m>\alpha</m> an argument equal to or later than <m>y</m>, for which the function
+            has a value equal to or later than <m>x</m>. Thus <m>x</m> is such that the function does
+            not ultimately become less than <m>x</m> as the argument increases in the class <m>\alpha</m>.
+            The limit or maximum of such terms as <m>x</m> is the limit or maximum of the
+            ultimate values of the function as the argument approaches the top of <m>\alpha</m>.
+            The class of ultimate values is
+            <md>
+                (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cap (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha, \text{ which we call } (P\overline{R}Q)_{\mathrm{os}}\descf\alpha.
+            </md>
+            <!-- page 691 (PDF 727) -->
+            If the function has a definite limit as the argument increases in <m>\alpha</m>, the class of
+            ultimate values must not contain more than one term.
+        </p>
+        <p>
+            Our next number (<xref ref="star-233" text="custom"><m>{\ast}233</m></xref>) deals with the limit of a function for a given
+            argument. The limit or maximum of the class of ultimate values is not
+            necessarily the value for the limit of <m>\alpha</m>. It will be found, however, that, with
+            <!-- A speck stands above this α ("the limit of α"); not transcribed. -->
+            a suitable hypothesis, the limiting section <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> depends only upon
+            <m>Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)</m>, and if <m>\alpha \cap \convdom\descf R</m> has no maximum, it depends only upon
+            <m>Q\pldescf(\alpha \cap \convdom\descf R)</m>. Thus if <m>\alpha \cap \convdom\descf R</m> and <m>\beta \cap \convdom\descf R</m> both have the same limit, they
+            define the same limiting section. Hence if <m>a</m> is the limit of <m>\alpha</m>, the limiting
+            section of <m>\alpha</m> is <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf a</m>. The upper limit of this is the upper limit of the
+            ultimate values as the argument approaches <m>a</m> from below. We put
+            <md>
+                R\,(PQ)\descf a = \mathrm{limax}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\overrightarrow{Q}\descf a \quad \mathrm{Df.}
+            </md>
+            We have thus four limits of the function as the argument approaches <m>a</m>,
+            namely
+            <md>
+                R\,(PQ)\descf a,\quad R\,(\breve{P}Q)\descf a,\quad R\,(P\breve{Q})\descf a,\quad R\,(\breve{P}\breve{Q})\descf a.
+            </md>
+            <!-- Specks stand in the left margin beside these two displays; not transcribed. -->
+            If <m>R</m> is a continuous function, these four are all equal to <m>R\descf a</m>; but in general
+            they are different from each other and from <m>R\descf a</m>. The subject of the
+            continuity of functions is dealt with in <xref ref="star-234" text="custom"><m>{\ast}234</m></xref>. When <m>R\,(PQ)\descf a = R\,(\breve{P}Q)\descf a</m>, each
+            is the limit of the function for the argument <m>a</m> for approaches from below. It
+            should be observed that if <m>R</m> is defined for a set of arguments which are dense
+            in <m>Q</m>, <em>i.e.</em> if <m>\delta_Q\descf\convdom\descf R = C\descf Q</m>, then <m>R\,(PQ)\descf a</m> and <m>R\,(\breve{P}Q)\descf a</m> are defined for all
+            arguments in <m>C\descf Q</m>.
+        </p>
+    </paragraphs>
 </chapter>

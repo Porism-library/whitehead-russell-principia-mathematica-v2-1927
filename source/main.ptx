@@ -29,9 +29,17 @@
             \newcommand{\plusrarr}{\mathbin{{+}\mkern-14mu{\rightarrow}}}
             \newcommand{\pluslarr}{\mathbin{{\leftarrow}\mkern-14mu{+}}}
             \newcommand{\relsum}{\mathbin{{+}\mkern-11.5mu{\uparrow}\mkern2.5mu}}
-            \newcommand{\relsum}{\mathbin{{+}\mkern-11.5mu\uparrow\mkern2.5mu}}
-            \newcommand{\addtermr}{\mathbin{\rightarrow\mkern-16mu{+}\mkern2mu}}
-            \newcommand{\addterml}{\mathbin{\leftarrow\mkern-16mu{+}\mkern2mu}}
+            \newcommand{\sumrelup}{\mathbin{\uparrow\mkern-7.5mu\text{-}\mkern1.5mu}}
+            \newcommand{\addtermr}{\mathbin{\rightarrow\mkern-10.25mu{\scriptstyle |}\mkern7.75mu}}
+            \newcommand{\addterml}{\mathbin{\leftarrow\mkern-10.25mu{\scriptstyle |}\mkern7.75mu}}
+            \newcommand{\rdown}{\mathbin{\underset{.,}{\downarrow}}}
+            \newcommand{\dplusrarr}{\mathbin{{\dot{+}}\mkern-14mu{\rightarrow}}}
+            \newcommand{\dpluslarr}{\mathbin{{\leftarrow}\mkern-14mu{\dot{+}}}}
+            \newcommand{\arcrdown}{\mathord{\overset{\frown}{\underset{.,}{\downarrow}}}}
+            \newcommand{\hrdown}{\mathord{\hat{\underset{.,}{\downarrow}}}}
+            \newcommand{\hddown}{\mathord{\hat{\underset{,,}{\downarrow}}}}
+            \newcommand{\ddcap}{\mathbin{\underset{,,}{\cap}}}
+            \newcommand{\segser}{\mathbf{s}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->

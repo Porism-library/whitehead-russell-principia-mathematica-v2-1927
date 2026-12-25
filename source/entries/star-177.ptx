@@ -1,8 +1,187 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: *177. Propositions connecting Pdf with products and powers -->
 <chapter xml:id="star-177" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Propositions connecting Pdf with products and powers</title>
+    <title>Propositions connecting <m>P_{\mathrm{df}}</m> with products and powers</title>
+    <shorttitle>Propositions connecting Pdf with products and powers</shorttitle>
+    <!-- page 456 (PDF 492) -->
+    <!-- The heading is printed "*177. PROPOSITIONS CONNECTING P_df WITH PRODUCTS AND POWERS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-177-NNN; PreTeXt numbers none of them. -->
+    <!-- References inside the mathematics cannot be links; each display that cites propositions -->
+    <!-- outside this entry is followed by an XREF comment. -->
+    <!-- Notation: the dotted inclusion of relations (a C with a dot inside, P ⋐ J) is \dot{\subset}, -->
+    <!-- as in star-151 and star-171; df;P and T;(x↓y)^P use \rsemi; the barred = is \neq; -->
+    <!-- s ↾ C'... is \upharpoonright, as star-166 writes it. -->
+
+    <paragraphs xml:id="star-177-summary">
+        <title>Summary of <m>{\ast}177</m></title>
+        <p>
+            The principal proposition on this subject is
+            <md>
+                {\ast}\mathbf{177{\cdot}13}.\quad \vdash : x \neq y \mathrel{.} \supset \mathrel{.} P_{\mathrm{df}} \mathrel{\mathrm{smor}} \{(x \downarrow y)^P\}
+            </md>
+            which is the analogue of <xref ref="star-116-72" text="custom"><m>{\ast}116{\cdot}72</m></xref>,
+            or rather leads to the analogue of <xref ref="star-116-72" text="custom"><m>{\ast}116{\cdot}72</m></xref>
+            as soon as powers of relation-numbers have been defined; for then it becomes
+            <md>
+                P_{\mathrm{df}} \in 2_r^{\mathrm{Nr}\descf P}.
+            </md>
+        </p>
+        <p>
+            Another proposition is an extension of <xref ref="star-171-69" text="custom"><m>{\ast}171{\cdot}69</m></xref>, namely
+            <md>
+                {\ast}\mathbf{177{\cdot}22}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                \mathrm{Prod}\descf\mathrm{df} \rsemi P \mathrel{\mathrm{smor}} (\Sigma\descf P)_{\mathrm{df}}
+            </md>
+            where we put <m>\mathrm{df}\descf Q = Q_{\mathrm{df}}</m>.
+        </p>
+        <p>
+            The remaining propositions of this number are lemmas for the above two.
+        </p>
+        <p>
+            <xref ref="star-177-13" text="custom"><m>{\ast}177{\cdot}13</m></xref> shows, for example, that all classes of finite integers can be
+            arranged in a series of which the relation-number is <m>2_r^{\omega}</m>, where <m>\omega</m> is the
+            relation-number of the series of finite integers. <m>2_r^{\omega}</m> is not the relation-number
+            of the continuum, but is closely allied to it.
+            <!-- "in" is printed with a broken i ("ın"); read as "in". -->
+        </p>
+    </paragraphs>
+    <!-- A rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *177·1 -->
     <p>
-        Not yet transcribed (printed pages 456-457).
+        <md>
+            <mrow xml:id="star-177-1">
+                &amp; {\ast}\mathbf{177{\cdot}1}.\quad \vdash : x \neq y \mathrel{.} T = \hat{\mu}\hat{R}\,[R \in \{(\iota\descf x \cup \iota\descf y) \uparrow \alpha\}_{\Delta}\descf\alpha \mathrel{.}
+                \mu = \overleftarrow{R}\descf x] \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad T \in (\mathrm{Cl}\descf\alpha) \mathrel{\overline{\mathrm{sm}}} \{(\iota\descf x \cup \iota\descf y) \uparrow \alpha\}_{\Delta}\descf\alpha
+                \qquad [{\ast}116{\cdot}712{\cdot}713{\cdot}715]
+            </mrow>
+        </md>
+        <!-- XREF: star-116, *116·712, *116·713, *116·715 -->
     </p>
+    <p>
+        In the propositions of <xref ref="star-116" text="custom"><m>{\ast}116</m></xref> referred to, <m>\Lambda</m> and <m>\mathrm{V}</m> appear in place of <m>x</m> and
+        <m>y</m>, but no property of <m>\Lambda</m> and <m>\mathrm{V}</m> is used in the proof except <m>\Lambda \neq \mathrm{V}</m>.
+    </p>
+    <!-- Original: *177·11 -->
+    <p>
+        <md xml:id="star-177-11">
+            {\ast}\mathbf{177{\cdot}11}.\quad \vdash : \mathrm{Hp}\,{\ast}177{\cdot}1 \mathrel{.} \alpha = C\descf P \mathrel{.} \supset \mathrel{.}
+            T \rsemi (x \downarrow y)^P = P_{\mathrm{df}}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}176{\cdot}19 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash ::\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :: \mu \, \{T \rsemi (x \downarrow y)^P\} \, \nu \mathrel{.} \equiv :\mathrel{.}
+                (\exists R, S) : R, S \in \{(\iota\descf x \cup \iota\descf y) \uparrow C\descf P\}_{\Delta}\descf C\descf P :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists z) : z \in C\descf P \mathrel{.} R\descf z \, (x \downarrow y) \, S\descf z :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad wPz \mathrel{.} w \neq z \mathrel{.} \supset_w \mathrel{.} R\descf w = S\descf w :
+                \mu = \overleftarrow{R}\descf x \mathrel{.} \nu = \overleftarrow{S}\descf x :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}13] &amp; \equiv :\mathrel{.} (\exists R, S) : R, S \in \{(\iota\descf x \cup \iota\descf y) \uparrow C\descf P\}_{\Delta}\descf C\descf P :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists z) :\mathrel{.} z \in C\descf P \mathrel{.} R\descf z = x \mathrel{.} S\descf z = y :\mathrel{.}
+                \mu = \overleftarrow{R}\descf x \mathrel{.} \nu = \overleftarrow{S}\descf x :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad wPz \mathrel{.} w \neq z \mathrel{.} \supset_w : xRw \mathrel{.} \equiv \mathrel{.} xSw : yRw \mathrel{.} \equiv \mathrel{.} ySw :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}36] &amp; \equiv :\mathrel{.} (\exists R, S) : R, S \in \{(\iota\descf x \cup \iota\descf y) \uparrow C\descf P\}_{\Delta}\descf C\descf P :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists z) :\mathrel{.} z \in C\descf P \mathrel{.} z \in \mu - \nu \mathrel{.}
+                \mu = \overleftarrow{R}\descf x \mathrel{.} \nu = \overleftarrow{S}\descf x :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad wPz \mathrel{.} w \neq z \mathrel{.} \supset_w : w \in \mu \mathrel{.} \equiv \mathrel{.} w \in \nu :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}177{\cdot}1] &amp; \equiv :\mathrel{.} \mu, \nu \in \mathrm{Cl}\descf C\descf P :\mathrel{.} (\exists z) :\mathrel{.} z \in C\descf P \mathrel{.} z \in \mu - \nu :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad wPz \mathrel{.} w \neq z \mathrel{.} \supset_w : w \in \mu \mathrel{.} \equiv \mathrel{.} w \in \nu :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}171{\cdot}11] &amp; \equiv :\mathrel{.} \mu \, (P_{\mathrm{df}}) \, \nu ::\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-176, *176·19 -->
+        <!-- XREF: star-171, *171·11 -->
+        <!-- XREF: *55·13, *71·36 (Volume I, not in this book) -->
+        <!-- In the line marked [*55·13] the comma of "R, S" is printed low and hooked ("R,"); read as the comma. -->
+    </p>
+
+    <!-- page 457 (PDF 493) -->
+    <!-- Original: *177·12 -->
+    <p>
+        <md xml:id="star-177-12">
+            {\ast}\mathbf{177{\cdot}12}.\quad \vdash : \mathrm{Hp}\,{\ast}177{\cdot}11 \mathrel{.} \supset \mathrel{.} T \in P_{\mathrm{df}} \mathrel{\overline{\mathrm{smor}}} \{(x \downarrow y)^P\}
+            \qquad [{\ast}177{\cdot}1{\cdot}11 \mathrel{.} {\ast}151{\cdot}191]
+        </md>
+        <!-- XREF: star-151, *151·191 -->
+    </p>
+    <!-- Original: *177·13 -->
+    <p>
+        <md xml:id="star-177-13">
+            {\ast}\mathbf{177{\cdot}13}.\quad \vdash : x \neq y \mathrel{.} \supset \mathrel{.} P_{\mathrm{df}} \mathrel{\mathrm{smor}} \{(x \downarrow y)^P\}
+            \qquad [{\ast}177{\cdot}12]
+        </md>
+    </p>
+    <!-- Original: *177·2 -->
+    <p>
+        <md xml:id="star-177-2">
+            {\ast}\mathbf{177{\cdot}2}.\quad \mathrm{df}\descf Q = Q_{\mathrm{df}} \quad \mathrm{Dft}\,[{\ast}177]
+        </md>
+    </p>
+    <!-- Original: *177·21 -->
+    <p>
+        <md xml:id="star-177-21">
+            {\ast}\mathbf{177{\cdot}21}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            s \upharpoonright C\descf\mathrm{Prod}\descf\mathrm{df} \rsemi P \in (\Sigma\descf P)_{\mathrm{df}} \mathrel{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf\mathrm{df} \rsemi P)
+        </md>
+    </p>
+    <p>
+        The proof proceeds as the proof of <m>{\ast}174{\cdot}24</m><!-- XREF: star-174, *174·24 --> proceeds. If <m>Q \in C\descf P</m>, we shall
+        have, if <m>M \in F_{\Delta}\descf\mathrm{df}\pldescf C\descf P</m>,
+        <md>
+            M\descf Q_{\mathrm{df}} = (s\descf\mathrm{D}\descf M) \cap C\descf Q.
+        </md>
+    </p>
+    <p>
+        Hence we easily obtain
+        <md>
+            M \, (\Pi\descf\mathrm{df} \rsemi P) \, N \mathrel{.} \equiv \mathrel{.} M, N \in F_{\Delta}\descf\mathrm{df}\pldescf C\descf P \mathrel{.}
+            (s\descf\mathrm{D}\descf M) \, (\Sigma\descf P)_{\mathrm{df}} \, (s\descf\mathrm{D}\descf N),
+        </md>
+        whence
+        <md>
+            \mu \, (\mathrm{Prod}\descf\mathrm{df} \rsemi P) \, \nu \mathrel{.} \equiv \mathrel{.} \mu, \nu \in \mathrm{Prod}\descf\mathrm{Cl}\pldescf C\pldescf C\descf P \mathrel{.}
+            (s\descf\mu) \, (\Sigma\descf P)_{\mathrm{df}} \, (s\descf\nu),
+        </md>
+        whence the result follows easily.
+    </p>
+    <!-- Original: *177·22 -->
+    <p>
+        <md xml:id="star-177-22">
+            {\ast}\mathbf{177{\cdot}22}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf\mathrm{df} \rsemi P \mathrel{\mathrm{smor}} (\Sigma\descf P)_{\mathrm{df}}
+            \qquad [{\ast}177{\cdot}21]
+        </md>
+    </p>
+    <!-- The rest of PDF 493 is blank; Section D begins on PDF 494. -->
 </chapter>

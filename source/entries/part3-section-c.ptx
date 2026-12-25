@@ -1,7 +1,369 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part3-section-c" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section C: Finite and infinite</title>
-    <p>
-        Not yet transcribed (printed pages 181-186).
-    </p>
+    <!-- page 181 (PDF 217) -->
+    <!-- The heading is printed "SECTION C" and, below it, "FINITE AND INFINITE", in capitals. -->
+    <!-- No byline is printed; the summary is by the authors of the book. -->
+    <!-- Notation as in star-120, star-121, star-125: "NC induct", "Cls induct", "Cls refl", "NC refl" are -->
+    <!-- \mathrm{NC\ induct} and the like; "+c" is +_{\mathrm{c}}; the interval signs are \intcc, \intoc, \intco, -->
+    <!-- \intoo; an arrow or breve over a relation letter covers the letter only, its suffix following; "≠" -->
+    <!-- (printed = with a vertical stroke) is \neq. -->
+
+    <paragraphs xml:id="part3-section-c-summary">
+        <title>Summary of Section C</title>
+        <p xml:id="part3-section-c-p1">
+            The distinction of finite and infinite is not required, as appears from
+            <xref ref="part3-section-b" text="custom">Section B</xref>, for the definition of the arithmetical operations or for the proof of
+            their formal laws. There are, however, many important respects in which
+            finite cardinals and classes differ respectively from infinite cardinals and
+            classes, and these differences must now be investigated.
+        </p>
+        <p xml:id="part3-section-c-p2">
+            There are two different ways in which we may define the finite and the
+            infinite, and these two ways cannot (so far as is known at present) be shown
+            to be equivalent except by assuming the multiplicative axiom. As there
+            seems no good reason for regarding one of these ways as giving more exactly
+            than the other what is usually meant by the words <q>finite</q> and <q>infinite,</q>
+            we shall, to avoid confusion, give other names than these to each of the two
+            ways of dividing classes and cardinals<!-- As printed: no full stop after "cardinals" (a space, no point, on the page). -->
+            The division effected by the first
+            method of definition we shall call the division into <em>inductive</em> and <em>non-inductive</em>;
+            that effected by the second method we shall call the division into <em>non-reflexive</em>
+            and <em>reflexive</em>.
+        </p>
+        <p xml:id="part3-section-c-p3">
+            The division into inductive and non-inductive, which is treated in
+            <xref ref="star-120" text="custom"><m>{\ast}120</m></xref>, is
+            defined as follows. An inductive cardinal is one which can be reached from 0
+            by successive additions of 1, that is, an inductive cardinal is one which has to
+            0 the relation <m>(+_{\mathrm{c}} 1)_{\ast}</m>, where (by
+            <m>{\ast}38{\cdot}02</m><!-- XREF: *38·02 (Volume I, not in this book) -->)
+            <m>+_{\mathrm{c}} 1</m> is the relation of <m>\alpha +_{\mathrm{c}} 1</m> to <m>\alpha</m>, and
+            the subscript asterisk has the meaning defined in
+            <m>{\ast}90</m><!-- XREF: *90 (Volume I, not in this book) -->. Hence we put
+            <md>
+                \mathrm{NC\ induct} = \hat{\alpha}\,\{\alpha \, (+_{\mathrm{c}} 1)_{\ast} \, 0\} \quad \mathrm{Df}.
+            </md>
+            By applying the definition of <m>{\ast}90</m><!-- XREF: *90 (Volume I, not in this book) -->, this gives
+            <md>
+                \vdash :: \alpha \in \mathrm{NC\ induct} \mathrel{.} \equiv :. \xi \in \mu \mathrel{.} \supset_{\xi}
+                \mathrel{.} \xi +_{\mathrm{c}} 1 \in \mu : 0 \in \mu : \supset_{\mu} \mathrel{.} \alpha \in \mu .
+            </md>
+            This proposition may be regarded as stating that an inductive cardinal is
+            one which obeys mathematical induction starting from 0, <em>i.e.</em> it is one which
+            possesses every property possessed by 0 and by the numbers obtained by
+            adding 1 to numbers possessing the property. In elementary mathematics,
+            it is customary to regard mathematical induction, as applied to the series of
+            natural numbers, as a principle rather than a definition, but according to
+            <!-- page 182 (PDF 218) -->
+            the above procedure it becomes a definition rather than a principle. This
+            procedure is unavoidable as soon as it is perceived that there are cardinals
+            which do not obey mathematical induction starting from 0. (This only holds
+            on the assumption that the total number of objects in any one type is not
+            one of the inductive cardinals. This assumption, in a slightly different form,
+            is introduced below as the <q>axiom of infinity.</q>) Thus for example <m>0 \neq 1</m>, and
+            <m>\xi \neq \xi +_{\mathrm{c}} 1 \mathrel{.} \supset \mathrel{.} \xi +_{\mathrm{c}} 1 \neq \xi +_{\mathrm{c}} 2</m>.
+            Hence if <m>\alpha</m> is any inductive cardinal, <m>\alpha \neq \alpha +_{\mathrm{c}} 1</m>.
+            But we know that <m>\aleph_0</m>, the first of Cantor's transfinite cardinals<fn>For the
+            definition of <m>\aleph_0</m>, cf.
+            <xref ref="star-123-01" text="custom"><m>{\ast}123{\cdot}01</m></xref> and
+            <xref ref="part3-section-c-p15" text="custom">p. 186</xref> of this summary.</fn>, satisfies
+            <m>\aleph_0 = \aleph_0 +_{\mathrm{c}} 1</m>. Thus mathematical induction starting from 0 cannot be validly
+            applied to prove properties of <m>\aleph_0</m>. It follows that the inductive cardinals as
+            above defined are only some among cardinals; nor does it appear that there
+            is any way of defining them except as those that obey mathematical induction
+            starting from 0<!-- As printed: no full stop after "0" (a space, no point, on the page). -->
+            It follows that mathematical induction is not a principle, to
+            be either proved or assumed as an axiom, but is merely a characteristic
+            defining a certain class of cardinals, namely the class of inductive cardinals.
+        </p>
+        <p xml:id="part3-section-c-p4">
+            By a syllogism in Barbara, it is evident that 0 is an inductive cardinal;
+            hence by the definition 1 is an inductive cardinal, and hence 2, 3, <ellipsis/> are
+            inductive cardinals. Thus any given cardinal in the series of natural numbers
+            can be shown to be an inductive cardinal. The usual elementary properties
+            of inductive cardinals, such as the uniqueness of subtraction and division, are
+            easily proved by mathematical induction.
+        </p>
+        <p xml:id="part3-section-c-p5">
+            We define an inductive class as a class the number of whose terms is an
+            inductive cardinal. More simply, we put
+            <md>
+                \mathrm{Cls\ induct} = s\descf\mathrm{NC\ induct} \quad \mathrm{Df}.
+            </md>
+            It is then easily shown that an inductive class is one which can be reached
+            from <m>\Lambda</m> by successive additions of single members. That is, if we put
+            <md>
+                M = \hat{\eta}\hat{\zeta}\,\{(\exists y) \mathrel{.} \zeta = \eta \cup \iota\descf y\},
+            </md>
+            then
+            <md>
+                \mathrm{Cls\ induct} = \overleftarrow{M}_{\ast}\descf\Lambda .
+            </md>
+            Thus we have
+            <md>
+                \vdash :: \rho \in \mathrm{Cls\ induct} \mathrel{.} \equiv :. \eta \in \mu \mathrel{.} \supset_{\eta, y}
+                \mathrel{.} \eta \cup \iota\descf y \in \mu : \Lambda \in \mu : \supset_{\mu} \mathrel{.} \rho \in \mu .
+            </md>
+            We might equally well have begun by defining inductive classes, and proceeded
+            to define inductive cardinals as the cardinals of inductive classes; in
+            that case, we should have used the above relation <m>M</m> to define inductive
+            classes.
+        </p>
+        <p xml:id="part3-section-c-p6">
+            Some of the properties which we expect inductive cardinals to possess,
+            such for example as <m>\alpha \neq \alpha +_{\mathrm{c}} 1</m>, can only be proved by assuming that no
+            inductive cardinal is null, <em>i.e.</em> that
+            <md>
+                \alpha \in \mathrm{NC\ induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha .
+            </md>
+            This amounts to the assumption that, in any fixed type, a class can be found
+            <!-- page 183 (PDF 219) -->
+            having any assigned inductive number of terms. If this were false, there
+            would have to be some definite member of the series of natural numbers
+            which gave the total number of objects of the type in question. Thus suppose
+            there were exactly <m>n</m> individuals in the universe, and no more, where <m>n</m> is an
+            inductive cardinal. We should then have <m>2^n</m> classes, <m>2^{2^n}</m> classes of classes, and
+            so on. In that case, in the type of individuals we should have <m>n +_{\mathrm{c}} 1 = \Lambda</m>,
+            <m>n +_{\mathrm{c}} 2 = \Lambda</m>, etc. Hence we should have
+            <md>
+                n +_{\mathrm{c}} 1 = (n +_{\mathrm{c}} 1) +_{\mathrm{c}} 1, \text{ etc.}
+            </md>
+            In the type of classes, we should get similar results for <m>2^n</m>, and so on. It is
+            plain (though not demonstrable except in each particular case) that if the
+            assumption <m>\alpha \in \mathrm{NC\ induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha</m>
+            fails in any one type, it fails in any other
+            type in the same hierarchy, and if it holds in any one, it holds in any other,<!-- The mark after "other" is a comma on the page; it may be a semicolon whose upper point did not print. -->
+            for if <m>n</m> be the total number of individuals, then if <m>n</m> is an inductive cardinal,
+            the total number of any other type is an inductive cardinal, while if <m>n</m> is not
+            an inductive cardinal, no more is the total number of any other type. Hence
+            the assumption <m>\alpha \in \mathrm{NC\ induct} \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha</m>
+            is either true in any type or false in
+            any type in one hierarchy. We shall call it the <q>axiom of infinity,</q> putting
+            <md>
+                \mathrm{Infin\,ax} \mathrel{.} = : \alpha \in \mathrm{NC\ induct} \mathrel{.} \supset_{\alpha} \mathrel{.}
+                \exists !\, \alpha \quad \mathrm{Df}.
+            </md>
+            This assumption, like the multiplicative axiom, will be adduced as a hypothesis
+            whenever it is relevant. It seems plain that there is nothing in logic to necessitate
+            its truth or falsehood, and that it can only be legitimately believed
+            or disbelieved on empirical grounds<!-- As printed: no full stop after "grounds" (a space, no point, on the page). -->
+            When we wish to use a typically definite
+            form of the axiom, we shall employ the definition
+            <md>
+                \mathrm{Infin\,ax}\,(x) \mathrel{.} = : \alpha \in \mathrm{NC\ induct} \mathrel{.} \supset_{\alpha} \mathrel{.}
+                \exists !\, \alpha\,(x) \quad \mathrm{Df},
+            </md>
+            which asserts that, if <m>\alpha</m> is any inductive cardinal, there are at least <m>\alpha</m> terms
+            of the same type as <m>x</m>.
+        </p>
+        <p xml:id="part3-section-c-p7">
+            It is important to observe that, although the axiom of infinity cannot
+            (so far as appears) be proved a priori, we can prove that any given inductive
+            cardinal exists in a sufficiently high type. For if the total number of individuals
+            be <m>n</m>, the numbers of objects in succeeding types are <m>2^n</m>, <m>2^{2^n}</m>, etc., and these
+            numbers grow beyond any assigned inductive cardinal. Owing, however, to<!-- The mark after "Owing" is a low point on the page, read as a comma whose tail did not print. -->
+            the fact that we cannot add together an infinite number of classes whose
+            types increase without limit, we cannot hence show that there is a type in
+            which every inductive cardinal exists, though we can show of every inductive
+            cardinal that there is a type in which it exists.
+            <em>I.e.</em><!-- The page shows "I e." with no point after the I. --> if <m>\alpha</m> is any inductive
+            cardinal, there must be a type for <m>x</m> such that <m>\exists !\, \alpha\,(x)</m> is true; but there need
+            not be a type for <m>x</m> such that if <m>\alpha</m> is any inductive cardinal, <m>\exists !\, \alpha\,(x)</m> is true.
+        </p>
+        <p xml:id="part3-section-c-p8">
+            The axiom of infinity suffices to prove the existence, in appropriate types,
+            of <m>\aleph_0, 2^{\aleph_0}, 2^{2^{\aleph_0}}, \ldots\ \aleph_1, \aleph_2, \ldots</m><fn>For the definitions
+            of <m>\aleph_1</m>, <m>\aleph_2</m>, etc., see
+            <m>{\ast}265</m><!-- XREF: *265 (Volume III, not in this book) -->.</fn>.
+            It does not suffice, so far as we know, to prove
+            <!-- page 184 (PDF 220) -->
+            the existence of <m>\aleph_{\omega}</m> or any Aleph with a greater suffix than <m>\omega</m>, because the
+            existences of <m>\aleph_1</m>, <m>\aleph_2</m>, <ellipsis/> are proved in successively rising types, and no meaning
+            can be found for a type whose order is infinite.
+        </p>
+        <p xml:id="part3-section-c-p9">
+            The other definition of finite and infinite is of less importance in practice
+            than the definition by induction. It is dealt with in
+            <xref ref="star-124" text="custom"><m>{\ast}124</m></xref>. According to
+            this definition, we call a class <em>reflexive</em> when it contains a proper part similar
+            to itself, <em>i.e.</em> we put
+            <md>
+                \mathrm{Cls\ refl} = \hat{\alpha}\,\{(\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \mathrm{D}\descf R = \alpha
+                \mathrel{.} \convdom\descf R \subset \alpha \mathrel{.} \convdom\descf R \neq \alpha\} \quad \mathrm{Df},
+            </md>
+            or, what comes to the same thing,
+            <md>
+                \mathrm{Cls\ refl} = \hat{\alpha}\,\{(\exists R) \mathrel{.} R \in 1 \to 1 \mathrel{.} \convdom\descf R \subset
+                \mathrm{D}\descf R \mathrel{.} \exists !\, \overrightarrow{B}\descf R \mathrel{.} \alpha = \mathrm{D}\descf R\}
+                \quad \mathrm{Df}.
+            </md>
+            We call a cardinal reflexive when it is the homogeneous cardinal of a reflexive
+            class, <em>i.e.</em> we put
+            <md>
+                \mathrm{NC\ refl} = \mathrm{N}_0\mathrm{c}\pldescf\mathrm{Cls\ refl} \quad \mathrm{Df}.
+            </md>
+            It is easy to show that
+            <md>
+                \mathrm{NC\ refl} = \hat{\alpha}\,\{\exists !\, \alpha \mathrel{.} \alpha = \alpha +_{\mathrm{c}} 1\}.
+            </md>
+        </p>
+        <p xml:id="part3-section-c-p10">
+            We find that inductive classes and cardinals are non-reflexive, and reflexive
+            classes and cardinals are non-inductive. We find also that reflexive cardinals
+            are those that are equal to or greater than <m>\aleph_0</m>, while inductive cardinals are
+            those that are less than <m>\aleph_0</m>. By assuming the multiplicative axiom, we can
+            show that every cardinal is equal to, greater than, or less than <m>\aleph_0</m>, whence
+            it follows that every cardinal is either reflexive or inductive, thus identifying
+            the two definitions of finite and infinite. But so long as we refrain from
+            assuming either the multiplicative axiom or some special axiom <em>ad hoc</em>, it
+            remains possible (so far as is known at present) that there may be cardinals
+            neither greater than, nor equal to, nor less than <m>\aleph_0</m>. Such cardinals, if they
+            exist, are neither inductive nor reflexive: they are infinite if we define
+            infinity by the negation of induction, but finite if we define infinity by
+            reflexiveness. It is possible that further investigation may either prove or
+            disprove the existence of such cardinals; for the present, their existence
+            must remain an open question, except for those who regard the multiplicative
+            axiom as a self-evident truth.
+        </p>
+        <p xml:id="part3-section-c-p11">
+            In <xref ref="star-121" text="custom"><m>{\ast}121</m></xref> we shall consider
+            <em>intervals</em> in a discrete series; <em>i.e.</em> in a series
+            generated by a one-one relation between consecutive terms. If <m>P</m> be the
+            generating relation of such a series, and <m>x</m> and <m>y</m> be two members of the series,
+            of which <m>y</m> is the later, the terms which lie between <m>x</m> and <m>y</m> are the terms <m>z</m>
+            for which we have
+            <md>
+                xP_{\mathrm{po}}z \mathrel{.} zP_{\mathrm{po}}y,
+            </md>
+            where <m>P_{\mathrm{po}}</m> has the meaning defined in
+            <m>{\ast}91</m><!-- XREF: *91 (Volume I, not in this book) -->. Hence we put
+            <md>
+                P\,(x \intoo y) = \overleftarrow{P}_{\mathrm{po}}\descf x \cap \overrightarrow{P}_{\mathrm{po}}\descf y \quad \mathrm{Df},
+            </md>
+            where <q><m>P\,(x \intoo y)</m></q> means <q>the <m>P</m>-interval between <m>x</m> and <m>y</m>.</q> We want also
+            <!-- page 185 (PDF 221) -->
+            symbols for the interval together with one or both of its end-points. For
+            these we put
+            <md>
+                <mrow>P\,(x \intoc y) = \overleftarrow{P}_{\mathrm{po}}\descf x \cap \overrightarrow{P}_{\ast}\descf y \quad \mathrm{Df},</mrow>
+                <mrow>P\,(x \intco y) = \overleftarrow{P}_{\ast}\descf x \cap \overrightarrow{P}_{\mathrm{po}}\descf y \quad \mathrm{Df},</mrow>
+                <mrow>P\,(x \intcc y) = \overleftarrow{P}_{\ast}\descf x \cap \overrightarrow{P}_{\ast}\descf y \quad \mathrm{Df}.</mrow>
+            </md>
+            <!-- The footnote mark is printed after the last "Df" of the display ("Df*."). -->
+            <fn>These symbols are suggested by those given in Peano's <pubtitle>Formulaire</pubtitle>,
+            Vol. iv. p. 116. (<em>Algèbre</em>, § 46.)<!-- "iv" is in small capitals. --></fn>
+            Thus, for example, if <m>x</m> and <m>y</m> be inductive cardinals, and <m>P</m> be the relation of
+            <m>n</m> to <m>n +_{\mathrm{c}} 1</m>, and <m>x \lt y</m>, <m>P\,(x \intoo y)</m> will be the numbers greater than <m>x</m> and less
+            than <m>y</m>, while <m>P\,(x \intoc y)</m> will be these numbers together with <m>y</m>, <m>P\,(x \intco y)</m> will
+            be these numbers together with <m>x</m>, and <m>P\,(x \intcc y)</m> will be these numbers together
+            with both <m>x</m> and <m>y</m>. By means of intervals, we define a class of relations
+            <m>P_{\nu}</m> (where <m>\nu</m> is any inductive cardinal), where <q><m>xP_{\nu}z</m></q> means that we can pass
+            from <m>x</m> to <m>z</m> in <m>\nu</m> steps. In order to fit the case in which <m>x</m> and <m>z</m> are identical,
+            and to insure that no relation such as <m>P_{\nu}</m> shall hold between terms which do
+            not both belong to the field of <m>P</m>, we put
+            <md>
+                P_{\nu} = \hat{x}\hat{y}\,\{\mathrm{Nc}\descf P\,(x \intcc y) = \nu +_{\mathrm{c}} 1\} \quad \mathrm{Df}.
+            </md>
+            Then, provided <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>, <m>P_0 = I \upharpoonright C\descf P</m>,
+            and if further <m>P \in 1 \to 1</m>, then <m>P_1 = P</m>,
+            <m>P_2 = P^2</m>, etc. If <m>P</m> is a transitive serial relation, <m>P_1</m> is the relation <q>immediately
+            preceding,</q> which has great importance in well-ordered series. In this case,
+            <m>P_1 = P \mathbin{\dot{-}} P^2</m>. If <m>P</m> is a transitive serial relation generating a finite series or a
+            progression or a series of the type of the negative and positive integers in
+            order of magnitude, we have
+            <md>
+                P = (P_1)_{\mathrm{po}} .
+            </md>
+        </p>
+        <p xml:id="part3-section-c-p12">
+            In <xref ref="star-121" text="custom"><m>{\ast}121</m></xref> we shall only consider
+            <m>P_{\nu}</m> in the case where
+            <md>
+                P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1),
+            </md>
+            and generally we shall have the further hypothesis <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>. We can then
+            prove that the interval between <m>x</m> and <m>y</m> is always an inductive class (it will
+            be null unless <m>xP_{\ast}y</m>); this proposition is useful in its application to the
+            number-series and to progressions generally.
+        </p>
+        <p xml:id="part3-section-c-p13">
+            When <m>P \in (1 \to \mathrm{Cls}) \cup (\mathrm{Cls} \to 1) \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>,
+            the class of such relations as <m>P_{\nu}</m>
+            (where <m>\nu</m> is an inductive cardinal) is identical with <m>\mathrm{Potid}\descf P</m>, the class of powers
+            of <m>P</m> (cf. <m>{\ast}91</m><!-- XREF: *91 (Volume I, not in this book) --> <em>seq.</em>).
+            This identification (which does not hold in general without
+            the above hypothesis) leads to many useful propositions. In
+            <m>{\ast}91</m><!-- XREF: *91 (Volume I, not in this book) --> <em>seq.</em>, we
+            treated powers of a relation without the use of numbers, <em>i.e.</em> without defining
+            the <m>\nu</m>th power of <m>P</m>. When the powers of <m>P</m> are the class of such relations as
+            <m>P_{\nu}</m>, we can of course take <m>P_{\nu}</m> as the <m>\nu</m>th power of <m>P</m>. The general definition
+            of the <m>\nu</m>th power of <m>P</m> (where <m>\nu</m> is an inductive cardinal) will be given later,
+            in <m>{\ast}301</m><!-- XREF: *301 (Volume III, not in this book) -->; we shall denote it by
+            <m>P^{\nu}</m>, thereby including the notation <m>P^2</m> already
+            defined.
+        </p>
+        <!-- page 186 (PDF 222) -->
+        <p xml:id="part3-section-c-p14">
+            In <xref ref="star-122" text="custom"><m>{\ast}122</m></xref> we shall deal with
+            progressions, <em>i.e.</em> with series of the type of the
+            series of natural numbers. In this number, we shall deal with such series as
+            generated by one-one relations; they will be dealt with at a later stage
+            (<m>{\ast}263</m><!-- XREF: *263 (Volume III, not in this book) -->)
+            as generated by transitive relations. We define a progression as a one-one
+            relation whose domain is the posterity of its first term, <em>i.e.</em>
+            <md>
+                \mathrm{Prog} = (1 \to 1) \cap \hat{R}\,(\mathrm{D}\descf R = \overleftarrow{R}_{\ast}\descf B\descf R) \quad \mathrm{Df}.
+            </md>
+            According to this definition, there must be a first term <m>B\descf R</m>; <m>\convdom\descf R</m> will be
+            <m>\breve{R}\pldescf\overleftarrow{R}_{\ast}\descf B\descf R</m>, <em>i.e.</em>
+            <m>\overleftarrow{R}_{\mathrm{po}}\descf B\descf R</m>, which is contained in
+            <m>\overleftarrow{R}_{\ast}\descf B\descf R</m>, <em>i.e.</em> in <m>\mathrm{D}\descf R</m>; since
+            <m>\convdom\descf R \subset \mathrm{D}\descf R</m>, every term of the field of <m>R</m> has a successor, so that there is no
+            end to the series; since <m>C\descf R = \mathrm{D}\descf R = \overleftarrow{R}_{\ast}\descf B\descf R</m>,
+            every term of the series can
+            be reached from the beginning by successive steps. These characteristics
+            suffice to define progressions.
+        </p>
+        <p xml:id="part3-section-c-p15">
+            In <xref ref="star-123" text="custom"><m>{\ast}123</m></xref> we proceed to the
+            definition and discussion of <m>\aleph_0</m>, the smallest of
+            reflexive cardinals. This is the cardinal number of any class whose terms can
+            be arranged in a progression; hence it is the class of domains of progressions,
+            <em>i.e.</em> we may put
+            <md>
+                \aleph_0 = \mathrm{D}\pldescf\mathrm{Prog} \quad \mathrm{Df}.
+            </md>
+            With this definition, remembering that <m>\Lambda</m> is a cardinal, we can prove that <m>\aleph_0</m>
+            is a cardinal; but to prove that <m>\aleph_0</m> is an <em>existent</em> cardinal, we need the axiom
+            of infinity. The existence-theorem for <m>\aleph_0</m> is then derived from the inductive
+            cardinals, which, if no one of them is null, form a progression when arranged
+            in order of magnitude. It should be observed that this existence-theorem is
+            for a higher type,<!-- As printed: a comma after "type" (small, low on the line). --> than that for which the axiom of infinity is assumed. In
+            order to get an existence-theorem for the same type, we need the multiplicative
+            axiom as well.
+        </p>
+        <p xml:id="part3-section-c-p16">
+            After a number on reflexive classes and cardinals
+            (<xref ref="star-124" text="custom"><m>{\ast}124</m></xref>) and a number
+            on the axiom of infinity (<xref ref="star-125" text="custom"><m>{\ast}125</m></xref>),
+            the Section ends with a number (<xref ref="star-126" text="custom"><m>{\ast}126</m></xref>) on
+            <q>typically indefinite inductive cardinals.</q> The constant inductive cardinals
+            are the typically ambiguous symbols 0, 1, 2, <ellipsis/>; thus we want to define the
+            class of inductive cardinals in such a way that a variable member of the class
+            shall be typically ambiguous. This is not possible without a sacrifice of rigour,
+            but in <xref ref="star-126" text="custom"><m>{\ast}126</m></xref> it is shown how to
+            minimize the sacrifice of rigour, and how to
+            obviate the resulting logical dangers. A variable whose values are typically
+            ambiguous is said to be <q>typically indefinite.</q>
+        </p>
+        <p xml:id="part3-section-c-p17">
+            A proof that all inductive cardinals exist has often been derived from
+            <xref ref="star-120-57" text="custom"><m>{\ast}120{\cdot}57</m></xref> (below).
+            But according to the doctrine of types, this proof is invalid,
+            since <q><m>\mu +_{\mathrm{c}} 1</m></q> in
+            <xref ref="star-120-57" text="custom"><m>{\ast}120{\cdot}57</m></xref> is
+            necessarily of higher type than <q><m>\mu</m>.</q>
+        </p>
+    </paragraphs>
 </chapter>

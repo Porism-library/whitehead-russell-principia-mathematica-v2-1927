@@ -1,0 +1,11 @@
+entry: star-171
+decisions:
+  - pdf_page: 447
+    pdf_pages: [447, 449, 451]
+    where: "every \\sim in the entry (summary 'owing to z ∼ε β', *171·7; *171·17 Dem. step before (3); *171·64)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde of Principia (zoomed on PDF 447 'z ∼ ε β' and PDF 449 '∼(α = Λ . α = C‘P)'); \\sim is its only reading, and 35 other entries of the book already write it so. The conventions simply do not list it; nothing in the file changes. A maintainer may wish to add a one-line rule for ∼ to conventions.md."
+summary: "The Claude reviewer found nothing; the one check finding (\\sim not named in the conventions) is rejected after zooming: the page prints the plain negation tilde, rightly given as \\sim. The transcription is unchanged."

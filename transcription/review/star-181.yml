@@ -1,0 +1,10 @@
+entry: star-181
+decisions:
+  - pdf_page: 503
+    where: "every \\sim in the entry (all nine are \\mathrel{\\sim\\in})"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation tilde before the membership epsilon (e.g. *181·32 'x ∼ε C‘P', zoomed on PDF 503), i.e. 'is not a member of'. \\sim\\in is the faithful rendering and matches the earlier entries (*161, *165, *170-*174); every \\sim here occurs only in that combination, so no new sign or rule is involved."
+summary: "The only finding, the checks' flag on \\sim, is rejected: the page prints the negation tilde in ∼ε, which \\sim\\in renders correctly, as the other entries do. The Claude reviewer found no errors, so the transcription is unchanged."

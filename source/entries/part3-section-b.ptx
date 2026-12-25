@@ -1,7 +1,700 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part3-section-b" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section B: Addition, multiplication and exponentiation</title>
-    <p>
-        Not yet transcribed (printed pages 63-71).
-    </p>
+    <!-- page 63 (PDF 99) -->
+    <!-- The heading is printed in capitals on two lines: "SECTION B" and -->
+    <!-- "ADDITION, MULTIPLICATION AND EXPONENTIATION"; then the italic run-in "Summary of Section B." -->
+    <!-- Notation, as in star-110 to star-117: the arrow of *55 (x ↓ y, ↓ α“α) is \downarrow; the sign of *85·5 -->
+    <!-- (a down arrow with a bar at its head, "ε⤓‘α") is \bardownarrow, with membership as {\in}, as in star-112; -->
+    <!-- the arrow with a double comma beneath (α ↓,, “β, *38·03) is \dnarr; the dotted cup of relations is -->
+    <!-- \dot{\cup}; the dotted inclusion (S ⊂̇ sm) is \dot{\subset}; the subscript epsilon of ε_Δ, D_ε, T_ε is -->
+    <!-- \epsilon; the reversed-C converse domain is \convdom; "=" with a vertical stroke is \neq; the inverted -->
+    <!-- commas are \descf and \pldescf.  References inside the mathematics cannot be links. -->
+
+    <paragraphs xml:id="part3-section-b-summary">
+        <title>Summary of Section B</title>
+        <p>
+            In the present section, we have to consider the arithmetical operations as
+            applied to cardinals, as well as the relation of greater and less between
+            cardinals. Thus the topics to be dealt with in this section are the first that
+            can properly be said to belong to Arithmetic.
+        </p>
+        <p>
+            The treatment of addition, multiplication and exponentiation to be given
+            in what follows is guided by the desire to secure the greatest possible
+            generality. In the first place, everything to be said generally about the
+            arithmetical operations must apply equally to finite and infinite classes or
+            cardinals. In the second place, we desire such definitions as shall allow the
+            number of summands in a sum or of factors in a product to be infinite. In the
+            third place, we wish to be able to add or multiply two numbers which are not
+            necessarily of the same type. In the fourth place, we wish our definitions to
+            be such that the sum of the cardinal numbers of two or more classes shall
+            depend only upon the cardinal numbers of those classes, and shall be the same
+            when the classes overlap as when they are mutually exclusive; with similar
+            conditions for the product. The desire to obtain definitions fulfilling all these
+            conditions leads to somewhat more complicated definitions than would otherwise
+            be required; but in the outcome, the result is simpler than if we started
+            with simpler definitions, since we avoid vexatious exceptions.
+        </p>
+        <p>
+            The above observations will become clearer through their applications.
+            Let us begin with the case of arithmetical addition of two classes.
+        </p>
+        <p>
+            If <m>\alpha</m> and <m>\beta</m> are mutually exclusive classes, the sum of their cardinal
+            numbers will be the cardinal number of <m>\alpha \cup \beta</m>. But in order that <m>\alpha</m> and <m>\beta</m>
+            may be mutually exclusive, they must have no common members, and this is
+            only significant when they are of the same type. Hence, given two perfectly
+            general classes <m>\alpha</m> and <m>\beta</m>, we require to find two classes which are mutually
+            exclusive and are respectively similar to <m>\alpha</m> and <m>\beta</m>; if these two classes are
+            called <m>\alpha'</m> and <m>\beta'</m>, then <m>\mathrm{Nc}\descf(\alpha' \cup \beta')</m> will be the sum of the cardinal numbers of
+            <m>\alpha</m> and <m>\beta</m>. We note that <m>\Lambda \cap \alpha</m> and <m>\Lambda \cap \beta</m> indicate respectively the <m>\Lambda</m>'s of the
+            same types as <m>\alpha</m> and <m>\beta</m>, and accordingly we take as <m>\alpha'</m> and <m>\beta'</m> the two classes
+            <md>
+                {\downarrow}\,(\Lambda \cap \beta)\pldescf\iota\pldescf\alpha \text{ and }
+                (\Lambda \cap \alpha) {\downarrow} \pldescf\iota\pldescf\beta;
+            </md>
+            these two classes are always of the same type, always mutually exclusive, and
+            always similar to <m>\alpha</m> and <m>\beta</m> respectively. Hence we define
+            <md>
+                \alpha + \beta = {\downarrow}\,(\Lambda \cap \beta)\pldescf\iota\pldescf\alpha
+                \cup (\Lambda \cap \alpha) {\downarrow} \pldescf\iota\pldescf\beta \quad \mathrm{Df}.
+            </md>
+        </p>
+        <!-- page 64 (PDF 100) -->
+        <p>
+            The sum of the cardinal numbers of <m>\alpha</m> and <m>\beta</m> will then be the cardinal
+            number of <m>\alpha + \beta</m>; hence we may call <m>\alpha + \beta</m> the <em>arithmetical</em> class-sum of two
+            classes, in contradistinction to <m>\alpha \cup \beta</m>, which is the <em>logical</em> sum. It will be
+            noted that <m>\alpha + \beta</m>, unlike <m>\alpha \cup \beta</m>, does not require that <m>\alpha</m> and <m>\beta</m> should be of the
+            same type<!-- PDF 100: no full stop is printed after "type". --> Also <m>\alpha + \alpha</m> is not identical with <m>\alpha</m>, but when <m>\alpha = \Lambda</m>, <m>\alpha + \alpha</m> is also <m>\Lambda</m>,
+            though in a different type. Thus the law of tautology does not hold of the
+            arithmetical class-sum of two classes.
+        </p>
+        <p>
+            If <m>\mu</m> and <m>\nu</m> are two cardinals of assigned types, we denote their arithmetical
+            sum by <m>\mu +_{\mathrm{c}} \nu</m>. (As many kinds of arithmetical addition occur in our work,
+            and as it is essential to our purpose to distinguish them, we effect the distinction
+            by suffixes to the sign of addition. It is, of course, only in dealing
+            with principles that these different symbols are needed: we do not wish to
+            suggest that they should be adopted in ordinary mathematics.) Now if <m>\mu +_{\mathrm{c}} \nu</m>
+            is to have the properties which we commonly associate with the sum of two
+            cardinals, it must be typically ambiguous, and must be the cardinal number
+            of any class which can be divided into two mutually exclusive parts having
+            <m>\mu</m> terms and <m>\nu</m> terms respectively. Hence we are led to the following definition:
+            <md>
+                \mu +_{\mathrm{c}} \nu = \hat{\xi}\,\{(\exists \alpha, \beta) \mathrel{.}
+                \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} (\alpha + \beta)\} \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            In this definition, various points should be noted. In the first place, it
+            does not require that <m>\mu</m> and <m>\nu</m> should be of the same type; <m>\mu +_{\mathrm{c}} \nu</m> is <em>significant</em>
+            whenever <m>\mu</m> and <m>\nu</m> are classes of classes. Thus it is not necessary for significance
+            that <m>\mu</m> and <m>\nu</m> should be cardinals, though if they are not both cardinals,
+            <m>\mu +_{\mathrm{c}} \nu = \Lambda</m>. If they are both cardinals, we find
+            <md>
+                \mu +_{\mathrm{c}} \nu = \hat{\xi}\,\{(\exists \alpha, \beta) \mathrel{.} \alpha \in \mu \mathrel{.}
+                \beta \in \nu \mathrel{.} \xi \mathrel{\mathrm{sm}} (\alpha + \beta)\}.
+            </md>
+            Thus in this case
+            <md>
+                \alpha \in \mu \mathrel{.} \beta \in \nu \mathrel{.} \supset \mathrel{.} \alpha + \beta \in \mu +_{\mathrm{c}} \nu.
+            </md>
+            <!-- PDF 100: this formula stands on the line of "Thus in this case", set off by a wide space. -->
+        </p>
+        <p>
+            Hence if neither <m>\mu</m> nor <m>\nu</m> is null, and if <m>\alpha</m> has <m>\mu</m> terms and <m>\beta</m> has <m>\nu</m> terms,
+            <m>\alpha + \beta</m> is a member of <m>\mu +_{\mathrm{c}} \nu</m>. It easily follows that
+            <md>
+                \vdash : \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \supset \mathrel{.} \mu +_{\mathrm{c}} \nu = \mathrm{Nc}\descf(\alpha + \beta).
+            </md>
+        </p>
+        <p>
+            Hence when <m>\mu</m> and <m>\nu</m> are homogeneous cardinals (<em>i.e</em><!-- PDF 100: printed "i.e" without its final point. --> when they are cardinals
+            other than <m>\Lambda</m>), their sum is the number of the arithmetical class-sum of any
+            two classes having <m>\mu</m> terms and <m>\nu</m> terms respectively.
+        </p>
+        <p>
+            A few words are necessary to explain why, in the definition, we put
+            <m>\mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta</m> rather than
+            <m>\mu = \mathrm{Nc}\descf\alpha \mathrel{.} \nu = \mathrm{Nc}\descf\beta</m>. The reason is this.
+            Suppose either <m>\mu</m> or <m>\nu</m>, say <m>\mu</m>, is <m>\Lambda</m>. Then, by
+            <xref ref="star-102-73" text="custom"><m>{\ast}102{\cdot}73</m></xref>,
+            <m>\mu = \mathrm{Nc}\,(\zeta)\descf t\descf\zeta</m>, if <m>\zeta</m> is of
+            the appropriate type. Hence if we had put
+            <md>
+                \mu +_{\mathrm{c}} \nu = \hat{\xi}\,\{(\exists \alpha, \beta) \mathrel{.}
+                \mu = \mathrm{Nc}\descf\alpha \mathrel{.} \nu = \mathrm{Nc}\descf\beta \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} (\alpha + \beta)\} \quad \mathrm{Df},
+            </md>
+            where the ambiguities of type involved in <m>\mathrm{Nc}\descf\alpha</m> and <m>\mathrm{Nc}\descf\beta</m> may be determined
+            as we please, we should have
+            <md>
+                <mrow>
+                    &amp; \nu = \mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.} t\descf\zeta + \beta \in \mu +_{\mathrm{c}} \nu,
+                </mrow>
+                <mrow>
+                    \textit{i.e.} \qquad &amp; \nu = \mathrm{Nc}\descf\beta \mathrel{.} \supset \mathrel{.} t\descf\zeta + \beta \in \Lambda +_{\mathrm{c}} \nu.
+                </mrow>
+            </md>
+            <!-- page 65 (PDF 101) -->
+            We should also have <m>t\descf t\descf\zeta + \beta \in \Lambda +_{\mathrm{c}} \nu</m> and so on. Thus <m>\Lambda +_{\mathrm{c}} \nu</m> would not
+            have a definite value, <em>i.e.</em> it would not merely have typical ambiguity, which
+            it ought to have, but it would not have a definite value even when its type
+            was assigned. Thus such a definition would be unsuitable. For the above
+            reasons, we put <m>\mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta</m> in the definition, and obtain the typical
+            ambiguity which we desire by means of the typical ambiguity of the <q>sm</q>
+            in <q><m>\xi \mathrel{\mathrm{sm}} (\alpha + \beta)</m>.</q> It is always essential to right symbolism that the values
+            of typically ambiguous symbols should be unique as soon as their type is
+            assigned. The scope of these definitions and of the corresponding definitions
+            for multiplication and exponentiation
+            (<xref ref="star-113-04" text="custom"><m>{\ast}113{\cdot}04</m></xref><xref ref="star-113-05" text="custom"><m>{\cdot}05</m></xref>
+            <m>\mathrel{.}</m>
+            <xref ref="star-116-03" text="custom"><m>{\ast}116{\cdot}03</m></xref><xref ref="star-116-04" text="custom"><m>{\cdot}04</m></xref>)
+            is extended by convention <xref ref="prefatory-statement-conv-iit" text="custom">IIT</xref> of the
+            <xref ref="prefatory-statement" text="custom">prefatory statement</xref>.
+            <!-- PDF 101: the page prints "II T" with a thin space; written "IIT" as in the prefatory statement and star-110. -->
+        </p>
+        <p>
+            The above definition of <m>\mu +_{\mathrm{c}} \nu</m> is designed for the case in which <m>\mu</m> and <m>\nu</m>
+            are typically definite. But we must be able to speak of
+            <q><m>\mathrm{Nc}\descf\gamma +_{\mathrm{c}} \mathrm{Nc}\descf\delta</m>,</q> and
+            this must be a definite cardinal, namely <m>\mathrm{Nc}\descf(\gamma + \delta)</m>. If we simply write
+            <m>\mathrm{Nc}\descf\gamma</m>, <m>\mathrm{Nc}\descf\delta</m> in place of <m>\mu</m>, <m>\nu</m> in the definition of <m>\mu +_{\mathrm{c}} \nu</m>, we find
+            <md>
+                \mathrm{Nc}\descf\gamma +_{\mathrm{c}} \mathrm{Nc}\descf\delta = \hat{\xi}\,\{(\exists \alpha, \beta) \mathrel{.}
+                \mathrm{Nc}\descf\gamma = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \mathrm{Nc}\descf\delta = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} (\alpha + \beta)\}.
+            </md>
+            But this will not always have a definite value when the type of <m>\mathrm{Nc}\descf\gamma +_{\mathrm{c}} \mathrm{Nc}\descf\delta</m>
+            is assigned. To take a simple case, write <m>t\descf\zeta</m> for <m>\gamma</m> and <m>\iota\descf y</m> for <m>\delta</m>. Then
+            <md>
+                \mathrm{Nc}\descf t\descf\zeta +_{\mathrm{c}} \mathrm{Nc}\descf\iota\descf y = \hat{\xi}\,\{(\exists \alpha, \beta) \mathrel{.}
+                \mathrm{Nc}\descf t\descf\zeta = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \mathrm{Nc}\descf\iota\descf y = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} (\alpha + \beta)\},
+            </md>
+            whence we easily obtain
+            <md>
+                \mathrm{Nc}\descf t\descf\zeta +_{\mathrm{c}} \mathrm{Nc}\descf\iota\descf y = \hat{\xi}\,\{(\exists \alpha) \mathrel{.}
+                \mathrm{Nc}\descf t\descf\zeta = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} (\alpha + \iota\descf y)\}.
+            </md>
+            If we determine the ambiguity of <m>\mathrm{Nc}\descf t\descf\zeta</m> to be <m>\mathrm{N}_1\mathrm{c}\descf t\descf\zeta</m>, we find
+            <md>
+                \mathrm{Nc}\descf t\descf\zeta +_{\mathrm{c}} \mathrm{Nc}\descf\iota\descf y = \Lambda
+            </md>
+            in all types; but if we determine the ambiguity to be <m>\mathrm{N}_0\mathrm{c}\descf t\descf\zeta</m>, we have
+            <md>
+                \mathrm{Nc}\descf t\descf\zeta +_{\mathrm{c}} \mathrm{Nc}\descf\iota\descf y = \mathrm{Nc}\descf(t\descf\zeta + \iota\descf y),
+            </md>
+            and this exists in the type of <m>t\descf\zeta + \iota\descf y</m>, if not in lower types. Hence the value
+            of <m>\mathrm{Nc}\descf t\descf\zeta +_{\mathrm{c}} \mathrm{Nc}\descf\iota\descf y</m> depends upon the determination of the ambiguity of <m>\mathrm{Nc}\descf t\descf\zeta</m>.
+            It is obvious that we want our definition to yield
+            <md>
+                \mathrm{Nc}\descf\gamma +_{\mathrm{c}} \mathrm{Nc}\descf\delta = \mathrm{Nc}\descf(\gamma + \delta)
+            </md>
+            in all types; but in order to insure that this shall hold even when, for some
+            values of <m>\zeta</m>, <m>\mathrm{Nc}\,(\zeta)\descf\gamma = \Lambda</m>, we must introduce two new definitions, namely
+            <md>
+                <mrow>
+                    &amp; \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha +_{\mathrm{c}} \mu \quad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    &amp; \mu +_{\mathrm{c}} \mathrm{Nc}\descf\alpha = \mu +_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\alpha \quad \mathrm{Df},
+                </mrow>
+                <mrow>
+                    \text{whence} \qquad &amp; \vdash : \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta
+                    = \mathrm{N}_0\mathrm{c}\descf\alpha +_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta = \mathrm{Nc}\descf(\alpha + \beta).
+                </mrow>
+            </md>
+            This definition is to be applied when <q><m>\mathrm{Nc}\descf\gamma</m></q> and <q><m>\mathrm{Nc}\descf\delta</m></q> occur without any
+            determination of type. On the other hand, if we have <m>\mathrm{Nc}\,(\zeta)\descf\gamma</m> and <m>\mathrm{Nc}\,(\eta)\descf\delta</m>,
+            we apply the definition of <m>\mu +_{\mathrm{c}} \nu</m>. We shall find that whenever <m>\mathrm{Nc}\,(\zeta)\descf\gamma</m> and
+            <m>\mathrm{Nc}\,(\eta)\descf\delta</m> both exist,
+            <md>
+                \mathrm{Nc}\,(\zeta)\descf\gamma +_{\mathrm{c}} \mathrm{Nc}\,(\eta)\descf\delta
+                = \mathrm{N}_0\mathrm{c}\descf\gamma +_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\delta.
+            </md>
+            Thus the above definition is only required in order to exclude values of <m>\zeta</m> or <m>\eta</m>
+            for which either <m>\mathrm{Nc}\,(\zeta)\descf\gamma</m> or <m>\mathrm{Nc}\,(\eta)\descf\delta</m> is <m>\Lambda</m>.
+        </p>
+        <!-- page 66 (PDF 102) -->
+        <p>
+            The commutative and associative laws of arithmetical addition are easily
+            deduced from the definition of <m>\alpha + \beta</m>. We shall have
+            <md>
+                <mrow>
+                    &amp; \vdash \mathrel{.} \alpha + \beta = \mathrm{Cnv}\pldescf(\beta + \alpha),
+                </mrow>
+                <mrow>
+                    \text{whence} \qquad &amp; \vdash \mathrel{.} \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta
+                    = \mathrm{Nc}\descf\beta +_{\mathrm{c}} \mathrm{Nc}\descf\alpha,
+                </mrow>
+            </md>
+            because each <m>= \mathrm{Nc}\descf(\alpha + \beta)</m>. A similar though slightly longer proof shows that
+            <md>
+                <mrow>
+                    &amp; \vdash \mathrel{.} (\alpha + \beta) + \gamma \mathrel{\mathrm{sm}} \alpha + (\beta + \gamma),
+                </mrow>
+                <mrow>
+                    \text{whence} \qquad &amp; \vdash \mathrel{.} (\mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta) +_{\mathrm{c}} \mathrm{Nc}\descf\gamma
+                    = \mathrm{Nc}\descf\alpha +_{\mathrm{c}} (\mathrm{Nc}\descf\beta +_{\mathrm{c}} \mathrm{Nc}\descf\gamma).
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The above definition of <m>\alpha + \beta</m> enables us to proceed to the sum of any
+            finite number of classes, and allows any one class to recur in the summation.
+            But it does not enable us to define the sum of an infinite number of classes.
+            For this we need a new definition. Since an infinite number of classes cannot
+            be given by enumeration, but only by intension, we shall have to take a class
+            of classes <m>\kappa</m>, and define the arithmetical sum of the members of <m>\kappa</m>. Thus now
+            the classes which are the summands must all be of the same type (since they
+            are all members of <m>\kappa</m>), and no one class can occur more than once, since each
+            member of <m>\kappa</m> only counts once. (In order to deal with repetition, we must
+            advance to multiplication, which will be explained shortly.) Thus in removing
+            the limitation to a finite number of summands, we introduce certain other
+            limitations. This is the reason which makes it worth while to introduce the
+            above definition of <m>\alpha + \beta</m> in addition to the definition now to be given.
+        </p>
+        <p>
+            If <m>\kappa</m> is a class of classes, the sum of the cardinal numbers of the members
+            of <m>\kappa</m> will evidently be obtained by constructing a class of mutually exclusive
+            classes whose members have a one-one relation to the members of corresponding
+            members of <m>\kappa</m>. Suppose <m>\alpha, \beta</m> are two different members of <m>\kappa</m>, and suppose <m>x</m> is
+            a member both of <m>\alpha</m> and of <m>\beta</m>. Then we wish to count <m>x</m> twice over, once as a
+            member of <m>\alpha</m> and once as a member of <m>\beta</m>. The simplest way to do this is to
+            form the ordinal couples <m>x \downarrow \alpha</m> and <m>x \downarrow \beta</m>, which are not identical except when
+            <m>\alpha</m> and <m>\beta</m> are identical. Thus if we take all such ordinal couples, <em>i.e.</em> if we take
+            the class
+            <md>
+                \hat{R}\,\{(\exists x) \mathrel{.} x \in \alpha \mathrel{.} R = x \downarrow \alpha\},
+            </md>
+            for every <m>\alpha</m> which is a member of <m>\kappa</m>, we get a class of mutually exclusive
+            classes, namely the classes of the form <m>{\downarrow}\,\alpha\pldescf\alpha</m>, where <m>\alpha \in \kappa</m>, and each of these is
+            similar to the corresponding member of <m>\kappa</m>. Hence the logical sum of this class
+            of classes, <em>i.e.</em>
+            <md>
+                \hat{R}\,\{(\exists \alpha, x) \mathrel{.} \alpha \in \kappa \mathrel{.} x \in \alpha \mathrel{.} R = x \downarrow \alpha\},
+            </md>
+            has the required number of terms. Now, by
+            <m>{\ast}85{\cdot}601</m><!-- XREF: Volume I, *85·601, not in this book -->,
+            <md>
+                {\downarrow}\,\alpha\pldescf\alpha = {\in}\,\bardownarrow\descf\alpha.
+            </md>
+            Hence the class whose logical sum we are taking is <m>{\in}\,\bardownarrow\pldescf\kappa</m>. Hence we put
+            <md>
+                \Sigma\descf\kappa = s\descf{\in}\,\bardownarrow\pldescf\kappa \quad \mathrm{Df}.
+            </md>
+            <m>\Sigma\descf\kappa</m> may be called the <em>arithmetical</em> sum of <m>\kappa</m>, in contradistinction to <m>s\descf\kappa</m>, which
+            is the logical sum. Thus <m>\Sigma\descf\kappa</m> bears to <m>s\descf\kappa</m> a relation analogous to that which
+            <m>\alpha + \beta</m> bears to <m>\alpha \cup \beta</m>.
+        </p>
+        <!-- page 67 (PDF 103) -->
+        <p>
+            We put further
+            <md>
+                \Sigma\mathrm{Nc}\descf\kappa = \mathrm{Nc}\descf s\descf{\in}\,\bardownarrow\pldescf\kappa \quad \mathrm{Df}.
+            </md>
+            <!-- PDF 103: this formula stands on the line of "We put further", set off by a wide space. -->
+            Thus <m>\Sigma\mathrm{Nc}\descf\kappa</m> is the sum of the numbers of members of <m>\kappa</m>.
+        </p>
+        <p>
+            It is to be observed that <m>\Sigma\mathrm{Nc}\descf\kappa</m> is not in general a function of <m>\mathrm{Nc}\pldescf\kappa</m>. For,
+            if two members of <m>\kappa</m> have the same cardinal number, this will only count once
+            in <m>\mathrm{Nc}\pldescf\kappa</m>, whereas it counts twice in <m>\Sigma\mathrm{Nc}\descf\kappa</m>.
+        </p>
+        <p>
+            We shall find that, provided <m>\alpha \neq \beta</m>,
+            <md>
+                \Sigma\mathrm{Nc}\descf(\iota\descf\alpha \cup \iota\descf\beta) = \mathrm{Nc}\descf\alpha +_{\mathrm{c}} \mathrm{Nc}\descf\beta.
+            </md>
+            Thus where a finite number of summands are concerned, the two definitions
+            of addition agree, except that the first allows one class to count several times
+            over, while the second does not.
+        </p>
+        <p>
+            In dealing with multiplication, our procedure is closely analogous to the
+            procedure for addition. We first define the <em>arithmetical class-product</em> of two
+            classes <m>\alpha</m> and <m>\beta</m>, which is a certain class whose cardinal number is the product
+            of the cardinal numbers of <m>\alpha</m> and <m>\beta</m>. We write <m>\beta \times \alpha</m> for the arithmetical
+            class-product of <m>\beta</m> and <m>\alpha</m>, and define it as the class of all ordinal couples of
+            which the referent is a member of <m>\alpha</m> and the relatum a member of <m>\beta</m>, <em>i.e.</em> as
+            <md>
+                \hat{R}\,\{(\exists x, y) \mathrel{.} x \in \alpha \mathrel{.} y \in \beta \mathrel{.} R = x \downarrow y\}.
+            </md>
+            By <m>{\ast}40{\cdot}7</m><!-- XREF: Volume I, *40·7, not in this book -->, this class is
+            <m>s\descf\alpha \dnarr \pldescf\beta</m>. Hence we put
+            <md>
+                \beta \times \alpha = s\descf\alpha \dnarr \pldescf\beta \quad \mathrm{Df}.
+            </md>
+            The class <m>\alpha \dnarr \pldescf\beta</m> is similar to <m>\beta</m>, and each member of it is similar to <m>\alpha</m>; hence
+            if <m>\mathrm{N}_0\mathrm{c}\descf\alpha = \mu</m> and <m>\mathrm{N}_0\mathrm{c}\descf\beta = \nu</m>, <m>s\descf\alpha \dnarr \pldescf\beta</m> consists of <m>\nu</m> classes having <m>\mu</m> members
+            each. The class <m>\alpha \dnarr \pldescf\beta</m> is important also in connection with exponentiation.
+            The product of two cardinals is defined as follows:
+            <md>
+                \mu \times_{\mathrm{c}} \nu = \hat{\xi}\,\{(\exists \alpha, \beta) \mathrel{.}
+                \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} (\alpha \times \beta)\} \quad \mathrm{Df}.
+            </md>
+            In regard to types, this definition calls for analogous remarks to those which
+            were made on <m>\mu +_{\mathrm{c}} \nu</m>. Also, as before, we need definitions of <m>\mu \times_{\mathrm{c}} \mathrm{Nc}\descf\alpha</m> and
+            <m>\mathrm{Nc}\descf\alpha \times_{\mathrm{c}} \mu</m>, whence we obtain
+            <md>
+                \mathrm{Nc}\descf\alpha \times_{\mathrm{c}} \mathrm{Nc}\descf\beta
+                = \mathrm{N}_0\mathrm{c}\descf\alpha \times_{\mathrm{c}} \mathrm{N}_0\mathrm{c}\descf\beta \quad \mathrm{Df}.
+            </md>
+            By means of these definitions, we can define the product of any finite number
+            of cardinals; but in order to define products which have an infinite number of
+            factors, we need a new definition.
+        </p>
+        <p>
+            If <m>\kappa</m> is a class of classes, we take <m>\epsilon_{\Delta}\descf\kappa</m> as its arithmetical product. In simple
+            cases, it is easy to see the justification of this decision. <em>E.g.</em> let <m>\kappa</m> consist of
+            the three classes <m>\alpha_1, \alpha_2, \alpha_3</m>, and let the members of <m>\alpha_1</m> be <m>x_1, x_2</m>; those of <m>\alpha_2</m>, <m>y_1, y_2</m>;
+            those of <m>\alpha_3</m>, <m>z_1</m>, <m>z_2</m>. Then the members of <m>\epsilon_{\Delta}\descf\kappa</m> are
+            <md>
+                <mrow>
+                    x_1 \downarrow \alpha_1 \mathbin{\dot{\cup}} y_1 \downarrow \alpha_2 \mathbin{\dot{\cup}} z_1 \downarrow \alpha_3,
+                </mrow>
+                <mrow>
+                    x_2 \downarrow \alpha_1 \mathbin{\dot{\cup}} y_1 \downarrow \alpha_2 \mathbin{\dot{\cup}} z_1 \downarrow \alpha_3,
+                </mrow>
+                <mrow>
+                    x_1 \downarrow \alpha_1 \mathbin{\dot{\cup}} y_2 \downarrow \alpha_2 \mathbin{\dot{\cup}} z_1 \downarrow \alpha_3,
+                </mrow>
+                <mrow>
+                    x_2 \downarrow \alpha_1 \mathbin{\dot{\cup}} y_2 \downarrow \alpha_2 \mathbin{\dot{\cup}} z_1 \downarrow \alpha_3,
+                </mrow>
+            </md>
+            <!-- page 68 (PDF 104) -->
+            with four more obtained by substituting <m>z_2</m> for <m>z_1</m> in the above. Thus
+            <m>\mathrm{Nc}\descf\epsilon_{\Delta}\descf\kappa = 8 = \mathrm{Nc}\descf\alpha_1 \times_{\mathrm{c}} \mathrm{Nc}\descf\alpha_2 \times_{\mathrm{c}} \mathrm{Nc}\descf\alpha_3</m>. In general, however, the existence of
+            <m>\epsilon_{\Delta}\descf\kappa</m> is doubtful, owing to the doubt as to the validity of the multiplicative
+            axiom. (We shall return to this point shortly.) Hence there is no proof that
+            the product of an infinite number of factors cannot be zero unless one of the
+            factors is zero.
+        </p>
+        <p>
+            When <m>\kappa</m> is a class of mutually exclusive classes, <m>\epsilon_{\Delta}\descf\kappa</m> is similar to <m>\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa</m>.
+            On account of its lower type, <m>\mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa</m> is often more convenient than <m>\epsilon_{\Delta}\descf\kappa</m>.
+            Hence we put
+            <md>
+                \mathrm{Prod}\descf\kappa = \mathrm{D}\pldescf\epsilon_{\Delta}\descf\kappa \quad \mathrm{Df},
+            </md>
+            or (what comes to the same thing)
+            <md>
+                \mathrm{Prod} = \mathrm{D}_{\epsilon} \mathbin{|} \epsilon_{\Delta} \quad \mathrm{Df}.
+            </md>
+            For the product of the cardinal numbers of the members of <m>\kappa</m>, we put
+            <md>
+                \Pi\mathrm{Nc}\descf\kappa = \mathrm{Nc}\descf\epsilon_{\Delta}\descf\kappa \quad \mathrm{Df}.
+            </md>
+            As in the case of <m>\Sigma\mathrm{Nc}\descf\kappa</m>, <m>\Pi\mathrm{Nc}\descf\kappa</m> is not in general a function of <m>\mathrm{Nc}\pldescf\kappa</m>. We
+            shall have
+            <md>
+                \vdash : \alpha \neq \beta \mathrel{.} \supset \mathrel{.} \Pi\mathrm{Nc}\descf(\iota\descf\alpha \cup \iota\descf\beta)
+                = \mathrm{Nc}\descf\alpha \times_{\mathrm{c}} \mathrm{Nc}\descf\beta.
+            </md>
+            Thus for products of a finite number of different factors, the two definitions of
+            multiplication agree.
+        </p>
+        <p>
+            It remains to define exponentiation. Since this is not a commutative
+            operation, it essentially involves an order as between the base and the exponent;
+            hence we do not obtain a definition of the exponentiation of a class <m>\kappa</m>,
+            analogous to <m>\Sigma\mathrm{Nc}\descf\kappa</m> or <m>\Pi\mathrm{Nc}\descf\kappa</m>, but only a definition of <m>\mu^{\nu}</m>, which may be extended
+            to any finite number of exponentiations. We put
+            <md>
+                \alpha \exp \beta = \mathrm{Prod}\descf\alpha \dnarr \pldescf\beta \quad \mathrm{Df},
+            </md>
+            where <m>\alpha \dnarr \pldescf\beta</m> has the meaning explained above, resulting from
+            <m>{\ast}38{\cdot}03</m><!-- XREF: Volume I, *38·03, not in this book -->. It will
+            be observed that, if <m>\mathrm{N}_0\mathrm{c}\descf\alpha = \mu</m> and <m>\mathrm{N}_0\mathrm{c}\descf\beta = \nu</m>, <m>\alpha \dnarr \pldescf\beta</m> is a class of <m>\nu</m> mutually
+            exclusive classes each of which has <m>\mu</m> terms; hence <m>\alpha \exp \beta</m> may suitably be
+            used to define <m>\mu^{\nu}</m>. Hence we put
+            <md>
+                \mu^{\nu} = \hat{\xi}\,\{(\exists \alpha, \beta) \mathrel{.}
+                \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.}
+                \xi \mathrel{\mathrm{sm}} (\alpha \exp \beta)\} \quad \mathrm{Df},
+            </md>
+            and for the same reasons as before, we put
+            <md>
+                (\mathrm{Nc}\descf\alpha)^{\nu} = (\mathrm{N}_0\mathrm{c}\descf\alpha)^{\nu} \quad \mathrm{Df} \text{ and }
+                \mu^{\mathrm{Nc}\descf\beta} = \mu^{\mathrm{N}_0\mathrm{c}\descf\beta} \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            The above definition of exponentiation gives the same value of <m>\mu^{\nu}</m> as results
+            from Cantor's definition by means of <q>Belegungen.</q> The class of Cantor's
+            <q>Belegungen</q> is
+            <md>
+                <mrow>
+                    &amp; \hat{R}\,\{R \in 1 \to \mathrm{Cls} \mathrel{.} \mathrm{D}\descf R \subset \alpha \mathrel{.} \convdom\descf R = \beta\},
+                </mrow>
+                <mrow>
+                    \textit{i.e.} \qquad &amp; (\alpha \uparrow \beta)_{\Delta}\descf\beta,
+                </mrow>
+            </md>
+            and it is easily proved that this is similar to <m>\alpha \exp \beta</m>.
+        </p>
+        <p>
+            The usual formal properties of exponentiation result without much difficulty
+            from the above definitions.
+        </p>
+        <!-- page 69 (PDF 105) -->
+        <p>
+            The above definition of exponentiation is so framed as to make propositions
+            on exponentiation independent of the multiplicative axiom, except
+            when exponentiation is to be connected with multiplication, <em>i.e.</em> when it is to
+            be shown that the product of <m>\nu</m> factors, each of which is <m>\mu</m>, is <m>\mu^{\nu}</m>. This
+            proposition cannot be proved generally without the multiplicative axiom.
+            Similarly, in the theory of multiplication, the proposition that the sum of
+            <m>\nu</m> <m>\mu</m>'s is <m>\mu \times_{\mathrm{c}} \nu</m> requires the multiplicative axiom (as does also the proposition
+            that a product is zero when and only when one of its factors is zero). Otherwise,
+            the theory of multiplication proceeds without the need for employing
+            the multiplicative axiom.
+        </p>
+        <p>
+            To take first the connection of addition and multiplication: this connection,
+            in the form in which we naturally suppose it to hold, is affirmed in the
+            proposition:
+            <md>
+                <mrow xml:id="part3-section-b-A">
+                    &amp; \mu, \nu \in \mathrm{NC} \mathrel{.} \kappa \in \nu \cap \mathrm{Cls}\,\mathrm{excl}\descf\mu \mathrel{.}
+                    \supset \mathrel{.} s\descf\kappa \in \mu \times_{\mathrm{c}} \nu \tag{A}
+                </mrow>
+                <mrow>
+                    \text{or} \qquad &amp; \mu, \nu \in \mathrm{NC} \mathrel{.} \kappa \in \nu \cap \mathrm{Cl}\descf\mu \mathrel{.}
+                    \supset \mathrel{.} \Sigma\descf\kappa \in \mu \times_{\mathrm{c}} \nu.
+                </mrow>
+            </md>
+            We will take the first of these as being simpler. It affirms that the sum of
+            <m>\nu</m> <m>\mu</m>'s is <m>\mu \times_{\mathrm{c}} \nu</m>. This can be proved when <m>\nu</m> is
+            finite, whether <m>\mu</m> is finite or not; but when <m>\nu</m>
+            is infinite, it cannot be proved without the
+            multiplicative axiom. This may be seen as
+            follows. We know that
+            <md>
+                <mrow xml:id="part3-section-b-B">
+                    &amp; \vdash : \mu, \nu \in \mathrm{NC} \mathrel{.} \alpha \in \mu \mathrel{.} \beta \in \nu \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad \alpha \dnarr \pldescf\beta \in \nu \cap \mathrm{Cls}\,\mathrm{excl}\descf\mu \mathrel{.}
+                    s\descf\alpha \dnarr \pldescf\beta \in \mu \times_{\mathrm{c}} \nu \tag*{(B).}
+                </mrow>
+            </md>
+            <!-- PDF 105: the label is printed "(B)." with the full stop after the bracket; written \tag*{(B).}. -->
+            <!-- The xml:id of (B) is on the display's first line, since PreTeXt lets an mrow carry an id; the tag is on the second, where the page prints it. -->
+            Thus <xref ref="part3-section-b-A" text="custom">(A)</xref> above will result if we can prove
+            <md>
+                \kappa, \lambda \in \nu \cap \mathrm{Cls}\,\mathrm{excl}\descf\mu \mathrel{.} \supset \mathrel{.}
+                s\descf\kappa \mathrel{\mathrm{sm}} s\descf\lambda,
+            </md>
+            since we shall put <m>\alpha \dnarr \pldescf\beta</m> for <m>\lambda</m> and use
+            <xref ref="part3-section-b-B" text="custom">(B)</xref>.
+        </p>
+        <figure xml:id="part3-section-b-figure-1">
+            <!-- PDF 105: the figure has no caption and no number; it is set at the right of the text, beside -->
+            <!-- the lines from "It affirms that the sum of" to "κ, λ ∈ Cl‘μ". -->
+            <caption/>
+            <image source="part3-section-b-figure-1" width="40%">
+                <description><p>
+                    A rectangle divided by one vertical line into a left and a right column, and by three
+                    horizontal lines into four rows. The rows are labelled kappa 1 to kappa 4 at the left and
+                    lambda 1 to lambda 4 at the right. In each row an arrow, labelled S 1 to S 4, runs from a
+                    point in the left column to a point in the right column. A curved arrow labelled S runs
+                    from left to right above the rectangle, and another below it.
+                </p></description>
+            </image>
+        </figure>
+        <p>
+            Since <m>\kappa, \lambda \in \nu</m>, we have <m>\kappa \mathrel{\mathrm{sm}} \lambda</m>. Assume
+            <md>
+                S \in 1 \to 1 \mathrel{.} \mathrm{D}\descf S = \kappa \mathrel{.} \convdom\descf S = \lambda
+            </md>
+            Let <m>\kappa_1</m>, <m>\kappa_2</m>, <m>\ldots</m> be members of <m>\kappa</m>, and let <m>\lambda_1</m>, <m>\lambda_2</m>, <m>\ldots</m>
+            be the members of <m>\lambda</m> which are correlated with
+            <m>\kappa_1</m>, <m>\kappa_2</m>, <m>\ldots</m> by <m>S</m>, <em>i.e.</em>
+            <m>\lambda_1 = \breve{S}\descf\kappa_1 \mathrel{.} \lambda_2 = \breve{S}\descf\kappa_2 \mathrel{.} \text{etc.}</m> We
+            have, since <m>\kappa, \lambda \in \mathrm{Cl}\descf\mu</m>,
+            <m>\kappa_1 \mathrel{\mathrm{sm}} \lambda_1 \mathrel{.} \kappa_2 \mathrel{\mathrm{sm}} \lambda_2 \mathrel{.} \text{etc.}</m>
+            Thus <m>\alpha S \beta \mathrel{.} \supset_{\alpha, \beta} \mathrel{.} \alpha \mathrel{\mathrm{sm}} \beta</m>, <em>i.e.</em>
+            <m>S \mathrel{\dot{\subset}} \mathrm{sm}</m>. If <m>\kappa</m> and <m>\lambda</m> are finite, we can pick out
+            arbitrarily a correlation <m>S_1</m> for <m>\kappa_1</m> and <m>\lambda_1</m>, another <m>S_2</m> for <m>\kappa_2</m> and <m>\lambda_2</m>, and so on; then
+            <m>S_1 \mathbin{\dot{\cup}} S_2 \mathbin{\dot{\cup}} \ldots</m> correlates <m>s\descf\kappa</m> and <m>s\descf\lambda</m>, and therefore <m>s\descf\kappa \mathrel{\mathrm{sm}} s\descf\lambda</m>. But when <m>\kappa</m> and <m>\lambda</m>
+            are infinite, this method is impracticable. In this case, we proceed as follows.
+            <!-- PDF 105: the full stop after "follows" is printed raised, as a middle dot. -->
+        </p>
+        <p>
+            By <m>{\ast}73{\cdot}01</m><!-- XREF: Volume I, *73·01, not in this book -->,
+            <md>
+                \alpha \mathrel{\overline{\mathrm{sm}}} \beta = (1 \to 1) \cap \overleftarrow{\mathrm{D}}\descf\alpha
+                \cap \overleftarrow{\convdom}\descf\beta \quad \mathrm{Df}.
+            </md>
+            <!-- PDF 105: this formula stands on the line of "By *73·01," set off by a wide space. -->
+            Thus <q><m>\alpha \mathrel{\overline{\mathrm{sm}}} \alpha</m></q> will stand for all the permutations of a class into itself;
+            <q><m>\alpha \mathrel{\overline{\mathrm{sm}}} \beta</m></q> stands for all the permutations of <m>\alpha</m> into <m>\beta</m>, <em>i.e.</em> all the <m>1 \to 1</m>'s whose
+            <!-- page 70 (PDF 106) -->
+            domain is <m>\alpha</m> and whose converse domain is <m>\beta</m>. It is obvious that
+            <md>
+                \vdash : \exists !\, \alpha \mathrel{\overline{\mathrm{sm}}} \beta \cap \gamma \mathrel{\overline{\mathrm{sm}}} \delta \mathrel{.}
+                \supset \mathrel{.} \alpha = \gamma \mathrel{.} \beta = \delta.
+            </md>
+            In the case of the <m>\kappa</m> and <m>\lambda</m> above, we know that <m>\alpha \mathrel{\mathrm{sm}} \beta</m> when <m>\alpha S \beta</m>; thus
+            <md>
+                <mrow>
+                    &amp; \alpha \in \kappa \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, \alpha \mathrel{\overline{\mathrm{sm}}} (\breve{S}\descf\alpha)
+                </mrow>
+                <mrow>
+                    \text{or} \qquad &amp; \beta \in \lambda \mathrel{.} \supset_{\beta} \mathrel{.} \exists !\, (S\descf\beta) \mathrel{\overline{\mathrm{sm}}} \beta.
+                </mrow>
+                <mrow>
+                    \text{Put} \qquad &amp; \mathrm{Crp}\,(S)\descf\beta = (S\descf\beta) \mathrel{\overline{\mathrm{sm}}} \beta \quad \mathrm{Df},
+                </mrow>
+            </md>
+            where <q>Crp</q> stands for <q>correspondence.</q> Thus <m>\mathrm{Crp}\,(S)\descf\beta</m> is the class of all
+            correspondences of <m>S\descf\beta</m> and <m>\beta</m>; <m>\mathrm{Crp}\,(S)\pldescf\lambda</m> is the class of all such classes
+            of correspondences. If we extract one member out of each of these classes of
+            correspondences, we get a class of relations whose sum is a correlator of <m>s\descf\kappa</m>
+            and <m>s\descf\lambda</m>; <em>i.e.</em>
+            <md>
+                \varpi \in \mathrm{D}\pldescf\epsilon_{\Delta}\descf\mathrm{Crp}\,(S)\pldescf\lambda \mathrel{.} \supset \mathrel{.}
+                \dot{s}\descf\varpi \in (s\descf\kappa) \mathrel{\overline{\mathrm{sm}}} (s\descf\lambda).
+            </md>
+            Thus the desired result follows whenever
+            <md>
+                \exists !\, \epsilon_{\Delta}\descf\mathrm{Crp}\,(S)\pldescf\lambda.
+            </md>
+            Now we have
+            <md>
+                S \in 1 \to 1 \mathrel{.} S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Crp}\,(S)\pldescf\lambda \in \mathrm{Cls}\,\mathrm{ex}^2\,\mathrm{excl}.
+            </md>
+            <!-- PDF 106: this formula stands on the line of "Now we have", set off by a wide space. -->
+            Consequently
+            <md>
+                <mrow>
+                    &amp; \mathrm{Mult\,ax} \mathrel{.} \supset : S \in 1 \to 1 \mathrel{.} S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.}
+                    \mathrm{D}\descf S = \kappa \mathrel{.} \convdom\descf S = \lambda \mathrel{.} \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} s\descf\kappa \mathrel{\mathrm{sm}} s\descf\lambda,
+                </mrow>
+            </md>
+            whence, by what was said previously,
+            <md>
+                \mathrm{Mult\,ax} \mathrel{.} \supset : \kappa \in \nu \cap \mathrm{Cls}\,\mathrm{excl}\descf\mu \mathrel{.} \supset \mathrel{.}
+                s\descf\kappa \in \mu \times_{\mathrm{c}} \nu \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \mu \times_{\mathrm{c}} \nu.
+            </md>
+        </p>
+        <p>
+            The consideration of <m>\epsilon_{\Delta}\descf\mathrm{Crp}\,(S)\pldescf\lambda</m> leads similarly to the proposition
+            <md>
+                \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : \mu, \nu \in \mathrm{NC} \mathrel{.} \kappa \in \nu \cap \mathrm{Cl}\descf\mu
+                \mathrel{.} \supset \mathrel{.} \epsilon_{\Delta}\descf\kappa \in \mu^{\nu} \mathrel{.} \Pi\mathrm{Nc}\descf\kappa = \mu^{\nu}.
+            </md>
+            The proof is closely analogous to that for the connection of addition and
+            multiplication.
+        </p>
+        <p>
+            It will be seen that, in the above use of the multiplicative axiom, we have
+            two classes of classes <m>\kappa</m> and <m>\lambda</m> concerning which we assume
+            <md>
+                (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.} S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.}
+                \mathrm{D}\descf S = \kappa \mathrel{.} \convdom\descf S = \lambda,
+            </md>
+            <em>i.e.</em> we assume that <m>\kappa</m> and <m>\lambda</m> are similar classes of similar classes. A slightly
+            modified hypothesis concerning <m>\kappa</m> and <m>\lambda</m> will enable us to obtain many results,
+            without the multiplicative axiom, which otherwise might be expected to require
+            this axiom. This is effected as follows.
+        </p>
+        <p>
+            Put
+            <md>
+                \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.} \equiv \mathrel{.} (\exists T) \mathrel{.} T \in 1 \to 1 \mathrel{.}
+                \convdom\descf T = s\descf\lambda \mathrel{.} \kappa = T_{\epsilon}\pldescf\lambda,
+            </md>
+            <!-- PDF 106: this formula stands on the line of "Put", set off by a wide space. -->
+            where <q>sm sm</q> is a single symbol representing a relation.
+        </p>
+        <p>
+            When this relation holds between <m>\kappa</m> and <m>\lambda</m>, we shall say that <m>\kappa</m> and <m>\lambda</m> have
+            <q>double similarity.</q><!-- PDF 106: the opening quotation mark is printed single, the closing one double. -->
+            In this case, <m>T</m> correlates <m>s\descf\kappa</m> and <m>s\descf\lambda</m>, while <m>T_{\epsilon}</m> correlates
+            <m>\kappa</m> and <m>\lambda</m>, so that if <m>\beta</m> is a member of <m>\lambda</m>, <m>T_{\epsilon}\descf\beta</m>, <em>i.e.</em> <m>T\pldescf\beta</m>, is its correlate in <m>\kappa</m>.
+            We shall then have
+            <md>
+                <mrow>
+                    \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.} \supset \mathrel{.} s\descf\kappa \mathrel{\mathrm{sm}} s\descf\lambda,
+                </mrow>
+                <mrow>
+                    \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.} \supset \mathrel{.} \Sigma\mathrm{Nc}\descf\kappa = \Sigma\mathrm{Nc}\descf\lambda,
+                </mrow>
+                <mrow>
+                    \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.} \supset \mathrel{.} \Pi\mathrm{Nc}\descf\kappa = \Pi\mathrm{Nc}\descf\lambda.
+                </mrow>
+            </md>
+            <!-- page 71 (PDF 107) -->
+            Also we have
+            <md>
+                \vdash : \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda \mathrel{.} \supset \mathrel{.} (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.}
+                S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.} \mathrm{D}\descf S = \kappa \mathrel{.} \convdom\descf S = \lambda.
+            </md>
+            Conversely,
+            <md>
+                <mrow>
+                    &amp; \vdash : \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} S \in 1 \to 1 \mathrel{.} S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.}
+                    \mathrm{D}\descf S = \kappa \mathrel{.} \convdom\descf S = \lambda \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad \varpi \in \mathrm{D}\pldescf\epsilon_{\Delta}\descf\mathrm{Crp}\,(S)\pldescf\lambda \mathrel{.} T = \dot{s}\descf\varpi \mathrel{.}
+                    \supset \mathrel{.} T \in 1 \to 1 \mathrel{.} \convdom\descf T = s\descf\lambda \mathrel{.} \kappa = T_{\epsilon}\pldescf\lambda,
+                </mrow>
+            </md>
+            whence
+            <md>
+                <mrow>
+                    &amp; \vdash :: \mathrm{Mult\,ax} \mathrel{.} \supset :. \kappa, \lambda \in \mathrm{Cls}^2\,\mathrm{excl} : (\exists S) \mathrel{.}
+                    S \in 1 \to 1 \mathrel{.} S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.} \mathrm{D}\descf S = \kappa \mathrel{.} \convdom\descf S = \lambda :
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda.
+                </mrow>
+            </md>
+            Hence the multiplicative axiom is only required in order to pass from
+            <md>
+                (\exists S) \mathrel{.} S \in 1 \to 1 \mathrel{.} S \mathrel{\dot{\subset}} \mathrm{sm} \mathrel{.}
+                \mathrm{D}\descf S = \kappa \mathrel{.} \convdom\descf S = \lambda
+            </md>
+            to <m>\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda</m>. It is this fact, and the consequent possibility of diminishing
+            the use of the multiplicative axiom, which has led us to the employment of
+            <q>sm sm</q> in the present section.
+        </p>
+        <p>
+            We treat also, in this section, the relation of greater and less between
+            cardinals. We say that <m>\mathrm{Nc}\descf\alpha > \mathrm{Nc}\descf\beta</m> when there is a part of <m>\alpha</m> which is
+            similar to <m>\beta</m>, but no part of <m>\beta</m> is similar to <m>\alpha</m>. The principal proposition in
+            this subject is the Schröder-Bernstein theorem, <em>i.e.</em>
+            <md>
+                \vdash : \mu \geqslant \nu \mathrel{.} \nu \geqslant \mu \mathrel{.} \supset \mathrel{.} \mu = \nu.
+            </md>
+            This is an immediate consequence of
+            <m>{\ast}73{\cdot}88</m><!-- XREF: Volume I, *73·88, not in this book -->. It cannot be shown, without
+            assuming the multiplicative axiom, that of any two cardinals one must be the
+            greater, <em>i.e.</em>
+            <md>
+                \mu, \nu \in \mathrm{NC} \mathrel{.} \mu \neq \nu \mathrel{.} \supset : \mu > \nu \mathrel{.} \vee \mathrel{.} \nu > \mu.
+            </md>
+            If we assume the multiplicative axiom, this results from Zermelo's proof that
+            on that assumption, every class can be well-ordered, together with Cantor's
+            proof that of any two well-ordered series which are not similar, one must be
+            similar to a part of the other. But these propositions cannot be proved till a
+            much later stage
+            (<m>{\ast}258</m><!-- XREF: *258, Part V (Volume III), not in this book -->).
+        </p>
+    </paragraphs>
 </chapter>

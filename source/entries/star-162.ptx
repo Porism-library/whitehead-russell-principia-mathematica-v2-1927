@@ -7,7 +7,7 @@
     <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
     <!-- bold printed number, with an xml:id star-162-NNN; PreTeXt numbers none of them.  References inside the -->
     <!-- mathematics cannot be links; each display that cites propositions is followed by an XREF comment. -->
-    <!-- \relsum is the relational sum of *160 (an upward arrow crossed by a bar); \addtermr and \addterml are -->
+    <!-- \relsum is the relational sum of *160 (an upward arrow crossed by a bar); \plusrarr and \pluslarr are -->
     <!-- the signs of *161 for adding a term at the end and at the beginning (an arrow crossed by a bar). -->
     <!-- A union with a dot in the cup (relations) is \mathbin{\dot{\cup}}; a plain cup (classes) is \cup. -->
 
@@ -79,7 +79,7 @@
             </md>
             <md>
                 {\ast}\mathbf{162{\cdot}43}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
-                \Sigma\descf(P \addtermr R) = \Sigma\descf P \relsum R
+                \Sigma\descf(P \plusrarr R) = \Sigma\descf P \relsum R
             </md>
         </p>
         <p>
@@ -839,7 +839,7 @@
     <p>
         <md xml:id="star-162-43">
             {\ast}\mathbf{162{\cdot}43}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
-            \Sigma\descf(P \addtermr R) = \Sigma\descf P \relsum R
+            \Sigma\descf(P \plusrarr R) = \Sigma\descf P \relsum R
         </md>
     </p>
     <p>
@@ -847,7 +847,7 @@
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}162{\cdot}26 \mathrel{.} {\ast}161{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.}
-                \Sigma\descf(P \addtermr R) = \Sigma\descf P \mathbin{\dot{\cup}} \Sigma\descf(C\descf P \uparrow \iota\descf R) \tag{1}
+                \Sigma\descf(P \plusrarr R) = \Sigma\descf P \mathbin{\dot{\cup}} \Sigma\descf(C\descf P \uparrow \iota\descf R) \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}162{\cdot}371 \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash :
@@ -858,7 +858,7 @@
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\descf(P \addtermr R) = \Sigma\descf P
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\descf(P \plusrarr R) = \Sigma\descf P
                 \mathbin{\dot{\cup}} \dot{s}\descf C\descf P \mathbin{\dot{\cup}} R \mathbin{\dot{\cup}}
                 (C\descf\dot{s}\descf C\descf P) \uparrow C\descf R
             </mrow>
@@ -878,7 +878,7 @@
     <p>
         <md xml:id="star-162-431">
             {\ast}\mathbf{162{\cdot}431}.\quad \vdash : \dot{\exists} !\, P \mathrel{.} \supset \mathrel{.}
-            \Sigma\descf(R \addterml P) = R \relsum \Sigma\descf P \qquad
+            \Sigma\descf(R \pluslarr P) = R \relsum \Sigma\descf P \qquad
             [\text{Proof as in } {\ast}162{\cdot}43]
         </md>
         <!-- XREF: *162·43 (star-162-43) -->
@@ -894,8 +894,8 @@
     <!-- Original: *162·44 -->
     <p>
         <md xml:id="star-162-44">
-            {\ast}\mathbf{162{\cdot}44}.\quad \vdash \mathrel{.} \Sigma\descf(P \addtermr \dot{\Lambda}) =
-            \Sigma\descf(\dot{\Lambda} \addterml P) = \Sigma\descf P
+            {\ast}\mathbf{162{\cdot}44}.\quad \vdash \mathrel{.} \Sigma\descf(P \plusrarr \dot{\Lambda}) =
+            \Sigma\descf(\dot{\Lambda} \pluslarr P) = \Sigma\descf P
         </md>
     </p>
     <p>
@@ -903,7 +903,7 @@
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}162{\cdot}43 \mathrel{.} \qquad\qquad \supset \vdash : \dot{\exists} !\, P \mathrel{.}
-                \supset \mathrel{.} \Sigma\descf(P \addtermr \dot{\Lambda}) = \Sigma\descf P \relsum \dot{\Lambda}
+                \supset \mathrel{.} \Sigma\descf(P \plusrarr \dot{\Lambda}) = \Sigma\descf P \relsum \dot{\Lambda}
             </mrow>
             <mrow>
                 [{\ast}160{\cdot}21] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
@@ -927,14 +927,14 @@
             </mrow>
             <mrow>
                 [{\ast}161{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
-                = \Sigma\descf(P \addtermr \dot{\Lambda}) \tag{2}
+                = \Sigma\descf(P \plusrarr \dot{\Lambda}) \tag{2}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(P \addtermr \dot{\Lambda})
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(P \plusrarr \dot{\Lambda})
                 = \Sigma\descf P \tag{3}
             </mrow>
             <mrow>
-                &amp; \text{Similarly}\qquad \vdash \mathrel{.} \Sigma\descf(\dot{\Lambda} \addterml P) = \Sigma\descf P \tag{4}
+                &amp; \text{Similarly}\qquad \vdash \mathrel{.} \Sigma\descf(\dot{\Lambda} \pluslarr P) = \Sigma\descf P \tag{4}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}

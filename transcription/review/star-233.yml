@@ -1,0 +1,18 @@
+entry: star-233
+decisions:
+  - pdf_page: 758
+    where: "*233·434, second line: the relation (P₁ ∪̇ P̆_*)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\cup", "\\dot{\\cup}"]
+    note: "at 300 dpi the cup in (P₁ ∪ P̆_*) has a dot inside, while the cup of '0 ∪ 1' in *233·435 has none: the dotted union of relations, now \\mathbin{\\dot{\\cup}} as elsewhere in the book"
+  - pdf_page: 752
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "conventions.md (ε entry) already names the tilde: '∼ε' is \\mathrel{{\\sim}\\in}; the negation ∼ is the same printed sign, and the file uses {\\sim} throughout"
+summary: "One real error: the dotted union of relations in *233·434 was transcribed as a plain ∪ and is now fixed. The worker's check on \\sim is rejected, since the conventions already write the tilde as {\\sim}."

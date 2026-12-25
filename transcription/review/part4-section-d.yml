@@ -1,0 +1,10 @@
+entry: part4-section-d
+decisions:
+  - pdf_page: 496
+    where: "Summary, paragraph on the addition of unity: \"x ~∈ C‘P\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The only \\sim in the entry is in x \\mathrel{\\sim\\in} C\\descf P. The page prints the tilde before the epsilon (x~∈C‘P), Principia's 'is not a member of'. The rest of the book writes it the same way (\\mathrel{\\sim\\in}, 448 times), so there is nothing to change and no new rule is needed."
+summary: "The Claude reviewer found nothing. The one worker check, \\sim on PDF 496, is the printed ~∈ written in the book's usual form, so it is rejected. The transcription is unchanged."

@@ -1,0 +1,10 @@
+entry: star-201
+decisions:
+  - pdf_page: 548
+    where: "every \\sim in the entry (e.g. *201·41, *201·6)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation sign, a tilde (x ∼ε C‘P in *201·41; ∼(xPx) in *201·6). \\sim is its natural form, as in the earlier entries; it is not a sign the conventions write another way, so no change and no new rule are needed."
+summary: "The Claude reviewer found no departures. The one automated check (\\sim not named in the conventions) is rejected: the page prints the tilde negation sign, and \\sim renders it correctly. The transcription is unchanged."

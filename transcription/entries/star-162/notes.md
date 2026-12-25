@@ -97,3 +97,7 @@ Page 388: 10 (the Df display and 9 summary propositions). Page 389: 12 (the Df a
 propositions) and 4 proofs (*162·2, ·21, ·212, ·22). Page 390: 8 propositions and 6 proofs.
 Page 391: 6 propositions, 5 proofs and 1 display in the prose. Page 392: 7 propositions and
 5 proofs. Page 393: 4 propositions and 3 proofs. Each matches the file.
+
+## Macros, settled when main was merged in
+
+The macros `\addtermr` and `\addterml` this entry first added are now the book's `\plusrarr` and `\pluslarr` (from *161), and `\relsum` is the book's own. This entry adds no macro. The names in the notes above and in the manifest are the ones first used.
