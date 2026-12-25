@@ -1,0 +1,10 @@
+entry: star-217
+decisions:
+  - pdf_page: 719
+    where: "every \\sim in the entry (e.g. *217·16, *217·18)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde-shaped negation sign of Principia (∼q!, ∼ε) at every place; {\\sim} is the right reading and is the form used for negation in the book's other entries. No new rule is needed, though conventions.md could list it."
+summary: "The only finding, the checks' flag on \\sim, is rejected: the scan shows the ordinary Principia negation tilde, transcribed as in the rest of the book. The Claude reviewer found nothing, and the file is unchanged."
