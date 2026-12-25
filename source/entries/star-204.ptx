@@ -2,7 +2,1936 @@
 <!-- Original: *204. Elementary properties of series -->
 <chapter xml:id="star-204" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Elementary properties of series</title>
+    <!-- page 529 (PDF 565) -->
+    <!-- The heading is printed "*204. ELEMENTARY PROPERTIES OF SERIES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-204-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: the dotted inclusion of relations (P² ⊂̇ J) is \dot{\subset}, the dotted cap and cup of -->
+    <!-- relations \dot{\cap}, \dot{\cup}; the field-limiting sign (P ⥏ α, *36) is \fieldlim, the sign with -->
+    <!-- one barb at the top (converse domain limited, *35) \upharpoonright; the sum of two relations (*160) -->
+    <!-- is \relsum, P +→ x and x ←+ P (*161) \plusrarr, \pluslarr; the dotted 1 and dotted plus of -->
+    <!-- relation-numbers \dot{1}, \dotplus; the barred = is \neq; an arrow or breve over a relation letter -->
+    <!-- covers the letter only. -->
+
+    <paragraphs xml:id="star-204-summary">
+        <title>Summary of <m>{\ast}204</m></title>
+        <p>
+            In this number we give the definition and a few of the simpler properties
+            of series. Most of the propositions of this number result immediately from
+            those of <xref ref="star-200" text="custom"><m>{\ast}200</m></xref>,
+            <xref ref="star-201" text="custom"><m>{\ast}201</m></xref>, and
+            <xref ref="star-202" text="custom"><m>{\ast}202</m></xref>. Our definition is
+            <md>
+                \mathrm{Ser} = \mathrm{Rl}\descf J \cap \mathrm{trans} \cap \mathrm{connex} \quad \mathrm{Df.}
+            </md>
+        </p>
+        <p>
+            We have
+            <md>
+                {\ast}\mathbf{204{\cdot}16}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{connex} \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} J \mathrel{.} P^3 \mathrel{\dot{\subset}} J \mathrel{.} \equiv \mathrel{.} P \in \mathrm{connex} \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+            </md>
+            either of which might have been taken as the definition.
+        </p>
+        <p>
+            After a few propositions giving other possible forms of the definition of
+            series, we proceed to a set of propositions which follow immediately from
+            those of <xref ref="star-200" text="custom"><m>{\ast}200</m></xref>,
+            <xref ref="star-201" text="custom"><m>{\ast}201</m></xref>, and
+            <xref ref="star-202" text="custom"><m>{\ast}202</m></xref>. Such are
+            <md>
+                {\ast}\mathbf{204{\cdot}2}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} \breve{P} \in \mathrm{Ser}
+            </md>
+            <md>
+                {\ast}\mathbf{204{\cdot}21}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+                Q \in \mathrm{Ser}
+            </md>
+            <md>
+                {\ast}\mathbf{204{\cdot}24}.\quad \vdash \mathrel{.} \dot{\Lambda} \in \mathrm{Ser}
+            </md>
+            <md>
+                {\ast}\mathbf{204{\cdot}25}.\quad \vdash : x \neq y \mathrel{.} \equiv \mathrel{.} x \downarrow y \in \mathrm{Ser}
+            </md>
+        </p>
+        <p>
+            Another important proposition on couples is
+            <md>
+                {\ast}\mathbf{204{\cdot}272}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} \supset : \mathrm{D}\descf P \in 1 \mathrel{.}
+                \equiv \mathrel{.} P \in 2_r \mathrel{.} \equiv \mathrel{.} \convdom\descf P \in 1
+            </md>
+            so that couples are the only series having unit classes for their domains or
+            converse domains.
+        </p>
+        <p>
+            We then proceed to a set of propositions on <m>\overrightarrow{P}\descf x</m>. We have
+            <md>
+                {\ast}\mathbf{204{\cdot}33}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} x, y \in C\descf P \mathrel{.} \supset :
+                x \neq y \mathrel{.} \overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \equiv \mathrel{.} yPx
+            </md>
+        </p>
+        <p>
+            Also, if <m>P \in \mathrm{Ser}</m>, <m>\overrightarrow{P} \upharpoonright C\descf P</m> is a one-one and
+            <m>\overrightarrow{P} \rsemi P \mathrel{\mathrm{smor}} P</m>
+            (<xref ref="star-204-34" text="custom"><m>{\ast}204{\cdot}34</m></xref><xref ref="star-204-35" text="custom"><m>{\cdot}35</m></xref>).
+        </p>
+        <p>
+            We then have some propositions
+            (<xref ref="star-204-4" text="custom"><m>{\ast}204{\cdot}4</m></xref><mdash/><xref ref="star-204-44" text="custom"><m>{\cdot}44</m></xref>)
+            on relations with limited fields. The most important of these are
+            <md>
+                {\ast}\mathbf{204{\cdot}4}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} P \fieldlim \alpha \in \mathrm{Ser}
+            </md>
+            <md>
+                {\ast}\mathbf{204{\cdot}41}.\quad \vdash : P, Q \in \mathrm{Ser} \mathrel{.} Q \mathrel{\dot{\subset}} P \mathrel{.} \supset \mathrel{.}
+                Q = P \fieldlim C\descf Q
+            </md>
+        </p>
+        <p>
+            This proposition is important, since it shows that any series contained in
+            a given series is wholly determined when its field is given.
+        </p>
+        <p>
+            We have next a number of propositions
+            (<xref ref="star-204-45" text="custom"><m>{\ast}204{\cdot}45</m></xref><mdash/><xref ref="star-204-59" text="custom"><m>{\cdot}59</m></xref>)
+            applying relation-arithmetic to series. The first set of these
+            (<xref ref="star-204-45" text="custom"><m>{\ast}204{\cdot}45</m></xref><mdash/><xref ref="star-204-483" text="custom"><m>{\cdot}483</m></xref>)
+            are concerned with the proof that if a <q>cut</q> is made in a series, the series is the sum of
+            the two parts into which the cut divides it, where the sum is taken in the
+            sense of <xref ref="star-160" text="custom"><m>{\ast}160</m></xref> or
+            <xref ref="star-161" text="custom"><m>{\ast}161</m></xref>, according as one part of the cut does not or does
+            <!-- page 530 (PDF 566) -->
+            consist of a single term. Most of these propositions do not require the
+            <!-- A speck stands between "term." and "Most"; not transcribed. -->
+            full hypothesis that <m>P</m> is a series, but only some part of it. Thus we have
+            for instance
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{204{\cdot}46}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.}
+                    \convdom\descf P \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad P = B\descf P \pluslarr P \fieldlim \convdom\descf P \mathrel{.}
+                    \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf(P \fieldlim \convdom\descf P)
+                </mrow>
+            </md>
+            with a similar proposition for <m>B\descf\breve{P}</m> and <m>\mathrm{D}\descf P</m>
+            (<xref ref="star-204-461" text="custom"><m>{\ast}204{\cdot}461</m></xref>).
+        </p>
+        <p>
+            We next prove that if <m>P</m>, <m>Q</m> are mutually exclusive series, their sum
+            (<m>P \relsum Q</m>) is a series, and vice versa
+            (<xref ref="star-204-5" text="custom"><m>{\ast}204{\cdot}5</m></xref>); that if <m>P</m> is a series to which <m>x</m>
+            does not belong, <m>P \plusrarr x</m> and <m>x \pluslarr P</m> are series, and vice versa
+            (<xref ref="star-204-51" text="custom"><m>{\ast}204{\cdot}51</m></xref>); that
+            if <m>P</m> is a series of mutually exclusive series, its sum <m>\Sigma\descf P</m> is a series
+            (<xref ref="star-204-52" text="custom"><m>{\ast}204{\cdot}52</m></xref>);
+            that if <m>P</m>, <m>Q</m> are series, so is <m>P \times Q</m>
+            (<xref ref="star-204-55" text="custom"><m>{\ast}204{\cdot}55</m></xref>); that if <m>P</m> is a series of series,
+            <m>\Pi\descf P</m> is contained in diversity and is transitive
+            (<xref ref="star-204-561" text="custom"><m>{\ast}204{\cdot}561</m></xref>), while if <m>P</m> is also
+            <!-- A speck stands before "also"; not transcribed. -->
+            well-ordered, <em>i.e.</em> such that every existent sub-class of <m>C\descf P</m> has a first term,
+            then <m>\Pi\descf P</m> is a series
+            (<xref ref="star-204-57" text="custom"><m>{\ast}204{\cdot}57</m></xref>); and that if <m>P</m> and <m>Q</m> are series, and <m>Q</m> is well-ordered,
+            then <m>P^Q</m> and <m>P \exp Q</m> are series
+            (<xref ref="star-204-59" text="custom"><m>{\ast}204{\cdot}59</m></xref>). These propositions are
+            essential to ordinal arithmetic, but they will not be referred to again until
+            we reach that stage (Sections D and E of this Part<!-- XREF: Part V, Sections D and E, Volume III, not in this book -->).
+        </p>
+        <p>
+            We have next a collection of propositions
+            (<xref ref="star-204-6" text="custom"><m>{\ast}204{\cdot}6</m></xref><mdash/><xref ref="star-204-65" text="custom"><m>{\cdot}65</m></xref>)
+            on <m>p\descf\overrightarrow{P}\pldescf\alpha</m> for
+            various values of <m>\alpha</m>, and finally three propositions on <m>P_1</m>. Two of these are
+            much used, namely
+            <md>
+                {\ast}\mathbf{204{\cdot}7}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} P_1 \in 1 \to 1
+            </md>
+            <md>
+                {\ast}\mathbf{204{\cdot}71}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} xP_1y \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P}\descf y = \overrightarrow{P}\descf x \cup \iota\descf x
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule separates the summary from the propositions. -->
+
+    <!-- Original: *204·01 -->
     <p>
-        Not yet transcribed (printed pages 529-540).
+        <md xml:id="star-204-01">
+            {\ast}\mathbf{204{\cdot}01}.\quad \mathrm{Ser} = \mathrm{Rl}\descf J \cap \mathrm{trans} \cap \mathrm{connex} \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *204·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-1">
+                &amp; {\ast}\mathbf{204{\cdot}1}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} P \mathrel{.} P \in \mathrm{connex} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \equiv \mathrel{.} P \in \mathrm{Rl}\descf J \mathrel{.} P \in \mathrm{trans} \mathrel{.}
+                P \in \mathrm{connex} \qquad [({\ast}204{\cdot}01)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *204·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-11">
+                &amp; {\ast}\mathbf{204{\cdot}11}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} \equiv : P \mathrel{\dot{\subset}} J \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} P : x \in C\descf P \mathrel{.} \supset_x \mathrel{.}
+                \overrightarrow{P}\descf x \cup \iota\descf x \cup \overleftarrow{P}\descf x = C\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}204{\cdot}1 \mathrel{.} {\ast}202{\cdot}101]
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·101 -->
+    </p>
+    <!-- Original: *204·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-12">
+                &amp; {\ast}\mathbf{204{\cdot}12}.\quad \vdash :: P \in \mathrm{Ser} \mathrel{.} \equiv :\mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} P :\mathrel{.} x, y \in C\descf P \mathrel{.} \supset_{x, y} :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad xPy \mathrel{.} \vee \mathrel{.} x = y \mathrel{.} \vee \mathrel{.} yPx
+                \qquad [{\ast}204{\cdot}1 \mathrel{.} {\ast}202{\cdot}103]
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·103 -->
+    </p>
+    <!-- Original: *204·121 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-121">
+                &amp; {\ast}\mathbf{204{\cdot}121}.\quad \vdash :: P \in \mathrm{Ser} \mathrel{.} \equiv :\mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} P :\mathrel{.} x, y \in C\descf P \mathrel{.} x \neq y \mathrel{.} \supset_{x, y} :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad xPy \mathrel{.} \vee \mathrel{.} yPx
+                \qquad [{\ast}204{\cdot}1 \mathrel{.} {\ast}202{\cdot}104]
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·104 -->
+    </p>
+    <!-- Original: *204·13 -->
+    <p>
+        <md xml:id="star-204-13">
+            {\ast}\mathbf{204{\cdot}13}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.}
+            P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}1 \mathrel{.} {\ast}23{\cdot}44 \mathrel{.} \supset \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} J \mathrel{.} P \in \mathrm{trans} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}201{\cdot}12 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-201, *201·12 -->
+        <!-- XREF: *23·44 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·14 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-14">
+                &amp; {\ast}\mathbf{204{\cdot}14}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda} \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} P \mathrel{.} P \in \mathrm{connex}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}204{\cdot}1 \mathrel{.} {\ast}50{\cdot}47]
+            </mrow>
+        </md>
+        <!-- XREF: *50·47 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 531 (PDF 567) -->
+    <!-- Original: *204·15 -->
+    <p>
+        <md xml:id="star-204-15">
+            {\ast}\mathbf{204{\cdot}15}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} P^3 \mathrel{\dot{\subset}} J \mathrel{.}
+            \supset \mathrel{.} P \in \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}5 \mathrel{.} \quad \supset \vdash :\mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \supset :
+                xPy \mathrel{.} yPz \mathrel{.} \supset \mathrel{.} x \neq z \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}50{\cdot}41 \mathrel{.} \supset \vdash :\mathrel{.} P^3 \mathrel{\dot{\subset}} J \mathrel{.} \supset :
+                xPy \mathrel{.} yPz \mathrel{.} \supset \mathrel{.} {\sim}(zPx) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                xPy \mathrel{.} yPz \mathrel{.} \supset \mathrel{.} x \neq z \mathrel{.} {\sim}(zPx) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}103] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} xPz :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: *34·5, *50·41 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·151 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-151">
+                &amp; {\ast}\mathbf{204{\cdot}151}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P_{\mathrm{po}} \mathrel{\dot{\subset}} J \mathrel{.}
+                \supset \mathrel{.} P \in \mathrm{trans}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}204{\cdot}15 \mathrel{.} {\ast}91{\cdot}502{\cdot}503{\cdot}511]
+            </mrow>
+        </md>
+        <!-- XREF: *91·502, *91·503, *91·511 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·16 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-16">
+                &amp; {\ast}\mathbf{204{\cdot}16}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{connex} \mathrel{.}
+                P^2 \mathrel{\dot{\subset}} J \mathrel{.} P^3 \mathrel{\dot{\subset}} J \mathrel{.} \equiv \mathrel{.} P \in \mathrm{connex} \mathrel{.}
+                P_{\mathrm{po}} \mathrel{\dot{\subset}} J
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}204{\cdot}15{\cdot}151 \mathrel{.} {\ast}200{\cdot}36 \mathrel{.} {\ast}201{\cdot}18]
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·36 -->
+        <!-- XREF: star-201, *201·18 -->
+    </p>
+    <p>
+        We have also
+        <!-- A speck stands below the "W" of "We"; not transcribed. -->
+        <md>
+            \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{connex} \mathrel{.} P^6 \mathrel{\dot{\subset}} J.
+        </md>
+        For, by <m>{\ast}200{\cdot}37</m><!-- XREF: star-200, *200·37 -->, since <m>P^6 = (P^2)^3 = (P^3)^2</m>, it follows that
+        <md>
+            P^6 \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} P^3 \mathrel{\dot{\subset}} J.
+        </md>
+    </p>
+    <p>
+        A relation such as <m>x \downarrow y \mathbin{\dot{\cup}} y \downarrow z \mathbin{\dot{\cup}} z \downarrow x</m>, where
+        <m>x \neq y \mathrel{.} y \neq z \mathrel{.} z \neq x</m>, satisfies
+        <m>P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J</m>, but not <m>P^3 \mathrel{\dot{\subset}} J</m>. On the other hand,
+        <md>
+            x \downarrow y \mathbin{\dot{\cup}} y \downarrow z \mathbin{\dot{\cup}} z \downarrow w \mathbin{\dot{\cup}} w \downarrow x
+        </md>
+        satisfies <m>P^2 \mathrel{\dot{\subset}} J \mathrel{.} P^3 \mathrel{\dot{\subset}} J</m>, but not <m>P \in \mathrm{connex}</m>.
+    </p>
+    <!-- Original: *204·2 -->
+    <p>
+        <md xml:id="star-204-2">
+            {\ast}\mathbf{204{\cdot}2}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} \breve{P} \in \mathrm{Ser}
+            \qquad [{\ast}200{\cdot}11 \mathrel{.} {\ast}201{\cdot}11 \mathrel{.} {\ast}202{\cdot}11]
+        </md>
+        <!-- XREF: star-200, *200·11 -->
+        <!-- XREF: star-201, *201·11 -->
+        <!-- XREF: star-202, *202·11 -->
+    </p>
+    <!-- Original: *204·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-21">
+                &amp; {\ast}\mathbf{204{\cdot}21}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+                Q \in \mathrm{Ser}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}200{\cdot}211 \mathrel{.} {\ast}201{\cdot}211 \mathrel{.} {\ast}202{\cdot}211]
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·211 -->
+        <!-- XREF: star-201, *201·211 -->
+        <!-- XREF: star-202, *202·211 -->
+    </p>
+    <!-- Original: *204·22 -->
+    <p>
+        <md xml:id="star-204-22">
+            {\ast}\mathbf{204{\cdot}22}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P \subset \mathrm{Ser}
+            \qquad [{\ast}204{\cdot}21]
+        </md>
+    </p>
+    <!-- Original: *204·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-23">
+                &amp; {\ast}\mathbf{204{\cdot}23}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.}
+                \mathrm{N}_0\mathrm{r}\descf P \subset \mathrm{Ser} \mathrel{.} \equiv \mathrel{.}
+                \exists !\, \mathrm{N}_0\mathrm{r}\descf P \cap \mathrm{Ser}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}200{\cdot}22 \mathrel{.} {\ast}201{\cdot}22 \mathrel{.} {\ast}202{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·22 -->
+        <!-- XREF: star-201, *201·22 -->
+        <!-- XREF: star-202, *202·22 -->
+    </p>
+    <!-- Original: *204·24 -->
+    <p>
+        <md xml:id="star-204-24">
+            {\ast}\mathbf{204{\cdot}24}.\quad \vdash \mathrel{.} \dot{\Lambda} \in \mathrm{Ser}
+            \qquad\qquad\qquad [{\ast}200{\cdot}3 \mathrel{.} {\ast}201{\cdot}3 \mathrel{.} {\ast}202{\cdot}3]
+        </md>
+        <!-- XREF: star-200, *200·3 -->
+        <!-- XREF: star-201, *201·3 -->
+        <!-- XREF: star-202, *202·3 -->
+    </p>
+    <!-- Original: *204·25 -->
+    <p>
+        <md xml:id="star-204-25">
+            {\ast}\mathbf{204{\cdot}25}.\quad \vdash : x \neq y \mathrel{.} \equiv \mathrel{.} x \downarrow y \in \mathrm{Ser}
+            \qquad [{\ast}200{\cdot}31 \mathrel{.} {\ast}201{\cdot}31 \mathrel{.} {\ast}202{\cdot}31]
+        </md>
+        <!-- XREF: star-200, *200·31 -->
+        <!-- XREF: star-201, *201·31 -->
+        <!-- XREF: star-202, *202·31 -->
+    </p>
+    <!-- Original: *204·26 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-26">
+                &amp; {\ast}\mathbf{204{\cdot}26}.\quad \vdash : x \neq y \mathrel{.} x \neq z \mathrel{.} y \neq z \mathrel{.} \supset \mathrel{.}
+                x \downarrow y \plusrarr z \in \mathrm{Ser}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}200{\cdot}31{\cdot}41 \mathrel{.} {\ast}201{\cdot}411 \mathrel{.} {\ast}202{\cdot}411]
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·31, *200·41 -->
+        <!-- XREF: star-201, *201·411 -->
+        <!-- XREF: star-202, *202·411 -->
+    </p>
+    <p>
+        The three following propositions deal with couples. Couples often
+        require special treatment, owing to the fact that, if <m>P</m> is a couple,
+        <m>P \fieldlim \mathrm{D}\descf P = \dot{\Lambda}</m>, so that
+        <m>C\descf(P \fieldlim \mathrm{D}\descf P) \neq \mathrm{D}\descf P</m>, whereas in any other case, if <m>P</m> is
+        a series, <m>C\descf(P \fieldlim \mathrm{D}\descf P) = \mathrm{D}\descf P</m>. Hence the following propositions are often
+        required.
+    </p>
+    <!-- Original: *204·27 -->
+    <p>
+        <md xml:id="star-204-27">
+            {\ast}\mathbf{204{\cdot}27}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} xPy \mathrel{.} \mathrm{D}\descf P = \iota\descf x \mathrel{.}
+            \supset \mathrel{.} P = x \downarrow y
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}14 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} zPw \mathrel{.} \supset \mathrel{.} z = x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}50{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} zPw \mathrel{.} \supset \mathrel{.} w \neq x \mathrel{.}
+            </mrow>
+            <mrow>
+                \left[(1) \mathrel{.} \mathrm{Transp}\,\dfrac{w, y}{z, w}\right] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} {\sim}(wPy) \tag{2}
+            </mrow>
+            <!-- page 532 (PDF 568) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}50{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} {\sim}(yPw) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}204{\cdot}12 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} zPw \mathrel{.} \supset \mathrel{.} y = w \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : zPw \mathrel{.} \supset \mathrel{.} z = x \mathrel{.} y = w \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}55{\cdot}34 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *33·14, *50·24, *55·34 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·271 -->
+    <p>
+        <md xml:id="star-204-271">
+            {\ast}\mathbf{204{\cdot}271}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \mathrm{D}\descf P \in 1 \mathrel{.} \supset \mathrel{.} P \in 2_r
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}27 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists x, y) \mathrel{.} P = x \downarrow y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}204{\cdot}25] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\exists x, y) \mathrel{.} x \neq y \mathrel{.} P = x \downarrow y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}56{\cdot}11] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} P \in 2_r : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *56·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·272 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-272">
+                &amp; {\ast}\mathbf{204{\cdot}272}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} \supset : \mathrm{D}\descf P \in 1 \mathrel{.}
+                \equiv \mathrel{.} P \in 2_r \mathrel{.} \equiv \mathrel{.} \convdom\descf P \in 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}204{\cdot}271{\cdot}2 \mathrel{.} {\ast}56{\cdot}111]
+            </mrow>
+        </md>
+        <!-- XREF: *56·111 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-3">
+                &amp; {\ast}\mathbf{204{\cdot}3}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} x, y \in C\descf P \mathrel{.} \supset :
+                x \neq y \mathrel{.} {\sim}(yPx) \mathrel{.} \equiv \mathrel{.} xPy
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}202{\cdot}5 \mathrel{.} {\ast}204{\cdot}13]
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·5 -->
+    </p>
+    <!-- Original: *204·32 -->
+    <p>
+        <md xml:id="star-204-32">
+            {\ast}\mathbf{204{\cdot}32}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} x, y \in C\descf P \mathrel{.} \supset :
+            \overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \equiv \mathrel{.}
+            y \in \overrightarrow{P}\descf x \cup \iota\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : yPx \mathrel{.} zPy \mathrel{.} \supset \mathrel{.} zPx :
+            </mrow>
+            <mrow>
+                <!-- The page prints a point before this ⊃ (".⊃:"); kept. -->
+                [{\ast}32{\cdot}18] &amp; \qquad\qquad\qquad \mathrel{.}\supset : y \in \overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}22{\cdot}42 \mathrel{.} \supset \vdash : y = x \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                y \in \overrightarrow{P}\descf x \cup \iota\descf x \mathrel{.} \supset \mathrel{.}
+                \overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                y \mathrel{\sim\in} \overrightarrow{P}\descf x \cup \iota\descf x \mathrel{.} \supset \mathrel{.}
+                y \in \overleftarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}32{\cdot}18{\cdot}181] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \in \overrightarrow{P}\descf y \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}50{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} x \mathrel{\sim\in} \overrightarrow{P}\descf x \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                y \mathrel{\sim\in} \overrightarrow{P}\descf x \cup \iota\descf x \mathrel{.} \supset \mathrel{.}
+                {\sim}(\overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *32·18, *32·181, *22·42, *50·24 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·33 -->
+    <p>
+        <md xml:id="star-204-33">
+            {\ast}\mathbf{204{\cdot}33}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} x, y \in C\descf P \mathrel{.} \supset :
+            x \neq y \mathrel{.} \overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \equiv \mathrel{.} yPx
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}32 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                x \neq y \mathrel{.} \overrightarrow{P}\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \equiv \mathrel{.}
+                x \neq y \mathrel{.} y \in \overrightarrow{P}\descf x \cup \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}15] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} x \neq y \mathrel{.} y \in \overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp} \mathrel{.} {\ast}4{\cdot}71] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} yPx :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *51·15, *4·71 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The three following propositions only require <m>P \in \mathrm{Rl}\descf J \cap \mathrm{connex}</m>, but are
+        required for application to series, and are therefore convenient in the form
+        here given.
+    </p>
+    <!-- Original: *204·331 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-331">
+                &amp; {\ast}\mathbf{204{\cdot}331}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} x, y \in C\descf P \mathrel{.} \supset :
+                \overrightarrow{P}\descf x = \overrightarrow{P}\descf y \mathrel{.} \equiv \mathrel{.} x = y
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}202{\cdot}161 \mathrel{.} {\ast}71{\cdot}55]
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·161 -->
+        <!-- XREF: *71·55 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·34 -->
+    <p>
+        <md xml:id="star-204-34">
+            {\ast}\mathbf{204{\cdot}34}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \overrightarrow{P} \upharpoonright C\descf P \in 1 \to 1 \mathrel{.}
+            \overrightarrow{P} \upharpoonright C\descf P \in (\overrightarrow{P} \rsemi P) \mathrel{\overline{\mathrm{smor}}} P
+            \qquad [{\ast}202{\cdot}161]
+        </md>
+        <!-- XREF: star-202, *202·161 -->
+    </p>
+
+    <!-- page 533 (PDF 569) -->
+    <!-- Original: *204·35 -->
+    <p>
+        <md xml:id="star-204-35">
+            {\ast}\mathbf{204{\cdot}35}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \overrightarrow{P} \rsemi P \mathrel{\mathrm{smor}} P
+            \qquad [{\ast}204{\cdot}34]
+        </md>
+    </p>
+    <p>
+        This proposition shows that the series of segments which have immediate
+        successors is like the original series, for a segment whose immediate successor
+        is <m>x</m> is <m>\overrightarrow{P}\descf x</m>, and the series of such segments is <m>\overrightarrow{P} \rsemi P</m>.
+    </p>
+    <p>
+        The following propositions
+        (<xref ref="star-204-4" text="custom"><m>{\ast}204{\cdot}4</m></xref><mdash/><xref ref="star-204-44" text="custom"><m>{\cdot}44</m></xref>)
+        <!-- The page prints "*204 4", the point after 204 not inked. -->
+        are concerned with relations with
+        limited fields.
+    </p>
+    <!-- Original: *204·4 -->
+    <p>
+        <md xml:id="star-204-4">
+            {\ast}\mathbf{204{\cdot}4}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} P \fieldlim \alpha \in \mathrm{Ser}
+            \qquad [{\ast}200{\cdot}33 \mathrel{.} {\ast}201{\cdot}33 \mathrel{.} {\ast}202{\cdot}33]
+        </md>
+        <!-- XREF: star-200, *200·33 -->
+        <!-- XREF: star-201, *201·33 -->
+        <!-- XREF: star-202, *202·33 -->
+    </p>
+    <!-- Original: *204·41 -->
+    <p>
+        <md xml:id="star-204-41">
+            {\ast}\mathbf{204{\cdot}41}.\quad \vdash : P, Q \in \mathrm{Ser} \mathrel{.} Q \mathrel{\dot{\subset}} P \mathrel{.} \supset \mathrel{.}
+            Q = P \fieldlim C\descf Q
+            \qquad [{\ast}202{\cdot}53 \mathrel{.} {\ast}204{\cdot}13]
+        </md>
+        <!-- XREF: star-202, *202·53 -->
+    </p>
+    <p>
+        In virtue of the above two propositions, the series contained in a given
+        series are the relations resulting from limitations of the field; the process of
+        limiting the field is merely the process of selecting a part of the original series
+        without changing the order.
+    </p>
+    <!-- Original: *204·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-42">
+                &amp; {\ast}\mathbf{204{\cdot}42}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} \supset : Q \in \mathrm{Ser} \mathrel{.}
+                Q \mathrel{\dot{\subset}} P \mathrel{.} \equiv \mathrel{.} (\exists \alpha) \mathrel{.} Q = P \fieldlim \alpha \mathrel{.}
+                \equiv \mathrel{.} Q \in \mathrm{D}\descf P{\fieldlim}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}204{\cdot}4{\cdot}41]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *204·421 -->
+    <p>
+        <md xml:id="star-204-421">
+            {\ast}\mathbf{204{\cdot}421}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \mathrm{Ser} \cap \mathrm{Rl}\descf P =
+            \mathrm{D}\descf P{\fieldlim} \qquad [{\ast}204{\cdot}42]
+        </md>
+    </p>
+    <!-- Original: *204·43 -->
+    <p>
+        <md xml:id="star-204-43">
+            {\ast}\mathbf{204{\cdot}43}.\quad \vdash : P^2 \mathrel{\dot{\subset}} P \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} Q \mathrel{\dot{\subset}} P \mathrel{.}
+            Q \in \mathrm{connex} \mathrel{.} \supset \mathrel{.} Q \in \mathrm{Ser}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}23{\cdot}1 \mathrel{.} {\ast}34{\cdot}55 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                xQy \mathrel{.} yQz \mathrel{.} \supset \mathrel{.} xPz \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}50{\cdot}43 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                \supset \mathrel{.} {\sim}(zPx) \mathrel{.} x \neq z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}23{\cdot}81 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                \supset \mathrel{.} {\sim}(zQx) \mathrel{.} x \neq z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}103] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                \supset \mathrel{.} xQz :
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}55] &amp; \qquad\qquad\qquad\qquad\qquad \supset : Q^2 \mathrel{\dot{\subset}} Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}23{\cdot}44 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} Q \mathrel{\dot{\subset}} J \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}204{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: *23·1, *34·55, *50·43, *23·81, *23·44 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·44 -->
+    <p>
+        <md xml:id="star-204-44">
+            {\ast}\mathbf{204{\cdot}44}.\quad \vdash : P \in \mathrm{Rl}\descf J \cap \mathrm{trans} \mathrel{.} \supset \mathrel{.}
+            \mathrm{Rl}\descf P \cap \mathrm{connex} \subset \mathrm{Ser} \qquad [{\ast}204{\cdot}43]
+        </md>
+    </p>
+    <p>
+        The following propositions
+        (<xref ref="star-204-45" text="custom"><m>{\ast}204{\cdot}45</m></xref><mdash/><xref ref="star-204-483" text="custom"><m>{\cdot}483</m></xref>)
+        are concerned with the division
+        of a series into two parts, one of which wholly precedes the other. The case
+        where one of the parts consists of a single term requires special treatment,
+        and so does the case where both parts consist of single terms, <em>i.e.</em> where the
+        series is a couple.
+    </p>
+    <!-- Original: *204·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-45">
+                &amp; {\ast}\mathbf{204{\cdot}45}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \alpha \in \mathrm{Cl}\descf C\descf P - 1 \mathrel{.}
+                P\pldescf\alpha \subset \alpha \mathrel{.} \beta = C\descf P - \alpha \mathrel{.} \beta \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad P = P \fieldlim \alpha \relsum P \fieldlim \beta \mathrel{.}
+                \mathrm{Nr}\descf P = \mathrm{Nr}\descf P \fieldlim \alpha \dotplus \mathrm{Nr}\descf P \fieldlim \beta
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}24{\cdot}411 \mathrel{.} {\ast}33{\cdot}17 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A dot is printed above the "(1)" of this line; not transcribed. -->
+                &amp; \qquad xPy \mathrel{.} \equiv : y \in \alpha \mathrel{.} xPy \mathrel{.} \vee \mathrel{.} x \in \alpha \mathrel{.} y \in \beta \mathrel{.} xPy \mathrel{.}
+                \vee \mathrel{.} x, y \in \beta \mathrel{.} xPy \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}17 \mathrel{.} \qquad\qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                y \in \alpha \mathrel{.} xPy \mathrel{.} \supset \mathrel{.} x \in \alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                y \in \alpha \mathrel{.} x \in \beta \mathrel{.} \supset \mathrel{.} yPx \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}202{\cdot}55 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \alpha = C\descf P \fieldlim \alpha \mathrel{.} \beta = C\descf P \fieldlim \beta \tag{4}
+            </mrow>
+            <!-- page 534 (PDF 570) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad xPy \mathrel{.} \equiv : x\,(P \fieldlim \alpha)\,y \mathrel{.} \vee \mathrel{.} x \in C\descf P \fieldlim \alpha \mathrel{.}
+                y \in C\descf P \fieldlim \beta \mathrel{.} \vee \mathrel{.} x\,(P \fieldlim \beta)\,y :
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}1] &amp; \qquad \equiv : x\,\{P \fieldlim \alpha \relsum P \fieldlim \beta\}\,y \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}180{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nr}\descf P = \mathrm{Nr}\descf P \fieldlim \alpha \dotplus \mathrm{Nr}\descf P \fieldlim \beta \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·103, *202·55 -->
+        <!-- XREF: star-160, *160·1 -->
+        <!-- XREF: star-180, *180·32 -->
+        <!-- XREF: *24·411, *33·17, *37·17 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·46 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-46">
+                &amp; {\ast}\mathbf{204{\cdot}46}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.}
+                \convdom\descf P \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad P = B\descf P \pluslarr P \fieldlim \convdom\descf P \mathrel{.}
+                \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf(P \fieldlim \convdom\descf P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}202{\cdot}524 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                x = B\descf P \mathrel{.} y \in \convdom\descf P \mathrel{.} \supset \mathrel{.} xPy \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}161{\cdot}111 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                x\,(B\descf P \pluslarr P \fieldlim \convdom\descf P)\,y \mathrel{.} \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad x = B\descf P \mathrel{.} y \in \convdom\descf P \mathrel{.} xPy \mathrel{.} \vee \mathrel{.}
+                x, y \in \convdom\descf P \mathrel{.} xPy :
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}103] &amp; \qquad\qquad \equiv : x \in C\descf P \mathrel{.} y \in \convdom\descf P \mathrel{.} xPy :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}14{\cdot}17] &amp; \qquad\qquad \equiv : xPy \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}181{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf(P \fieldlim \convdom\descf P) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·524 -->
+        <!-- XREF: star-161, *161·111 -->
+        <!-- XREF: star-181, *181·32 -->
+        <!-- XREF: *93·103, *33·14, *33·17 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·461 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-461">
+                &amp; {\ast}\mathbf{204{\cdot}461}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{E}!\, B\descf\breve{P} \mathrel{.}
+                \mathrm{D}\descf P \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad P = P \fieldlim \mathrm{D}\descf P \plusrarr B\descf\breve{P} \mathrel{.}
+                \mathrm{Nr}\descf P = \mathrm{Nr}\descf(P \fieldlim \mathrm{D}\descf P) \dotplus \dot{1}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}204{\cdot}46]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *204·462 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-462">
+                &amp; {\ast}\mathbf{204{\cdot}462}.\quad \vdash :\mathrel{.} P, Q \in \mathrm{connex} \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.}
+                \convdom\descf P \mathrel{\sim\in} 1 \mathrel{.} \mathrm{E}!\, B\descf Q \mathrel{.} \convdom\descf Q \mathrel{\sim\in} 1 \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.}
+                P \fieldlim \convdom\descf P \mathrel{\mathrm{smor}} Q \fieldlim \convdom\descf Q
+                \qquad [{\ast}161{\cdot}33 \mathrel{.} {\ast}204{\cdot}46]
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·33 -->
+    </p>
+    <!-- Original: *204·463 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-463">
+                &amp; {\ast}\mathbf{204{\cdot}463}.\quad \vdash : P, Q \in \mathrm{Rl}\descf J \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.}
+                \convdom\descf P \in 1 \mathrel{.} \mathrm{E}!\, B\descf Q \mathrel{.} \convdom\descf Q \in 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q \mathrel{.}
+                P \fieldlim \convdom\descf P \mathrel{\mathrm{smor}} Q \fieldlim \convdom\descf Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}56{\cdot}37 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P, Q \in 2_r \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}200{\cdot}35 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P \fieldlim \convdom\descf P = \dot{\Lambda} \mathrel{.} Q \fieldlim \convdom\descf Q = \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}153{\cdot}202{\cdot}101 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.}
+                P \fieldlim \convdom\descf P \mathrel{\mathrm{smor}} Q \fieldlim \convdom\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·35 -->
+        <!-- XREF: star-153, *153·202, *153·101 -->
+        <!-- XREF: *56·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·47 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-47">
+                &amp; {\ast}\mathbf{204{\cdot}47}.\quad \vdash :\mathrel{.} P, Q \in \mathrm{connex} \cap \mathrm{Rl}\descf J \mathrel{.}
+                \mathrm{E}!\, B\descf P \mathrel{.} \mathrm{E}!\, B\descf Q \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q \mathrel{.} \equiv \mathrel{.}
+                P \fieldlim \convdom\descf P \mathrel{\mathrm{smor}} Q \fieldlim \convdom\descf Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}18 \mathrel{.} {\ast}200{\cdot}35 \mathrel{.} {\ast}202{\cdot}55 \mathrel{.} {\ast}153{\cdot}102 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \convdom\descf P \in 1 \mathrel{.} \convdom\descf Q \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+                {\sim}(P \mathrel{\mathrm{smor}} Q) \mathrel{.}
+                {\sim}(P \fieldlim \convdom\descf P \mathrel{\mathrm{smor}} Q \fieldlim \convdom\descf Q) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}204{\cdot}462{\cdot}463 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·18 -->
+        <!-- XREF: star-200, *200·35 -->
+        <!-- XREF: star-202, *202·55 -->
+        <!-- XREF: star-153, *153·102 -->
+    </p>
+    <!-- Original: *204·48 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-48">
+                &amp; {\ast}\mathbf{204{\cdot}48}.\quad \vdash :: P \in \mathrm{Ser} \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \mathrm{E}!\, B\descf P \mathrel{.} \equiv : (\exists Q) \mathrel{.} \dot{\exists}!\, Q \mathrel{.}
+                \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \mathrel{.} \vee \mathrel{.} \mathrm{Nr}\descf P = 2_r
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                <!-- A dot is printed above the point after the first ⊢; not transcribed. -->
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}46 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.}
+                \convdom\descf P \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.} (\exists Q) \mathrel{.}
+                \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} \supset \vdash : \dot{\exists}!\, P \mathrel{.}
+                \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \mathrel{.} \supset \mathrel{.} \dot{\exists}!\, Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.}
+                \convdom\descf P \mathrel{\sim\in} 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\exists Q) \mathrel{.} \dot{\exists}!\, Q \mathrel{.}
+                \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \tag{3}
+            </mrow>
+            <!-- page 535 (PDF 571) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}272 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \convdom\descf P \in 1 \mathrel{.}
+                \supset \mathrel{.} P \in 2_r \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, B\descf P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad (\exists Q) \mathrel{.} \dot{\exists}!\, Q \mathrel{.}
+                \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \mathrel{.} \vee \mathrel{.} \mathrm{Nr}\descf P = 2_r \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}181{\cdot}11{\cdot}12{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- "z +→ R": the page prints the sign with the plus at the left and the arrowhead at the right, -->
+                <!-- here and in the first half of (7); the second half of (7) has "z ←+ R".  Kept as printed. -->
+                &amp; \qquad\qquad\qquad (\exists R, z) \mathrel{.} R \mathrel{\mathrm{smor}} Q \mathrel{.} z \mathrel{\sim\in} C\descf R \mathrel{.}
+                \mathrm{Nr}\descf P = \mathrm{Nr}\descf(z \plusrarr R) \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}161{\cdot}15{\cdot}12 \mathrel{.} \supset \vdash :\mathrel{.} \dot{\exists}!\, R \mathrel{.} z \mathrel{\sim\in} C\descf R \mathrel{.}
+                \supset : \mathrm{E}!\, B\descf(z \plusrarr R) :
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad \supset : \mathrm{Nr}\descf P = \mathrm{Nr}\descf(z \pluslarr R) \mathrel{.}
+                \supset \mathrel{.} \mathrm{E}!\, B\descf P \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \quad \supset \vdash : \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \mathrel{.}
+                \dot{\exists}!\, Q \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, B\descf P \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}153{\cdot}281 \mathrel{.} \supset \vdash : P \in 2_r \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, B\descf P \tag{9}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (8) \mathrel{.} (9) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-161, *161·2, *161·15, *161·12 -->
+        <!-- XREF: star-181, *181·11, *181·12, *181·32 -->
+        <!-- XREF: star-151, *151·5 -->
+        <!-- XREF: star-153, *153·281 -->
+    </p>
+    <!-- Original: *204·481 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-481">
+                &amp; {\ast}\mathbf{204{\cdot}481}.\quad \vdash :: P \in \mathrm{Ser} \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A dot is printed in the left margin of this line; not transcribed. -->
+                &amp; \qquad\qquad \mathrm{E}!\, B\descf\breve{P} \mathrel{.} \equiv : (\exists Q) \mathrel{.} \dot{\exists}!\, Q \mathrel{.}
+                \mathrm{Nr}\descf P = \mathrm{Nr}\descf Q \dotplus \dot{1} \mathrel{.} \vee \mathrel{.} \mathrm{Nr}\descf P = 2_r
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}204{\cdot}48]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *204·482 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-482">
+                &amp; {\ast}\mathbf{204{\cdot}482}.\quad \vdash :: \alpha \in \mathrm{N}_0\mathrm{r}\pldescf\mathrm{Ser} \mathrel{.} \supset :\mathrel{.}
+                \alpha \subset \convdom\descf B : \equiv : \exists !\, \alpha \cap \convdom\descf B :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv : (\exists \beta) \mathrel{.} \beta \in \mathrm{NR} - \iota\descf 0_r \mathrel{.}
+                \alpha = \dot{1} \dotplus \beta \mathrel{.} \vee \mathrel{.} \alpha = 2_r
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}5 \mathrel{.} {\ast}155{\cdot}13 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \alpha \subset \convdom\descf B \mathrel{.} \equiv \mathrel{.} \exists !\, \alpha \cap \convdom\descf B \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}23{\cdot}48 \mathrel{.} \qquad \supset \vdash :: \mathrm{Hp} \mathrel{.} P \in \alpha \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \mathrm{E}!\, B\descf P \mathrel{.} \equiv : (\exists \beta) \mathrel{.} \beta \in \mathrm{NR} - \iota\descf 0_r \mathrel{.}
+                \alpha = \dot{1} \dotplus \beta \mathrel{.} \vee \mathrel{.} \alpha = 2_r \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}202{\cdot}52 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·5 -->
+        <!-- XREF: star-155, *155·13 -->
+        <!-- XREF: star-202, *202·52 -->
+    </p>
+    <!-- Original: *204·483 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-483">
+                &amp; {\ast}\mathbf{204{\cdot}483}.\quad \vdash :: \alpha \in \mathrm{N}_0\mathrm{r}\pldescf\mathrm{Ser} \mathrel{.} \supset :\mathrel{.}
+                \alpha \subset \convdom\descf(B \mathbin{|} \mathrm{Cnv}) : \equiv : \exists !\, \alpha \cap \convdom\descf(B \mathbin{|} \mathrm{Cnv}) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \equiv : (\exists \beta) \mathrel{.} \beta \in \mathrm{NR} - \iota\descf 0_r \mathrel{.}
+                \alpha = \beta \dotplus \dot{1} \mathrel{.} \vee \mathrel{.} \alpha = 2_r
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [\text{Proof as in } {\ast}204{\cdot}482]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        The following propositions are concerned with the application of relation-arithmetic
+        to series.
+    </p>
+    <!-- Original: *204·5 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-5">
+                &amp; {\ast}\mathbf{204{\cdot}5}.\quad \vdash : P, Q \in \mathrm{Ser} \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.}
+                \equiv \mathrel{.} P \relsum Q \in \mathrm{Ser}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}200{\cdot}4 \mathrel{.} {\ast}201{\cdot}401 \mathrel{.} {\ast}202{\cdot}401]
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·4 -->
+        <!-- XREF: star-201, *201·401 -->
+        <!-- XREF: star-202, *202·401 -->
+    </p>
+    <!-- Original: *204·51 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-51">
+                &amp; {\ast}\mathbf{204{\cdot}51}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} x \mathrel{\sim\in} C\descf P \mathrel{.} \equiv \mathrel{.}
+                P \plusrarr x \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} x \pluslarr P \in \mathrm{Ser}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}200{\cdot}41 \mathrel{.} {\ast}201{\cdot}41 \mathrel{.} {\ast}202{\cdot}412]
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·41 -->
+        <!-- XREF: star-201, *201·41 -->
+        <!-- XREF: star-202, *202·412 -->
+    </p>
+    <!-- Original: *204·52 -->
+    <p>
+        <md xml:id="star-204-52">
+            {\ast}\mathbf{204{\cdot}52}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \cap \mathrm{Ser} \mathrel{.} C\descf P \subset \mathrm{Ser} \mathrel{.}
+            \supset \mathrel{.} \Sigma\descf P \in \mathrm{Ser}
+        </md>
+        <!-- A dot is printed in the right margin of this line; not transcribed. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}200{\cdot}42 \mathrel{.} {\ast}202{\cdot}62 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \Sigma\descf P \mathrel{\dot{\subset}} J \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}201{\cdot}42 \mathrel{.} {\ast}202{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·42 -->
+        <!-- XREF: star-202, *202·62, *202·42 -->
+        <!-- XREF: star-201, *201·42 -->
+    </p>
+    <!-- Original: *204·53 -->
+    <p>
+        <md xml:id="star-204-53">
+            {\ast}\mathbf{204{\cdot}53}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\Lambda} \mathrel{\sim\in} C\descf P \mathrel{.}
+            \supset : \Sigma\descf P \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{Ser} \mathrel{.} C\descf P \subset \mathrm{Ser}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}200{\cdot}423 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \Sigma\descf P \in \mathrm{Ser} \mathrel{.}
+                \supset : P \mathrel{\dot{\subset}} J : \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}200{\cdot}421] &amp; \qquad\qquad\qquad\qquad\qquad \supset : Q \in C\descf P \mathrel{.} \supset \mathrel{.}
+                Q = (\Sigma\descf P) \fieldlim C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}204{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} Q \in \mathrm{Ser} \tag{2}
+            </mrow>
+            <!-- page 536 (PDF 572) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}13 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \Sigma\descf P \in \mathrm{Ser} \mathrel{.} QPR \mathrel{.} RPS \mathrel{.}
+                x \in C\descf Q \mathrel{.} y \in C\descf R \mathrel{.} z \in C\descf S \mathrel{.} \supset : x\,(\Sigma\descf P)\,z : \tag{3}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}13 \mathrel{.} {\ast}163{\cdot}11] &amp; \supset : (\exists M, N) \mathrel{.} MPN \mathrel{.} x \in C\descf M \mathrel{.}
+                z \in C\descf N \mathrel{.} M = Q \mathrel{.} N = S \mathrel{.} \vee \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad (\exists M) \mathrel{.} M \in C\descf P \mathrel{.} xMz \mathrel{.} M = Q \mathrel{.} M = S :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22{\cdot}195] &amp; \supset : QPS \mathrel{.} \vee \mathrel{.} Q = S \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}50{\cdot}24 \mathrel{.} {\ast}24{\cdot}37 \mathrel{.} \supset \vdash : \mathrm{Hp}(3) \mathrel{.}
+                \supset \mathrel{.} C\descf Q \cap C\descf S = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}57 \mathrel{.} {\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} Q \neq S \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \Sigma\descf P \in \mathrm{Ser} \mathrel{.} \supset :
+                QPR \mathrel{.} RPS \mathrel{.} \supset \mathrel{.} QPS \tag{6}
+            </mrow>
+            <mrow>
+                <!-- "x ∈ C‘P . y ∈ C‘Q" is printed so (settled on a 590-dpi zoom); kept as printed. -->
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \Sigma\descf P \in \mathrm{Ser} \mathrel{.}
+                Q, R \in C\descf P \mathrel{.} x \in C\descf P \mathrel{.} y \in C\descf Q \mathrel{.} Q \neq R \mathrel{.} \supset : x \neq y :
+            </mrow>
+            <mrow>
+                [{\ast}202{\cdot}104] &amp; \qquad\qquad\qquad \supset : x\,(\Sigma\descf P)\,y \mathrel{.} \vee \mathrel{.} y\,(\Sigma\descf P)\,x :
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}13 \mathrel{.} {\ast}163{\cdot}11] &amp; \qquad\qquad\qquad \supset : QPR \mathrel{.} \vee \mathrel{.} RPQ \tag{7}
+            </mrow>
+            <mrow>
+                <!-- A dot is printed before the "(8)"; not transcribed. -->
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \Sigma\descf P \in \mathrm{Ser} \mathrel{.}
+                \supset \mathrel{.} P \in \mathrm{trans} \cap \mathrm{connex} \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (8) \mathrel{.} {\ast}204{\cdot}52 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·423, *200·421 -->
+        <!-- XREF: star-162, *162·13, *162·1 -->
+        <!-- XREF: star-163, *163·11 -->
+        <!-- XREF: star-202, *202·104 -->
+        <!-- XREF: *13·22, *13·195, *50·24, *24·37, *24·57, *30·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·54 -->
+    <p>
+        <md xml:id="star-204-54">
+            {\ast}\mathbf{204{\cdot}54}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \cap \mathrm{Ser} \mathrel{.} C\descf P \subset \mathrm{Ser} \mathrel{.}
+            C\descf\Sigma\descf P \subset \mathrm{Ser} \mathrel{.} \supset \mathrel{.} \Sigma\descf\Sigma\descf P \in \mathrm{Ser}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}52 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\descf P \in \mathrm{Ser} \tag{1}
+            </mrow>
+            <mrow>
+                <!-- A short stroke is printed above the point after "Hp" in this line; not transcribed. -->
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}3 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}204{\cdot}52 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-174, *174·3 -->
+    </p>
+    <!-- Original: *204·55 -->
+    <p>
+        <md xml:id="star-204-55">
+            {\ast}\mathbf{204{\cdot}55}.\quad \vdash : P, Q \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} Q \times P \in \mathrm{Ser}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}27 \mathrel{.} {\ast}204{\cdot}22 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} P \rdown \rsemi Q \in \mathrm{Ser} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}26 \mathrel{.} {\ast}204{\cdot}22 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\descf P \rdown \rsemi Q \subset \mathrm{Ser} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}165{\cdot}21 \mathrel{.} {\ast}204{\cdot}52 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} \Sigma\descf P \rdown \rsemi Q \in \mathrm{Ser} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}166{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} Q \times P \in \mathrm{Ser} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}13 \mathrel{.} {\ast}204{\cdot}24 \mathrel{.} \qquad \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.}
+                Q \times P \in \mathrm{Ser} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-165, *165·27, *165·26, *165·21 -->
+        <!-- XREF: star-166, *166·1, *166·13 -->
+    </p>
+    <!-- Original: *204·551 -->
+    <p>
+        <md xml:id="star-204-551">
+            {\ast}\mathbf{204{\cdot}551}.\quad \vdash :\mathrel{.} \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} \supset :
+            P \times Q \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.} P, Q \in \mathrm{Ser}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}21{\cdot}212 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+                P \rdown \rsemi Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\Lambda} \mathrel{\sim\in} C\descf P \rdown \rsemi Q :
+            </mrow>
+            <mrow>
+                [{\ast}204{\cdot}53 \mathrel{.} {\ast}166{\cdot}1] &amp; \qquad \supset : P \times Q \in \mathrm{Ser} \mathrel{.} \equiv \mathrel{.}
+                P \rdown \rsemi Q \in \mathrm{Ser} \mathrel{.} C\descf P \rdown \rsemi Q \subset \mathrm{Ser} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}27 \mathrel{.} {\ast}204{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \equiv \mathrel{.} P, Q \in \mathrm{Ser} :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-165, *165·21, *165·212, *165·27 -->
+        <!-- XREF: star-166, *166·1 -->
+    </p>
+    <!-- Original: *204·56 -->
+    <p>
+        <md xml:id="star-204-56">
+            {\ast}\mathbf{204{\cdot}56}.\quad \vdash : C\descf P \subset \mathrm{Rl}\descf J \mathrel{.} \supset \mathrel{.} \Pi\descf P \mathrel{\dot{\subset}} J
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}11 \mathrel{.} \supset \vdash : M\,(\Pi\descf P)\,N \mathrel{.} \supset \mathrel{.} (\exists Q) \mathrel{.}
+                Q \in C\descf P \mathrel{.} (M\descf Q)\,Q\,(N\descf Q) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M\,(\Pi\descf P)\,N \mathrel{.} \supset \mathrel{.}
+                (\exists Q) \mathrel{.} M\descf Q \neq N\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} M \neq N :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-172, *172·11 -->
+        <!-- XREF: *30·37 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 537 (PDF 573) -->
+    <!-- Original: *204·561 -->
+    <p>
+        <md xml:id="star-204-561">
+            {\ast}\mathbf{204{\cdot}561}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} C\descf P \subset \mathrm{Ser} \mathrel{.} \supset \mathrel{.}
+            \Pi\descf P \in \mathrm{Rl}\descf J \cap \mathrm{trans}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}200{\cdot}43 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                L\,(\Pi\descf P)\,M \mathrel{.} M\,(\Pi\descf P)\,N \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \quad (\exists Q, R) \mathrel{.} Q, R \in C\descf P \mathrel{.} (L\descf Q)\,Q\,(M\descf Q) \mathrel{.}
+                (M\descf R)\,R\,(N\descf R) \mathrel{.}
+                L \upharpoonright \overrightarrow{P}\descf Q = M \upharpoonright \overrightarrow{P}\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                M \upharpoonright \overrightarrow{P}\descf R = N \upharpoonright \overrightarrow{P}\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}204{\cdot}12] &amp;
+            </mrow>
+            <mrow>
+                <!-- A speck stands in the margin before this ⊃; not transcribed. -->
+                &amp; \supset : (\exists Q, R) : Q = R \mathrel{.} \vee \mathrel{.} QPR \mathrel{.} \vee \mathrel{.} RPQ :
+                (L\descf Q)\,Q\,(M\descf Q) \mathrel{.} (M\descf R)\,R\,(N\descf R) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad L \upharpoonright \overrightarrow{P}\descf Q = M \upharpoonright \overrightarrow{P}\descf Q \mathrel{.}
+                M \upharpoonright \overrightarrow{P}\descf R = N \upharpoonright \overrightarrow{P}\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} L\,(\Pi\descf P)\,M \mathrel{.} M\,(\Pi\descf P)\,N \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad Q = R \mathrel{.} (L\descf Q)\,Q\,(M\descf Q) \mathrel{.} (M\descf R)\,R\,(N\descf R) \mathrel{.}
+                L \upharpoonright \overrightarrow{P}\descf Q = M \upharpoonright \overrightarrow{P}\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A dot is printed in the margin before this line; not transcribed. -->
+                &amp; \qquad\qquad M \upharpoonright \overrightarrow{P}\descf R = N \upharpoonright \overrightarrow{P}\descf R \mathrel{.} \supset \mathrel{.}
+                (L\descf Q)\,Q\,(N\descf Q) \mathrel{.} L \upharpoonright \overrightarrow{P}\descf Q = N \upharpoonright \overrightarrow{P}\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}33 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} L\,(\Pi\descf P)\,M \mathrel{.} M\,(\Pi\descf P)\,N \mathrel{.} QPR \mathrel{.}
+                (L\descf Q)\,Q\,(M\descf Q) \mathrel{.} (M\descf R)\,R\,(N\descf R) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad L \upharpoonright \overrightarrow{P}\descf Q = M \upharpoonright \overrightarrow{P}\descf Q \mathrel{.}
+                M \upharpoonright \overrightarrow{P}\descf R = N \upharpoonright \overrightarrow{P}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad L \upharpoonright \overrightarrow{P}\descf Q = N \upharpoonright \overrightarrow{P}\descf Q \mathrel{.}
+                M\descf Q = N\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12] &amp; \quad \supset \mathrel{.} L \upharpoonright \overrightarrow{P}\descf Q = N \upharpoonright \overrightarrow{P}\descf Q \mathrel{.}
+                (L\descf Q)\,Q\,(N\descf Q) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}33 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} L\,(\Pi\descf P)\,M \mathrel{.} M\,(\Pi\descf P)\,N \mathrel{.} RPQ \mathrel{.}
+                (L\descf Q)\,Q\,(M\descf Q) \mathrel{.} (M\descf R)\,R\,(N\descf R) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad L \upharpoonright \overrightarrow{P}\descf Q = M \upharpoonright \overrightarrow{P}\descf Q \mathrel{.}
+                M \upharpoonright \overrightarrow{P}\descf R = N \upharpoonright \overrightarrow{P}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad L \upharpoonright \overrightarrow{P}\descf R = N \upharpoonright \overrightarrow{P}\descf R \mathrel{.}
+                L\descf R = M\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12] &amp; \quad \supset \mathrel{.} L \upharpoonright \overrightarrow{P}\descf R = N \upharpoonright \overrightarrow{P}\descf R \mathrel{.}
+                (L\descf R)\,R\,(N\descf R) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}200{\cdot}43 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : L\,(\Pi\descf P)\,M \mathrel{.} M\,(\Pi\descf P)\,N \mathrel{.} \supset \mathrel{.}
+                L\,(\Pi\descf P)\,N \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}204{\cdot}56 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·43 -->
+        <!-- XREF: *13·12 (Volume I, not in this book) -->
+    </p>
+    <p>
+        In order to prove that <m>\Pi\descf P</m> is connected, we require a further hypothesis,
+        namely that <m>P</m> is <em>well-ordered</em>, <em>i.e.</em> that every class contained in <m>C\descf P</m> and not
+        null has a first term.
+    </p>
+    <!-- Original: *204·562 -->
+    <p>
+        <md xml:id="star-204-562">
+            {\ast}\mathbf{204{\cdot}562}.\quad \vdash :\mathrel{.} C\descf P \subset \mathrm{Ser} : \alpha \subset C\descf P \mathrel{.} \exists !\, \alpha \mathrel{.}
+            \supset_\alpha \mathrel{.} \exists !\, \alpha - \breve{P}\pldescf\alpha : \supset \mathrel{.} \Pi\descf P \in \mathrm{connex}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}11 \mathrel{.} {\ast}33{\cdot}45 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} M, N \in C\descf\Pi\descf P \mathrel{.} M \neq N \mathrel{.} \supset :
+                (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} M\descf Q \neq N\descf Q :
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \supset : (\exists Q) : Q \in C\descf P \mathrel{.} M\descf Q \neq N\descf Q : RPQ \mathrel{.} \supset_R \mathrel{.}
+                M\descf R = N\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}204{\cdot}121 \mathrel{.} {\ast}172{\cdot}12] &amp; \supset : (\exists Q) : Q \in C\descf P :
+                (M\descf Q)\,Q\,(N\descf Q) \mathrel{.} \vee \mathrel{.} (N\descf Q)\,Q\,(M\descf Q) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                RPQ \mathrel{.} \supset_R \mathrel{.} M\descf R = N\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}11] &amp; \supset : M\,(\Pi\descf P)\,N \mathrel{.} \vee \mathrel{.} N\,(\Pi\descf P)\,M \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}202{\cdot}104 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-172, *172·11, *172·12 -->
+        <!-- XREF: star-202, *202·104 -->
+        <!-- XREF: *33·45 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·57 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-57">
+                &amp; {\ast}\mathbf{204{\cdot}57}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} C\descf P \subset \mathrm{Ser} :
+                \alpha \subset C\descf P \mathrel{.} \exists !\, \alpha \mathrel{.} \supset_\alpha \mathrel{.} \exists !\, \alpha - \breve{P}\pldescf\alpha :
+                \supset \mathrel{.} \Pi\descf P \in \mathrm{Ser}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}204{\cdot}561{\cdot}562]
+            </mrow>
+        </md>
+    </p>
+
+    <!-- page 538 (PDF 574) -->
+    <!-- Original: *204·58 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-58">
+                &amp; {\ast}\mathbf{204{\cdot}58}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.} C\descf P \subset \mathrm{Ser} \mathrel{.}
+                C\descf\Sigma\descf P \subset \mathrm{Ser} \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} :
+            </mrow>
+            <mrow>
+                &amp; \qquad \alpha \subset C\descf\Sigma\descf P \mathrel{.} \exists !\, \alpha \mathrel{.} \supset_\alpha \mathrel{.}
+                \exists !\, \alpha - (\mathrm{Cnv}\descf\Sigma\descf P)\pldescf\alpha : \supset \mathrel{.}
+                \Pi\descf\Sigma\descf P, \Pi\descf\Pi \rsemi P \in \mathrm{Ser}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}52 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\descf P \in \mathrm{Ser} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}204{\cdot}57 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \Pi\descf\Sigma\descf P \in \mathrm{Ser} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}25 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \Pi\descf\Sigma\descf P \mathrel{\mathrm{smor}} \Pi\descf\Pi \rsemi P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}204{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \Pi\descf\Pi \rsemi P \in \mathrm{Ser} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-174, *174·25 -->
+    </p>
+    <!-- Original: *204·581 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-581">
+                &amp; {\ast}\mathbf{204{\cdot}581}.\quad \vdash : \mathrm{Hp}\,{\ast}204{\cdot}58 \mathrel{.} \Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod} \rsemi P, \mathrm{Prod}\descf\Sigma\descf P \in \mathrm{Ser}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}174{\cdot}461{\cdot}43 \mathrel{.} {\ast}204{\cdot}58{\cdot}21]
+            </mrow>
+        </md>
+        <!-- XREF: star-174, *174·461, *174·43 -->
+    </p>
+    <!-- Original: *204·59 -->
+    <p>
+        <md>
+            <mrow xml:id="star-204-59">
+                &amp; {\ast}\mathbf{204{\cdot}59}.\quad \vdash :\mathrel{.} P, Q \in \mathrm{Ser} : \alpha \subset C\descf Q \mathrel{.} \exists !\, \alpha \mathrel{.}
+                \supset_\alpha \mathrel{.} \exists !\, \alpha - \breve{Q}\pldescf\alpha : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                P^Q \in \mathrm{Ser} \mathrel{.} (P \exp Q) \in \mathrm{Ser}
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}27{\cdot}241 \mathrel{.} {\ast}204{\cdot}22{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P \rdown \rsemi Q \in \mathrm{Ser} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}165{\cdot}26 \mathrel{.} {\ast}204{\cdot}22 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\descf P \rdown \rsemi Q \subset \mathrm{Ser} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} {\ast}71{\cdot}47 \mathrel{.} \supset \vdash : \beta \subset C\descf P \rdown \rsemi Q \mathrel{.}
+                \exists !\, \beta \mathrel{.} \supset \mathrel{.} (\exists \alpha) \mathrel{.} \alpha \subset C\descf Q \mathrel{.} \exists !\, \alpha \mathrel{.}
+                \beta = P \rdown \pldescf\alpha :
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \beta \subset C\descf P \rdown \rsemi Q \mathrel{.} \exists !\, \beta \mathrel{.}
+                \supset \mathrel{.} (\exists \alpha) \mathrel{.} \exists !\, \alpha - \breve{Q}\pldescf\alpha \mathrel{.} \beta = P \rdown \pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}45 \mathrel{.} \supset \vdash : \exists !\, \alpha - \breve{Q}\pldescf\alpha \mathrel{.} \equiv \mathrel{.}
+                \exists !\, P \rdown \pldescf(\alpha - \breve{Q}\pldescf\alpha) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}71{\cdot}381 \mathrel{.} {\ast}165{\cdot}22 \mathrel{.} \supset \vdash : \dot{\exists}!\, P \mathrel{.}
+                \exists !\, \alpha - \breve{Q}\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+                \exists !\, P \rdown \pldescf\alpha - P \rdown \pldescf\breve{Q}\pldescf\alpha \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}503 \mathrel{.} {\ast}165{\cdot}22 \mathrel{.} \quad \supset \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+                \alpha = (\mathrm{Cnv}\descf P \rdown)\pldescf P \rdown \pldescf\alpha \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash : \dot{\exists}!\, P \mathrel{.}
+                \exists !\, \alpha - \breve{Q}\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+                \exists !\, P \rdown \pldescf\alpha - P \rdown \pldescf\breve{Q}\pldescf(\mathrm{Cnv}\descf P \rdown)\pldescf P \rdown \pldescf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}18] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \exists !\, P \rdown \pldescf\alpha - (\mathrm{Cnv}\descf P \rdown \rsemi Q)\pldescf P \rdown \pldescf\alpha \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (7) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \dot{\exists}!\, P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \beta \subset C\descf P \rdown \rsemi Q \mathrel{.} \exists !\, \beta \mathrel{.} \supset \mathrel{.}
+                \exists !\, \beta - (\mathrm{Cnv}\descf P \rdown \rsemi Q)\pldescf\beta \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (8) \mathrel{.} {\ast}204{\cdot}57 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} \Pi\descf P \rdown \rsemi Q \in \mathrm{Ser} \tag{9}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (9) \mathrel{.} {\ast}176{\cdot}182 \mathrel{.} {\ast}204{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
+                \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} (P \exp Q) \in \mathrm{Ser} \tag{10}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}176{\cdot}151 \mathrel{.} {\ast}204{\cdot}24 \mathrel{.} \qquad \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.}
+                (P \exp Q) \in \mathrm{Ser} \tag{11}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (10) \mathrel{.} (11) \mathrel{.} \qquad\qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (P \exp Q) \in \mathrm{Ser} \tag{12}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (12) \mathrel{.} {\ast}176{\cdot}181 \mathrel{.} {\ast}204{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                P^Q \in \mathrm{Ser} \tag{13}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (12) \mathrel{.} (13) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-165, *165·27, *165·241, *165·26, *165·22, *165·18 -->
+        <!-- XREF: star-150, *150·22 -->
+        <!-- XREF: star-176, *176·182, *176·151, *176·181 -->
+        <!-- XREF: *71·47, *37·45, *71·381, *72·503 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The two following propositions are lemmas for
+        <xref ref="star-204-62" text="custom"><m>{\ast}204{\cdot}62</m></xref>.
+    </p>
+    <!-- Original: *204·6 -->
+    <p>
+        <md xml:id="star-204-6">
+            {\ast}\mathbf{204{\cdot}6}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} \alpha \cup \breve{P}\pldescf\alpha \subset
+            p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}53 \mathrel{.} \supset \vdash :: x \in p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf\alpha \mathrel{.}
+                \equiv :\mathrel{.} y \in p\descf\overrightarrow{P}\pldescf\alpha \mathrel{.} \supset_y \mathrel{.} yPx :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}51] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \equiv :\mathrel{.} z \in \alpha \mathrel{.} \supset_z \mathrel{.} yPz : \supset_y \mathrel{.} yPx \tag{1}
+            </mrow>
+            <!-- page 539 (PDF 575) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}10{\cdot}26 \mathrel{.} \supset \vdash :\mathrel{.} x \in \alpha : z \in \alpha \mathrel{.} \supset_z \mathrel{.} yPz :
+                \supset \mathrel{.} yPx :
+            </mrow>
+            <mrow>
+                [\mathrm{Exp} \mathrel{.} (1)] &amp; \quad \supset \vdash : x \in \alpha \mathrel{.} \supset \mathrel{.}
+                x \in p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}10{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} u \in \alpha \mathrel{.} uPx : z \in \alpha \mathrel{.} \supset_z \mathrel{.} yPz :
+                \supset \mathrel{.} yPu \mathrel{.} uPx \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}201{\cdot}1 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} u \in \alpha \mathrel{.} uPx :
+                z \in \alpha \mathrel{.} \supset_z \mathrel{.} yPz : \supset \mathrel{.} yPx :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}105] &amp; \qquad\qquad\qquad\qquad \supset :\mathrel{.} x \in \breve{P}\pldescf\alpha : z \in \alpha \mathrel{.}
+                \supset_z \mathrel{.} yPz : \supset \mathrel{.} yPx :\mathrel{.}
+            </mrow>
+            <mrow>
+                [\mathrm{Exp} \mathrel{.} (1)] &amp; \qquad\qquad\qquad\qquad \supset :\mathrel{.} x \in \breve{P}\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+                x \in p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-201, *201·1 -->
+        <!-- XREF: *40·53, *40·51, *10·26, *10·1, *37·105 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·61 -->
+    <p>
+        <md xml:id="star-204-61">
+            {\ast}\mathbf{204{\cdot}61}.\quad \vdash : P \in \mathrm{Rl}\descf J \cap \mathrm{connex} \mathrel{.} \supset \mathrel{.}
+            C\descf P \cap p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \subset
+            \alpha \cup \breve{P}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}200{\cdot}5 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \cap
+                p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                <!-- A dot is printed above the 4 of "*24·311"; not transcribed. -->
+                [{\ast}24{\cdot}311] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \subset
+                - p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}22{\cdot}48] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                C\descf P \cap p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \subset
+                C\descf P - p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}43 \mathrel{.} {\ast}202{\cdot}505] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \subset \alpha \cup \breve{P}\pldescf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-200, *200·5 -->
+        <!-- XREF: star-202, *202·505 -->
+        <!-- XREF: *24·311, *22·48, *24·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·62 -->
+    <p>
+        <md xml:id="star-204-62">
+            {\ast}\mathbf{204{\cdot}62}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.}
+            C\descf P \cap p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) =
+            (\alpha \cap C\descf P) \cup \breve{P}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}6 \mathrel{.} {\ast}37{\cdot}265 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\alpha \cap C\descf P) \cup \breve{P}\pldescf\alpha \subset
+                p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}16 \mathrel{.} {\ast}22{\cdot}43 \mathrel{.} \supset \vdash \mathrel{.}
+                (\alpha \cap C\descf P) \cup \breve{P}\pldescf\alpha \subset C\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}61 \mathrel{.} {\ast}22{\cdot}43 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\descf P \cap p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \subset
+                (\alpha \cup \breve{P}\pldescf\alpha) \cap C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}16] &amp; \qquad\qquad\qquad \supset \mathrel{.}
+                C\descf P \cap p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \subset
+                (\alpha \cap C\descf P) \cup \breve{P}\pldescf\alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·265, *37·16, *22·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·63 -->
+    <p>
+        <md xml:id="star-204-63">
+            {\ast}\mathbf{204{\cdot}63}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \exists !\, p\descf\overrightarrow{P}\pldescf\alpha \mathrel{.} \supset \mathrel{.}
+            p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf\alpha = \alpha \cup \breve{P}\pldescf\alpha
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}65 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \subset C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}62 \mathrel{.} \qquad\qquad\quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                p\descf\overleftarrow{P}\pldescf p\descf\overrightarrow{P}\pldescf\alpha \subset C\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}204{\cdot}62 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *40·65, *40·62 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·64 -->
+    <p>
+        <md xml:id="star-204-64">
+            {\ast}\mathbf{204{\cdot}64}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} x \in \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.}
+            p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x = \overrightarrow{P}_{\ast}\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}62 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x \subset C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}51 \mathrel{.} \qquad \supset \vdash :\mathrel{.}
+                z \in p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x \mathrel{.} \equiv : xPy \mathrel{.} \supset_y \mathrel{.} zPy \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}50{\cdot}11 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                z \in p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x \mathrel{.} \supset : xPy \mathrel{.} \supset_y \mathrel{.} z \neq y :
+            </mrow>
+            <mrow>
+                [(1) \mathrel{.} {\ast}202{\cdot}103] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset : zPx \mathrel{.} \vee \mathrel{.} z = x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}521 \mathrel{.} \quad \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+                z \in \overrightarrow{P}_{\ast}\descf x \mathrel{.} \equiv : zPx \mathrel{.} \vee \mathrel{.} z = x : \tag{4}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}1 \mathrel{.} {\ast}13{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset : xPy \mathrel{.} \supset \mathrel{.} zPy :
+            </mrow>
+            <mrow>
+                [(2)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset : z \in p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: star-201, *201·521, *201·1 -->
+        <!-- XREF: *40·62, *40·51, *50·11, *13·12 (Volume I, not in this book) -->
+    </p>
+
+    <!-- page 540 (PDF 576) -->
+    <p>
+        The following proposition is used in <m>{\ast}234{\cdot}101</m><!-- XREF: star-234, *234·101 -->.
+    </p>
+    <!-- Original: *204·65 -->
+    <p>
+        <md xml:id="star-204-65">
+            {\ast}\mathbf{204{\cdot}65}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} x \in C\descf P \mathrel{.} \supset \mathrel{.}
+            p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x \cap C\descf P = \overrightarrow{P}_{\ast}\descf x
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x \mathrel{\sim\in} \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.}
+                p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x \cap C\descf P = C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}204{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \overrightarrow{P}\descf x \cup \iota\descf x
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}521] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \overrightarrow{P}_{\ast}\descf x \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}62 \mathrel{.} {\ast}204{\cdot}64 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x \in \mathrm{D}\descf P \mathrel{.}
+                \supset \mathrel{.} p\descf\overrightarrow{P}\pldescf\overleftarrow{P}\descf x \cap C\descf P = \overrightarrow{P}_{\ast}\descf x \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-201, *201·521 -->
+        <!-- XREF: *40·2, *40·62 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *204·7 -->
+    <p>
+        <md xml:id="star-204-7">
+            {\ast}\mathbf{204{\cdot}7}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} \supset \mathrel{.} P_1 \in 1 \to 1
+            \qquad\qquad [{\ast}201{\cdot}63 \mathrel{.} {\ast}202{\cdot}7]
+        </md>
+        <!-- XREF: star-201, *201·63 -->
+        <!-- XREF: star-202, *202·7 -->
+    </p>
+    <p>
+        On this proposition, compare the remarks preceding <m>{\ast}201{\cdot}6</m><!-- XREF: star-201, *201·6 -->.
+    </p>
+    <!-- Original: *204·71 -->
+    <p>
+        <md xml:id="star-204-71">
+            {\ast}\mathbf{204{\cdot}71}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} xP_1y \mathrel{.} \supset \mathrel{.}
+            \overrightarrow{P}\descf y = \overrightarrow{P}\descf x \cup \iota\descf x
+            \qquad [{\ast}202{\cdot}72 \mathrel{.} {\ast}201{\cdot}63]
+        </md>
+        <!-- XREF: star-202, *202·72 -->
+        <!-- XREF: star-201, *201·63 -->
+    </p>
+    <!-- Original: *204·72 -->
+    <p>
+        <md xml:id="star-204-72">
+            {\ast}\mathbf{204{\cdot}72}.\quad \vdash :: P \in \mathrm{Ser} \mathrel{.} \supset :\mathrel{.} xP_1y \mathrel{.} \equiv : xPy :
+            xPz \mathrel{.} z \neq y \mathrel{.} \supset_z \mathrel{.} yPz
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}201{\cdot}63 \mathrel{.} \qquad\qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : xP_1y \mathrel{.} \supset \mathrel{.} xPy \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}204{\cdot}71 \mathrel{.} {\ast}121{\cdot}26 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} xP_1y \mathrel{.} \supset :
+                \overleftarrow{P}\descf x = \overleftarrow{P}\descf y \cup \iota\descf y :
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}43 \mathrel{.} {\ast}32{\cdot}181] &amp; \qquad\qquad\qquad\qquad\qquad\qquad
+                \supset : xPz \mathrel{.} z \neq y \mathrel{.} \supset_z \mathrel{.} yPz \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}24{\cdot}43 \mathrel{.} {\ast}32{\cdot}181 \mathrel{.} \supset \vdash :\mathrel{.} xPz \mathrel{.} z \neq y \mathrel{.} \supset_z \mathrel{.}
+                yPz : \supset \mathrel{.} \overleftarrow{P}\descf x \subset \iota\descf y \cup \overleftarrow{P}\descf y \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}200{\cdot}361 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} : xPz \mathrel{.} z \neq y \mathrel{.}
+                \supset_z \mathrel{.} yPz : \supset \mathrel{.} \overleftarrow{P}\descf x \cap \overrightarrow{P}\descf y = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} {\sim}(xP^2y) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} \mathrm{Fact} \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} : xPy : xPz \mathrel{.} z \neq y \mathrel{.}
+                \supset_z \mathrel{.} yPz : \supset \mathrel{.} x\,(P \mathbin{\dot{-}} P^2)\,y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}201{\cdot}63] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad
+                \supset \mathrel{.} xP_1y \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-201, *201·63 -->
+        <!-- XREF: star-121, *121·26 -->
+        <!-- XREF: star-200, *200·361 -->
+        <!-- XREF: *24·43, *32·181, *34·11 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The above proposition is used in <m>{\ast}274{\cdot}23</m><!-- XREF: *274·23, Volume III, not in this book -->.
     </p>
 </chapter>
