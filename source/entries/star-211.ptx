@@ -30,7 +30,7 @@
             complements of sections is
             <!-- A speck stands to the left of the display; ignored. -->
             <md>
-                (C\descf P -)\pldescf\mathrm{sect}\descf\breve{P},
+                (C\descf P -)\pldescf\mathrm{sect}\descf P,
             </md>
             which is identical with <m>\mathrm{sect}\descf\breve{P}</m> (<xref ref="star-211-75" text="custom"><m>{\ast}211{\cdot}75</m></xref>).
         </p>
@@ -593,7 +593,7 @@
                 &amp; \vdash \mathrel{.} {\ast}24{\cdot}24 \mathrel{.} {\ast}13{\cdot}12 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \Lambda \mathrel{.} \supset \mathrel{.} \alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha \in \mathrm{sect}\descf P \tag{1}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}206{\cdot}16 \mathrel{.} {\ast}53{\cdot}3{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists\,!\, \overrightarrow{\mathrm{seq}}_P\descf\alpha \mathrel{.} \supset \mathrel{.} P\pldescf(\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) = P\pldescf\alpha \cup \overrightarrow{P}\descf\overrightarrow{\mathrm{seq}}_P\descf\alpha
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}16 \mathrel{.} {\ast}53{\cdot}3{\cdot}31 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists\,!\, \overrightarrow{\mathrm{seq}}_P\descf\alpha \mathrel{.} \supset \mathrel{.} P\pldescf(\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) = P\pldescf\alpha \cup \overrightarrow{P}\descf\mathrm{seq}_P\descf\alpha
             </mrow>
             <mrow>
                 [{\ast}206{\cdot}213] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \subset P\pldescf\alpha \cup (\alpha \cap C\descf P) \cup P\pldescf\alpha
@@ -2496,7 +2496,7 @@
         <em>Dem.</em>
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}211{\cdot}24 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{E}\,!\, \mathrm{max}_P\descf\alpha \tag{1}
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}24 \mathbin{,} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{E}\,!\, \mathrm{max}_P\descf\alpha \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}211{\cdot}712{\cdot}3 \mathrel{.} \supset \vdash : P \in \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \mathrm{E}\,!\, \mathrm{min}_P\descf(C\descf P - \alpha) \mathrel{.} \supset \mathrel{.} \alpha \in \mathrm{D}\descf P_\epsilon \tag{2}
@@ -2508,7 +2508,7 @@
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
-        <!-- The citation after *211·24 is followed by a comma, not a dot; a speck follows α in (1). -->
+        <!-- The citation *211·24 in (1) is followed by a comma, not a dot (a misprint): kept as printed. A speck follows α in (1). -->
     </p>
     <!-- Original: *211·714 -->
     <p>
