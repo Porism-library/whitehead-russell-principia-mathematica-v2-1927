@@ -2,7 +2,1501 @@
 <!-- Original: *174. The associative law of relational multiplication -->
 <chapter xml:id="star-174" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The associative law of relational multiplication</title>
+    <!-- page 434 (PDF 470) -->
+    <!-- The heading is printed "*174. THE ASSOCIATIVE LAW OF RELATIONAL MULTIPLICATION", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-174-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- "Π;P", "Prod;P", "ṡ;", "D;" are written with \rsemi for the printed semicolon (as in the -->
+    <!-- entries before); relation inclusion, printed as a ⊂ with a dot inside it, is \dot{\subset}. -->
+
+    <paragraphs xml:id="star-174-summary">
+        <title>Summary of <m>{\ast}174</m></title>
+        <p>
+            In the present number, we have to prove the associative law for <m>\Pi</m> and
+            for Prod, <em>i.e.</em> we have to prove (with a suitable hypothesis)
+            <md>
+                \Pi\descf\Pi\rsemi P \mathrel{\mathrm{smor}} \Pi\descf\Sigma\descf P
+            </md>
+            and
+            <md>
+                \mathrm{Prod}\descf\mathrm{Prod}\rsemi P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf\Sigma\descf P.
+            </md>
+            The first of these requires <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m> and either <m>P \mathrel{\dot{\subset}} J</m> or
+            <md>
+                QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1;
+            </md>
+            the second requires not only this, but also <m>\Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl}</m>. When both <m>P</m>
+            and <m>\Sigma\descf P</m> are relations of mutually exclusive relations, we call <m>P</m> an <em>arithmetical</em>
+            relation, which we denote by <q><m>\mathrm{Rel}^3\,\mathrm{arithm}</m>.</q> Arithmetical relations
+            serve exactly analogous purposes to those served by arithmetical classes in
+            cardinal arithmetic.
+        </p>
+        <p>
+            The proof of the associative law for <m>\Pi</m> consists in showing that, under
+            a suitable hypothesis, <m>\dot{s} | \mathrm{D}</m> (with its converse domain limited) is a correlator
+            of <m>\Pi\descf\Sigma\descf P</m> and <m>\Pi\descf\Pi\rsemi P</m>
+            (<xref ref="star-174-221" text="custom"><m>{\ast}174{\cdot}221</m></xref><xref ref="star-174-23" text="custom"><m>{\cdot}23</m></xref>).
+            To prove this, we first prove
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{174{\cdot}17}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = C\descf\Pi\descf\Sigma\descf P
+            </md>
+            and
+            <md>
+                {\ast}\mathbf{174{\cdot}19}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} (\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in 1 \to 1
+            </md>
+            <!-- A speck is printed after "1 → 1"; not transcribed. -->
+        </p>
+        <p>
+            This gives what we may call the cardinal part of the proof, <em>i.e.</em> it shows that
+            <m>(\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P</m> is a cardinal correlator of the fields of <m>\Pi\descf\Sigma\descf P</m> and <m>\Pi\descf\Pi\rsemi P</m>.
+            We then prove that if <m>M</m> and <m>N</m> belong to the field of <m>\Pi\descf\Pi\rsemi P</m>, they have the
+            relation <m>\Pi\descf\Pi\rsemi P</m> when the relational sums of their domains have the relation
+            <m>\Pi\descf\Sigma\descf P</m>. Here, in addition to the hypothesis <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>, we require that if
+            any relation <m>Q</m> has the relation <m>P</m> to itself, then <m>C\descf Q</m> is not to have more than
+            one term. Thus we have
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{174{\cdot}215}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset :
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \equiv \mathrel{.} M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.}
+                    (\dot{s}\descf\mathrm{D}\descf M) \, (\Pi\descf\Sigma\descf P) \, (\dot{s}\descf\mathrm{D}\descf N)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The hypothesis <m>QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1</m> is verified if <m>P \mathrel{\dot{\subset}} J</m>
+            (<xref ref="star-174-216" text="custom"><m>{\ast}174{\cdot}216</m></xref>); thus
+            for most purposes it is more convenient to substitute the simpler hypothesis
+            <m>P \mathrel{\dot{\subset}} J</m> for <m>QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1</m>. We shall, however, have occasion to use
+            the hypothesis <m>QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1</m> in
+            <m>{\ast}182{\cdot}42{\cdot}43{\cdot}431</m><!-- XREF: star-182, *182·42·43·431 -->, where our <m>P</m> is a
+            relation whose field consists entirely of relations of the form <m>Q \downarrow Q</m>, whose
+            fields are always unit classes, so that our <m>P</m> satisfies the above hypothesis even
+            if <m>P</m> is not contained in <m>J</m>.
+        </p>
+        <!-- page 435 (PDF 471) -->
+        <p>
+            The proof of <xref ref="star-174-215" text="custom"><m>{\ast}174{\cdot}215</m></xref> (above) is effected by first proving
+            <md>
+                {\ast}\mathbf{174{\cdot}2}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} Q \in C\descf P \mathrel{.} M \in C\descf\Pi\descf\Pi\rsemi P \mathrel{.} \supset \mathrel{.} M\descf\Pi\descf Q = (\dot{s}\descf\mathrm{D}\descf M) \upharpoonright C\descf Q
+            </md>
+        </p>
+        <p>
+            From <xref ref="star-174-17" text="custom"><m>{\ast}174{\cdot}17</m></xref><xref ref="star-174-19" text="custom"><m>{\cdot}19</m></xref><xref ref="star-174-215" text="custom"><m>{\cdot}215</m></xref> we deduce
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{174{\cdot}221}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad \Pi\descf\Sigma\descf P = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi P \mathrel{.}
+                    (\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in (\Pi\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\Pi\descf\Pi\rsemi P)
+                </mrow>
+            </md>
+            whence we obtain the more convenient proposition
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{174{\cdot}23}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad \Pi\descf\Sigma\descf P = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi P \mathrel{.}
+                    (\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in (\Pi\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\Pi\descf\Pi\rsemi P)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            Thus if the hypothesis of <xref ref="star-174-221" text="custom"><m>{\ast}174{\cdot}221</m></xref> or of
+            <xref ref="star-174-23" text="custom"><m>{\ast}174{\cdot}23</m></xref> holds, the associative law
+            holds for <m>\Pi</m> (<xref ref="star-174-241" text="custom"><m>{\ast}174{\cdot}241</m></xref><xref ref="star-174-25" text="custom"><m>{\cdot}25</m></xref>).
+        </p>
+        <p>
+            To prove the associative law for Prod, <em>i.e.</em>
+            <md>
+                P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\Sigma\descf P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf\mathrm{Prod}\rsemi P,
+            </md>
+            we observe that, since
+            <md>
+                <mrow>
+                    \Pi\descf\Sigma\descf P &amp; = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi P \quad ({\ast}174{\cdot}23)
+                </mrow>
+                <mrow>
+                    &amp; = \dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P, \text{ by the definition of Prod,}
+                </mrow>
+            </md>
+            we have (<xref ref="star-174-41" text="custom"><m>{\ast}174{\cdot}41</m></xref>)
+            <md>
+                <mrow>
+                    \mathrm{Prod}\descf\Sigma\descf P &amp; = \mathrm{D}\rsemi\dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P
+                </mrow>
+                <mrow>
+                    &amp; = s\rsemi\mathrm{D}_{\epsilon}\rsemi\mathrm{Prod}\descf\Pi\rsemi P, \text{ by } {\ast}41{\cdot}33,
+                </mrow>
+                <mrow>
+                    &amp; = s\rsemi\mathrm{Prod}\descf\mathrm{D}\dagger\rsemi\Pi\rsemi P, \text{ by } {\ast}173{\cdot}33,
+                </mrow>
+                <mrow>
+                    &amp; = s\rsemi\mathrm{Prod}\descf\mathrm{Prod}\rsemi P, \text{ by the definition of Prod.}
+                </mrow>
+            </md>
+            <!-- XREF: *41·33 (Volume I, not in this book); *173·33 (star-173, *173·33) -->
+            Also <m>s \upharpoonright C\descf\mathrm{Prod}\descf\mathrm{Prod}\rsemi P \in 1 \to 1</m>, by
+            <m>{\ast}115{\cdot}46</m><!-- XREF: star-115, *115·46 -->. Hence the associative law
+            follows (<xref ref="star-174-43" text="custom"><m>{\ast}174{\cdot}43</m></xref>). It will be observed that in this case the correlator is
+            simply <m>s</m> with its converse domain limited (<xref ref="star-174-42" text="custom"><m>{\ast}174{\cdot}42</m></xref>).
+        </p>
+        <p>
+            As in the case of <m>\Pi</m>, <q><m>P \mathrel{\dot{\subset}} J</m></q> is a stronger hypothesis than we really
+            need: what we need is <m>QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1</m>.
+        </p>
+    </paragraphs>
+
+    <!-- A rule is printed here, between the summary and the propositions. -->
+    <!-- Original: *174·01 -->
     <p>
-        Not yet transcribed (printed pages 434-443).
+        <md xml:id="star-174-01">
+            {\ast}\mathbf{174{\cdot}01}.\quad \mathrm{Rel}^3\,\mathrm{arithm} = \hat{P}\,(P, \Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl}) \quad \mathrm{Df}
+        </md>
     </p>
+    <!-- Original: *174·12 -->
+    <p>
+        <md xml:id="star-174-12">
+            {\ast}\mathbf{174{\cdot}12}.\quad \vdash : C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.} \Pi\rsemi P \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}202 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : M, N \in C\descf\Pi\rsemi P \mathrel{.} \exists !\, C\descf M \cap C\descf N \mathrel{.} \supset \mathrel{.} M, N \in \Pi\pldescf C\descf P \mathrel{.} \exists !\, C\descf M \cap C\descf N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}6] &amp; \supset \mathrel{.} (\exists Q, R) \mathrel{.} Q, R \in C\descf P \mathrel{.} M = \Pi\descf Q \mathrel{.} N = \Pi\descf R \mathrel{.} \exists !\, C\descf M \cap C\descf N \mathrel{.}
+            </mrow>
+            <!-- The scan prints the separator in (∃Q, R) on this line faintly, so that it looks like a full stop; read as a comma, as in the lines above and below. -->
+            <mrow>
+                [{\ast}172{\cdot}12] &amp; \supset \mathrel{.} (\exists Q, R) \mathrel{.} Q, R \in C\descf P \mathrel{.} M = \Pi\descf Q \mathrel{.} N = \Pi\descf R \mathrel{.} \exists !\, F_{\Delta}\descf C\descf Q \cap F_{\Delta}\descf C\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}80{\cdot}82 \mathrel{.} \mathrm{Transp}] &amp; \supset \mathrel{.} (\exists Q, R) \mathrel{.} Q, R \in C\descf P \mathrel{.} M = \Pi\descf Q \mathrel{.} N = \Pi\descf R \mathrel{.} C\descf Q = C\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}71{\cdot}59 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; M, N \in C\descf\Pi\rsemi P \mathrel{.} \exists !\, C\descf M \cap C\descf N \mathrel{.} \supset \mathrel{.} (\exists Q, R) \mathrel{.} Q = R \mathrel{.} M = \Pi\descf Q \mathrel{.} N = \Pi\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195{\cdot}172] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} M = N \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}163{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the line tagged (1), the "=" of "M = Π‘Q" carries a speck; read as "=". -->
+        <!-- XREF: *150·202 (star-150, *150·202); *172·12 (star-172, *172·12); *163·11 (star-163, *163·11); -->
+        <!-- *37·6, *80·82, *71·59, *13·195·172 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·13 -->
+    <p>
+        <md xml:id="star-174-13">
+            {\ast}\mathbf{174{\cdot}13}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} \Pi\rsemi P \in \mathrm{Rel}^2\,\mathrm{excl}
+            \quad [{\ast}174{\cdot}12 \mathrel{.} {\ast}163{\cdot}14]
+        </md>
+        <!-- XREF: *163·14 (star-163, *163·14) -->
+    </p>
+    <!-- page 436 (PDF 472) -->
+    <!-- Original: *174·16 -->
+    <p>
+        <md xml:id="star-174-16">
+            {\ast}\mathbf{174{\cdot}16}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} C\descf\Pi\descf\Pi\rsemi P = F_{\Delta}\descf\Pi\pldescf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}25 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \dot{\exists}!\, \Pi\rsemi P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}17] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\descf\Pi\descf\Pi\rsemi P = F_{\Delta}\descf C\descf\Pi\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = F_{\Delta}\descf\Pi\pldescf C\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *150·25, *150·22 (star-150, *150·25, *150·22); *172·17 (star-172, *172·17) -->
+    </p>
+    <!-- Original: *174·161 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-161">
+                &amp; {\ast}\mathbf{174{\cdot}161}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad C\descf\mathrm{Prod}\descf\Pi\rsemi P = \mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = \mathrm{Prod}\descf F_{\Delta}\pldescf C\pldescf C\descf P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}121 \mathrel{.} \qquad \supset \vdash \mathrel{.} C\descf\mathrm{Prod}\descf\Pi\rsemi P = \mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}161 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf\Pi\rsemi P = \mathrm{Prod}\descf C\pldescf C\descf\Pi\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Prod}\descf C\pldescf\Pi\pldescf C\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}17 \mathrel{.} \qquad \supset \vdash : \dot{\Lambda} \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.} C\pldescf\Pi\pldescf C\descf P = F_{\Delta}\pldescf C\pldescf C\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}14 \mathrel{.} {\ast}173{\cdot}21 \mathrel{.} \supset \vdash : \dot{\Lambda} \in C\descf P \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf\Pi\rsemi P = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}80{\cdot}26 \mathrel{.} {\ast}83{\cdot}11 \mathrel{.} \quad \supset \vdash : \dot{\Lambda} \in C\descf P \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf F_{\Delta}\pldescf C\pldescf C\descf P = \Lambda \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \dot{\Lambda} \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf\Pi\rsemi P = \mathrm{Prod}\descf F_{\Delta}\pldescf C\pldescf C\descf P \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \dot{\Lambda} \in C\descf P \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf\Pi\rsemi P = \mathrm{Prod}\descf F_{\Delta}\pldescf C\pldescf C\descf P \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *173·121, *173·161, *173·21 (star-173, *173·121, *173·161, *173·21); *150·22 (star-150, *150·22); -->
+        <!-- *172·17, *172·14 (star-172, *172·17, *172·14); *80·26, *83·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·162 -->
+    <p>
+        <md xml:id="star-174-162">
+            {\ast}\mathbf{174{\cdot}162}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = C\descf\Pi\descf\Sigma\descf P = F_{\Delta}\descf C\descf\Sigma\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}161 \mathrel{.} {\ast}115{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = \dot{s}\pldescf\mathrm{D}\pldescf\epsilon_{\Delta}\descf F_{\Delta}\pldescf C\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}85{\cdot}27 \mathrel{.} {\ast}163{\cdot}16] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = F_{\Delta}\descf s\descf C\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = F_{\Delta}\descf C\descf\Sigma\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}172{\cdot}17 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \dot{\exists}!\, \Sigma\descf P \mathrel{.} \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = C\descf\Pi\descf\Sigma\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}45 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \Sigma\descf P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} P = \dot{\Lambda} \downarrow \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}13 \mathrel{.} {\ast}150{\cdot}71] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \Pi\rsemi P = \dot{\Lambda} \downarrow \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \Pi\descf\Pi\rsemi P = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}241] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}13 \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} \supset \vdash : \Sigma\descf P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} C\descf\Pi\descf\Sigma\descf P = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \Sigma\descf P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = C\descf\Pi\descf\Sigma\descf P \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck is printed before the tag (5); not transcribed. -->
+        <!-- XREF: *115·1 (star-115, *115·1); *163·16 (star-163, *163·16); *162·22, *162·45 (star-162, *162·22, *162·45); -->
+        <!-- *172·17, *172·13, *172·14 (star-172); *150·71 (star-150, *150·71); *85·27, *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·17 -->
+    <p>
+        <md xml:id="star-174-17">
+            {\ast}\mathbf{174{\cdot}17}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = C\descf\Pi\descf\Sigma\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}42 \mathrel{.} {\ast}172{\cdot}13 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \dot{s}\pldescf\mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}4 \mathrel{.} {\ast}172{\cdot}13 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} C\descf\Pi\descf\Sigma\descf P = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}174{\cdot}162 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *150·42 (star-150, *150·42); *172·13 (star-172, *172·13); *162·4 (star-162, *162·4) -->
+    </p>
+    <!-- Original: *174·18 -->
+    <p>
+        <md xml:id="star-174-18">
+            {\ast}\mathbf{174{\cdot}18}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} \mathrm{D} \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}12 \mathrel{.} {\ast}163{\cdot}14{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} F \upharpoonright C\descf\Pi\rsemi P \in \mathrm{Cls} \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}81{\cdot}21] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{D} \upharpoonright F_{\Delta}\descf C\descf\Pi\rsemi P \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{D} \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in 1 \to 1 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *163·14·12 (star-163, *163·14, *163·12); *172·12 (star-172, *172·12); *81·21 (Volume I, not in this book) -->
+    </p>
+    <!-- page 437 (PDF 473) -->
+    <!-- Original: *174·19 -->
+    <p>
+        <md xml:id="star-174-19">
+            {\ast}\mathbf{174{\cdot}19}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} (\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} {\ast}35{\cdot}14 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} F \upharpoonright C\descf Q \mathbin{\dot{\cap}} F \upharpoonright C\descf R = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}191] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset_{Q, R} \mathrel{.} \dot{s}\descf C\descf\Pi\descf Q \mathbin{\dot{\cap}} \dot{s}\descf C\descf\Pi\descf R = \dot{\Lambda} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}33{\cdot}5 \mathrel{.} {\ast}85{\cdot}31 \frac{F, \Pi\pldescf C\descf P}{P, \alpha} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.} \dot{s}\descf\mathrm{D}\descf M = \dot{s}\descf\mathrm{D}\descf N \mathrel{.} \supset \mathrel{.} M = N :
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}12 \mathrel{.} {\ast}150{\cdot}22] &amp; \supset : M, N \in C\descf\Pi\descf\Pi\rsemi P \mathrel{.} \dot{s}\descf\mathrm{D}\descf M = \dot{s}\descf\mathrm{D}\descf N \mathrel{.} \supset \mathrel{.} M = N :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *163·1 (star-163, *163·1); *172·191, *172·12 (star-172); *150·22 (star-150, *150·22); -->
+        <!-- *35·14, *33·5, *85·31 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·191 -->
+    <p>
+        <md xml:id="star-174-191">
+            {\ast}\mathbf{174{\cdot}191}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.} \dot{s} \upharpoonright C\descf\mathrm{Prod}\descf\Pi\rsemi P \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}19 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : M, N \in C\descf\Pi\descf\Pi\rsemi P \mathrel{.} \dot{s}\descf\mathrm{D}\descf M = \dot{s}\descf\mathrm{D}\descf N \mathrel{.} \supset \mathrel{.} M = N \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{D}\descf M = \mathrm{D}\descf N :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}63] &amp; \qquad\qquad \supset : \mu, \nu \in \mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P \mathrel{.} \dot{s}\descf\mu = \dot{s}\descf\nu \mathrel{.} \supset \mathrel{.} \mu = \nu :
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}121] &amp; \qquad\qquad \supset : \mu, \nu \in C\descf\mathrm{Prod}\descf\Pi\rsemi P \mathrel{.} \dot{s}\descf\mu = \dot{s}\descf\nu \mathrel{.} \supset \mathrel{.} \mu = \nu :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *173·121 (star-173, *173·121); *30·37, *37·63 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·2 -->
+    <p>
+        <md xml:id="star-174-2">
+            {\ast}\mathbf{174{\cdot}2}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} Q \in C\descf P \mathrel{.} M \in C\descf\Pi\descf\Pi\rsemi P \mathrel{.} \supset \mathrel{.} M\descf\Pi\descf Q = (\dot{s}\descf\mathrm{D}\descf M) \upharpoonright C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}12 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} M \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}80{\cdot}31 \mathrel{.} {\ast}33{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} M\descf\Pi\descf Q \in C\descf\Pi\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} M\descf\Pi\descf Q \in F_{\Delta}\descf C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}80{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \convdom\descf M\descf\Pi\descf Q = C\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}80{\cdot}3 \mathrel{.} {\ast}41{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} M\descf\Pi\descf Q \mathrel{\dot{\subset}} \dot{s}\descf\mathrm{D}\descf M \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}17 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \dot{s}\descf\mathrm{D}\descf M \in C\descf\Pi\descf\Sigma\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}12 \mathrel{.} {\ast}80{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \dot{s}\descf\mathrm{D}\descf M \in 1 \to \mathrm{Cls} \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}72{\cdot}92 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} M\descf\Pi\descf Q = (\dot{s}\descf\mathrm{D}\descf M) \upharpoonright \convdom\descf M\descf\Pi\descf Q
+            </mrow>
+            <mrow>
+                [(2)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = (\dot{s}\descf\mathrm{D}\descf M) \upharpoonright C\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *172·12 (star-172, *172·12); *150·22 (star-150, *150·22); -->
+        <!-- *80·31, *33·5, *80·14, *80·3, *41·13, *72·92 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·21 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-21">
+                &amp; {\ast}\mathbf{174{\cdot}21}.\quad \vdash :: P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} Q \in C\descf P \mathrel{.} M, N \in C\descf\Pi\descf\Pi\rsemi P \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad M\descf\Pi\descf Q = N\descf\Pi\descf Q \mathrel{.} \equiv : R \in C\descf Q \mathrel{.} \supset_R \mathrel{.} (\dot{s}\descf\mathrm{D}\descf M)\descf R = (\dot{s}\descf\mathrm{D}\descf N)\descf R
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}35 \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} {\ast}172{\cdot}12 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; M\descf\Pi\descf Q = N\descf\Pi\descf Q \mathrel{.} \equiv : R \in C\descf Q \mathrel{.} \supset_R \mathrel{.} (M\descf\Pi\descf Q)\descf R = (N\descf\Pi\descf Q)\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}174{\cdot}2] &amp; \qquad\qquad \equiv : R \in C\descf Q \mathrel{.} \supset_R \mathrel{.} \{(\dot{s}\descf\mathrm{D}\descf M) \upharpoonright C\descf Q\}\descf R = \{(\dot{s}\descf\mathrm{D}\descf N) \upharpoonright C\descf Q\}\descf R :
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}7] &amp; \qquad\qquad \equiv : R \in C\descf Q \mathrel{.} \supset_R \mathrel{.} (\dot{s}\descf\mathrm{D}\descf M)\descf R = (\dot{s}\descf\mathrm{D}\descf N)\descf R :: \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *172·12 (star-172, *172·12); *71·35, *80·14, *35·7 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·211 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-211">
+                &amp; {\ast}\mathbf{174{\cdot}211}.\quad \vdash ::\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset :: M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \equiv :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P :\mathrel{.} (\exists Q, S) : Q \in C\descf P \mathrel{.} S \in C\descf Q \mathrel{.} \{(M\descf\Pi\descf Q)\descf S\} \, S \, \{(N\descf\Pi\descf Q)\descf S\} :
+            </mrow>
+            <mrow>
+                &amp; TQS \mathrel{.} T \neq S \mathrel{.} \supset_T \mathrel{.} (M\descf\Pi\descf Q)\descf T = (N\descf\Pi\descf Q)\descf T :
+            </mrow>
+            <mrow>
+                &amp; RPQ \mathrel{.} R \neq Q \mathrel{.} T \in C\descf R \mathrel{.} \supset_{R, T} \mathrel{.} (M\descf\Pi\descf R)\descf T = (N\descf\Pi\descf R)\descf T
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}11 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :: M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \equiv :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P :\mathrel{.} (\exists Q) : Q \in C\descf P \mathrel{.} (M\descf\Pi\descf Q) \, (\Pi\descf Q) \, (N\descf\Pi\descf Q) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad RPQ \mathrel{.} \Pi\descf R \neq \Pi\descf Q \mathrel{.} \supset_R \mathrel{.} M\descf\Pi\descf R = N\descf\Pi\descf R \tag{1}
+            </mrow>
+            <!-- page 438 (PDF 474) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}80{\cdot}31 \mathrel{.} \supset \vdash :\mathrel{.} M \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.} \supset : Q \in C\descf P \mathrel{.} \supset_Q \mathrel{.} M\descf\Pi\descf Q \in C\descf\Pi\descf Q \mathrel{.} \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset_Q \mathrel{.} \dot{\exists}!\, \Pi\descf Q \mathrel{.} \tag{3}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}19] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset_Q \mathrel{.} \dot{s}\descf C\descf\Pi\descf Q = F \upharpoonright C\descf Q \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash : M \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.} Q, R \in C\descf P \mathrel{.} \Pi\descf Q = \Pi\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad F \upharpoonright C\descf Q = F \upharpoonright C\descf R \mathrel{.} \dot{\exists}!\, \Pi\descf Q \mathrel{.} \dot{\exists}!\, \Pi\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}141{\cdot}192] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} C\descf Q = C\descf R \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}163{\cdot}14 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} M \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.} Q, R \in C\descf P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\descf Q = \Pi\descf R \mathrel{.} \supset \mathrel{.} Q = R :
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad \supset : \Pi\descf Q \neq \Pi\descf R \mathrel{.} \equiv \mathrel{.} Q \neq R \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}71{\cdot}35 \mathrel{.} (2) \mathrel{.} {\ast}172{\cdot}12 \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.} R \in C\descf P \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad M\descf\Pi\descf R = N\descf\Pi\descf R \mathrel{.} \equiv : T \in C\descf R \mathrel{.} \supset_T \mathrel{.} (M\descf\Pi\descf R)\descf T = (N\descf\Pi\descf R)\descf T \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}11 \mathrel{.} \supset \vdash :: (M\descf\Pi\descf Q) \, (\Pi\descf Q) \, (N\descf\Pi\descf Q) \mathrel{.} \equiv :\mathrel{.} M\descf\Pi\descf Q, N\descf\Pi\descf Q \in F_{\Delta}\descf C\descf Q :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists S) : S \in C\descf Q \mathrel{.} \{(M\descf\Pi\descf Q)\descf S\} \, S \, \{(N\descf\Pi\descf Q)\descf S\} :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad TQS \mathrel{.} T \neq S \mathrel{.} \supset_T \mathrel{.} (M\descf\Pi\descf Q)\descf T = (N\descf\Pi\descf Q)\descf T \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} (7) \mathrel{.} (8) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In line (7), "(M‘Π‘R)‘T" has a speck at the M; not transcribed. -->
+        <!-- XREF: *172·11, *172·19, *172·141·192, *172·12 (star-172); *150·22 (star-150, *150·22); *163·14 (star-163, *163·14); -->
+        <!-- *80·31, *33·24, *30·37, *71·35, *80·14 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·212 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-212">
+                &amp; {\ast}\mathbf{174{\cdot}212}.\quad \vdash ::\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset :: M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \equiv :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P :\mathrel{.} (\exists Q, S) : Q \in C\descf P \mathrel{.} S \in C\descf Q \mathrel{.} \{(\dot{s}\descf\mathrm{D}\descf M)\descf S\} \, S \, \{(\dot{s}\descf\mathrm{D}\descf N)\descf S\} :
+            </mrow>
+            <mrow>
+                &amp; TQS \mathrel{.} T \neq S \mathrel{.} \supset_T \mathrel{.} (\dot{s}\descf\mathrm{D}\descf M)\descf T = (\dot{s}\descf\mathrm{D}\descf N)\descf T :
+            </mrow>
+            <mrow>
+                &amp; RPQ \mathrel{.} R \neq Q \mathrel{.} T \in C\descf R \mathrel{.} \supset_{R, T} \mathrel{.} (\dot{s}\descf\mathrm{D}\descf M)\descf T = (\dot{s}\descf\mathrm{D}\descf N)\descf T
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}174{\cdot}2{\cdot}211 \mathrel{.} {\ast}35{\cdot}7]
+            </mrow>
+        </md>
+        <!-- XREF: *35·7 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·213 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-213">
+                &amp; {\ast}\mathbf{174{\cdot}213}.\quad \vdash :\mathrel{.} RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} S \neq T \mathrel{.} \supset_{Q, R, S, T} \mathrel{.} R \neq Q : P \in \mathrm{Rel}^2\,\mathrm{excl} : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} R \neq Q \mathrel{.} \equiv \mathrel{.} RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} S \neq T
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : RPQ \mathrel{.} R \neq Q \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} \supset \mathrel{.} S \neq T \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}11{\cdot}1 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} S \neq T \mathrel{.} \supset \mathrel{.} R \neq Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *163·1 (star-163, *163·1); *11·1 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·214 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-214">
+                &amp; {\ast}\mathbf{174{\cdot}214}.\quad \vdash :: P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \quad (\exists Q) : Q \in C\descf P : TQS \mathrel{.} T \neq S \mathrel{.} \vee \mathrel{.} (\exists R) \mathrel{.} RPQ \mathrel{.} R \neq Q \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R : \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad T \, (\Sigma\descf P) \, S \mathrel{.} T \neq S
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}52{\cdot}41 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : S, T \in C\descf Q \mathrel{.} S \neq T \mathrel{.} \supset \mathrel{.} {\sim}(QPQ) :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}12 \mathrel{.} \mathrm{Transp}] &amp; \qquad \supset : RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} S \neq T \mathrel{.} \supset \mathrel{.} Q \neq R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}174{\cdot}213 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} R \neq Q \mathrel{.} \equiv \mathrel{.} RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} S \neq T :\mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}4{\cdot}37 \mathrel{.} {\ast}11{\cdot}341] &amp; \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \quad (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} TQS \mathrel{.} T \neq S \mathrel{.} \vee \mathrel{.} (\exists Q, R) \mathrel{.} RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} R \neq Q : \equiv :
+            </mrow>
+            <mrow>
+                &amp; \quad (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} TQS \mathrel{.} T \neq S \mathrel{.} \vee \mathrel{.} (\exists Q, R) \mathrel{.} RPQ \mathrel{.} S \in C\descf Q \mathrel{.} T \in C\descf R \mathrel{.} T \neq S :
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}13] &amp; \qquad \equiv : T \, (\Sigma\descf P) \, S \mathrel{.} T \neq S \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}33{\cdot}17 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·13 (star-162, *162·13); *52·41, *13·12, *4·37, *11·341, *33·17 (Volume I, not in this book) -->
+    </p>
+    <!-- page 439 (PDF 475) -->
+    <!-- Original: *174·215 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-215">
+                &amp; {\ast}\mathbf{174{\cdot}215}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \equiv \mathrel{.} M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.}
+                (\dot{s}\descf\mathrm{D}\descf M) \, (\Pi\descf\Sigma\descf P) \, (\dot{s}\descf\mathrm{D}\descf N)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}212{\cdot}214 \mathrel{.} \supset \vdash ::\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :: M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \equiv :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P :\mathrel{.} (\exists Q, S) : Q \in C\descf P \mathrel{.} S \in C\descf Q \mathrel{.} \{(\dot{s}\descf\mathrm{D}\descf M)\descf S\} \, S \, \{(\dot{s}\descf\mathrm{D}\descf N)\descf S\} :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad T \, (\Sigma\descf P) \, S \mathrel{.} T \neq S \mathrel{.} \supset_T \mathrel{.} (\dot{s}\descf\mathrm{D}\descf M)\descf T = (\dot{s}\descf\mathrm{D}\descf N)\descf T \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}172{\cdot}13 \mathrel{.} {\ast}152{\cdot}42 \mathrel{.} \supset \vdash : M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \supset \mathrel{.} \dot{\exists}!\, P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}162] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \dot{s}\descf\mathrm{D}\descf M, \dot{s}\descf\mathrm{D}\descf N \in F_{\Delta}\descf C\descf\Sigma\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash : (\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} S \in C\descf Q \mathrel{.} \equiv \mathrel{.} S \in C\descf\Sigma\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}172{\cdot}11 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *172·13, *172·162, *172·11 (star-172); *152·42 (star-152, *152·42); *162·22 (star-162, *162·22) -->
+    </p>
+    <!-- Original: *174·216 -->
+    <p>
+        <md xml:id="star-174-216">
+            {\ast}\mathbf{174{\cdot}216}.\quad \vdash :\mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}50{\cdot}24 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (Q) \mathrel{.} {\sim}(QPQ) :
+            </mrow>
+            <mrow>
+                [{\ast}10{\cdot}53] &amp; \qquad\qquad\qquad \supset : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *50·24, *10·53 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-22">
+                &amp; {\ast}\mathbf{174{\cdot}22}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad M \, (\Pi\descf\Pi\rsemi P) \, N \mathrel{.} \equiv \mathrel{.} M, N \in F_{\Delta}\descf\Pi\pldescf C\descf P \mathrel{.}
+                (\dot{s}\descf\mathrm{D}\descf M) \, (\Pi\descf\Sigma\descf P) \, (\dot{s}\descf\mathrm{D}\descf N)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}174{\cdot}215{\cdot}216]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *174·221 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-221">
+                &amp; {\ast}\mathbf{174{\cdot}221}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad \Pi\descf\Sigma\descf P = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi P \mathrel{.}
+                (\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in (\Pi\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\Pi\descf\Pi\rsemi P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}215 \mathrel{.} {\ast}150{\cdot}41 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} T = (\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \mathrel{.} \supset \mathrel{.} \Pi\descf\Pi\rsemi P = \breve{T}\rsemi\Pi\descf\Sigma\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}19 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} T \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}17 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf T = C\descf\Pi\descf\Sigma\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} \breve{T} \in (\Pi\descf\Pi\rsemi P) \mathbin{\overline{\mathrm{smor}}} (\Pi\descf\Sigma\descf P) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}131] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} T \in (\Pi\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\Pi\descf\Pi\rsemi P) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *150·41 (star-150, *150·41); *151·11, *151·131, *151·22 (star-151, *151·11, *151·131, *151·22) -->
+    </p>
+    <!-- Original: *174·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-23">
+                &amp; {\ast}\mathbf{174{\cdot}23}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \Pi\descf\Sigma\descf P = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\dot{s} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in (\Pi\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\Pi\descf\Pi\rsemi P)
+                \quad [{\ast}174{\cdot}221{\cdot}216]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *174·231 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-231">
+                &amp; {\ast}\mathbf{174{\cdot}231}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \dot{s} \upharpoonright C\descf\mathrm{Prod}\descf\Pi\rsemi P \in (\Pi\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf\Pi\rsemi P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}221 \mathrel{.} {\ast}173{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Pi\descf\Sigma\descf P = \dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}174{\cdot}191 \mathrel{.} {\ast}151{\cdot}231 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *173·1 (star-173, *173·1); *151·231 (star-151, *151·231) -->
+    </p>
+    <!-- Original: *174·24 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-24">
+                &amp; {\ast}\mathbf{174{\cdot}24}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \dot{s} \upharpoonright C\descf\mathrm{Prod}\descf\Pi\rsemi P \in (\Pi\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf\Pi\rsemi P)
+                \quad [{\ast}174{\cdot}231{\cdot}216]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *174·241 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-241">
+                &amp; {\ast}\mathbf{174{\cdot}241}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \Pi\descf\Sigma\descf P \mathrel{\mathrm{smor}} \Pi\descf\Pi\rsemi P \mathrel{.} \Pi\descf\Sigma\descf P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf\Pi\rsemi P
+                \quad [{\ast}174{\cdot}221{\cdot}231]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *174·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-25">
+                &amp; {\ast}\mathbf{174{\cdot}25}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \Pi\descf\Sigma\descf P \mathrel{\mathrm{smor}} \Pi\descf\Pi\rsemi P \mathrel{.} \Pi\descf\Sigma\descf P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf\Pi\rsemi P
+                \quad [{\ast}174{\cdot}23{\cdot}24]
+            </mrow>
+        </md>
+    </p>
+    <!-- page 440 (PDF 476) -->
+    <p>
+        This proposition gives the associative law for <m>\Pi</m>. It remains to prove the
+        associative law for Prod.
+    </p>
+    <p>
+        The following propositions are concerned with various properties of
+        <q>arithmetical</q> relations, down to <xref ref="star-174-4" text="custom"><m>{\ast}174{\cdot}4</m></xref>, where the proof of the associative
+        law for Prod begins.
+    </p>
+    <!-- Original: *174·3 -->
+    <p>
+        <md xml:id="star-174-3">
+            {\ast}\mathbf{174{\cdot}3}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \equiv \mathrel{.} P, \Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl}
+            \qquad [({\ast}174{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *174·31 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-31">
+                &amp; {\ast}\mathbf{174{\cdot}31}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \equiv : Q, Q' \in C\descf P \mathrel{.} Q \neq Q' \mathrel{.} \supset_{Q, Q'} \mathrel{.} C\descf Q \cap C\descf Q' = \Lambda :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad R, R' \in C\descf\Sigma\descf P \mathrel{.} R \neq R' \mathrel{.} \supset_{R, R'} \mathrel{.} C\descf R \cap C\descf R' = \Lambda
+                \quad [{\ast}174{\cdot}3 \mathrel{.} {\ast}163{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *163·1 (star-163, *163·1) -->
+    </p>
+    <!-- Original: *174·311 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-311">
+                &amp; {\ast}\mathbf{174{\cdot}311}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \equiv : Q, Q' \in C\descf P \mathrel{.} \exists !\, C\descf Q \cap C\descf Q' \mathrel{.} \supset_{Q, Q'} \mathrel{.} Q = Q' :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad R, R' \in C\descf\Sigma\descf P \mathrel{.} \exists !\, C\descf R \cap C\descf R' \mathrel{.} \supset_{R, R'} \mathrel{.} R = R'
+                \quad [{\ast}174{\cdot}3 \mathrel{.} {\ast}163{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: *163·11 (star-163, *163·11) -->
+    </p>
+    <!-- Original: *174·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-32">
+                &amp; {\ast}\mathbf{174{\cdot}32}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \equiv \mathrel{.} F \upharpoonright C\descf P, F \upharpoonright C\descf\Sigma\descf P \in \mathrm{Cls} \to 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad [{\ast}174{\cdot}3 \mathrel{.} {\ast}163{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: *163·12 (star-163, *163·12) -->
+    </p>
+    <!-- Original: *174·321 -->
+    <p>
+        <md xml:id="star-174-321">
+            {\ast}\mathbf{174{\cdot}321}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} C \upharpoonright C\descf P, C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1
+            \quad [{\ast}174{\cdot}3 \mathrel{.} {\ast}163{\cdot}14]
+        </md>
+        <!-- XREF: *163·14 (star-163, *163·14) -->
+    </p>
+    <!-- Original: *174·322 -->
+    <p>
+        <md xml:id="star-174-322">
+            {\ast}\mathbf{174{\cdot}322}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} Q, Q' \in C\descf P \mathrel{.} \exists !\, C\pldescf C\descf Q \cap C\pldescf C\descf Q' \mathrel{.} \supset \mathrel{.} Q = Q'
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}6 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists R, R') \mathrel{.} R \in C\descf Q \mathrel{.} R' \in C\descf Q' \mathrel{.} C\descf R = C\descf R' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}174{\cdot}321] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} (\exists R, R') \mathrel{.} R \in C\descf Q \mathrel{.} R' \in C\descf Q' \mathrel{.} R = R' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} \exists !\, C\descf Q \cap C\descf Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}174{\cdot}311] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} Q = Q' : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·6, *13·195 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·33 -->
+    <p>
+        <md xml:id="star-174-33">
+            {\ast}\mathbf{174{\cdot}33}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}322 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \quad \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q, Q' \in C\descf P \mathrel{.} \exists !\, C\pldescf C\descf Q \cap C\pldescf C\descf Q' \mathrel{.} \supset_{Q, Q'} \mathrel{.} C\pldescf C\descf Q = C\pldescf C\descf Q' :
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}63] &amp; \qquad \supset : \gamma, \delta \in C\tpldescf C\pldescf C\descf P \mathrel{.} \exists !\, \gamma \cap \delta \mathrel{.} \supset_{\gamma, \delta} \mathrel{.} \gamma = \delta :
+            </mrow>
+            <mrow>
+                [{\ast}84{\cdot}11] &amp; \qquad \supset : C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}3 \mathrel{.} {\ast}163{\cdot}16 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\pldescf s\descf C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}38] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} s\descf C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}115{\cdot}2 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck is printed after "(2)" at the right margin; not transcribed. -->
+        <!-- XREF: *163·16 (star-163, *163·16); *162·22 (star-162, *162·22); *115·2 (star-115, *115·2); -->
+        <!-- *37·63, *84·11, *40·38 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·34 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-34">
+                &amp; {\ast}\mathbf{174{\cdot}34}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} C \upharpoonright C\descf P, C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}321{\cdot}33 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} C \upharpoonright C\descf P, C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}115{\cdot}2 \mathrel{.} \supset \vdash : C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad s\descf C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}38 \mathrel{.} {\ast}162{\cdot}22] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} C\pldescf C\descf\Sigma\descf P \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}17] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}62 \mathrel{.} \supset \vdash : Q, Q' \in C\descf P \mathrel{.} R \in C\descf Q \cap C\descf Q' \mathrel{.} \supset \mathrel{.} C\descf R \in C\pldescf C\descf Q \cap C\pldescf C\descf Q' \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}115{\cdot}2 \mathrel{.} {\ast}84{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <!-- page 441 (PDF 477) -->
+            <mrow>
+                &amp; \vdash : C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} Q, Q' \in C\descf P \mathrel{.} \exists !\, C\descf Q \cap C\descf Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad C\pldescf C\descf Q = C\pldescf C\descf Q' \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}72{\cdot}481 \mathrel{.} {\ast}37{\cdot}421 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad Q, Q' \in C\descf P \mathrel{.} \exists !\, C\descf Q \cap C\descf Q' \mathrel{.} \supset \mathrel{.} C\descf Q = C\descf Q' \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} {\ast}71{\cdot}59 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad Q, Q' \in C\descf P \mathrel{.} \exists !\, C\descf Q \cap C\descf Q' \mathrel{.} \supset_{Q, Q'} \mathrel{.} Q = Q' :
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}11] &amp; \qquad\qquad \supset : P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (6) \mathrel{.} {\ast}174{\cdot}3 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : C\tpldescf C\pldescf C\descf P \in \mathrm{Cls}^3\,\mathrm{arithm} \mathrel{.} C \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \in \mathrm{Rel}^3\,\mathrm{arithm} \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (7) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *115·2 (star-115, *115·2); *162·22 (star-162, *162·22); *163·17, *163·11 (star-163, *163·17, *163·11); -->
+        <!-- *40·38, *37·62, *84·11, *72·481, *37·421, *71·59 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·35 -->
+    <p>
+        <md xml:id="star-174-35">
+            {\ast}\mathbf{174{\cdot}35}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} Q, Q' \in C\descf P \mathrel{.} Q \neq Q' \mathrel{.} \supset \mathrel{.} C\descf\Sigma\descf Q \cap C\descf\Sigma\descf Q' = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}3 \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : R \in C\descf Q \mathrel{.} R' \in C\descf Q' \mathrel{.} \supset_{R, R'} \mathrel{.} R \neq R' \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \qquad\qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : R \in C\descf Q \mathrel{.} R' \in C\descf Q' \mathrel{.} \supset_{R, R'} \mathrel{.} R, R' \in C\descf\Sigma\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}174{\cdot}31 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : R \in C\descf Q \mathrel{.} R' \in C\descf Q' \mathrel{.} \supset_{R, R'} \mathrel{.} C\descf R \cap C\descf R' = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}40{\cdot}27] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : s\descf C\pldescf C\descf Q \cap s\descf C\pldescf C\descf Q' = \Lambda :
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset : C\descf\Sigma\descf Q \cap C\descf\Sigma\descf Q' = \Lambda :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *163·1 (star-163, *163·1); *162·22 (star-162, *162·22); *40·27 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·36 -->
+    <p>
+        <md xml:id="star-174-36">
+            {\ast}\mathbf{174{\cdot}36}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} \Sigma\rsemi P \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}35 \mathrel{.} {\ast}37{\cdot}63 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : R, R' \in C\descf\Sigma\rsemi P \mathrel{.} R \neq R' \mathrel{.} \supset \mathrel{.} C\descf R \cap C\descf R' = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}163{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The point of "*150·22" is not visible in the scan ("*150 22"); read as *150·22. -->
+        <!-- XREF: *150·22 (star-150, *150·22); *163·1 (star-163, *163·1); *37·63 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·361 -->
+    <p>
+        <md xml:id="star-174-361">
+            {\ast}\mathbf{174{\cdot}361}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} C\descf P \subset \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash : Q \in C\descf P \mathrel{.} \supset \mathrel{.} Q \mathrel{\dot{\subset}} \Sigma\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}3 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \Sigma\descf P \in \mathrm{Rel}^2\,\mathrm{excl} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}163{\cdot}43 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *162·1 (star-162, *162·1); *163·43 (star-163, *163·43) -->
+    </p>
+    <!-- Original: *174·362 -->
+    <p>
+        <md xml:id="star-174-362">
+            {\ast}\mathbf{174{\cdot}362}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} Q, Q' \in C\descf P \mathrel{.} C\pldescf C\descf Q = C\pldescf C\descf Q' \mathrel{.} \supset \mathrel{.} Q = Q'
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}322 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \exists !\, C\pldescf C\descf Q \mathrel{.} \supset \mathrel{.} Q = Q' \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}45 \mathrel{.} \qquad \supset \vdash : C\pldescf C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} C\descf Q = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}241] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} Q = \dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}13{\cdot}172 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} C\pldescf C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} Q = Q' \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *37·45, *33·241, *13·172 (Volume I, not in this book) -->
+    </p>
+    <!-- page 442 (PDF 478) -->
+    <!-- Original: *174·363 -->
+    <p>
+        <md xml:id="star-174-363">
+            {\ast}\mathbf{174{\cdot}363}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\rsemi P \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}161 \mathrel{.} {\ast}174{\cdot}361 \mathrel{.} {\ast}173{\cdot}2 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q, Q' \in C\descf P \mathrel{.} \exists !\, C\descf\mathrm{Prod}\descf Q \cap C\descf\mathrm{Prod}\descf Q' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \exists !\, \mathrm{Prod}\descf C\pldescf C\descf Q \cap \mathrm{Prod}\descf C\pldescf C\descf Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}115{\cdot}23 \mathrel{.} {\ast}174{\cdot}33] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} C\pldescf C\descf Q = C\pldescf C\descf Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}174{\cdot}362] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} Q = Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{Prod}\descf Q = \mathrm{Prod}\descf Q' \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}163{\cdot}11 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *173·161, *173·2 (star-173, *173·161, *173·2); *115·23 (star-115, *115·23); *163·11 (star-163, *163·11); -->
+        <!-- *150·22 (star-150, *150·22); *30·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-4">
+                &amp; {\ast}\mathbf{174{\cdot}4}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Prod}\descf\Sigma\descf P = \mathrm{D}\rsemi\dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P = s\rsemi\mathrm{D}_{\epsilon}\rsemi\mathrm{Prod}\descf\Pi\rsemi P
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}1 \mathrel{.} \qquad \supset \vdash \mathrel{.} \mathrm{Prod}\descf\Sigma\descf P = \mathrm{D}\rsemi\Pi\descf\Sigma\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}174{\cdot}24 \mathrel{.} \supset \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\Sigma\descf P = \mathrm{D}\rsemi\dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}43] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = s\rsemi\mathrm{D}_{\epsilon}\rsemi\mathrm{Prod}\descf\Pi\rsemi P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "excl" in the second line has a broken c in the scan; read as "excl". -->
+        <!-- XREF: *173·1 (star-173, *173·1); *41·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·401 -->
+    <p>
+        <md xml:id="star-174-401">
+            {\ast}\mathbf{174{\cdot}401}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod}\rsemi P = \mathrm{D}_{\epsilon}\rsemi\mathrm{Prod}\descf\Pi\rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}80{\cdot}33 \mathrel{.} {\ast}162{\cdot}23 \mathrel{.} \supset \vdash : R \in F_{\Delta}\descf C\descf Q \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf R \subset C\descf\Sigma\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash : R \in F_{\Delta}\descf C\descf Q \mathrel{.} R' \in F_{\Delta}\descf C\descf Q' \mathrel{.} \exists !\, \mathrm{D}\descf R \cap \mathrm{D}\descf R' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \exists !\, C\descf\Sigma\descf Q \cap C\descf\Sigma\descf Q' \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}174{\cdot}35 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad Q, Q' \in C\descf P \mathrel{.} R \in F_{\Delta}\descf C\descf Q \mathrel{.} R' \in F_{\Delta}\descf C\descf Q' \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf R' \mathrel{.} \exists !\, \mathrm{D}\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Q = Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}81{\cdot}21 \mathrel{.} {\ast}174{\cdot}361 \mathrel{.} {\ast}163{\cdot}12] &amp; \qquad \supset \mathrel{.} R = R' \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q, Q' \in C\descf P \mathrel{.} R \in F_{\Delta}\descf C\descf Q \mathrel{.} R' \in F_{\Delta}\descf C\descf Q' \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf R' \mathrel{.} \supset \mathrel{.} R = R' :
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}12 \mathrel{.} {\ast}150{\cdot}22] &amp; \supset : \mathrm{D} \upharpoonright s\descf C\pldescf\Pi\pldescf C\descf P \in 1 \to 1 :
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}22] &amp; \supset : \mathrm{D} \upharpoonright C\descf\Sigma\descf\Pi\rsemi P \in 1 \to 1 :
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}33] &amp; \supset : \mathrm{D}_{\epsilon}\rsemi\mathrm{Prod}\descf\Pi\rsemi P = \mathrm{Prod}\descf\mathrm{D}\dagger\rsemi\Pi\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Prod}\descf\mathrm{Prod}\rsemi P :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- In the line after "(3) . *33·241", the "=" of "D‘R = D‘R′" carries a speck; read as "=". -->
+        <!-- XREF: *162·23, *162·22 (star-162, *162·23, *162·22); *163·12 (star-163, *163·12); *172·12 (star-172, *172·12); -->
+        <!-- *150·22 (star-150, *150·22); *173·33, *173·1 (star-173, *173·33, *173·1); *80·33, *81·21, *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-41">
+                &amp; {\ast}\mathbf{174{\cdot}41}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\Sigma\descf P = s\rsemi\mathrm{Prod}\descf\mathrm{Prod}\rsemi P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}174{\cdot}4{\cdot}401]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *174·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-42">
+                &amp; {\ast}\mathbf{174{\cdot}42}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad s \upharpoonright (C\descf\mathrm{Prod}\descf\mathrm{Prod}\rsemi P) \in (\mathrm{Prod}\descf\Sigma\descf P) \mathbin{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf\mathrm{Prod}\rsemi P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}161{\cdot}2 \mathrel{.} {\ast}174{\cdot}363 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf\mathrm{Prod}\rsemi P \subset \mathrm{Prod}\descf C\pldescf C\descf\mathrm{Prod}\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \subset \mathrm{Prod}\descf C\pldescf\mathrm{Prod}\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}161 \mathrel{.} {\ast}174{\cdot}361] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \subset \mathrm{Prod}\descf\mathrm{Prod}\pldescf C\tpldescf C\pldescf C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}174{\cdot}33 \mathrel{.} {\ast}115{\cdot}46 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} s \upharpoonright C\descf\mathrm{Prod}\descf\mathrm{Prod}\rsemi P \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}174{\cdot}41 \mathrel{.} {\ast}151{\cdot}231 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "Dem." is printed on the same line as the first line of the proof. -->
+        <!-- XREF: *173·161·2, *173·161 (star-173, *173·161, *173·2); *150·22 (star-150, *150·22); *115·46 (star-115, *115·46); -->
+        <!-- *151·231 (star-151, *151·231) -->
+    </p>
+    <!-- Original: *174·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-43">
+                &amp; {\ast}\mathbf{174{\cdot}43}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\Sigma\descf P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf\mathrm{Prod}\rsemi P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}174{\cdot}42]
+            </mrow>
+        </md>
+    </p>
+    <p>
+        This is the associative law for Prod.
+    </p>
+    <!-- page 443 (PDF 479) -->
+    <!-- Original: *174·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-44">
+                &amp; {\ast}\mathbf{174{\cdot}44}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod}\rsemi P = \mathrm{D}_{\epsilon}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}174{\cdot}401 \mathrel{.} {\ast}173{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: *173·1 (star-173, *173·1) -->
+    </p>
+    <!-- Original: *174·45 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-45">
+                &amp; {\ast}\mathbf{174{\cdot}45}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad (\mathrm{D}_{\epsilon} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in (\mathrm{Prod}\descf\mathrm{Prod}\rsemi P) \mathbin{\overline{\mathrm{smor}}} (\Pi\descf\Pi\rsemi P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}18 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D} \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}80{\cdot}33 \mathrel{.} {\ast}162{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : R \in F_{\Delta}\descf C\descf Q \mathrel{.} R' \in F_{\Delta}\descf C\descf Q' \mathrel{.} \exists !\, \mathrm{D}\descf R \cap \mathrm{D}\descf R' \mathrel{.} \supset \mathrel{.} \exists !\, C\descf\Sigma\descf Q \cap C\descf\Sigma\descf Q' \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}174{\cdot}35 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q, Q' \in C\descf P \mathrel{.} R \in F_{\Delta}\descf C\descf Q \mathrel{.} R' \in F_{\Delta}\descf C\descf Q' \mathrel{.} \exists !\, \mathrm{D}\descf R \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf R' \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Q = Q' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}81{\cdot}21 \mathrel{.} {\ast}174{\cdot}361 \mathrel{.} {\ast}163{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} R = R' \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q, Q' \in C\descf P \mathrel{.} R \in F_{\Delta}\descf C\descf Q \mathrel{.} R' \in F_{\Delta}\descf C\descf Q' \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf R' \mathrel{.} \supset \mathrel{.} R = R' :
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}12] &amp; \supset : Q, Q' \in C\descf P \mathrel{.} R \in C\descf\Pi\descf Q \mathrel{.} R' \in C\descf\Pi\descf Q' \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf R' \mathrel{.} \supset \mathrel{.} R = R' \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}161 \mathrel{.} {\ast}37{\cdot}6 \mathrel{.} {\ast}173{\cdot}2 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :: \mathrm{Hp} \mathrel{.} \mu, \nu \in C\descf\mathrm{Prod}\descf\Pi\rsemi P \mathrel{.} \mathrm{D}\pldescf\mu = \mathrm{D}\pldescf\nu \mathrel{.} \supset :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \quad R \in \mu \mathrel{.} \supset : (\exists Q) : Q \in C\descf P \mathrel{.} R \in C\descf\Pi\descf Q :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad (\exists Q', R') \mathrel{.} Q' \in C\descf P \mathrel{.} R' \in C\descf\Pi\descf Q' \mathrel{.} R' \in \nu \mathrel{.} \mathrm{D}\descf R = \mathrm{D}\descf R' :
+            </mrow>
+            <mrow>
+                [(4)] &amp; \qquad \supset : (\exists R') \mathrel{.} R' \in \nu \mathrel{.} R = R' :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \supset : R \in \nu \tag{5}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash :\mathrel{.} \mathrm{Hp}\,(5) \mathrel{.} \supset : R \in \nu \mathrel{.} \supset \mathrel{.} R \in \mu \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mu, \nu \in C\descf\mathrm{Prod}\descf\Pi\rsemi P \mathrel{.} \mathrm{D}\pldescf\mu = \mathrm{D}\pldescf\nu \mathrel{.} \supset \mathrel{.} \mu = \nu :
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}55] &amp; \qquad\qquad\qquad \supset : \mathrm{D}_{\epsilon} \upharpoonright C\descf\mathrm{Prod}\descf\Pi\rsemi P \in 1 \to 1 :
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22 \mathrel{.} {\ast}173{\cdot}1] &amp; \qquad\qquad\qquad \supset : \mathrm{D}_{\epsilon} \upharpoonright \mathrm{D}\pldescf C\descf\Pi\descf\Pi\rsemi P \in 1 \to 1 \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (7) \mathrel{.} {\ast}35{\cdot}481 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\mathrm{D}_{\epsilon} | \mathrm{D}) \upharpoonright C\descf\Pi\descf\Pi\rsemi P \in 1 \to 1 \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (8) \mathrel{.} {\ast}174{\cdot}44 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck is printed at the right margin after "(3)", and another before the tag "(6)"; not transcribed. -->
+        <!-- XREF: *162·23 (star-162, *162·23); *163·12 (star-163, *163·12); *172·12 (star-172, *172·12); -->
+        <!-- *173·161, *173·2, *173·1 (star-173); *150·22 (star-150, *150·22); -->
+        <!-- *80·33, *81·21, *33·241, *37·6, *13·195, *71·55, *35·481 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·46 -->
+    <p>
+        <md xml:id="star-174-46">
+            {\ast}\mathbf{174{\cdot}46}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod}\rsemi P \mathrel{\mathrm{smor}} \Pi\descf\Pi\rsemi P
+            \quad [{\ast}174{\cdot}45]
+        </md>
+    </p>
+    <!-- Original: *174·461 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-461">
+                &amp; {\ast}\mathbf{174{\cdot}461}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf\mathrm{Prod}\rsemi P \mathrel{\mathrm{smor}} \Pi\descf\Sigma\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}174{\cdot}46{\cdot}25]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *174·462 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-462">
+                &amp; {\ast}\mathbf{174{\cdot}462}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} \supset \mathrel{.} \Pi\descf\mathrm{Prod}\rsemi P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf\mathrm{Prod}\rsemi P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}174{\cdot}363 \mathrel{.} {\ast}173{\cdot}16]
+            </mrow>
+        </md>
+        <!-- XREF: *173·16 (star-173, *173·16) -->
+    </p>
+    <p>
+        The two following propositions merely sum up previous results.
+    </p>
+    <!-- Original: *174·47 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-47">
+                &amp; {\ast}\mathbf{174{\cdot}47}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad \mathrm{Prod}\descf\Sigma\descf P = s\rsemi\mathrm{Prod}\descf\mathrm{Prod}\rsemi P = s\rsemi\mathrm{D}_{\epsilon}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi P = \mathrm{D}\rsemi\dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad s \upharpoonright C\descf\mathrm{Prod}\descf\mathrm{Prod}\rsemi P, s | \mathrm{D}_{\epsilon} | \mathrm{D} \upharpoonright C\descf\Pi\descf\Pi\rsemi P, \mathrm{D} | \dot{s} \upharpoonright C\descf\mathrm{Prod}\descf\Pi\rsemi P \in 1 \to 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}174{\cdot}42{\cdot}45{\cdot}24 \mathrel{.} {\ast}41{\cdot}43]
+            </mrow>
+        </md>
+        <!-- XREF: *41·43 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *174·48 -->
+    <p>
+        <md>
+            <mrow xml:id="star-174-48">
+                &amp; {\ast}\mathbf{174{\cdot}48}.\quad \vdash : P \in \mathrm{Rel}^3\,\mathrm{arithm} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad \mathrm{Nr}\descf\mathrm{Prod}\descf\mathrm{Prod}\rsemi P = \mathrm{Nr}\descf\mathrm{Prod}\descf\Sigma\descf P = \mathrm{Nr}\descf\Pi\descf\Sigma\descf P = \mathrm{Nr}\descf\Pi\descf\Pi\rsemi P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \mathrm{Nr}\descf\mathrm{Prod}\descf\Pi\rsemi P = \mathrm{Nr}\descf\Pi\descf\mathrm{Prod}\rsemi P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}174{\cdot}43{\cdot}46{\cdot}25{\cdot}462 \mathrel{.} {\ast}152{\cdot}321]
+            </mrow>
+        </md>
+        <!-- XREF: *152·321 (star-152, *152·321) -->
+    </p>
+
 </chapter>
