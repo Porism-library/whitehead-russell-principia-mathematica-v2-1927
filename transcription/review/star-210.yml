@@ -1,0 +1,18 @@
+entry: star-210
+decisions:
+  - pdf_page: 630
+    where: "every \\sim in the entry (e.g. *210·1 Dem. line (2), *210·121 Dem., *210·2 and *210·22 statements)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde ~ of negation (~(β ⊂ α), ~∃!, and ~ε as \\mathrel{\\sim\\in}), the standard Principia sign, and the same \\sim is used in the other entries (e.g. star-205). It is no other glyph misread, so no new rule is needed."
+  - pdf_page: 632
+    pdf_pages: [630, 632, 633, 634, 635, 636, 637, 638]
+    where: "Dem. lines and bracketed citations of Volume I propositions, *210·1 to *210·28"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: convention
+    note: "conventions.md (References) says a reference outside this volume always keeps the printed words with an XREF comment. Added '<!-- XREF: *N (Volume I, not in this book) -->' after each display that cites Volume I propositions, in the form star-205 uses. The header comment on PDF 630 now says that Volume I citations get comments too. The mathematics is unchanged."
+summary: "The negation tilde \\sim is right as transcribed. The one real finding was the missing XREF comments for Volume I citations in the proofs, which are now added on PDF 632-638; the header comment on PDF 630 is updated to match."
