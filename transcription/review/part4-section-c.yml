@@ -1,0 +1,17 @@
+entry: part4-section-c
+decisions:
+  - pdf_page: 428
+    where: "'Thus generally, if x ∼ε C‘P' (the only \\sim in the entry)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page clearly prints the negation tilde before the membership epsilon, 'x ∼ε C‘P' (zoomed); \\mathrel{\\sim\\in} is the faithful reading. The tilde is the ordinary negation sign of Principia and cannot be confused with another glyph here. conventions.md has no entry for it yet; a maintainer may wish to add one (negation ∼ → \\sim), but the reading does not depend on it."
+  - pdf_page: 429
+    where: "paragraph 'A somewhat more complicated form ...' with the inset figure"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: paragraph
+    note: "The page runs '... have the same field.) Suppose we now wish to find a relation ...' on in one paragraph, with the figure set in its right margin. The two p's are joined again and the figure is moved to just before the paragraph, with its comment updated."
+summary: "Two findings. The paragraph split around the inset figure on PDF 429 was real and is fixed: the paragraph is one again and the figure now comes before it. The \\sim on PDF 428 is the printed negation tilde in 'x ∼ε C‘P' and is right as it stands."

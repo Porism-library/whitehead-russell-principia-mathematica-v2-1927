@@ -1,0 +1,18 @@
+entry: star-186
+decisions:
+  - pdf_page: 528
+    pdf_pages: [528, 529, 530]
+    where: "every \\sim (*186·111, the Dems. of *186·14, ·15, ·21, ·22)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the swung dash of negation, as in '⊢ :∼(μ, ν ε N₀R) . ⊃ . μ exp_r ν = Λ' (*186·111), and '∼ε' for 'is not a member'. \\sim is the usual reading of Principia's negation sign. No other glyph could be meant, so no new rule is needed."
+  - pdf_page: 528
+    where: "Summary, *186·4 display, \"(cf. *177)\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: pretext-limit
+    note: "The page prints '(cf. *177)' on the line of the *186·4 display, inside the formula's line. An xref cannot stand inside an md. Moving the words out of the display would put them on a line of their own, which the page does not do. The XREF comment naming star-177 follows the display, so the link can be made later."
+summary: "Two findings, both on PDF 528, and both rejected. The negation sign \\sim matches the swung dash on the page. The '(cf. *177)' inside the *186·4 display cannot hold an xref, and its XREF comment is already there. The transcription is unchanged."

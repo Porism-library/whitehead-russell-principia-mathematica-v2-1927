@@ -2,7 +2,709 @@
 <!-- Original: *208. The correlation of series -->
 <chapter xml:id="star-208" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The correlation of series</title>
+    <!-- page 585 (PDF 621) -->
+    <!-- The heading is printed "*208. THE CORRELATION OF SERIES", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-208-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Notation: the dotted inclusion of relations (S;P ⋐ P) is \dot{\subset}; S;P is \rsemi; -->
+    <!-- the field-limiting sign (P ⨡ D‘S) is \fieldlim; I ↾ C‘P is \upharpoonright; the barred = is -->
+    <!-- \neq; the barred "smor" and "sm" are \overline{\mathrm{smor}}, \overline{\mathrm{sm}}; min_P and -->
+    <!-- max_P are \mathrm{min}_P, \mathrm{max}_P, with \overrightarrow over the letters where the page -->
+    <!-- prints an arrow; "Cl ex" is \mathrm{Cl\,ex}; the dotted ∃ of *208·461 is \dot{\exists}. -->
+
+    <paragraphs xml:id="star-208-summary">
+        <title>Summary of <m>{\ast}208</m></title>
+        <p>
+            <!-- A speck stands between "number" and "are" (OCR "number-are"); no hyphen is meant. -->
+            The propositions of this number are chiefly important on account of their
+            consequences in the theory of well-ordered series (<m>{\ast}250</m> ff.)<!-- XREF: *250, Volume III, not in this book --> and in the theory
+            of vector-families (<m>{\ast}330</m> ff.)<!-- XREF: *330, Volume III, not in this book -->. When two well-ordered series are ordinally
+            similar, they have only one correlator; and a well-ordered series is not ordinally
+            similar to any of its segments. Of these two propositions, the first is an
+            immediate consequence of <xref ref="star-208-41" text="custom"><m>{\ast}208{\cdot}41</m></xref>, and the second is an immediate
+            consequence of <xref ref="star-208-47" text="custom"><m>{\ast}208{\cdot}47</m></xref>.
+        </p>
+        <p>
+            Propositions concerning correlators of two relations <m>P</m> and <m>Q</m> are obtained
+            from propositions concerning correlators of <m>P</m> with itself, by means of the
+            fact that, if <m>S</m>, <m>T</m> are two correlators of <m>P</m> and <m>Q</m>, <m>S \mathbin{|} \breve{T}</m> is a correlator of <m>P</m>
+            with itself. Again, correlators of <m>P</m> with itself are considered, in this
+            number, as a special case of correlators of <m>P</m> with parts of itself. This
+            latter is a notion which will prove important for other reasons than those for
+            which it is used in our present context. If <m>P</m> is connected, and <m>S</m> correlates
+            <m>P</m> with part of itself (so that <m>S \rsemi P \mathrel{\dot{\subset}} P</m>), <m>C\descf P</m> will contain terms of three
+            kinds, (1) those for which <m>S\descf x = x</m>, (2) those for which <m>(S\descf x) \, Px</m>, (3) those
+            for which <m>xP \, (S\descf x)</m>. Our propositions result from the non-existence (under
+            <!-- "certain": the n is damaged and looks like p (OCR "certaip"). -->
+            certain circumstances) of maxima or minima of classes (2) and (3).
+        </p>
+        <p>
+            The following definition defines <q>correlations of <m>P</m> with parts (or the
+            whole) of itself.</q> The letters <q>cror</q> stand for <q>ordinal correlation.</q> For
+            a cardinal correlation, should occasion arise, we should use <q>cr,</q> <em>i.e.</em> we
+            should put
+            <md>
+                \mathrm{cr}\descf\alpha = s\descf\overline{\mathrm{sm}}\,\alpha\pldescf\mathrm{Cl}\descf\alpha \quad \mathrm{Df},
+            </md>
+            so that
+            <md>
+                S \in \mathrm{cr}\descf\alpha \mathrel{.} \equiv \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = \alpha \mathrel{.} \mathrm{D}\descf S \subset \alpha.
+            </md>
+            For the present, we are concerned with the corresponding ordinal notion;
+            thus we require
+            <md>
+                S \in \mathrm{cror}\descf P \mathrel{.} \equiv \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf P \mathrel{.} S \rsemi P \mathrel{\dot{\subset}} P.
+            </md>
+            This is secured by putting
+            <md>
+                \mathrm{cror}\descf P = s\descf\overline{\mathrm{smor}}\,P\pldescf\mathrm{Rl}\descf P \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            It will be observed that if <m>\alpha</m> is what we called a <q>non-reflexive</q> class
+            (cf. <xref ref="star-124" text="custom"><m>{\ast}124</m></xref>), <m>\mathrm{cr}\descf\alpha = \iota\descf I \upharpoonright \alpha</m>, and <m>S \in \mathrm{cr}\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf S = \alpha</m>. When <m>C\descf P</m> is non-reflexive,
+            the same is true of <m>P</m>; and when <m>C\descf P</m> is reflexive, <m>P</m> is also reflexive, in the
+            sense that it contains proper parts similar to itself, though if <m>P</m> is well-ordered,
+            such proper parts cannot be <em>segments</em> of <m>P</m>, but must extend to the
+            end of <m>C\descf P</m>.
+        </p>
+        <!-- page 586 (PDF 622) -->
+        <p>
+            The class of correlators of <m>P</m> with the whole of itself, <em>i.e.</em> <m>P \mathrel{\overline{\mathrm{smor}}} P</m>, is
+            a sub-class of <m>\mathrm{cror}\descf P</m>, and is specially important. This class differs widely
+            in its properties from the corresponding cardinal class. If <m>\alpha</m> has more than
+            one member, the class <m>\alpha \mathrel{\overline{\mathrm{sm}}} \alpha</m> (which is the <q>permutations</q> of <m>\alpha</m> in the usual
+            elementary sense) always has more than one member. But the class <m>P \mathrel{\overline{\mathrm{smor}}} P</m>
+            (which consists of such permutations of <m>C\descf P</m> as keep the order unchanged)
+            will consist of the single term <m>I \upharpoonright C\descf P</m>, unless <m>C\descf P</m> contains classes which have
+            neither a minimum nor a maximum, in which case there will be many correlators
+            of <m>P</m> with itself. As a simple illustration, take the series of negative
+            and positive integers in their natural order. Then if <m>\nu</m> is any one of these
+            integers, <m>+\nu</m> is a correlator of the whole series with itself. If we take only
+            the positive integers, <m>+\nu</m> is no longer a correlator of the <em>whole</em> series with
+            itself, since all integers less than <m>\nu</m> are omitted from the correlate.
+        </p>
+        <p>
+            The first important use of the propositions of this number is in the
+            beginning of the theory of well-ordered series (<m>{\ast}250</m>)<!-- XREF: *250, Volume III, not in this book -->. The propositions there
+            used are
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{208{\cdot}41}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \cup \convdom\descf\mathrm{max}_P \mathrel{.}
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} (P \mathrel{\overline{\mathrm{smor}}} Q) \in 1
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>P</m> is connected and asymmetrical, and every existent sub-class of <m>C\descf P</m>
+            has either a minimum or a maximum, <m>P</m> and <m>Q</m> cannot have more than one
+            correlator.
+            <md>
+                {\ast}\mathbf{208{\cdot}42}.\quad \text{In the same circumstances, } P \mathrel{\overline{\mathrm{smor}}} P = \iota\descf(I \upharpoonright C\descf P)
+            </md>
+            <md>
+                {\ast}\mathbf{208{\cdot}43}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} {\sim}(\exists x) \mathrel{.} (S\descf x) \, Px
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if every existent sub-class of <m>C\descf P</m> has a minimum, a correlator of <m>P</m> with
+            part of itself can never move terms backwards. Thus for example, to take
+            a simple instance, an infinite series consisting of some of the natural numbers
+            in order of magnitude cannot have its <m>\mu</m>th term less than <m>\mu</m>.
+            <md>
+                {\ast}\mathbf{208{\cdot}45}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \cap \convdom\descf\mathrm{max}_P \mathrel{.} \supset \mathrel{.} \mathrm{Rl}\descf P \cap \mathrm{Nr}\descf P = \iota\descf P
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>P</m> is connected and every existent sub-class of <m>C\descf P</m> has both a maximum
+            and a minimum, no proper part of <m>P</m> is similar to <m>P</m>. This proposition is
+            important in the theory of finite series and finite ordinals.
+            <md>
+                {\ast}\mathbf{208{\cdot}46}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} C\descf P \cap p\descf\overleftarrow{P}\pldescf\mathrm{D}\descf S = \Lambda
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if every existent sub-class of <m>C\descf P</m> has a minimum, a part of <m>P</m> which is
+            similar to <m>P</m> must go up to the end of <m>P</m>, <em>i.e.</em> must not wholly precede any
+            member of <m>C\descf P</m>.
+            <md>
+                {\ast}\mathbf{208{\cdot}47}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \mathrel{.} Q \mathrel{\dot{\subset}} P \mathrel{.} \exists\,!\, C\descf P \cap p\descf\overleftarrow{P}\pldescf C\descf Q \mathrel{.} \supset \mathrel{.} {\sim}(Q \mathrel{\mathrm{smor}} P)
+            </md>
+            This is an immediate consequence of <xref ref="star-208-46" text="custom"><m>{\ast}208{\cdot}46</m></xref>.
+        </p>
+        <p>
+            The proof of the above propositions proceeds simply by showing that
+            if <m>S \in \mathrm{cror}\descf P</m> and <m>(S\descf x) \, Px</m>, then <m>(S\descf S\descf x) \, P \, (S\descf x)</m>, so that <m>x</m> is not the earliest
+            <!-- page 587 (PDF 623) -->
+            term for which <m>(S\descf x) \, Px</m>, since <m>S\descf x</m> is an earlier term for which the same
+            thing holds. Hence <m>\hat{x}\,\{(S\descf x) \, Px\}</m> can have no minimum; and similarly
+            <m>\hat{x}\,\{xP \, (S\descf x)\}</m> can have no maximum (<xref ref="star-208-14" text="custom"><m>{\ast}208{\cdot}14</m></xref>). So far we require no hypothesis
+            as to <m>P</m>. Assuming now <m>P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J</m>, we show similarly that if <m>S</m>
+            correlates the whole of <m>P</m> with itself, <m>\hat{x}\,\{(S\descf x) \, Px\}</m> can have no maximum and
+            <m>\hat{x}\,\{xP \, (S\descf x)\}</m> can have no minimum.
+        </p>
+        <p>
+            Propositions about correlators of <m>P</m> with <m>Q</m> follow from the above by
+            taking two correlators <m>S</m> and <m>T</m>, and applying the above propositions to
+            <m>S \mathbin{|} \breve{T}</m>, which is a correlator of <m>P</m> with the whole of itself.
+        </p>
+    </paragraphs>
+    <!-- A rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *208·01 -->
     <p>
-        Not yet transcribed (printed pages 585-590).
+        <md xml:id="star-208-01">
+            {\ast}\mathbf{208{\cdot}01}.\quad \mathrm{cror}\descf P = s\descf\overline{\mathrm{smor}}\,P\pldescf\mathrm{Rl}\descf P \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *208·1 -->
+    <p>
+        <md xml:id="star-208-1">
+            {\ast}\mathbf{208{\cdot}1}.\quad \vdash : S \in \mathrm{cror}\descf P \mathrel{.} \equiv \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf P \mathrel{.} S \rsemi P \mathrel{\dot{\subset}} P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}40{\cdot}4 \mathrel{.} ({\ast}208{\cdot}01) \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S \in \mathrm{cror}\descf P \mathrel{.} \equiv \mathrel{.} (\exists Q) \mathrel{.} Q \mathrel{\dot{\subset}} P \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf P \mathrel{.} Q = S \rsemi P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \qquad\qquad \equiv \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf P \mathrel{.} S \rsemi P \mathrel{\dot{\subset}} P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11 -->
+        <!-- XREF: *40·4, *13·195, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·11 -->
+    <p>
+        <md xml:id="star-208-11">
+            {\ast}\mathbf{208{\cdot}11}.\quad \vdash : S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} S \rsemi P \mathrel{\dot{\subset}} P \fieldlim \mathrm{D}\descf S
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}203 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \, (S \rsemi P) \, y \mathrel{.} \supset \mathrel{.} x, y \in \mathrm{D}\descf S \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}1 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \, (S \rsemi P) \, y \mathrel{.} \supset \mathrel{.} xPy \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·203 -->
+    </p>
+    <!-- Original: *208·111 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-111">
+                &amp; {\ast}\mathbf{208{\cdot}111}.\quad \vdash : S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf S = C\descf S \rsemi P = S\pldescf C\descf P \mathrel{.} \mathrm{D}\descf S \subset \convdom\descf S
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}150{\cdot}22{\cdot}23 \mathrel{.} {\ast}208{\cdot}1 \mathrel{.} {\ast}33{\cdot}265]
+            </mrow>
+        </md>
+        <!-- The citation prints "*150·22 23" with no raised point between 22 and 23 (600 dpi); read as *150·22·23. -->
+        <!-- XREF: star-150, *150·22, *150·23 -->
+        <!-- XREF: *33·265, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·12 -->
+    <p>
+        <md xml:id="star-208-12">
+            {\ast}\mathbf{208{\cdot}12}.\quad \vdash : S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} \breve{S} \rsemi S \rsemi P = P \mathrel{.} P \mathrel{\dot{\subset}} \breve{S} \rsemi P
+            \qquad [{\ast}151{\cdot}252{\cdot}26 \mathrel{.} {\ast}208{\cdot}1]
+        </md>
+        <!-- XREF: star-151, *151·252, *151·26 -->
+    </p>
+    <!-- Original: *208·13 -->
+    <p>
+        <md xml:id="star-208-13">
+            {\ast}\mathbf{208{\cdot}13}.\quad \vdash : S \in \mathrm{cror}\descf P \mathrel{.} (S\descf x) \, Px \mathrel{.} \supset \mathrel{.} (S\descf S\descf x) \, P \, (S\descf x)
+        </md>
+        <!-- A speck stands between the number and the assertion sign; ignored. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (S\descf x) \, (\breve{S} \rsemi P) \, x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}41] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} (S\descf S\descf x) \, P \, (S\descf x) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·41 -->
+    </p>
+    <!-- Original: *208·131 -->
+    <p>
+        <md xml:id="star-208-131">
+            {\ast}\mathbf{208{\cdot}131}.\quad \vdash : S \in \mathrm{cror}\descf P \mathrel{.} xP \, (S\descf x) \mathrel{.} \supset \mathrel{.} (S\descf x) \, P \, (S\descf S\descf x)
+            \qquad [\text{Proof as in } {\ast}208{\cdot}13]
+        </md>
+    </p>
+    <!-- Original: *208·14 -->
+    <p>
+        <md xml:id="star-208-14">
+            {\ast}\mathbf{208{\cdot}14}.\quad \vdash : S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} = \Lambda \mathrel{.}
+            \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{xP \, (S\descf x)\} = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}13 \mathrel{.} {\ast}20{\cdot}3 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \in \hat{x}\,\{(S\descf x) \, Px\} \mathrel{.} \supset \mathrel{.} S\descf x \in \hat{x}\,\{(S\descf x) \, Px\} \mathrel{.} (S\descf x) \, Px \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}105] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \in \breve{P}\pldescf\hat{x}\,\{(S\descf x) \, Px\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}24{\cdot}3 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \hat{x}\,\{(S\descf x) \, Px\} - \breve{P}\pldescf\hat{x}\,\{(S\descf x) \, Px\} = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad\qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{xP \, (S\descf x)\} = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-205, *205·11 -->
+        <!-- XREF: *20·3, *37·105, *24·3, Volume I, not in this book -->
+    </p>
+    <!-- page 588 (PDF 624) -->
+    <p>
+        Thus the proof that <m>\hat{x}\,\{(S\descf x) \, Px\}</m> has no minimum, and <m>\hat{x}\,\{xP \, (S\descf x)\}</m> no
+        maximum, requires no hypothesis as to <m>P</m>. The proof that <m>\hat{x}\,\{(S\descf x) \, Px\}</m>
+        has no maximum, and <m>\hat{x}\,\{xP \, (S\descf x)\}</m> no minimum, requires the hypothesis
+        <m>P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J</m>. This proof results from the following propositions.
+    </p>
+    <!-- Original: *208·2 -->
+    <p>
+        <md xml:id="star-208-2">
+            {\ast}\mathbf{208{\cdot}2}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} P = \breve{S} \rsemi P \mathrel{.} S \rsemi P = P \fieldlim \mathrm{D}\descf S
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}41 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \, (\breve{S} \rsemi P) \, y \mathrel{.} \equiv \mathrel{.} (S\descf x) \, P \, (S\descf y) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}50{\cdot}43{\cdot}45] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} S\descf x \neq S\descf y \mathrel{.} {\sim}\{(S\descf y) \, P \, (S\descf x)\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}30{\cdot}37 \mathrel{.} {\ast}150{\cdot}41] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \neq y \mathrel{.} {\sim}\{y \, (\breve{S} \rsemi P) \, x\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}208{\cdot}12 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \neq y \mathrel{.} {\sim}(yPx) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}203 \mathrel{.} \qquad \supset \vdash : x \, (\breve{S} \rsemi P) \, y \mathrel{.} \supset \mathrel{.} x, y \in \convdom\descf S \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}208{\cdot}1 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \, (\breve{S} \rsemi P) \, y \mathrel{.} \supset \mathrel{.} x, y \in C\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \, (\breve{S} \rsemi P) \, y \mathrel{.} \supset \mathrel{.} xPy \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}208{\cdot}12 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P = \breve{S} \rsemi P \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} \qquad\qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} S \rsemi P = S \rsemi \breve{S} \rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}38] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = P \fieldlim \mathrm{D}\descf S \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (5) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·41, *150·203, *150·38 -->
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: *50·43, *50·45, *30·37, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·21 -->
+    <p>
+        <md xml:id="star-208-21">
+            {\ast}\mathbf{208{\cdot}21}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} (S\descf x) \, Px \mathrel{.} x \in \mathrm{D}\descf S \mathrel{.} \supset \mathrel{.} xP \, (\breve{S}\descf x)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}43 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (S\descf x) \, (P \fieldlim \mathrm{D}\descf S) \, x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}208{\cdot}2] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (S\descf x) \, (S \rsemi P) \, x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}41] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} (\breve{S}\descf S\descf x) \, P \, (\breve{S}\descf x) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}241 \mathrel{.} {\ast}33{\cdot}43] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} xP \, (\breve{S}\descf x) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·41 -->
+        <!-- XREF: *33·43, *72·241, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·211 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-211">
+                &amp; {\ast}\mathbf{208{\cdot}211}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} xP \, (S\descf x) \mathrel{.} x \in \mathrm{D}\descf S \mathrel{.} \supset \mathrel{.} (\breve{S}\descf x) \, Px
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [\text{Proof as in } {\ast}208{\cdot}21]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *208·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-22">
+                &amp; {\ast}\mathbf{208{\cdot}22}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \convdom\descf S \subset \mathrm{D}\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} = \Lambda \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{xP \, (S\descf x)\} = \Lambda
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}33{\cdot}43 \mathrel{.} \qquad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (S\descf x) \, Px \mathrel{.} \supset \mathrel{.} x \in \mathrm{D}\descf S \mathrel{.} x \in \convdom\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}208{\cdot}21] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} xP \, (\breve{S}\descf x) \mathrel{.} x \in \convdom\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}241] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} xP \, (\breve{S}\descf x) \mathrel{.} \breve{S}\descf x \in \hat{x}\,\{(S\descf x) \, Px\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} x \in P\pldescf\hat{x}\,\{(S\descf x) \, Px\} \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}205{\cdot}123 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad\qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{xP \, (S\descf x)\} = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Second line: a speck under the breve of "S̆‘x"; ignored. -->
+        <!-- XREF: star-205, *205·123 -->
+        <!-- XREF: *33·43, *72·241, *37·1, Volume I, not in this book -->
+    </p>
+    <!-- page 589 (PDF 625) -->
+    <p>
+        Observe that, in virtue of <xref ref="star-208-111" text="custom"><m>{\ast}208{\cdot}111</m></xref>, the above hypothesis gives
+        <m>\mathrm{D}\descf S = \convdom\descf S = C\descf P</m>, so that <m>S \in P \mathrel{\overline{\mathrm{smor}}} P</m>. Hence we are led to <xref ref="star-208-3" text="custom"><m>{\ast}208{\cdot}3</m></xref>.
+    </p>
+    <!-- Original: *208·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-3">
+                &amp; {\ast}\mathbf{208{\cdot}3}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} S \in P \mathrel{\overline{\mathrm{smor}}} P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad {\sim}\exists\,!\, \mathrm{min}_P\descf\hat{x}\,\{(S\descf x) \, Px\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad {\sim}\exists\,!\, \mathrm{min}_P\descf\hat{x}\,\{xP \, (S\descf x)\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{xP \, (S\descf x)\}
+            </mrow>
+        </md>
+        <!-- As printed: arrows over the two "max" only, none over the two "min" (600 dpi); in *208·32 all four have arrows. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} {\ast}150{\cdot}23 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf P \mathrel{.} S \rsemi P = P \mathrel{.} \mathrm{D}\descf S = C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}208{\cdot}1] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \convdom\descf S = \mathrm{D}\descf S \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}208{\cdot}14{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·11 -->
+        <!-- XREF: star-150, *150·23 -->
+    </p>
+    <!-- Original: *208·31 -->
+    <p>
+        <md xml:id="star-208-31">
+            {\ast}\mathbf{208{\cdot}31}.\quad \vdash : S, T \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} S \mathbin{|} \breve{T} \in P \mathrel{\overline{\mathrm{smor}}} P
+            \qquad [{\ast}151{\cdot}131{\cdot}141]
+        </md>
+        <!-- A speck under the 8 of the number; ignored. -->
+        <!-- XREF: star-151, *151·131, *151·141 -->
+    </p>
+    <!-- Original: *208·32 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-32">
+                &amp; {\ast}\mathbf{208{\cdot}32}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} S, T \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad {\sim}\exists\,!\, \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{(S\descf\breve{T}\descf x) \, Px\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{(S\descf\breve{T}\descf x) \, Px\} \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad {\sim}\exists\,!\, \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{xP \, (S\descf\breve{T}\descf x)\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{xP \, (S\descf\breve{T}\descf x)\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}208{\cdot}3{\cdot}31 \mathrel{.} {\ast}34{\cdot}41]
+            </mrow>
+        </md>
+        <!-- Specks before the second line and on the opening bracket of the citation; ignored. -->
+        <!-- XREF: *34·41, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-4">
+                &amp; {\ast}\mathbf{208{\cdot}4}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \cup \convdom\descf\mathrm{max}_P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad S, T \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} S = T
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}32 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \hat{x}\,\{(S\descf\breve{T}\descf x) \, Px\} = \Lambda \mathrel{.} \hat{x}\,\{xP \, (S\descf\breve{T}\descf x)\} = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}31 \mathrel{.} {\ast}34{\cdot}41 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \in C\descf P \mathrel{.} \supset \mathrel{.} S\descf\breve{T}\descf x \in C\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \in C\descf P \mathrel{.} \supset \mathrel{.} S\descf\breve{T}\descf x = x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}72{\cdot}241] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \breve{T}\descf x = \breve{S}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}23] &amp; \qquad\qquad\qquad\qquad\qquad \supset : x \in \mathrm{D}\descf S \cup \mathrm{D}\descf T \mathrel{.} \supset \mathrel{.} \breve{T}\descf x = \breve{S}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}46] &amp; \qquad\qquad\qquad\qquad\qquad \supset : S = T :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks under the 0 of "*208·31" in step (2) and on the bracket of "[*150·23]"; ignored. -->
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: star-150, *150·23 -->
+        <!-- XREF: *34·41, *72·241, *33·46, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-41">
+                &amp; {\ast}\mathbf{208{\cdot}41}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \cup \convdom\descf\mathrm{max}_P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} (P \mathrel{\overline{\mathrm{smor}}} Q) \in 1
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}208{\cdot}4 \mathrel{.} {\ast}151{\cdot}12 \mathrel{.} {\ast}52{\cdot}16]
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·12 -->
+        <!-- XREF: *52·16, Volume I, not in this book -->
+    </p>
+    <p>
+        The above proposition is of great importance in the theory of well-ordered
+        series.
+    </p>
+    <!-- Original: *208·42 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-42">
+                &amp; {\ast}\mathbf{208{\cdot}42}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \cup \convdom\descf\mathrm{max}_P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad P \mathrel{\overline{\mathrm{smor}}} P = \iota\descf(I \upharpoonright C\descf P)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}208{\cdot}4 \mathrel{.} {\ast}51{\cdot}141 \mathrel{.} {\ast}151{\cdot}121]
+            </mrow>
+        </md>
+        <!-- XREF: star-151, *151·121 -->
+        <!-- XREF: *51·141, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·43 -->
+    <p>
+        <md xml:id="star-208-43">
+            {\ast}\mathbf{208{\cdot}43}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} {\sim}(\exists x) \mathrel{.} (S\descf x) \, Px
+            \qquad [{\ast}208{\cdot}14]
+        </md>
+    </p>
+    <!-- Original: *208·431 -->
+    <p>
+        <md xml:id="star-208-431">
+            {\ast}\mathbf{208{\cdot}431}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{max}_P \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} {\sim}(\exists x) \mathrel{.} xP \, (S\descf x)
+            \qquad [{\ast}208{\cdot}14]
+        </md>
+    </p>
+    <!-- page 590 (PDF 626) -->
+    <!-- Original: *208·44 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-44">
+                &amp; {\ast}\mathbf{208{\cdot}44}\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \cap \convdom\descf\mathrm{max}_P \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad S = I \upharpoonright C\descf P
+            </mrow>
+        </md>
+        <!-- The number is printed "*208·44" with no full stop after it (600 dpi); kept. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}43{\cdot}431 \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : x \in C\descf P \mathrel{.} \supset \mathrel{.} S\descf x = x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}50{\cdot}14 \mathrel{.} {\ast}35{\cdot}7] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} S\descf x = (I \upharpoonright C\descf P)\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}208{\cdot}1 \mathrel{.} {\ast}50{\cdot}5{\cdot}52] &amp; \qquad\qquad \supset : x \in \convdom\descf S \cup \convdom\descf(I \upharpoonright C\descf P) \mathrel{.} \supset \mathrel{.} S\descf x = (I \upharpoonright C\descf P)\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}45] &amp; \qquad\qquad \supset : S = I \upharpoonright C\descf P :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-202, *202·103 -->
+        <!-- XREF: *50·14, *35·7, *50·5, *50·52, *33·45, Volume I, not in this book -->
+    </p>
+    <p>
+        In virtue of this proposition, if <m>P</m> is a finite series, no proper part of <m>P</m> is
+        ordinally similar to <m>P</m>. (It will be shown later that a finite series is one
+        in which every existent contained class has both a maximum and a minimum.)
+        The following proposition gives a more explicit form of the above result.
+    </p>
+    <!-- Original: *208·45 -->
+    <p>
+        <md xml:id="star-208-45">
+            {\ast}\mathbf{208{\cdot}45}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \cap \convdom\descf\mathrm{max}_P \mathrel{.} \supset \mathrel{.} \mathrm{Rl}\descf P \cap \mathrm{Nr}\descf P = \iota\descf P
+        </md>
+        <!-- A speck under the = sign; ignored. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}44{\cdot}1 \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf P \mathrel{.} S \rsemi P \mathrel{\dot{\subset}} P \mathrel{.} \supset \mathrel{.} S = I \upharpoonright C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}534] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} S \rsemi P = P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}13{\cdot}12 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q \mathrel{\dot{\subset}} P \mathrel{.} S \in 1 \to 1 \mathrel{.} \convdom\descf S = C\descf P \mathrel{.} Q = S \rsemi P \mathrel{.} \supset \mathrel{.} Q = P :
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}1] &amp; \qquad\qquad\qquad \supset : Q \mathrel{\dot{\subset}} P \mathrel{.} Q \mathrel{\mathrm{smor}} P \mathrel{.} \supset \mathrel{.} Q = P :
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}1] &amp; \qquad\qquad\qquad \supset : \mathrm{Rl}\descf P \cap \mathrm{Nr}\descf P \subset \iota\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}61{\cdot}34 \mathrel{.} {\ast}152{\cdot}3 \mathrel{.} \supset \vdash \mathrel{.} \iota\descf P \subset \mathrm{Rl}\descf P \cap \mathrm{Nr}\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·534 -->
+        <!-- XREF: star-151, *151·1 -->
+        <!-- XREF: star-152, *152·1, *152·3 -->
+        <!-- XREF: *13·12, *61·34, Volume I, not in this book -->
+    </p>
+    <p>
+        The following propositions are useful in the theory of segments of well-ordered
+        series, since they show that a well-ordered series is never ordinally
+        similar to any of its segments.
+    </p>
+    <!-- Original: *208·46 -->
+    <p>
+        <md xml:id="star-208-46">
+            {\ast}\mathbf{208{\cdot}46}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset \mathrel{.} C\descf P \cap p\descf\overleftarrow{P}\pldescf\mathrm{D}\descf S = \Lambda
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}1 \mathrel{.} \qquad \supset \vdash :\mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \supset : x \in C\descf P \cap p\descf\overleftarrow{P}\pldescf\mathrm{D}\descf S \mathrel{.} \supset \mathrel{.} (S\descf x) \, Px :
+            </mrow>
+            <mrow>
+                [\mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad \supset : {\sim}\{(S\descf x) \, Px\} \mathrel{.} \supset \mathrel{.} x \mathrel{\sim\in} C\descf P \cap p\descf\overleftarrow{P}\pldescf\mathrm{D}\descf S \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}208{\cdot}43 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (x) \mathrel{.} x \mathrel{\sim\in} C\descf P \cap p\descf\overleftarrow{P}\pldescf\mathrm{D}\descf S : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *208·461 -->
+    <p>
+        <md>
+            <mrow xml:id="star-208-461">
+                &amp; {\ast}\mathbf{208{\cdot}461}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \mathrel{.} S \in \mathrm{cror}\descf P \mathrel{.} \dot{\exists}\,!\, P \mathrel{.} \supset \mathrel{.} p\descf\overleftarrow{P}\pldescf\mathrm{D}\descf S = \Lambda
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}208{\cdot}46{\cdot}1 \mathrel{.} {\ast}40{\cdot}62]
+            </mrow>
+        </md>
+        <!-- XREF: *40·62, Volume I, not in this book -->
+    </p>
+    <!-- Original: *208·47 -->
+    <p>
+        <md xml:id="star-208-47">
+            {\ast}\mathbf{208{\cdot}47}.\quad \vdash : \mathrm{Cl\,ex}\descf C\descf P \subset \convdom\descf\mathrm{min}_P \mathrel{.} Q \mathrel{\dot{\subset}} P \mathrel{.} \exists\,!\, C\descf P \cap p\descf\overleftarrow{P}\pldescf C\descf Q \mathrel{.} \supset \mathrel{.} {\sim}(Q \mathrel{\mathrm{smor}} P)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}208{\cdot}46 \mathrel{.} ({\ast}208{\cdot}01) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q \mathrel{\dot{\subset}} P \mathrel{.} S \in Q \mathrel{\overline{\mathrm{smor}}} P \mathrel{.} \supset \mathrel{.} C\descf P \cap p\descf\overleftarrow{P}\pldescf\mathrm{D}\descf S = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} {\ast}150{\cdot}23 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : Q \mathrel{\dot{\subset}} P \mathrel{.} \exists\,!\, C\descf P \cap p\descf\overleftarrow{P}\pldescf C\descf Q \mathrel{.} \supset \mathrel{.} (S) \mathrel{.} S \mathrel{\sim\in} Q \mathrel{\overline{\mathrm{smor}}} P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} {\sim}(Q \mathrel{\mathrm{smor}} P) :\mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Third line: "⊢" is followed by a speck and a full stop; read as "⊢ . (1)". -->
+        <!-- XREF: star-151, *151·11, *151·12 -->
+        <!-- XREF: star-150, *150·23 -->
     </p>
 </chapter>

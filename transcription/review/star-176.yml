@@ -1,0 +1,10 @@
+entry: star-176
+decisions:
+  - pdf_page: 487
+    where: "*176·42, first line of the statement, exponent at the end"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints P^{ ⤉R} with no Q, and the transcription had filled the Q in. It is now kept as printed, P^{\\relsum R}, and the comment marks it as a misprint (the summary on PDF 483 and line (3) of the proof print Q ⤉ R)."
+summary: "There was one finding and it was right: in *176·42 a Q that the page leaves out had been supplied. The exponent is now kept as printed, with a comment marking the misprint."

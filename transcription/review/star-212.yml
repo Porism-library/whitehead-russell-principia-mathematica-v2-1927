@@ -1,0 +1,10 @@
+entry: star-212
+decisions:
+  - pdf_page: 664
+    where: "every \\sim in the entry (e.g. *212·17, 'sect‘P ∼ε 1')"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the tilde-shaped negation sign ∼ of Principia (in *212·17 it negates ε: 'sect‘P∼ε 1'). \\sim is the plain reading of that glyph and no other sign in the book resembles it, so it needs no new rule. The conventions just do not list it; adding it to conventions.md is up to the maintainers."
+summary: "The Claude reviewer found nothing. The worker's check on \\sim is rejected: the page prints Principia's tilde negation sign, and \\sim is correct. The transcription is unchanged."

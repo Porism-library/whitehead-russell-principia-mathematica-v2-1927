@@ -14,7 +14,7 @@
     <!-- \upharpoonright; the relational inclusion (a C with a dot inside) is \dot{\subset}; the cup with a dot -->
     <!-- inside (M ∪̇ N) is \dot{\cup}; the dotted s of ṡ‘D‘R is \dot{s}; ε_Δ is \epsilon_{\Delta}; the dotted -->
     <!-- null relation is \dot{\Lambda}; P ↓ Q is \downarrow; the up-arrow with a crossbar of *160·47 (P ⤉ Q) is -->
-    <!-- the book macro \crossup. -->
+    <!-- the book macro \relsum. -->
 
     <paragraphs xml:id="star-164-summary">
         <title>Summary of <m>{\ast}164</m></title>
@@ -878,7 +878,7 @@
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}160{\cdot}47 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
-                M \mathbin{\dot{\cup}} N \in (P \crossup Q) \mathrel{\overline{\mathrm{smor}}} (R \crossup S) \mathrel{.}
+                M \mathbin{\dot{\cup}} N \in (P \relsum Q) \mathrel{\overline{\mathrm{smor}}} (R \relsum S) \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}162{\cdot}3 \mathrel{.} {\ast}151{\cdot}11] &amp; \qquad\qquad \supset \mathrel{.} M \mathbin{\dot{\cup}} N \in 1 \to 1

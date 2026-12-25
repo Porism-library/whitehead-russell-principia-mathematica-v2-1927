@@ -1,7 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part5-section-a" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section A: General theory of series</title>
-    <p>
-        Not yet transcribed (printed pages 500-501).
-    </p>
+    <!-- page 500 (PDF 536) -->
+    <!-- The heading is printed "SECTION A" and, below it, "GENERAL THEORY OF SERIES", in capitals. -->
+    <!-- No byline is printed; the summary is by the authors of the book. -->
+    <!-- Notation as in star-121, star-202: arrows over P are \overleftarrow, \overrightarrow; the breve -->
+    <!-- (converse) is \breve; dotted cap, minus, Lambda and inclusion are \dot{\cap}, \dot{-}, \dot{\Lambda}, -->
+    <!-- \dot{\subset}; the interval P(x ⊢⊣ y) is \intcc. -->
+
+    <paragraphs xml:id="part5-section-a-summary">
+        <title>Summary of Section A</title>
+        <p xml:id="part5-section-a-p1">
+            In the present section, we shall be concerned with the properties common
+            to all series. Such properties, for the most part, are very simple, and present
+            no difficulties of any kind. Many of the properties of series do not require
+            all the three characteristics by which serial relations are defined, but only
+            one or two of these properties: we therefore begin with numbers in which,
+            though the properties proved derive their chief importance from their
+            applicability to series, the hypotheses are only that the relations in question
+            have one or two of the properties of serial relations. Thence we proceed to
+            the most elementary properties peculiar to series, and thence to the theory
+            of minimum and maximum members of classes contained in a series, and of
+            the successors and limits of classes. We then proceed to the correlation of a
+            series with part of itself. The ground covered is familiar, and the difficulties
+            encountered are less than in most previous sections.
+        </p>
+        <p xml:id="part5-section-a-p2">
+            It will be observed that where series are concerned, if <m>\alpha</m> is an existent
+            class contained in <m>C\descf P</m>, <m>p\descf\overleftarrow{P}\pldescf\alpha</m> is correlative to <m>P\pldescf\alpha</m> (which is <m>s\descf\overrightarrow{P}\pldescf\alpha</m>): <m>P\pldescf\alpha</m>
+            is <q>predecessors of some <m>\alpha</m>,</q> and <m>p\descf\overleftarrow{P}\pldescf\alpha</m> is <q>successors of all <m>\alpha</m>'s.</q> If <m>\alpha</m> is an
+            existent class contained in <m>C\descf P</m>, the whole of <m>C\descf P</m>, with the exception of the
+            last term of <m>\alpha</m> (if there is such a term), belongs to one or other of the classes
+            <m>P\pldescf\alpha</m>, <m>p\descf\overleftarrow{P}\pldescf\alpha</m>, of which the first wholly precedes the second. The division
+            of <m>C\descf P</m> into these two classes is the Dedekind <q>cut</q> defined by <m>\alpha</m>. But
+            when only part of <m>\alpha</m> is contained in <m>C\descf P</m>, we must replace <m>p\descf\overleftarrow{P}\pldescf\alpha</m> by
+            <m>p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)</m>, since <m>p\descf\overleftarrow{P}\pldescf\alpha = \Lambda</m> if <m>\alpha</m> has any member not belonging to <m>C\descf P</m>.
+            Again, if <m>\alpha \cap C\descf P = \Lambda</m>, we have <m>p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = \mathrm{V}</m>. But what we want is
+            the complement to <m>P\pldescf\alpha</m>, which in this case is null. Hence we must replace
+            <m>p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)</m> by <m>C\descf P \cap p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)</m>: this is <m>C\descf P</m> when <m>P\pldescf\alpha = \Lambda</m>, <em>i.e.</em>
+            when <m>\alpha \cap C\descf P = \Lambda</m>. In any other event it is equal to <m>p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P)</m>. If <m>\alpha</m>
+            is contained in <m>C\descf P</m> and is not null, <m>C\descf P \cap p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = p\descf\overleftarrow{P}\pldescf\alpha</m>. Thus
+            the Dedekind <q>cut</q> defined by a class <m>\alpha</m>, whether or not this class is
+            contained in whole or part in <m>C\descf P</m>, is always the two classes
+            <md>
+                <mrow>P\pldescf\alpha,\ C\descf P \cap p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P).</mrow>
+            </md>
+        </p>
+        <p xml:id="part5-section-a-p3">
+            Throughout the elementary propositions of this section, we have been
+            careful to avoid stronger hypotheses than are required: we have not assumed
+            <!-- page 501 (PDF 537) -->
+            <m>P</m> to be serial, if our conclusion would follow (<em>e.g.</em>) from the hypothesis that
+            <m>P</m> is transitive and connected. It will be found that many properties of
+            series depend upon the fact that, if <m>x</m>, <m>y</m> are two different terms of a series <m>P</m>,
+            then <m>xPy \mathrel{.} \equiv \mathrel{.} {\sim}(yPx)</m>
+            (<xref ref="star-204-3" text="custom"><m>{\ast}204{\cdot}3</m></xref>). Here the implication <m>xPy \mathrel{.} \supset \mathrel{.} {\sim}(yPx)</m>
+            requires that <m>P</m> should be asymmetrical, <em>i.e.</em> that we should have <m>P \mathbin{\dot{\cap}} \breve{P} = \dot{\Lambda}</m><!-- PDF 537: a speck before this P is a stray mark, not transcribed. -->
+            or <m>P^2 \mathrel{\dot{\subset}} J</m>. The implication <m>{\sim}(yPx) \mathrel{.} \supset \mathrel{.} xPy</m> requires that <m>P</m> should be
+            connected. Thus the hypothesis required is not that <m>P</m> should be serial, but
+            that <m>P</m> should be connected and asymmetrical
+            (<xref ref="star-202-5" text="custom"><m>{\ast}202{\cdot}5</m></xref>).
+        </p>
+        <p xml:id="part5-section-a-p4">
+            Again, consider the proposition that if <m>P</m> is a series, <m>P_1 = P \mathbin{\dot{-}} P^2</m>. This
+            relation <m>P_1</m> is the very useful relation <q>immediately preceding</q>; thus the
+            above proposition is important, as is the further proposition that if <m>P</m> is a
+            series, <m>P_1</m> is a one-one relation. It will be remembered that (by
+            <xref ref="star-121" text="custom"><m>{\ast}121</m></xref>)
+            <q><m>xP_1y</m></q> means that <m>P\,(x \intcc y)</m> consists of two terms. It was shown in
+            <xref ref="star-121-304" text="custom"><m>{\ast}121{\cdot}304</m></xref><xref ref="star-121-305" text="custom"><m>{\cdot}305</m></xref>
+            that if <m>P_{\mathrm{po}}</m> is contained in diversity, <q><m>xP_1y</m></q> implies <q><m>xPy</m>,</q>
+            and is equivalent to the statement that <m>x</m> and <m>y</m> constitute the whole interval
+            <m>P\,(x \intcc y)</m> and are not identical. Also by
+            <xref ref="star-121-254" text="custom"><m>{\ast}121{\cdot}254</m></xref>, <m>P_1 = (P_{\mathrm{po}})_1</m>. It is evident
+            that, if <m>P_{\mathrm{po}}</m> is contained in diversity, and <m>xP_1y</m>, we cannot have <m>xP^2y</m>, because
+            there is no term other than <m>x</m> and <m>y</m> in the interval <m>P\,(x \intcc y)</m>, and we cannot
+            have <m>xPx</m> or <m>yPy</m>. Hence if <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>, we have <m>P_1 \mathrel{\dot{\subset}} \dot{-} P^2</m>. Hence by what
+            was said above (<xref ref="star-121-305" text="custom"><m>{\ast}121{\cdot}305</m></xref>), if <m>P_{\mathrm{po}} \mathrel{\dot{\subset}} J</m>, we shall have <m>P_1 \mathrel{\dot{\subset}} P \mathbin{\dot{-}} P^2</m>. On the
+            other hand, if <m>P</m> is transitive, we have <m>P \mathbin{\dot{-}} P^2 \mathrel{\dot{\subset}} P_1</m>
+            (<xref ref="star-201-61" text="custom"><m>{\ast}201{\cdot}61</m></xref>). Combining
+            these two facts, and remembering that if <m>P</m> is transitive, <m>P = P_{\mathrm{po}}</m>
+            (<xref ref="star-201-18" text="custom"><m>{\ast}201{\cdot}18</m></xref>),
+            we find that <m>P_1 = P \mathbin{\dot{-}} P^2</m> if <m>P</m> is transitive and contained in diversity. We
+            find further (<xref ref="star-202-7" text="custom"><m>{\ast}202{\cdot}7</m></xref>) that if <m>P</m> is connected, <m>P \mathbin{\dot{-}} P^2</m> is one-one. Hence we
+            need the full hypothesis that <m>P</m> is a series in order to prove that <m>P_1</m> is a
+            one-one (<xref ref="star-204-7" text="custom"><m>{\ast}204{\cdot}7</m></xref>). This is a good example of the way in which the various
+            separate characteristics that make up the definition of series are relevant in
+            proving the properties of series.
+        </p>
+    </paragraphs>
 </chapter>

@@ -1,0 +1,10 @@
+entry: star-216
+decisions:
+  - pdf_page: 712
+    where: "every \\sim in the entry (e.g. *216·16, Dem. line 2: min_P‘α ∼ε β)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's tilde of negation (∼ε, ∼E!), and \\sim is the right sign for it. The same {\\sim}\\in and {\\sim}\\mathrm{E}! forms appear in dozens of other entries of the book, so no new rule is needed."
+summary: "The Claude reviewer found nothing. The one automated check flagged \\sim, which the page image shows is the printed negation sign, correctly transcribed. The entry is unchanged."

@@ -1,7 +1,197 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!-- Original: Section D. Arithmetic of relation-numbers -->
 <chapter xml:id="part4-section-d" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section D: Arithmetic of relation-numbers</title>
-    <p>
-        Not yet transcribed (printed pages 458-461).
-    </p>
+    <!-- page 458 (PDF 494) -->
+    <!-- The heading is printed on two lines, "SECTION D" and "ARITHMETIC OF RELATION-NUMBERS", in capitals. -->
+    <!-- Signs, as in the entries *180 to *184: the plus with a dot over it (sum of relation-numbers) -->
+    <!-- is \dotplus; the plus with an upward arrow through it (P ⤉ Q, *160) is \relsum; +→ and ←+ -->
+    <!-- (*161, here without a dot) are \plusrarr and \pluslarr; the dotted cross (product of -->
+    <!-- relation-numbers) is \mathbin{\dot{\times}}; the dotted cup (sum of relations) is -->
+    <!-- \mathbin{\dot{\cup}}, the plain cup (sum of classes) \cup; the raised semicolon is \rsemi; -->
+    <!-- the down arrow with ".," beneath it and an arc over it (the sign of *182) is \arcrdown, as -->
+    <!-- in *183; the sign ♀ with the same arc over it is \overset{\frown}{\fsign}. -->
+
+    <paragraphs xml:id="part4-section-d-summary">
+        <title>Summary of Section D</title>
+        <p xml:id="part4-section-d-p1">
+            In the present section, we shall be concerned with the arithmetical
+            operations on relation-numbers. Their purely logical properties have been
+            dealt with in <xref ref="part4-section-a" text="custom">Section A</xref>; in the present section, it is their arithmetical
+            properties that are to be established. These properties result immediately
+            from the arithmetical properties of relations which have been established
+            in Sections <xref ref="part4-section-b" text="custom">B</xref> and <xref ref="part4-section-c" text="custom">C</xref>. The subjects treated of in the present section are
+            analogous to those treated of in <xref ref="part3-section-b" text="custom">Section B of Part III</xref>, with the exception
+            of such as have already had their analogues discussed in Sections <xref ref="part4-section-b" text="custom">B</xref> and <xref ref="part4-section-c" text="custom">C</xref>
+            of Part IV. The analogy is sufficiently close to render it often unnecessary
+            to give proofs, since these are often step by step analogous to the proofs of
+            corresponding propositions in <xref ref="part3-section-b" text="custom">Part III, Section B</xref>.
+        </p>
+        <p xml:id="part4-section-d-p2">
+            The two chief requisites in defining the arithmetical operations with
+            relation-numbers are (1) to take due account of types, (2) to construct
+            what may be called <em>separated</em> relations, <em>i.e.</em> relations of mutually exclusive
+            relations derived from and ordinally similar to given relations. Each of these
+            points calls for some preliminary explanations.
+        </p>
+        <p xml:id="part4-section-d-p3">
+            The sum of two relation-numbers <m>\mu</m>, <m>\nu</m> will be denoted by <q><m>\mu \dotplus \nu</m>,</q> in
+            order to distinguish this kind of addition from <m>\mu + \nu</m> (the arithmetical
+            addition of classes) and <m>\mu +_{\mathrm{c}} \nu</m> (the addition of cardinals). In defining <m>\mu \dotplus \nu</m>,
+            we have to take account of the following considerations.
+        </p>
+        <p xml:id="part4-section-d-p4">
+            Suppose <m>P</m> and <m>Q</m> are two relations which are of the same type, and have
+            mutually exclusive fields. Then obviously we shall want to frame our
+            definition of the sum of two relation-numbers in such a way that the sum
+            of <m>\mathrm{Nr}\descf P</m> and <m>\mathrm{Nr}\descf Q</m> shall be <m>\mathrm{Nr}\descf(P \relsum Q)</m>. But if <m>P</m> and <m>Q</m> are not of the same
+            type, <m>P \relsum Q</m> is meaningless; and if <m>C\descf P</m> and <m>C\descf Q</m> overlap, <m>P \relsum Q</m> may be too
+            small to have as its relation-number the sum of the relation-numbers of <m>P</m>
+            and <m>Q</m>. Both these difficulties can be met by observing that, if <m>\mathrm{Nr}\descf P = \mathrm{Nr}\descf R</m>
+            and <m>\mathrm{Nr}\descf Q = \mathrm{Nr}\descf S</m>, we must make such definitions as to have
+            <md>
+                \mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{Nr}\descf R \dotplus \mathrm{Nr}\descf S.
+            </md>
+            Hence, in defining the sum of the relation-numbers of <m>P</m> and <m>Q</m>, we may
+            replace <m>P</m> and <m>Q</m> by any two relations <m>R</m> and <m>S</m> which are respectively like
+            <m>P</m> and <m>Q</m>. Therefore what we require for our definition is to find two
+            relations <m>R</m> and <m>S</m> which (1) are respectively like <m>P</m> and <m>Q</m>, (2) are of the
+            <!-- page 459 (PDF 495) -->
+            same type, (3) have mutually exclusive fields. All these three requisites are
+            satisfied if we put
+            <md>
+                R = {\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P \mathrel{.} S = (\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q.
+            </md>
+            <!-- PDF 495: a speck after the first Λ, not repeated in the second; read as nothing. -->
+            We then define <m>P + Q</m> as meaning <m>R \relsum S</m>, and we define the sum of the
+            relation-numbers of <m>P</m> and <m>Q</m> as the relation-number of <m>P + Q</m>. This procedure
+            is exactly analogous to that of <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>; in fact, we have
+            <md>
+                C\descf(P + Q) = C\descf P + C\descf Q.
+            </md>
+        </p>
+        <p xml:id="part4-section-d-p5">
+            In defining the sum of the relation-numbers of a field, we do not have
+            to consider types, because the members of a field are necessarily all of the
+            same type. But we do have to consider the question of overlapping. If a
+            term <m>x</m> occurs both in <m>C\descf Q</m> and in <m>C\descf R</m>, where <m>Q, R \in C\descf P</m>, we want a method
+            of counting <m>x</m> twice over in forming the arithmetical sum. Thus <m>\mathrm{Nr}\descf\Sigma\descf P</m>
+            cannot be taken as the sum of the relation-numbers of members of <m>C\descf P</m>,
+            unless <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>. Suppose, for instance, we have three series
+            <md>
+                (a, b, c), \quad (b, c, a), \quad (c, a, b).
+            </md>
+            These each have three terms; and we want the sum of their relation-numbers
+            to be the relation-number of a series of nine terms. But if we put
+            <md>
+                <mrow>
+                    \amp Q = a \downarrow b \downarrow c \ \text{(where } a \downarrow b \downarrow c \text{ is written for } a \downarrow b \mathbin{\dot{\cup}} a \downarrow c \mathbin{\dot{\cup}} b \downarrow c\text{),}
+                </mrow>
+                <mrow>
+                    \amp R = b \downarrow c \downarrow a,
+                </mrow>
+                <mrow>
+                    \amp S = c \downarrow a \downarrow b,
+                </mrow>
+            </md>
+            <!-- PDF 495: a speck below the "a" of "a ↓ b ∪̇ a ↓ c ..."; not a mark of the formula. -->
+            and if we further put
+            <md>
+                P = Q \downarrow R \downarrow S,
+            </md>
+            so that <m>P</m> places the above three series in the above order, we have
+            <md>
+                \Sigma\descf P = (\iota\descf a \cup \iota\descf b \cup \iota\descf c) \uparrow (\iota\descf a \cup \iota\descf b \cup \iota\descf c),
+            </md>
+            which is not a series, and does not have the relation-number which we require
+            as the sum of the relation-numbers of <m>Q</m>; <m>R</m>, <m>S</m>.
+            <!-- As printed: a semicolon after Q (PDF 495, confirmed at 600 dpi); the same list is "Q, R, S" a few lines below. -->
+        </p>
+        <p xml:id="part4-section-d-p6">
+            What is wanted is a method of distinguishing the various occurrences
+            of <m>a</m> and <m>b</m> and <m>c</m>. For this reason, when <m>a</m> occurs as a member of the field
+            of <m>Q</m>, we replace it by <m>a \downarrow Q</m>; when as a member of the field of <m>R</m>, by <m>a \downarrow R</m>;
+            and when as a member of the field of <m>S</m>, by <m>a \downarrow S</m>. Thus the series <m>(a, b, c)</m>
+            is replaced by <m>(a \downarrow Q, b \downarrow Q, c \downarrow Q)</m>; <m>(b, c, a)</m> is replaced by <m>(b \downarrow R, c \downarrow R, a \downarrow R)</m>;
+            and <m>(c, a, b)</m> is replaced by <m>(c \downarrow S, a \downarrow S, b \downarrow S)</m>. The sum of these three series
+            then has the relation-number which is required as the sum of the relation-numbers
+            of <m>Q</m>, <m>R</m>, <m>S</m>.
+        </p>
+        <p xml:id="part4-section-d-p7">
+            The above process is symbolized as follows. The generating relation of
+            the series <m>(a \downarrow Q, b \downarrow Q, c \downarrow Q)</m> is <m>{\downarrow}\, Q \rsemi Q</m>; thus the three relations whose sum
+            is to be taken are <m>{\downarrow}\, Q \rsemi Q</m>, <m>{\downarrow}\, R \rsemi R</m>, <m>{\downarrow}\, S \rsemi S</m>, <em>i.e.</em> using the notation of <xref ref="star-182" text="custom"><m>{\ast}182</m></xref>,
+            according to which we put <m>\overset{\frown}{\fsign}\descf x = x \fsign x</m>, our three relations are <m>\arcrdown\descf Q</m>, <m>\arcrdown\descf R</m>, <m>\arcrdown\descf S</m>.
+            <!-- page 460 (PDF 496) -->
+            But the generating relation of the series <m>(\arcrdown\descf Q, \arcrdown\descf R, \arcrdown\descf S)</m> is <m>\arcrdown \rsemi P</m>, since
+            <m>P = (Q \downarrow R \downarrow S)</m>. Thus <m>\arcrdown \rsemi P</m> is the relation required for defining the sum of
+            the relation-numbers of members of the field of <m>P</m>; <em>i.e.</em> we put
+            <md>
+                \Sigma\,\mathrm{Nr}\descf P = \mathrm{Nr}\descf\Sigma\descf\arcrdown \rsemi P \quad \mathrm{Df.}
+            </md>
+        </p>
+        <p xml:id="part4-section-d-p8">
+            We will call <m>\arcrdown \rsemi P</m> the <em>separated</em> relation corresponding to <m>P</m>. <m>\arcrdown \rsemi P</m> is constructed,
+            as above, by replacing every member <m>x</m> of <m>C\descf Q</m>, where <m>Q \in C\descf R</m>, by
+            <m>x \downarrow Q</m>; so that if <m>x</m> belongs both to <m>C\descf Q</m> and to <m>C\descf R</m>, it is duplicated by
+            being transformed once into <m>x \downarrow Q</m>, and once again into <m>x \downarrow R</m>.
+            <!-- As printed: "where Q ∈ C'R" (PDF 496, confirmed at 600 dpi); the sense seems to want C'P. -->
+        </p>
+        <p xml:id="part4-section-d-p9">
+            For the treatment of products, we do not require <m>\arcrdown \rsemi P</m>, because <m>\Pi\descf P</m> has
+            been so defined as to effect the requisite separation. We might, however,
+            by the use of <m>\arcrdown \rsemi P</m>, have dispensed with <m>\Pi\descf P</m> as a fundamental notion, and
+            contented ourselves with <m>\mathrm{Prod}\descf P</m>; for we have
+            <md>
+                \Pi\descf P = \dot{s} \rsemi \mathrm{Prod}\descf\arcrdown \rsemi P.
+            </md>
+            Thus we might have taken Prod as the fundamental notion, and defined <m>\Pi</m>
+            by means of it.
+        </p>
+        <p xml:id="part4-section-d-p10">
+            The addition of unity to a relation-number has to be treated separately
+            from the addition of two relation-numbers, for the same reasons which
+            necessitate the treatment of <m>P \plusrarr x</m> and <m>x \pluslarr P</m> separately from <m>P \relsum Q</m>. There
+            is no ordinal number 1, but we can define the <em>addition</em> of one to a relation-number.
+            If <m>\mathrm{Nr}\descf P = \mu</m> and <m>x \mathrel{\sim\in} C\descf P</m>, we must have
+            <md>
+                \mathrm{Nr}\descf(P \plusrarr x) = \mu \dotplus \dot{1},
+            </md>
+            where we write <q><m>\dot{1}</m></q> for unity as an addendum. We do not write <q><m>1_r</m>,</q>
+            because we shall, at a later stage, give a general definition of <m>\mu_r</m>, in virtue
+            of which, if <m>\mu</m> is an inductive cardinal, <m>\mu_r</m> will be the corresponding ordinal.
+            This definition entails <m>1_r = \Lambda</m>, and therefore we use a different symbol <q><m>\dot{1}</m></q>
+            for 1 as addendum. The symbol <m>\dot{1}</m> is only defined in its uses, and has no
+            significance except in a use which has been specially defined.
+        </p>
+        <p xml:id="part4-section-d-p11">
+            We define the product <m>\mu \mathbin{\dot{\times}} \nu</m> as the relation-number of <m>P \times Q</m>, when
+            <m>\mu = \mathrm{N}_0\mathrm{r}\descf P</m> and <m>\nu = \mathrm{N}_0\mathrm{r}\descf Q</m>. The product so defined obeys the associative
+            law, and obeys the distributive law in the form
+            <md>
+                (\nu \dotplus \varpi) \mathbin{\dot{\times}} \mu = (\nu \mathbin{\dot{\times}} \mu) \dotplus (\varpi \mathbin{\dot{\times}} \mu)
+            </md>
+            but not, in general, in the form
+            <md>
+                \mu \mathbin{\dot{\times}} (\nu \dotplus \varpi) = (\mu \mathbin{\dot{\times}} \nu) \dotplus (\mu \mathbin{\dot{\times}} \varpi).
+            </md>
+            The latter form holds when <m>\mu</m>, <m>\nu</m>, <m>\varpi</m> are finite ordinals, as we shall prove at a
+            later stage (<m>{\ast}262</m><!-- XREF: *262 (Volume III, not in this book) -->). The commutative law also does not hold in general for ordinal
+            addition and multiplication, but holds where finite ordinals are concerned.
+        </p>
+        <!-- page 461 (PDF 497) -->
+        <p xml:id="part4-section-d-p12">
+            The product of the numbers of the members of <m>C\descf P</m>, in the order generated
+            by <m>P</m>, is defined as being <m>\mathrm{Nr}\descf\Pi\descf P</m>, and is denoted by <m>\Pi\,\mathrm{Nr}\descf P</m>. It will
+            be seen that <m>\Pi\,\mathrm{Nr}\descf P</m> is not a function of <m>C\descf P</m>, since the value of a product
+            depends upon the order of the factors; it is also not a function of <m>\mathrm{Nr}\rsemi P</m>,
+            unless no two members of <m>C\descf P</m> have the same relation-number. The properties
+            of <m>\Pi\,\mathrm{Nr}\descf P</m> result from <xref ref="star-172" text="custom"><m>{\ast}172</m></xref> and <xref ref="star-174" text="custom"><m>{\ast}174</m></xref>.
+        </p>
+        <p xml:id="part4-section-d-p13">
+            <q><m>\mu</m> to the <m>\nu</m>th power</q> is denoted by <q><m>\mu \exp_r \nu</m></q> and is defined as the
+            relation-number of <m>P \exp Q</m>, where <m>\mu = \mathrm{N}_0\mathrm{r}\descf P</m> and <m>\nu = \mathrm{N}_0\mathrm{r}\descf Q</m>. Its properties
+            result from the propositions of <xref ref="star-176" text="custom"><m>{\ast}176</m></xref> and <xref ref="star-177" text="custom"><m>{\ast}177</m></xref>.
+        </p>
+    </paragraphs>
 </chapter>

@@ -73,3 +73,7 @@ Nothing found that changes the mathematics.
 - References to *150, *160, *162, *163 (entries in this book still placeholders) are XREF
   comments; Volume I numbers (*22, *30, *35, *37, *41, *60, *71, *72, *83, *88) and Volume III
   (*251·6, *251·61) are marked not in this book.
+
+## Macros, settled when main was merged in
+
+The macro `\crossup` this entry first added is now the book's `\relsum` (from *161), the same printed sign (PDF 377 and 407). This entry adds no macro. The names in the notes above and in the manifest are the ones first used.
