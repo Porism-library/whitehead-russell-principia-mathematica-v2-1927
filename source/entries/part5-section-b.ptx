@@ -1,7 +1,162 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <chapter xml:id="part5-section-b" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Section B: On sections, segments, stretches, and derivatives</title>
-    <p>
-        Not yet transcribed (printed pages 591-593).
-    </p>
+    <!-- page 591 (PDF 627) -->
+    <!-- The heading is printed in capitals on two lines: "SECTION B" and "ON SECTIONS, SEGMENTS, STRETCHES, AND DERIVATIVES". -->
+    <!-- A small star printed above the heading on PDF 627 is a printer's mark and is not transcribed. -->
+    <!-- The sign of *212 for the series of segments (a bold s with a short tail) is the book macro \segser, as in star-212. -->
+
+    <paragraphs xml:id="part5-section-b-summary">
+        <title>Summary of Section B</title>
+        <p>
+            In this section, our chief topic will be <em>sections</em> and <em>segments</em>. This topic
+            will occupy <xref ref="star-211" text="custom"><m>{\ast}211</m></xref>, <xref ref="star-212" text="custom"><m>{\ast}212</m></xref> and <xref ref="star-213" text="custom"><m>{\ast}213</m></xref>, and <xref ref="star-210" text="custom"><m>{\ast}210</m></xref> will consist of propositions whose
+            chief utility lies in their application to segments. In <xref ref="star-214" text="custom"><m>{\ast}214</m></xref>, we shall consider
+            Dedekindian series, which are intimately connected with segments, owing to
+            the fact that one of the chief propositions in the subject is that the series of
+            segments of a series is Dedekindian. In <xref ref="star-215" text="custom"><m>{\ast}215</m></xref>, we shall consider <q>stretches,</q>
+            which consist of any consecutive piece of a series, and are constituted by the
+            product of an upper and lower section. Finally, in <xref ref="star-216" text="custom"><m>{\ast}216</m></xref>, we shall consider
+            the derivative of a series, or of a class <m>\alpha</m> contained in a series: the former
+            is the series of limit-points of the series, <em>i.e.</em> <m>P \fieldlim \mathrm{D}\descf\mathrm{lt}_P</m>, the latter is the class
+            of limits of existent sub-classes of <m>\alpha \cap C\descf P</m>, <em>i.e.</em> <m>\mathrm{lt}_P\pldescf\mathrm{Cl\,ex}\descf(\alpha \cap C\descf P)</m>.
+        </p>
+        <p>
+            A class is called a <em>section</em> of <m>P</m> when it is contained in <m>C\descf P</m>, and contains
+            all the predecessors of its members, <em>i.e.</em> <m>\alpha</m> is a section of <m>P</m> if <m>\alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \subset \alpha</m>.
+            Thus a section consists of all the field up to a certain point. It may consist
+            of all the predecessors of <m>x</m>, <em>i.e.</em> it may be of the form <m>\overrightarrow{P}\descf x</m>; or again, it may
+            consist of these together with <m>x</m>, in which case it is of the form <m>\overrightarrow{P}\descf x \cup \iota\descf x</m>; or
+            again, it may be not definable by means of a single sequent or maximum,
+            but be of the form <m>P\pldescf\alpha</m>, where <m>\alpha</m> is a class without a limit or maximum.
+            The class of sections of <m>P</m> is denoted by <m>\mathrm{sect}\descf P</m>. A section of <m>\breve{P}</m> will be
+            called an <q>upper section</q> of <m>P</m>.
+        </p>
+        <p>
+            The idea of a <em>segment</em> is slightly less general than that of a <em>section</em>. We
+            define a segment of <m>P</m> as any class of the form <m>P\pldescf\alpha</m>, <em>i.e.</em> as any member of
+            <m>\mathrm{D}\descf P_{\epsilon}</m>. Provided <m>P</m> is transitive, segments are contained among sections.
+            But even in a series sections are not, in general, contained among segments:
+            if <m>P</m> is a series, and if <m>x</m> is a member of <m>C\descf P</m> which has no immediate
+            successor, <m>\overrightarrow{P}\descf x \cup \iota\descf x</m> will be a section but not a segment.
+        </p>
+        <p>
+            If a segment has a maximum, it must also have a sequent. Segments
+            which have no maximum form a specially important class of segments: these
+            are classes <m>\alpha</m> such that <m>\alpha = P\pldescf\alpha</m>; they form the class <m>\mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I)</m>.
+        </p>
+        <p>
+            The properties of sections and segments considered as classes of classes
+            are many and various: they are considered in <xref ref="star-211" text="custom"><m>{\ast}211</m></xref>. In <xref ref="star-212" text="custom"><m>{\ast}212</m></xref>, we pass to
+            the consideration of the <em>series</em> of sections and segments. These series are
+            <!-- page 592 (PDF 628) -->
+            <m>P_{\mathrm{lc}} \fieldlim \mathrm{sect}\descf P</m> and <m>P_{\mathrm{lc}} \fieldlim \mathrm{D}\descf P_{\epsilon}</m> (cf. <xref ref="star-170" text="custom"><m>{\ast}170</m></xref>). The series of such segments as have
+            no maximum is <m>P_{\mathrm{lc}} \fieldlim \mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I)</m>. We put
+            <md>
+                <mrow>\segser\descf P &amp;= P_{\mathrm{lc}} \fieldlim \mathrm{D}\descf P_{\epsilon} \qquad\qquad\qquad\: \mathrm{Df},</mrow>
+                <mrow>\mathrm{sgm}\descf P &amp;= P_{\mathrm{lc}} \fieldlim \mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I) \qquad \mathrm{Df}.</mrow>
+            </md>
+            It then appears that
+            <md>
+                <mrow>\segser\descf P_{\ast} = \mathrm{sgm}\descf P_{\ast} = P_{\mathrm{lc}} \fieldlim \mathrm{sect}\descf P,</mrow>
+            </md>
+            so that it is unnecessary to introduce a special notation for the series of
+            sections.
+        </p>
+        <p>
+            Whenever <m>P</m> is connected and transitive, <m>P_{\mathrm{lc}} \fieldlim \mathrm{D}\descf P_{\epsilon}</m> turns out to be
+            equivalent to logical inclusion combined with diversity (with the field
+            limited to <m>\mathrm{D}\descf P_{\epsilon}</m>). That is to say (<xref ref="star-212-23" text="custom"><m>{\ast}212{\cdot}23</m></xref>),
+            <md>
+                <mrow>\vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \supset \mathrel{.} \segser\descf P = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta\}.</mrow>
+            </md>
+            Hence it follows (<xref ref="star-212-24" text="custom"><m>{\ast}212{\cdot}24</m></xref>) that
+            <md>
+                <mrow>\vdash : P_{\ast} \in \mathrm{connex} \mathrel{.} \supset \mathrel{.} \segser\descf P_{\ast} = \hat{\alpha}\hat{\beta}\,\{\alpha, \beta \in \mathrm{sect}\descf P \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta\}.</mrow>
+            </md>
+            We have also (<xref ref="star-211-6" text="custom"><m>{\ast}211{\cdot}6</m></xref><xref ref="star-211-17" text="custom"><m>{\cdot}17</m></xref>)
+            <md>
+                <mrow>\vdash :\mathrel{.} P_{\ast} \in \mathrm{connex} \mathrel{.} \alpha, \beta \in \mathrm{sect}\descf P \mathrel{.} \supset : \alpha \subset \beta \mathrel{.} \vee \mathrel{.} \beta \subset \alpha.</mrow>
+            </md>
+            Hence it easily follows that whenever <m>P_{\ast}</m> is connected, <m>\segser\descf P_{\ast}</m> is a series.
+            Similarly <m>\segser\descf P</m> will be a series if <m>P</m> is transitive and connected.
+        </p>
+        <p>
+            The fact of connection, which is required in order that <m>\segser\descf P</m> or <m>\segser\descf P_{\ast}</m> may
+            be a series, results from
+            <md>
+                <mrow>\alpha, \beta \in \mathrm{sect}\descf P \mathrel{.} \supset : \alpha \subset \beta \mathrel{.} \vee \mathrel{.} \beta \subset \alpha</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\alpha, \beta \in \mathrm{D}\descf P_{\epsilon} \mathrel{.} \supset : \alpha \subset \beta \mathrel{.} \vee \mathrel{.} \beta \subset \alpha.</mrow>
+            </md>
+            In order to deal with such cases generally, we study, in a preliminary
+            number (<xref ref="star-210" text="custom"><m>{\ast}210</m></xref>), the consequences to be deduced from the hypothesis
+            <md>
+                <mrow>\alpha, \beta \in \kappa \mathrel{.} \supset_{\alpha, \beta} : \alpha \subset \beta \mathrel{.} \vee \mathrel{.} \beta \subset \alpha.</mrow>
+            </md>
+            We find that, with this hypothesis, putting
+            <md>
+                <mrow>Q = \hat{\alpha}\,\hat{\beta}\,(\alpha, \beta \in \kappa \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta),</mrow>
+            </md>
+            <m>Q = P_{\mathrm{lc}} \fieldlim \kappa</m> if <m>\kappa \subset \mathrm{Cl}\descf C\descf P</m> (<xref ref="star-210-13" text="custom"><m>{\ast}210{\cdot}13</m></xref>), and thus in the same circumstances <m>P_{\mathrm{lc}} \fieldlim \kappa</m>
+            is a series (<xref ref="star-210-14" text="custom"><m>{\ast}210{\cdot}14</m></xref>).
+        </p>
+        <p>
+            The interesting point about such series is their behaviour with regard to
+            limits. Assuming that <m>\kappa</m> is not a unit class (so as to insure <m>\dot{\exists}\,!\, Q</m>), if <m>\lambda</m> is any
+            sub-class of <m>\kappa</m>, the logical product <m>p\descf\lambda</m> is the minimum of <m>\lambda</m> if it is a member
+            of <m>\lambda</m> (<xref ref="star-210-21" text="custom"><m>{\ast}210{\cdot}21</m></xref>), and the lower limit of <m>\lambda</m> if it is a member of <m>\kappa</m> but not of <m>\lambda</m>
+            (<xref ref="star-210-23" text="custom"><m>{\ast}210{\cdot}23</m></xref>). Similarly <m>s\descf\lambda</m> is the maximum of <m>\lambda</m> if it is a member of <m>\lambda</m>
+            (<xref ref="star-210-211" text="custom"><m>{\ast}210{\cdot}211</m></xref>), and the upper limit of <m>\lambda</m> if it is not a member of <m>\lambda</m> but is a
+            member of <m>\kappa</m> (<xref ref="star-210-231" text="custom"><m>{\ast}210{\cdot}231</m></xref>). Thus if <m>\kappa</m> is such that, whenever <m>\lambda \subset \kappa</m>, we have
+            <m>s\descf\lambda \in \kappa</m>, it follows that every sub-class of <m>\kappa</m> has either a maximum or a limit,
+            <em>i.e.</em> the series <m>P_{\mathrm{lc}} \fieldlim \kappa</m> is Dedekindian. Now each of the three classes <m>\mathrm{sect}\descf P</m>,
+            <m>\mathrm{D}\descf P_{\epsilon}</m>, <m>\mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I)</m> verifies this condition, <em>i.e.</em> the sum of any sub-class of any
+            one of these classes belongs to the class in question (<xref ref="star-211-63" text="custom"><m>{\ast}211{\cdot}63</m></xref><xref ref="star-211-64" text="custom"><m>{\cdot}64</m></xref><xref ref="star-211-65" text="custom"><m>{\cdot}65</m></xref>). (This
+            <!-- page 593 (PDF 629) -->
+            holds without any hypothesis as to <m>P</m>.) Hence we arrive at the result that
+            <m>\segser\descf P_{\ast}</m> (<em>i.e.</em> the series of sections) is a Dedekindian series whenever <m>P_{\ast}</m> is
+            connected and <m>P</m> is not null (<xref ref="star-214-32" text="custom"><m>{\ast}214{\cdot}32</m></xref>), while <m>\segser\descf P</m> (<em>i.e.</em> the series of segments)
+            is a Dedekindian series whenever <m>P</m> is transitive and connected and not null
+            (<xref ref="star-214-33" text="custom"><m>{\ast}214{\cdot}33</m></xref>), and <m>\mathrm{sgm}\descf P</m> (the series of segments having no maximum) is a
+            Dedekindian series whenever it exists and <m>P</m> is connected (<xref ref="star-214-34" text="custom"><m>{\ast}214{\cdot}34</m></xref>). These
+            propositions are important, and are the source of much of the utility of
+            sections and segments.
+        </p>
+        <p>
+            For many purposes, especially in ordinal arithmetic, it is necessary to
+            consider sections not as classes, but as series. That is to say, if <m>\alpha</m> is a
+            member of <m>\mathrm{sect}\descf P</m>, we want to deal with <m>P \fieldlim \alpha</m> rather than with <m>\alpha</m>. The
+            series of all such terms as <m>P \fieldlim \alpha</m> might be supposed to be <m>P \fieldlim \rsemi \segser\descf P_{\ast}</m>. But
+            here a limitation is necessary owing to the fact that, if <m>B\descf P</m> exists, <m>\Lambda</m> and
+            <m>\iota\descf B\descf P</m> are both sections, and <m>P \fieldlim \Lambda</m> and <m>P \fieldlim \iota\descf B\descf P</m> are both <m>\dot{\Lambda}</m>, so that
+            <m>P \fieldlim \rsemi \segser\descf P_{\ast}</m> will be a relation which <m>\dot{\Lambda}</m> will have to itself. In order to avoid
+            this, we first exclude <m>\Lambda</m> from the sections to be considered, and thus put
+            <md>
+                <mrow>P_{\segser} = P \fieldlim \rsemi (\segser\descf P_{\ast}) \fieldlim (-\iota\descf\Lambda) \qquad \mathrm{Df}.</mrow>
+            </md>
+            Then <m>P_{\segser}</m> is the series of sections considered as series. Provided <m>P_{\mathrm{po}}</m> is a
+            series, the relation <m>P_{\segser}</m> holds between any two members <m>Q</m> and <m>R</m> of its field
+            when, and only when, <m>Q \mathrel{\dot{\subset}} R \mathrel{.} Q \neq R</m>. The subject of <m>P_{\segser}</m> is considered in
+            <xref ref="star-213" text="custom"><m>{\ast}213</m></xref>; the utility of the propositions of this number will not appear until we
+            come to ordinal arithmetic.
+        </p>
+        <p>
+            The subject of Dedekindian relations is next considered (<xref ref="star-214" text="custom"><m>{\ast}214</m></xref>). We
+            define a Dedekindian relation as one such that every class has either a
+            maximum or a sequent. A Dedekindian series must have a first and a last
+            term, since the first term must be the sequent of <m>\Lambda</m>, and the last must be
+            the maximum of the field. A Dedekindian series may be discrete, or compact
+            (<em>i.e.</em> such that there is a term between any two, <em>i.e.</em> such that <m>P^2 = P</m>), or
+            partly one and partly the other. A finite series must be Dedekindian: a
+            well-ordered series is Dedekindian if it has a last term. But the chief
+            importance of the Dedekindian property is in connection with compact
+            series. A compact Dedekindian series is said to possess <q>Dedekindian
+            continuity</q>; such series have many important properties. They are a
+            wider class than series possessing Cantorian continuity; these latter will
+            be considered in Section F of this Part<!-- XREF: Volume III, Part V, Section F, not in this book -->.
+        </p>
+    </paragraphs>
 </chapter>

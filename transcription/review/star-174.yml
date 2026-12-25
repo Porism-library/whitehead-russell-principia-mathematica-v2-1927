@@ -1,0 +1,17 @@
+entry: star-174
+decisions:
+  - pdf_page: 471
+    where: "*174·12, Dem., line headed [*172·12]"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At the largest zoom the separator in (∃Q, R) is a faint mark that looks like a stop, perhaps a broken comma. It does not change the sense, and the lines above and below print a comma. Kept the comma and added an XML comment saying what the page shows."
+  - pdf_page: 472
+    where: "every \\sim in the entry (*174·161, Dem., (3) and (6); also the {\\sim}(QPQ) lines)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the usual Principia negation tilde ∼ (here ∼ε, 'is not a member of'). \\sim is the right reading. The conventions have no entry for it because it is not a sign that could be mistaken for another, so no new rule is needed."
+summary: "Two findings. The faint separator in the *174·12 proof is kept as a comma, with a comment saying what the page shows. The \\sim flagged by the checks is the ordinary negation tilde and is correct."

@@ -1,0 +1,26 @@
+entry: star-173
+decisions:
+  - pdf_page: 466
+    pdf_pages: [466, 467, 468]
+    where: "∃̇ ! in *173·14 (summary and p. 431), *173·13, *173·161, *173·17, *173·21 (twice), *173·26 (twice)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\exists", "\\dot{\\exists}"]
+    note: "Every ∃ ! applied to a relation on PDF 466-468 has a dot over it on the page; the undotted ∃ of (∃M, N), (∃x, y) is left plain. All nine set as \\dot{\\exists} (the conventions' general rule that dotted signs differ from undotted ones); a header comment records the notation."
+  - pdf_page: 468
+    where: "*173·26 Dem., last line, citation [*173·16 . *166·23]"
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: settled
+    note: "The page prints '*173 16' with the raised point missing (broken type); the number is kept in its standard form with a comment saying what the page shows, as the rule on printed numbers settles."
+  - pdf_page: 468
+    where: "*173·25, Z ∼ε C‘P"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary tilde of negation before ε ('Z ∼ ε C‘P', not a member); \\sim\\in is the right reading and the only \\sim in the entry."
+summary: "The one real error was the dotted existential sign ∃̇ ! (existence of a relation), written plain in nine places on PDF 466-468; now \\dot{\\exists}. The repaired citation point and the negation tilde were already right."

@@ -1,0 +1,34 @@
+entry: star-230
+decisions:
+  - pdf_page: 728
+    where: "Summary, third paragraph: R ↾ Q*'z twice in the text and once in the definition of R Q-bar-cng λ"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\upharpoonright", "\\fieldlim"]
+    note: "Zoomed, the sign after R has a barb at the top and a hook at the foot (field-limiting sign), unlike the plain ↾ of *230·13 on PDF 729; all three set as \\fieldlim. The header comment now names \\fieldlim too."
+  - pdf_page: 730
+    where: "*230·16 and its Dem. lines (1), (2), (4), (5)"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\upharpoonright", "\\fieldlim"]
+    note: "Every Q* limited to Ɑ'R is printed with the field-limiting sign (hook at the foot); replaced throughout."
+  - pdf_page: 730
+    where: "*230·161, both sides of the hypothesis"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: glyph
+    glyphs: ["\\upharpoonright", "\\fieldlim"]
+    note: "Q* and S* are both limited by the field-limiting sign on the page; replaced."
+  - pdf_page: 730
+    where: "every \\sim (*230·152 on PDF 730, *230·421 on PDF 732)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the ordinary negation tilde ∼ before a bracketed proposition, as in '.∼(RQ_cn α)'; \\sim is the right reading, and it is no new sign."
+summary: "The reviewer was right that the field-limiting sign (\\fieldlim) in the summary, *230·16 and *230·161 had been set as the plain ↾; fixed everywhere it occurs, while the true ↾ of *230·13, ·131 and ·253 stays. The checker's \\sim finding is rejected: the page prints the ordinary negation sign."

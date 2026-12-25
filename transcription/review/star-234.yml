@@ -1,0 +1,17 @@
+entry: star-234
+decisions:
+  - pdf_page: 761
+    where: "every \\sim in the entry"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "~ is Principia's negation sign, printed as a plain tilde (e.g. '~∈ 1', '~E !' in *234·321 on PDF 774); \\sim, braced as {\\sim} and set with \\mathrel for ~∈, is the faithful form. It is no new or ambiguous glyph, so no new book-wide rule is needed."
+  - pdf_page: 774
+    where: "*234·33, closing citation \"[*234·25\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "The page prints '[*234·25' with no closing bracket; the supplied ']' was removed and the comment now says the misprint is kept as printed."
+summary: "One fix: the closing bracket the transcription supplied in *234·33 is taken out, so the line follows the page, with a comment noting the misprint. The worker's flag on \\sim is rejected: it is the ordinary negation tilde."

@@ -2,7 +2,710 @@
 <!-- Original: *180. The sum of two relation-numbers -->
 <chapter xml:id="star-180" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The sum of two relation-numbers</title>
+    <!-- page 462 (PDF 498) -->
+    <!-- The heading is printed "*180. THE SUM OF TWO RELATION-NUMBERS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-180-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Signs: P + Q (the sum of two relations defined here) is a plain +; the sum of two -->
+    <!-- relation-numbers, mu + nu with a dot over the +, is \dotplus; the sum of two relations of -->
+    <!-- *160 (+ with an upward arrow through it) is \relsum.  The raised semicolon of ";iota;" and -->
+    <!-- "T;P" is \rsemi, as in the entries before; the arrow of *55 is \downarrow; s-m-o-r with a -->
+    <!-- bar over it is \overline{\mathrm{smor}}; the reversed D (converse domain) is \convdom; the -->
+    <!-- C with a dot inside (relation inclusion) is \dot{\subset}; the field-limiting sign of *36 -->
+    <!-- (upright stroke with a barb at top and foot) is \fieldlim. -->
+
+    <paragraphs xml:id="star-180-summary">
+        <title>Summary of <m>{\ast}180</m></title>
+        <p>
+            In order to define the sum of two relation-numbers, we proceed (as in
+            <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>) to construct a relation whose relation-number shall be the required sum.
+            For this purpose, we put
+            <md>
+                P + Q = \{{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P\} \relsum \{(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q\} \qquad \mathrm{Df.}
+            </md>
+            This definition has the following merits: (1) whatever may be the types of <m>P</m>
+            and <m>Q</m>, <m>{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P</m> is of the same type as
+            <m>(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q</m>; (2) however the
+            fields of <m>P</m> and <m>Q</m> may overlap, and even if <m>P = Q</m>, the fields of
+            <m>{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P</m>
+            and <m>(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q</m> are mutually exclusive; (3) these two relations are
+            respectively similar to <m>P</m> and <m>Q</m>. Hence it is evident that, without placing
+            any restriction upon <m>P</m> and <m>Q</m>, we may take the relation-number of <m>P + Q</m> as
+            defining the sum of the relation-numbers of <m>P</m> and <m>Q</m>. Hence we put
+            <md>
+                \mu \dotplus \nu = \hat{R}\,\{(\exists P, Q) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} R \mathrel{\mathrm{smor}} (P + Q)\} \qquad \mathrm{Df.}
+            </md>
+            From this definition it follows that <m>\mu \dotplus \nu</m> is null unless <m>\mu</m> and <m>\nu</m> are
+            homogeneous relation-numbers, but that if they are the homogeneous relation-numbers
+            of <m>P</m> and <m>Q</m>, then <m>\mu \dotplus \nu</m> is the relation-number of <m>P + Q</m>.
+        </p>
+        <p>
+            In order to be able to deal with typically ambiguous relation-numbers,
+            we put, as in <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>,
+            <md>
+                <mrow>
+                    \mathrm{Nr}\descf P \dotplus \nu = \mathrm{N}_0\mathrm{r}\descf P \dotplus \nu \quad \mathrm{Df,}
+                </mrow>
+                <mrow>
+                    \mu \dotplus \mathrm{Nr}\descf Q = \mu \dotplus \mathrm{N}_0\mathrm{r}\descf Q \quad \mathrm{Df.}
+                </mrow>
+            </md>
+        </p>
+        <p>
+            The principal propositions of the present number are
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}111}.\quad \vdash \mathrel{.} C\descf(P + Q) = C\descf P + C\descf Q
+            </md>
+        </p>
+        <p>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{180{\cdot}3}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{N}_0\mathrm{r}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{Nr}\descf P \dotplus \mathrm{N}_0\mathrm{r}\descf Q
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{N}_0\mathrm{r}\descf P \dotplus \mathrm{N}_0\mathrm{r}\descf Q = \mathrm{Nr}\descf(P + Q)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}} R \mathrel{.} Q \mathrel{\mathrm{smor}} S \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{Nr}\descf R \dotplus \mathrm{Nr}\descf S
+            </md>
+        </p>
+        <p>
+            This proposition is essential, since otherwise <m>\mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q</m> would not
+            be a function of <m>\mathrm{Nr}\descf P</m> and <m>\mathrm{Nr}\descf Q</m>, but would depend upon the particular
+            <m>P</m> and <m>Q</m>.
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}32}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{Nr}\descf(P \relsum Q)
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}4}.\quad \vdash : \exists !\, \mu \dotplus \nu \mathrel{.} \supset \mathrel{.} \mu, \nu \in \mathrm{NR} - \iota\descf\Lambda \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{R}
+            </md>
+            <!-- A speck is printed after "N0R" at the end of the line; not transcribed. -->
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}42}.\quad \vdash \mathrel{.} \mu \dotplus \nu \in \mathrm{NR}
+            </md>
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}56}.\quad \vdash \mathrel{.} (\mu \dotplus \nu) \dotplus \varpi = \mu \dotplus (\nu \dotplus \varpi)
+            </md>
+        </p>
+        <p>
+            which is the associative law.
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}61}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P \dotplus 0_r = \mathrm{Nr}\descf P = 0_r \dotplus \mathrm{Nr}\descf P
+            </md>
+        </p>
+        <!-- page 463 (PDF 499) -->
+        <p>
+            <md>
+                {\ast}\mathbf{180{\cdot}71}.\quad \vdash : \mu, \nu \in \mathrm{NR} \mathrel{.} \supset \mathrel{.} C\pldescf(\mu \dotplus \nu) = C\pldescf\mu +_{\mathrm{c}} C\pldescf\nu
+            </md>
+        </p>
+        <p>
+            This proposition gives the connection of ordinal and cardinal addition.
+            It should be observed that, in virtue of
+            <xref ref="star-154-9" text="custom"><m>{\ast}154{\cdot}9</m></xref>, <m>C\pldescf\mu</m> and <m>C\pldescf\nu</m> are cardinals
+            when <m>\mu</m> and <m>\nu</m> are relation-numbers.
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *180·01 -->
     <p>
-        Not yet transcribed (printed pages 462-466).
+        <md xml:id="star-180-01">
+            {\ast}\mathbf{180{\cdot}01}.\quad P + Q = \{{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P\} \relsum \{(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *180·02 -->
+    <p>
+        <md xml:id="star-180-02">
+            {\ast}\mathbf{180{\cdot}02}.\quad \mu \dotplus \nu = \hat{R}\,\{(\exists P, Q) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} R \mathrel{\mathrm{smor}} (P + Q)\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *180·03 -->
+    <p>
+        <md xml:id="star-180-03">
+            {\ast}\mathbf{180{\cdot}03}.\quad \mathrm{Nr}\descf P \dotplus \nu = \mathrm{N}_0\mathrm{r}\descf P \dotplus \nu \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *180·031 -->
+    <p>
+        <md xml:id="star-180-031">
+            {\ast}\mathbf{180{\cdot}031}.\quad \mu \dotplus \mathrm{Nr}\descf Q = \mu \dotplus \mathrm{N}_0\mathrm{r}\descf Q \quad \mathrm{Df}
+        </md>
+    </p>
+    <p>
+        On the purpose of the definitions
+        <xref ref="star-180-03" text="custom"><m>{\ast}180{\cdot}03{\cdot}031</m></xref>, see the remarks on the
+        corresponding definitions in <xref ref="star-110" text="custom"><m>{\ast}110</m></xref> and
+        <xref ref="prefatory-statement-conv-iit" text="custom">II T</xref> of the
+        <xref ref="prefatory-statement" text="custom">Prefatory Statement</xref>.
+    </p>
+    <!-- Original: *180·1 -->
+    <p>
+        <md xml:id="star-180-1">
+            {\ast}\mathbf{180{\cdot}1}.\quad \vdash \mathrel{.} P + Q = \{{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P\} \relsum \{(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q\} \qquad [({\ast}180{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *180·101 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-101">
+                &amp; {\ast}\mathbf{180{\cdot}101}.\quad \vdash \mathrel{.} C\descf{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P = {\downarrow}\,(\Lambda \cap C\descf Q)\pldescf\iota\pldescf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad C\descf(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q = (\Lambda \cap C\descf P) {\downarrow} \pldescf\iota\pldescf C\descf Q
+                \qquad [{\ast}150{\cdot}22]
+            </mrow>
+        </md>
+        <!-- XREF: *150·22 (star-150, *150·22) -->
+    </p>
+    <!-- Original: *180·11 -->
+    <p>
+        <md xml:id="star-180-11">
+            {\ast}\mathbf{180{\cdot}11}.\quad \vdash \mathrel{.} C\descf{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P \cap C\descf(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q = \Lambda
+            \quad [{\ast}180\,101 \mathrel{.} {\ast}110{\cdot}11]
+        </md>
+        <!-- Misprint kept as printed: the point of "*180·101" is missing on the page ("*180 101"). -->
+        <!-- XREF: *110·11 (star-110, *110·11) -->
+    </p>
+    <!-- Original: *180·111 -->
+    <p>
+        <md xml:id="star-180-111">
+            {\ast}\mathbf{180{\cdot}111}.\quad \vdash \mathrel{.} C\descf(P + Q) = C\descf P + C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}101 \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} C\descf(P + Q) = {\downarrow}\,(\Lambda \cap C\descf Q)\pldescf\iota\pldescf C\descf P \cup (\Lambda \cap C\descf P) {\downarrow} \pldescf\iota\pldescf C\descf Q
+            </mrow>
+            <mrow>
+                [({\ast}110{\cdot}01)] &amp; \qquad = C\descf P + C\descf Q \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *160·14 (star-160, *160·14); *110·01 (star-110, *110·01) -->
+    </p>
+    <!-- Original: *180·12 -->
+    <p>
+        <md xml:id="star-180-12">
+            {\ast}\mathbf{180{\cdot}12}.\quad \vdash \mathrel{.} {\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P \mathrel{\mathrm{smor}} P \mathrel{.} (\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q \mathrel{\mathrm{smor}} Q
+            \quad [{\ast}151{\cdot}61{\cdot}64{\cdot}65]
+        </md>
+        <!-- XREF: *151·61·64·65 (star-151, *151·61, *151·64, *151·65) -->
+    </p>
+    <!-- Original: *180·13 -->
+    <p>
+        <md xml:id="star-180-13">
+            {\ast}\mathbf{180{\cdot}13}.\quad \vdash : R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} \supset \mathrel{.} R \relsum S \mathrel{\mathrm{smor}} P + Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} R \mathrel{\mathrm{smor}} {\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P \mathrel{.} S \mathrel{\mathrm{smor}} (\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}180{\cdot}11 \mathrel{.} {\ast}160{\cdot}48 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} R \relsum S \mathrel{\mathrm{smor}} \{{\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P \relsum (\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q\} \mathrel{.}
+            </mrow>
+            <mrow>
+                [({\ast}180{\cdot}01)] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} R \relsum S \mathrel{\mathrm{smor}} (P + Q) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *160·48 (star-160, *160·48) -->
+    </p>
+    <!-- Original: *180·14 -->
+    <p>
+        <md xml:id="star-180-14">
+            {\ast}\mathbf{180{\cdot}14}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} P \relsum Q \mathrel{\mathrm{smor}} P + Q
+            \quad [{\ast}180{\cdot}13 \mathrel{.} {\ast}151{\cdot}13]
+        </md>
+        <!-- XREF: *151·13 (star-151, *151·13) -->
+    </p>
+    <!-- Original: *180·15 -->
+    <p>
+        <md xml:id="star-180-15">
+            {\ast}\mathbf{180{\cdot}15}.\quad \vdash : R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} R + S \mathrel{\mathrm{smor}} P + Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} {\downarrow}\,(\Lambda \cap C\descf S) \rsemi \iota \rsemi R \mathrel{\mathrm{smor}} P \mathrel{.} (\Lambda \cap C\descf R) {\downarrow} \rsemi \iota \rsemi S \mathrel{\mathrm{smor}} Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}180{\cdot}13] &amp; \qquad\qquad\qquad \supset \mathrel{.} \{{\downarrow}\,(\Lambda \cap C\descf S) \rsemi \iota \rsemi R \relsum (\Lambda \cap C\descf R) {\downarrow} \rsemi \iota \rsemi S\} \mathrel{\mathrm{smor}} P + Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [({\ast}180{\cdot}01)] &amp; \qquad\qquad\qquad \supset \mathrel{.} R + S \mathrel{\mathrm{smor}} P + Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *180·151 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-151">
+                &amp; {\ast}\mathbf{180{\cdot}151}.\quad \vdash :\mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset : Z \mathrel{\mathrm{smor}} (P \relsum Q) \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists R, S) \mathrel{.} R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} Z = R \relsum S
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}48 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : (\exists R, S) \mathrel{.} R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad Z = R \relsum S \mathrel{.} \supset \mathrel{.} Z \mathrel{\mathrm{smor}} (P \relsum Q) \tag{1}
+            </mrow>
+        </md>
+        <!-- XREF: *160·48 (star-160, *160·48) -->
+    </p>
+    <!-- page 464 (PDF 500) -->
+    <p>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}44 \mathrel{.} \qquad\qquad\quad \supset \vdash : T \in Z \mathbin{\overline{\mathrm{smor}}} (P \relsum Q) \mathrel{.} \supset \mathrel{.} Z = T \rsemi P \relsum T \rsemi Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} {\ast}151{\cdot}11 \mathrel{.} \supset \vdash : T \in Z \mathbin{\overline{\mathrm{smor}}} (P \relsum Q) \mathrel{.} \supset \mathrel{.} C\descf P \subset \convdom\descf T \mathrel{.} C\descf Q \subset \convdom\descf T \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}151{\cdot}21 \mathrel{.} \qquad\quad \supset \vdash : T \in Z \mathbin{\overline{\mathrm{smor}}} (P \relsum Q) \mathrel{.} \supset \mathrel{.} T \rsemi P \mathrel{\mathrm{smor}} P \mathrel{.} T \rsemi Q \mathrel{\mathrm{smor}} Q \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}72{\cdot}411 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad T \in Z \mathbin{\overline{\mathrm{smor}}} (P \relsum Q) \mathrel{.} \supset \mathrel{.} C\descf T \rsemi P \cap C\descf T \rsemi Q = \Lambda \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : T \in Z \mathbin{\overline{\mathrm{smor}}} (P \relsum Q) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad T \rsemi P \mathrel{\mathrm{smor}} P \mathrel{.} T \rsemi Q \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf T \rsemi P \cap C\descf T \rsemi Q = \Lambda \mathrel{.} Z = T \rsemi P \relsum T \rsemi Q :
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}12] &amp; \supset : Z \mathrel{\mathrm{smor}} (P \relsum Q) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists R, S) \mathrel{.} R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} Z = R \relsum S \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (6) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The continuation of the proof of *180·151 from the foot of PDF 499. -->
+        <!-- XREF: *160·44, *160·14 (star-160, *160·44, *160·14); *151·11, *151·21, *151·12 (star-151, *151·11, *151·21, *151·12); *150·22 (star-150, *150·22); *72·411 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *180·152 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-152">
+                &amp; {\ast}\mathbf{180{\cdot}152}.\quad \vdash : Z \mathrel{\mathrm{smor}} (P + Q) \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists R, S) \mathrel{.} R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} Z = R \relsum S
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}180\,151{\cdot}11{\cdot}12]
+            </mrow>
+        </md>
+        <!-- Misprint kept as printed: the reference is "*180 151·11·12", without the first point -->
+        <!-- (meaning *180·151·11·12); a speck over the "1" of "12" is not transcribed. -->
+    </p>
+    <!-- Original: *180·16 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-16">
+                &amp; {\ast}\mathbf{180{\cdot}16}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf(P + Q) =
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad \hat{Z}\,\{(\exists R, S) \mathrel{.} R \in \mathrm{Nr}\descf P \mathrel{.} S \in \mathrm{Nr}\descf Q \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} Z = R \relsum S\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}180{\cdot}152 \mathrel{.} {\ast}152{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: *152·11 (star-152, *152·11) -->
+    </p>
+    <!-- Original: *180·2 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-2">
+                &amp; {\ast}\mathbf{180{\cdot}2}.\quad \vdash : Z \in \mu \dotplus \nu \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.} \mu = \mathrm{N}_0\mathrm{r}\descf P \mathrel{.} \nu = \mathrm{N}_0\mathrm{r}\descf Q \mathrel{.} Z \mathrel{\mathrm{smor}} (P + Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [({\ast}180{\cdot}02)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *180·201 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-201">
+                &amp; {\ast}\mathbf{180{\cdot}201}.\quad \vdash :\mathrel{.} Z \in \mu \dotplus \nu \mathrel{.} \equiv : \mu, \nu \in \mathrm{N}_0\mathrm{R} : (\exists P, Q) \mathrel{.} P \in \mu \mathrel{.} Q \in \nu \mathrel{.} Z \mathrel{\mathrm{smor}} (P + Q)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}155{\cdot}27 \mathrel{.} {\ast}180{\cdot}2]
+            </mrow>
+        </md>
+        <!-- XREF: *155·27 (star-155, *155·27) -->
+    </p>
+    <!-- Original: *180·202 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-202">
+                &amp; {\ast}\mathbf{180{\cdot}202}.\quad \vdash :\mathrel{.} Z \in \mu \dotplus \nu \mathrel{.} \equiv :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \exists !\, \mu \mathrel{.} \exists !\, \nu : (\exists P, Q) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.} \nu = \mathrm{Nr}\descf Q \mathrel{.} Z \mathrel{\mathrm{smor}} (P + Q)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}155{\cdot}34{\cdot}22 \mathrel{.} {\ast}180{\cdot}201 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :\mathrel{.} Z \in \mu \dotplus \nu \mathrel{.} \equiv : \exists !\, \mu \mathrel{.} \exists !\, \nu \mathrel{.} \mu, \nu \in \mathrm{NR} : (\exists P, Q) \mathrel{.} P \in \mu \mathrel{.} Q \in \nu \mathrel{.} Z \mathrel{\mathrm{smor}} (P + Q) :
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}44] &amp; \equiv : \exists !\, \mu \mathrel{.} \exists !\, \nu \mathrel{.} \mu, \nu \in \mathrm{NR} : (\exists P, Q) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.} \nu = \mathrm{Nr}\descf Q \mathrel{.} Z \mathrel{\mathrm{smor}} (P + Q) :
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}41] &amp; \equiv : \exists !\, \mu \mathrel{.} \exists !\, \nu : (\exists P, Q) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.} \nu = \mathrm{Nr}\descf Q \mathrel{.} Z \mathrel{\mathrm{smor}} (P + Q) :\mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *155·34·22 (star-155, *155·34, *155·22); *152·44, *152·41 (star-152, *152·44, *152·41) -->
+    </p>
+    <p>
+        In the following propositions proofs are omitted, since they are exactly
+        analogous to proofs of propositions in <xref ref="star-110" text="custom"><m>{\ast}110</m></xref> whose numbers have the same
+        decimal part.
+    </p>
+    <!-- Original: *180·21 -->
+    <p>
+        <md xml:id="star-180-21">
+            {\ast}\mathbf{180{\cdot}21}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{NR} \mathrel{.} \supset : Z \in \mu \dotplus \nu \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.} P \in \mu \mathrel{.} Q \in \nu \mathrel{.} Z \mathrel{\mathrm{smor}} (P + Q)
+        </md>
+    </p>
+    <!-- Original: *180·211 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-211">
+                &amp; {\ast}\mathbf{180{\cdot}211}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{NR} \mathrel{.} \supset : Z \in \mu \dotplus \nu \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists R, S) \mathrel{.} R \in \mathrm{smor}\pldescf\mu \mathrel{.} S \in \mathrm{smor}\pldescf\nu \mathrel{.} C\descf R \cap C\descf S = \Lambda \mathrel{.} Z = R \relsum S
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *180·212 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-212">
+                &amp; {\ast}\mathbf{180{\cdot}212}.\quad \vdash :\mathrel{.} \mu, \nu \in \mathrm{NR} \mathrel{.} \supset : Z \in \mu \dotplus \nu \mathrel{.} \equiv \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists R) \mathrel{.} R \in \mathrm{smor}\pldescf\mu \mathrel{.} R \mathrel{\dot{\subset}} Z \mathrel{.} Z \fieldlim (-C\descf R) \in \mathrm{smor}\pldescf\nu
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *180·22 -->
+    <p>
+        <md xml:id="star-180-22">
+            {\ast}\mathbf{180{\cdot}22}.\quad \vdash \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P \dotplus \mathrm{N}_0\mathrm{r}\descf Q = \mathrm{Nr}\descf(P + Q)
+        </md>
+    </p>
+    <!-- page 465 (PDF 501) -->
+    <!-- Original: *180·24 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-24">
+                &amp; {\ast}\mathbf{180{\cdot}24}.\quad \vdash : R \mathrel{\mathrm{smor}} P \mathrel{.} S \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} \mathrm{N}_0\mathrm{r}\descf R \dotplus \mathrm{N}_0\mathrm{r}\descf S = \mathrm{N}_0\mathrm{r}\descf P \dotplus \mathrm{N}_0\mathrm{r}\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}180{\cdot}15{\cdot}22]
+            </mrow>
+        </md>
+        <!-- A speck is printed over the "r" of the third "N0r"; not transcribed. -->
+    </p>
+    <!-- Original: *180·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-180-3">
+                &amp; {\ast}\mathbf{180{\cdot}3}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{N}_0\mathrm{r}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{Nr}\descf P \dotplus \mathrm{N}_0\mathrm{r}\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\quad = \mathrm{N}_0\mathrm{r}\descf P \dotplus \mathrm{N}_0\mathrm{r}\descf Q = \mathrm{Nr}\descf(P + Q)
+                \quad [{\ast}180{\cdot}22 \mathrel{.} ({\ast}180{\cdot}03{\cdot}031)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *180·31 -->
+    <p>
+        <md xml:id="star-180-31">
+            {\ast}\mathbf{180{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}} R \mathrel{.} Q \mathrel{\mathrm{smor}} S \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{Nr}\descf R \dotplus \mathrm{Nr}\descf S
+        </md>
+    </p>
+    <!-- Original: *180·32 -->
+    <p>
+        <md xml:id="star-180-32">
+            {\ast}\mathbf{180{\cdot}32}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q = \mathrm{Nr}\descf(P \relsum Q)
+            \quad [{\ast}180{\cdot}14{\cdot}3]
+        </md>
+    </p>
+    <!-- Original: *180·4 -->
+    <p>
+        <md xml:id="star-180-4">
+            {\ast}\mathbf{180{\cdot}4}.\quad \vdash : \exists !\, \mu \dotplus \nu \mathrel{.} \supset \mathrel{.} \mu, \nu \in \mathrm{NR} - \iota\descf\Lambda \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{R}
+        </md>
+    </p>
+    <!-- Original: *180·42 -->
+    <p>
+        <md xml:id="star-180-42">
+            {\ast}\mathbf{180{\cdot}42}.\quad \vdash \mathrel{.} \mu \dotplus \nu \in \mathrm{NR}
+        </md>
+    </p>
+    <!-- Original: *180·43 -->
+    <p>
+        <md xml:id="star-180-43">
+            {\ast}\mathbf{180{\cdot}43}.\quad \vdash : \mu \dotplus \nu = \mathrm{N}_0\mathrm{r}\descf Z \mathrel{.} \equiv \mathrel{.} Z \in \mu \dotplus \nu
+        </md>
+    </p>
+    <!-- Original: *180·53 -->
+    <p>
+        <md xml:id="star-180-53">
+            {\ast}\mathbf{180{\cdot}53}.\quad \vdash \mathrel{.} (P + Q) + R \mathrel{\mathrm{smor}} P + (Q + R)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}160{\cdot}44 \mathrel{.} ({\ast}180{\cdot}01) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : P' = {\downarrow}\,(\Lambda \cap C\descf R) \rsemi \iota \rsemi {\downarrow}\,(\Lambda \cap C\descf Q) \rsemi \iota \rsemi P \mathrel{.}
+                Q' = {\downarrow}\,(\Lambda \cap C\descf R) \rsemi \iota \rsemi (\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad R' = \{\Lambda \cap C\descf(P + Q)\} {\downarrow} \rsemi \iota \rsemi R \mathrel{.} \supset \mathrel{.} P' \relsum Q' = {\downarrow}\,(\Lambda \cap C\descf R) \rsemi \iota \rsemi (P + Q) \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [({\ast}180{\cdot}01)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (P' \relsum Q') \relsum R' = (P + Q) + R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}160{\cdot}31] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} P' \relsum (Q' \relsum R') = (P + Q) + R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}180{\cdot}11 \frac{P + Q, R}{P, \ Q} \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad C\descf P' \cap C\descf R' = \Lambda \mathrel{.} C\descf Q' \cap C\descf R' = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}11 \mathrel{.} {\ast}72{\cdot}411 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} C\descf P' \cap C\descf Q' = \Lambda \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} {\ast}160{\cdot}14 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} C\descf P' \cap C\descf(Q' \relsum R') = \Lambda \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}180{\cdot}12 \mathrel{.} \qquad\qquad \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} P' \mathrel{\mathrm{smor}} P \mathrel{.} Q' \mathrel{\mathrm{smor}} Q \mathrel{.} R' \mathrel{\mathrm{smor}} R \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (6) \mathrel{.} {\ast}180{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(1) \mathrel{.} \supset \mathrel{.} Q' \relsum R' \mathrel{\mathrm{smor}} Q + R \mathrel{.}
+            </mrow>
+            <mrow>
+                [(5) \mathrel{.} (6) \mathrel{.} {\ast}180{\cdot}13] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} P' \relsum (Q' \relsum R') \mathrel{\mathrm{smor}} P + (Q + R) \mathrel{.}
+            </mrow>
+            <mrow>
+                [(2)] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (P + Q) + R \mathrel{\mathrm{smor}} P + (Q + R) \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (7) \mathrel{.} {\ast}13{\cdot}19 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *160·44, *160·31, *160·14 (star-160, *160·44, *160·31, *160·14); *150·22 (star-150, *150·22); *72·411, *13·19 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *180·531 -->
+    <p>
+        <md xml:id="star-180-531">
+            {\ast}\mathbf{180{\cdot}531}.\quad P + Q + R = (P + Q) + R \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *180·54 -->
+    <p>
+        <md xml:id="star-180-54">
+            {\ast}\mathbf{180{\cdot}54}.\quad \vdash \mathrel{.} (\mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q) \dotplus \mathrm{Nr}\descf R = \mathrm{Nr}\descf(P + Q + R)
+        </md>
+    </p>
+    <!-- Original: *180·541 -->
+    <p>
+        <md xml:id="star-180-541">
+            {\ast}\mathbf{180{\cdot}541}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P \dotplus (\mathrm{Nr}\descf Q \dotplus \mathrm{Nr}\descf R) = \mathrm{Nr}\descf(P + Q + R)
+        </md>
+    </p>
+    <!-- Original: *180·55 -->
+    <p>
+        <md xml:id="star-180-55">
+            {\ast}\mathbf{180{\cdot}55}.\quad \vdash \mathrel{.} (\mathrm{Nr}\descf P \dotplus \mathrm{Nr}\descf Q) \dotplus \mathrm{Nr}\descf R = \mathrm{Nr}\descf P \dotplus (\mathrm{Nr}\descf Q \dotplus \mathrm{Nr}\descf R)
+        </md>
+    </p>
+    <!-- Original: *180·551 -->
+    <p>
+        <md xml:id="star-180-551">
+            {\ast}\mathbf{180{\cdot}551}.\quad \vdash \mathrel{.} (\mathrm{N}_0\mathrm{r}\descf P \dotplus \mathrm{N}_0\mathrm{r}\descf Q) \dotplus \mathrm{N}_0\mathrm{r}\descf R = \mathrm{N}_0\mathrm{r}\descf P \dotplus (\mathrm{N}_0\mathrm{r}\descf Q \dotplus \mathrm{N}_0\mathrm{r}\descf R)
+        </md>
+    </p>
+    <!-- Original: *180·56 -->
+    <p>
+        <md xml:id="star-180-56">
+            {\ast}\mathbf{180{\cdot}56}.\quad \vdash \mathrel{.} (\mu \dotplus \nu) \dotplus \varpi = \mu \dotplus (\nu \dotplus \varpi)
+        </md>
+    </p>
+    <!-- Original: *180·561 -->
+    <p>
+        <md xml:id="star-180-561">
+            {\ast}\mathbf{180{\cdot}561}.\quad \mu \dotplus \nu \dotplus \varpi = (\mu \dotplus \nu) \dotplus \varpi \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *180·57 -->
+    <p>
+        <md xml:id="star-180-57">
+            {\ast}\mathbf{180{\cdot}57}.\quad \vdash \mathrel{.} (\mu \dotplus \nu) \dotplus (\varpi \dotplus \rho) = \mu \dotplus \nu \dotplus \varpi \dotplus \rho
+        </md>
+    </p>
+    <!-- Original: *180·6 -->
+    <p>
+        <md xml:id="star-180-6">
+            {\ast}\mathbf{180{\cdot}6}.\quad \vdash : \mu \in \mathrm{NR} \mathrel{.} \supset \mathrel{.} \mu \dotplus 0_r = \mathrm{smor}\pldescf\mu = 0_r \dotplus \mu
+        </md>
+    </p>
+    <p>
+        Observe that <m>\mu \dotplus 0_r = 0_r \dotplus \mu</m> is an equation depending upon the peculiar
+        properties of <m>0_r</m>. We do not in general have <m>\mu \dotplus \nu = \nu \dotplus \mu</m> unless <m>\mu</m> and <m>\nu</m> are
+        <em>finite</em> ordinals.
+        <!-- A speck is printed over "the" of "upon the peculiar"; not transcribed. -->
+    </p>
+    <!-- page 466 (PDF 502) -->
+    <!-- Original: *180·61 -->
+    <p>
+        <md xml:id="star-180-61">
+            {\ast}\mathbf{180{\cdot}61}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf P \dotplus 0_r = \mathrm{Nr}\descf P = 0_r \dotplus \mathrm{Nr}\descf P
+        </md>
+    </p>
+    <!-- Original: *180·62 -->
+    <p>
+        <md xml:id="star-180-62">
+            {\ast}\mathbf{180{\cdot}62}.\quad \vdash : \mu \dotplus \nu = 0_r \mathrel{.} \equiv \mathrel{.} \mu = 0_r \mathrel{.} \nu = 0_r
+        </md>
+    </p>
+    <!-- Original: *180·64 -->
+    <p>
+        <md xml:id="star-180-64">
+            {\ast}\mathbf{180{\cdot}64}.\quad \vdash \mathrel{.} 0_r \dotplus 0_r = 0_r
+        </md>
+    </p>
+    <!-- Original: *180·642 -->
+    <p>
+        <md xml:id="star-180-642">
+            {\ast}\mathbf{180{\cdot}642}.\quad \vdash \mathrel{.} 2_r \dotplus 0_r = 0_r \dotplus 2_r = 2_r
+        </md>
+    </p>
+    <p>
+        Note that <m>\dot{1} \dotplus 0_r</m>, which will be defined in
+        <xref ref="star-181" text="custom"><m>{\ast}181</m></xref>, is <m>0_r</m>, not <m>\dot{1}</m>.
+    </p>
+    <p>
+        The following propositions, being concerned with the relations of relation-numbers
+        and cardinal numbers, have no analogues in <xref ref="star-110" text="custom"><m>{\ast}110</m></xref>.
+    </p>
+    <!-- Original: *180·7 -->
+    <p>
+        <md xml:id="star-180-7">
+            {\ast}\mathbf{180{\cdot}7}.\quad \vdash \mathrel{.} C\pldescf\mathrm{Nr}\descf(P + Q) = C\pldescf\mathrm{Nr}\descf P +_{\mathrm{c}} C\pldescf\mathrm{Nr}\descf Q = \mathrm{Nc}\descf C\descf P +_{\mathrm{c}} \mathrm{Nc}\descf C\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}7 \mathrel{.} \supset \vdash \mathrel{.} C\pldescf\mathrm{Nr}\descf(P + Q) = \mathrm{Nc}\descf C\descf(P + Q)
+            </mrow>
+            <mrow>
+                [{\ast}180{\cdot}111] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nc}\descf(C\descf P + C\descf Q)
+            </mrow>
+            <mrow>
+                [{\ast}110{\cdot}3] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nc}\descf C\descf P +_{\mathrm{c}} \mathrm{Nc}\descf C\descf Q \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}7] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = C\pldescf\mathrm{Nr}\descf P +_{\mathrm{c}} C\pldescf\mathrm{Nr}\descf Q \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *152·7 (star-152, *152·7); *110·3 (star-110, *110·3) -->
+    </p>
+    <!-- Original: *180·71 -->
+    <p>
+        <md xml:id="star-180-71">
+            {\ast}\mathbf{180{\cdot}71}.\quad \vdash : \mu, \nu \in \mathrm{NR} \mathrel{.} \supset \mathrel{.} C\pldescf(\mu \dotplus \nu) = C\pldescf\mu +_{\mathrm{c}} C\pldescf\nu
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}152{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\exists P, Q) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.} \nu = \mathrm{Nr}\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}180{\cdot}3] &amp; \qquad\qquad \supset \mathrel{.} (\exists P, Q) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.} \nu = \mathrm{Nr}\descf Q \mathrel{.} \mu \dotplus \nu = \mathrm{Nr}\descf(P + Q) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}180{\cdot}7] &amp; \qquad\qquad \supset \mathrel{.} (\exists P, Q) \mathrel{.} \mu = \mathrm{Nr}\descf P \mathrel{.} \nu = \mathrm{Nr}\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad C\pldescf(\mu \dotplus \nu) = C\pldescf\mathrm{Nr}\descf P +_{\mathrm{c}} C\pldescf\mathrm{Nr}\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}193] &amp; \qquad\qquad \supset \mathrel{.} C\pldescf(\mu \dotplus \nu) = C\pldescf\mu +_{\mathrm{c}} C\pldescf\nu : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *152·4 (star-152, *152·4); *13·193 (Volume I, not in this book) -->
     </p>
 </chapter>

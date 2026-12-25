@@ -1,0 +1,10 @@
+entry: star-170
+decisions:
+  - pdf_page: 436
+    where: "every \\sim in the entry (e.g. *170·64)"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints Principia's negation sign as a tilde (x ∼ ε C‘P in *170·64), and \\sim is the right transcription and the one 33 entries of the book already use; conventions.md does not list it because it is the unambiguous standard sign, not a doubtful glyph. A maintainer may still add it to the glyph list, but no change is needed here."
+summary: "The Claude reviewer found no departures from the page. The one worker check (\\sim not named in the conventions) is rejected: the scan shows the tilde negation sign, which \\sim renders, as in the rest of the book. The transcription is unchanged."

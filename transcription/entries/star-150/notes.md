@@ -71,3 +71,7 @@ None.
 - "z ≠ w" in *150·72 is printed as = with a stroke and is written `\neq`, as in star-113.
 - The substitution brackets (*150·32, ·33, ·73, ·16, and the proofs of ·152, ·8, ·81, ·94) are written with `\frac`. Their columns are not aligned as the page sets them.
 - Each cross-reference to an entry of this book (*164, *165, *151, *170, *176, *111, *116) is printed words with an XREF comment naming the entry, since those entries may not be transcribed yet. One exception: "*165" alone (PDF 342) is an xref to `star-165`. References to *1–*97 are marked Volume I, and those to *208 and *263 Volume III.
+
+## Macros, settled when main was merged in
+
+The macros `\semicol` and `\dnsc` this entry first added are now the book's `\rsemi` (from *152) and `\rdown` (from *165), the same printed signs. Only `\fsigndd` and `\fsignsc` are new. The names in the notes above and in the manifest are the ones first used.

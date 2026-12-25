@@ -1,0 +1,10 @@
+entry: star-165
+decisions:
+  - pdf_page: 416
+    where: "*165·245, both \\mathrel{\\sim\\in}"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints the negation tilde ∼ before ∈ in both places (Λ̇ ∼∈ C‘P↓;Q and Λ̇ ∼∈ (C‘P)↓“C‘Q). \\sim is the ordinary form of that sign, and other entries (star-103, star-104, star-161, star-163, star-171, ...) already write ∼∈ as \\mathrel{\\sim\\in}. No new rule is needed."
+summary: "The Claude reviewer reported nothing. The one finding from the worker's checks, \\sim in *165·245, matches the page (Principia's negation sign, written the same way across the book), so I rejected it. The transcription is unchanged."
