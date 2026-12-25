@@ -9,7 +9,7 @@
     <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
     <!-- words are the bold printed number, with an xml:id star-210-NNN; PreTeXt numbers none of them. -->
     <!-- References inside the mathematics cannot be links; each display that cites propositions -->
-    <!-- of other entries of this volume is followed by an XREF comment. -->
+    <!-- of other entries (of this volume, or of Volume I) is followed by an XREF comment. -->
     <!-- Signs: the reversed D (converse domain) is \convdom; the sign with a barb at the top and -->
     <!-- at the foot in "P_lc ⥏ κ" is the field-limiting sign \fieldlim; the barred = is \neq; -->
     <!-- the arrows over min, max, prec, seq, B and Q are \overrightarrow / \overleftarrow, as -->
@@ -224,6 +224,10 @@
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
+        <!-- XREF: *24·6 (Volume I, not in this book) -->
+        <!-- XREF: *24·55 (Volume I, not in this book) -->
+        <!-- XREF: *22·42 (Volume I, not in this book) -->
+        <!-- XREF: *2·53 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·11 -->
     <p>
@@ -258,6 +262,12 @@
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
+        <!-- XREF: *50·11 (Volume I, not in this book) -->
+        <!-- XREF: *22·44 (Volume I, not in this book) -->
+        <!-- XREF: *24·6 (Volume I, not in this book) -->
+        <!-- XREF: *21·33 (Volume I, not in this book) -->
+        <!-- XREF: *24·58 (Volume I, not in this book) -->
+        <!-- XREF: *24·21 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·12 -->
     <p>
@@ -291,6 +301,10 @@
         </md>
         <!-- In line (1) a speck follows the last beta; not a mark of the formula. -->
         <!-- XREF: star-204, *204·12 -->
+        <!-- XREF: *10·1 (Volume I, not in this book) -->
+        <!-- XREF: *5·62 (Volume I, not in this book) -->
+        <!-- XREF: *21·33 (Volume I, not in this book) -->
+        <!-- XREF: *33·352 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·121 -->
     <p>
@@ -339,6 +353,13 @@
             </mrow>
         </md>
         <!-- Line (2): a raised dot stands after "p'κ"; line (1) has none, and it is read as a speck. -->
+        <!-- XREF: *21·33 (Volume I, not in this book) -->
+        <!-- XREF: *40·151 (Volume I, not in this book) -->
+        <!-- XREF: *24·55 (Volume I, not in this book) -->
+        <!-- XREF: *22·41 (Volume I, not in this book) -->
+        <!-- XREF: *40·13 (Volume I, not in this book) -->
+        <!-- XREF: *40·15 (Volume I, not in this book) -->
+        <!-- XREF: *40·12 (Volume I, not in this book) -->
     </p>
     <!-- page 597 (PDF 633) -->
     <!-- Original: *210·122 -->
@@ -372,6 +393,11 @@
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
+        <!-- XREF: *52·181 (Volume I, not in this book) -->
+        <!-- XREF: *10·1 (Volume I, not in this book) -->
+        <!-- XREF: *21·33 (Volume I, not in this book) -->
+        <!-- XREF: *33·132 (Volume I, not in this book) -->
+        <!-- XREF: *33·352 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·123 -->
     <p>
@@ -392,6 +418,8 @@
         </md>
         <!-- A dot stands in the margin before the first line, and a second, smaller dot after the -->
         <!-- full stop that ends it ("α ≠ β . ."); both read as specks. -->
+        <!-- XREF: *52·41 (Volume I, not in this book) -->
+        <!-- XREF: *21·33 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·124 -->
     <p>
@@ -435,6 +463,9 @@
         </md>
         <!-- Last line: a speck after "(2)" makes its full stop look like a colon; read as a full stop. -->
         <!-- XREF: star-170, *170·102 -->
+        <!-- XREF: *37·29 (Volume I, not in this book) -->
+        <!-- XREF: *24·23 (Volume I, not in this book) -->
+        <!-- XREF: *24·313 (Volume I, not in this book) -->
     </p>
     <p>
         Thus under the hypothesis of <xref ref="star-210-1" text="custom"><m>{\ast}210{\cdot}1</m></xref>, <m>P_{\mathrm{lc}} \fieldlim \kappa</m> does not depend upon <m>P</m>, so
@@ -453,6 +484,7 @@
             {\ast}\mathbf{210{\cdot}15}.\quad \vdash :\mathrel{.} \mathrm{Hp}\,{\ast}210{\cdot}12 \mathrel{.} \alpha, \beta \in \kappa \mathrel{.} \supset : {\sim}(\alpha Q \beta) \mathrel{.} \equiv \mathrel{.} \beta \subset \alpha
             \qquad [{\ast}210{\cdot}124 \mathrel{.} {\ast}24{\cdot}55]
         </md>
+        <!-- XREF: *24·55 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·16 -->
     <p>
@@ -496,6 +528,12 @@
         </md>
         <!-- The fifth line prints "(∃β) . β ∈ κ . α ⊂ β", with kappa where line (1)'s analogue -->
         <!-- has lambda; kept as printed (checked on a 300-dpi zoom). -->
+        <!-- XREF: *10·1 (Volume I, not in this book) -->
+        <!-- XREF: *10·57 (Volume I, not in this book) -->
+        <!-- XREF: *40·15 (Volume I, not in this book) -->
+        <!-- XREF: *40·12 (Volume I, not in this book) -->
+        <!-- XREF: *40·151 (Volume I, not in this book) -->
+        <!-- XREF: *40·13 (Volume I, not in this book) -->
     </p>
     <!-- page 598 (PDF 634) -->
     <!-- Original: *210·17 -->
@@ -534,6 +572,8 @@
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
+        <!-- XREF: *37·105 (Volume I, not in this book) -->
+        <!-- XREF: *40·15 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·2 -->
     <p>
@@ -571,6 +611,9 @@
         </md>
         <!-- XREF: star-205, *205·15 -->
         <!-- XREF: star-205, *205·11 -->
+        <!-- XREF: *40·12 (Volume I, not in this book) -->
+        <!-- XREF: *22·41 (Volume I, not in this book) -->
+        <!-- XREF: *5·32 (Volume I, not in this book) -->
     </p>
     <p>
         Observe that <m>\lambda \cap \kappa \cap \iota\descf p\descf(\lambda \cap \kappa)</m> is either <m>\iota\descf p\descf(\lambda \cap \kappa)</m> or <m>\Lambda</m>, according as
@@ -583,6 +626,7 @@
             \overrightarrow{\mathrm{min}}_Q\descf\lambda = \lambda \cap \iota\descf p\descf\lambda
             \qquad [{\ast}210{\cdot}2 \mathrel{.} {\ast}22{\cdot}621]
         </md>
+        <!-- XREF: *22·621 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·202 -->
     <p>
@@ -603,6 +647,7 @@
             \overrightarrow{\mathrm{max}}_Q\descf\lambda = \lambda \cap \iota\descf s\descf\lambda
             \qquad [{\ast}210{\cdot}202 \mathrel{.} {\ast}22{\cdot}621]
         </md>
+        <!-- XREF: *22·621 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·21 -->
     <p>
@@ -610,6 +655,7 @@
             {\ast}\mathbf{210{\cdot}21}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \lambda \mathrel{.} \supset \mathrel{.} \mathrm{min}_Q\descf\lambda = p\descf\lambda
             \qquad [{\ast}210{\cdot}201 \mathrel{.} {\ast}51{\cdot}31]
         </md>
+        <!-- XREF: *51·31 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·211 -->
     <p>
@@ -617,6 +663,7 @@
             {\ast}\mathbf{210{\cdot}211}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} s\descf\lambda \in \lambda \mathrel{.} \supset \mathrel{.} \mathrm{max}_Q\descf\lambda = s\descf\lambda
             \qquad [{\ast}210{\cdot}203 \mathrel{.} {\ast}51{\cdot}31]
         </md>
+        <!-- XREF: *51·31 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·22 -->
     <p>
@@ -625,6 +672,7 @@
             {\sim}\exists ! \overrightarrow{\mathrm{min}}_Q\descf\lambda
             \qquad [{\ast}210{\cdot}201{\cdot}123 \mathrel{.} {\ast}51{\cdot}211]
         </md>
+        <!-- XREF: *51·211 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·221 -->
     <p>
@@ -633,6 +681,7 @@
             {\sim}\exists ! \overrightarrow{\mathrm{max}}_Q\descf\lambda
             \qquad [{\ast}210{\cdot}203{\cdot}123 \mathrel{.} {\ast}51{\cdot}211]
         </md>
+        <!-- XREF: *51·211 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·222 -->
     <p>
@@ -707,6 +756,8 @@
         <!-- XREF: star-206, *206·174 -->
         <!-- XREF: star-206, *206·16 -->
         <!-- XREF: star-207, *207·12 -->
+        <!-- XREF: *37·105 (Volume I, not in this book) -->
+        <!-- XREF: *40·15 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·231 -->
     <p>
@@ -859,6 +910,11 @@
             </mrow>
         </md>
         <!-- XREF: star-206, *206·14 -->
+        <!-- XREF: *40·23 (Volume I, not in this book) -->
+        <!-- XREF: *40·161 (Volume I, not in this book) -->
+        <!-- XREF: *22·621 (Volume I, not in this book) -->
+        <!-- XREF: *40·2 (Volume I, not in this book) -->
+        <!-- XREF: *24·12 (Volume I, not in this book) -->
     </p>
     <p>
         This proposition is more useful than <xref ref="star-210-25" text="custom"><m>{\ast}210{\cdot}25</m></xref>, because its hypothesis is
@@ -942,6 +998,8 @@
         <!-- XREF: star-202, *202·502 -->
         <!-- XREF: star-206, *206·1 -->
         <!-- XREF: star-206, *206·101 -->
+        <!-- XREF: *60·2 (Volume I, not in this book) -->
+        <!-- XREF: *40·151 (Volume I, not in this book) -->
     </p>
     <!-- page 601 (PDF 637) -->
     <!-- Original: *210·261 -->
@@ -1018,6 +1076,12 @@
             </mrow>
         </md>
         <!-- Specks: one below "[(3).(4)]", one under the dot after "(5)" in the last line; not marks of the formula. -->
+        <!-- XREF: *40·23 (Volume I, not in this book) -->
+        <!-- XREF: *40·161 (Volume I, not in this book) -->
+        <!-- XREF: *22·621 (Volume I, not in this book) -->
+        <!-- XREF: *10·51 (Volume I, not in this book) -->
+        <!-- XREF: *40·151 (Volume I, not in this book) -->
+        <!-- XREF: *40·2 (Volume I, not in this book) -->
     </p>
     <p>
         The same remark applies to this proposition as to <xref ref="star-210-252" text="custom"><m>{\ast}210{\cdot}252</m></xref>.
@@ -1062,6 +1126,7 @@
         </md>
         <!-- Line (3): "prec_P" with subscript P, as printed (600 dpi); lines (2) and (4) have Q. -->
         <!-- Two dots stand in the left margin of this proof; they are specks. -->
+        <!-- XREF: *10·1 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·271 -->
     <p>
@@ -1144,6 +1209,9 @@
         <!-- XREF: star-205, *205·15 -->
         <!-- XREF: star-205, *205·151 -->
         <!-- XREF: star-206, *206·131 -->
+        <!-- XREF: *37·61 (Volume I, not in this book) -->
+        <!-- XREF: *22·43 (Volume I, not in this book) -->
+        <!-- XREF: *33·41 (Volume I, not in this book) -->
     </p>
     <!-- Original: *210·281 -->
     <p>
