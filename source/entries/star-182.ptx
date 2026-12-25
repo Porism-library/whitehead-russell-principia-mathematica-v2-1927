@@ -2,7 +2,1099 @@
 <!-- Original: *182. On separated relations -->
 <chapter xml:id="star-182" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On separated relations</title>
+    <!-- page 472 (PDF 508) -->
+    <!-- The heading is printed "*182. ON SEPARATED RELATIONS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-182-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Notation: the down arrow with a circumflex over it and ".," beneath is \hrdown; with ",," -->
+    <!-- beneath, \hddown; with nothing beneath, \hat{\downarrow}.  The arrow with ".," beneath is -->
+    <!-- \rdown, with ",," beneath \ddown; the overlined arrow (ε⤓α, F⤓Q) is \bardownarrow.  The -->
+    <!-- circumflexed ♀, ↑ and | are \hat{\fsign}, \hat{\uparrow}, \hat{|}.  Each arrow was read on a -->
+    <!-- zoom of 450-600 dpi wherever the marks beneath it were in doubt. -->
+
+    <paragraphs xml:id="star-182-summary">
+        <title>Summary of <m>{\ast}182</m></title>
+        <p>
+            In this number, we have to consider, as a preliminary to the addition of
+            the relation-numbers of a field, the properties of the relation <m>\hrdown\rsemi P</m>, which is
+            defined as follows. If <m>x \fsign y</m> is any function of two arguments in the sense
+            of <m>{\ast}38</m><!-- XREF: Volume I, *38, not in this book -->, we put
+            <m>\hat{\fsign}\descf x = x \fsign x \ \mathrm{Df}</m>. Thus <m>\hrdown\descf Q = Q \rdown Q</m>,
+            <em>i.e.</em> <m>\hrdown\descf Q = {\downarrow}\, Q \rsemi Q</m>. Hence
+            <m>\hrdown\rsemi P</m> is the relation of <m>{\downarrow}\, Q \rsemi Q</m> to
+            <m>{\downarrow}\, R \rsemi R</m> when <m>QPR</m>. Thus the symbol <m>\hrdown\rsemi P</m>
+            is only significant when <m>P</m> is a relation of relations; when this is the case,
+            <m>\hrdown\rsemi P</m> is the relation which results when, for every <m>Q</m> which is a member of
+            <m>C\descf P</m>, every member <m>x</m> of <m>C\descf Q</m> is replaced by <m>x \downarrow Q</m>.
+            The result is a <m>\mathrm{Rel}^2\,\mathrm{excl}</m>,
+            whose arithmetical properties serve to define the arithmetical properties of
+            the sum of the relation-numbers of members of <m>C\descf P</m>. In the next number,
+            we shall put
+            <md>
+                \Sigma\,\mathrm{Nr}\descf P = \mathrm{Nr}\descf\Sigma\descf\hrdown\rsemi P \quad \mathrm{Df}.
+            </md>
+            We shall put later
+            <md>
+                \Pi\,\mathrm{Nr}\descf P = \mathrm{Nr}\descf\Pi\descf P
+            </md>
+            and we shall find
+            <md>
+                \Pi\descf P = \dot{s}\rsemi\mathrm{Prod}\descf\hrdown\rsemi P \mathrel{.}
+                \mathrm{Nr}\descf\Pi\descf P = \mathrm{Nr}\descf\mathrm{Prod}\descf\hrdown\rsemi P.
+            </md>
+            Thus we might have dispensed with <m>\Pi\descf P</m> as a fundamental notion, using
+            <m>\mathrm{Prod}</m> instead, and putting
+            <md>
+                \Pi\descf P = \dot{s}\rsemi\mathrm{Prod}\descf\hrdown\rsemi P \quad \mathrm{Df}.
+            </md>
+            But this course is on the whole less convenient than that adopted in
+            <xref ref="star-172" text="custom"><m>{\ast}172</m></xref>
+            and <xref ref="star-173" text="custom"><m>{\ast}173</m></xref>.
+        </p>
+        <p>
+            The notation <m>\hat{\fsign}</m> is thus required in connection with ordinal addition,
+            where it is almost indispensable. It has besides certain minor uses. The
+            object of the notation is to enable us to exhibit as a function of <m>x</m> an
+            expression of the form <m>x \fsign x</m>, where <m>\fsign</m> is any descriptive double function which
+            exists for all possible pairs of arguments. Thus for example <m>x \downarrow x</m> is a
+            function of <m>x</m>, but the notations hitherto introduced do not enable us to
+            exhibit it in the form <m>R\descf x</m>. Hence if we wish (say) to deal with the class
+            <md>
+                \hat{P}\,\{(\exists x) \mathrel{.} x \in \alpha \mathrel{.} P = x \downarrow x\}
+            </md>
+            <!-- The x after the existential sign carries a speck above it on PDF 508; the same class, -->
+            <!-- printed again two lines below, has a plain x. -->
+            we cannot write it in the form <m>R\pldescf\alpha</m> unless we introduce a new notation.
+            We put
+            <md>
+                \hat{\downarrow}\descf x = x \downarrow x
+            </md>
+            whence
+            <md>
+                \hat{P}\,\{(\exists x) \mathrel{.} x \in \alpha \mathrel{.} P = x \downarrow x\} = \hat{\downarrow}\pldescf\alpha.
+            </md>
+            <!-- page 473 (PDF 509) -->
+            We introduce the notation generally for all descriptive double functions
+            which exist for all possible pairs of arguments. Thus <q><m>\fsign</m></q> in this number
+            corresponds to <q><m>\fsign</m></q> in <m>{\ast}38</m><!-- XREF: Volume I, *38, not in this book -->.
+            <!-- Both signs in this sentence are printed as a plain ♀, without the circumflex (read at 570 dpi). -->
+        </p>
+        <p>
+            In the present number, we shall begin by a few propositions illustrating
+            possible uses of the notation <m>\hat{\fsign}</m>. Thus for example if <m>\lambda</m> is a class of relations,
+            we have hitherto had no simple notation for expressing the class of their
+            squares. But since <m>R^2 = \hat{|}\descf R</m>, the class of the squares of <m>\lambda</m>'s is
+            <m>\hat{|}\pldescf\lambda</m>. The
+            notation is, however, introduced chiefly in order to be applied to <m>{\downarrow}</m> and
+            <m>{\rdown}</m>. We therefore proceed almost at once to propositions on <m>\hrdown</m>, and especially
+            on <m>\hrdown\rsemi P</m>. We have
+            <md>
+                {\ast}\mathbf{182{\cdot}16{\cdot}162}.\quad \vdash \mathrel{.} \hrdown\rsemi P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                \hrdown \in 1 \to 1 \mathrel{.} \hrdown\rsemi P \mathrel{\mathrm{smor}} P
+            </md>
+            <md>
+                {\ast}\mathbf{182{\cdot}2}.\quad \vdash \mathrel{.} \hrdown\descf Q = \Pi\descf(Q \downarrow Q) = \Pi\descf\hat{\downarrow}\descf Q
+            </md>
+            <md>
+                {\ast}\mathbf{182{\cdot}21}.\quad \vdash \mathrel{.} \hrdown\rsemi P = \Pi\rsemi\hat{\downarrow}\rsemi P
+            </md>
+        </p>
+        <p>
+            We next prove (<xref ref="star-182-27" text="custom"><m>{\ast}182{\cdot}27</m></xref>) that if
+            <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>, then <m>P</m> has double likeness
+            to <m>\hrdown\rsemi P</m>, the double correlator being <m>\breve{\iota} \mid \mathrm{D}</m> with its converse domain limited
+            to <m>C\descf\Sigma\descf\hrdown\rsemi P</m> (<xref ref="star-182-26" text="custom"><m>{\ast}182{\cdot}26</m></xref>).
+            We then prove (<xref ref="star-182-33" text="custom"><m>{\ast}182{\cdot}33</m></xref>) that if
+            <m>T \upharpoonright C\descf\Sigma\descf P</m> is a
+            double correlator of <m>P</m> with <m>Q</m>, then <m>T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}</m> (with its converse domain
+            limited) is a double correlator of <m>\hrdown\rsemi P</m> and <m>\hrdown\rsemi Q</m>, whence we deduce
+            <md>
+                {\ast}\mathbf{182{\cdot}34}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+                \hrdown\rsemi P \mathrel{\mathrm{smor}\,\mathrm{smor}} \hrdown\rsemi Q
+            </md>
+            <!-- The first ";" of this display is printed without its upper dot, like a comma; read as ";". -->
+        </p>
+        <p>
+            We next proceed to prove
+            <md>
+                {\ast}\mathbf{182{\cdot}42}.\quad \vdash \mathrel{.} \Pi\descf P = \dot{s}\rsemi\mathrm{Prod}\descf\hrdown\rsemi P
+                = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\hrdown\rsemi P = \Pi\descf\Sigma\descf\hat{\downarrow}\rsemi P
+            </md>
+            <!-- The last arrow is printed with nothing beneath it (read at 500 dpi), as in *182·42 itself on PDF 515. -->
+        </p>
+        <p>
+            The proof of this is as follows: In virtue of
+            <xref ref="star-182-21" text="custom"><m>{\ast}182{\cdot}21</m></xref> and the associative
+            law for <m>\Pi</m>, we have
+            <md>
+                s\rsemi\mathrm{D}\rsemi\Pi\descf\hrdown\rsemi P = \Pi\descf\Sigma\descf\hat{\downarrow}\rsemi P.
+            </md>
+            <!-- The s of this display is printed without the dot of *182·42 (read at 500 dpi). -->
+            Now
+            <md>
+                \Sigma\descf\hat{\downarrow}\rsemi P = P \mathbin{\dot{\cup}} I \upharpoonright C\descf P
+                \quad ({\ast}182{\cdot}413),
+            </md>
+            and
+            <md>
+                \Pi\descf(P \mathbin{\dot{\cup}} I \upharpoonright C\descf P) = \Pi\descf P \quad ({\ast}172{\cdot}51).
+            </md>
+            <!-- XREF: star-172, *172·51 -->
+            Hence our proposition results. Hence we arrive at
+            <md>
+                {\ast}\mathbf{182{\cdot}44}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf\Pi\descf P = \mathrm{Nr}\descf\mathrm{Prod}\descf\hrdown\rsemi P
+                = \mathrm{Nr}\descf\Pi\descf\hrdown\rsemi P
+            </md>
+        </p>
+        <p>
+            Finally we have some propositions showing how the notation <m>\hat{\fsign}</m> can be
+            applied in cardinals. It is then applied to <m>{\ddown}</m>, instead of, as above, to <m>{\rdown}</m>.
+            <!-- page 474 (PDF 510) -->
+            We have (<xref ref="star-182-5" text="custom"><m>{\ast}182{\cdot}5</m></xref><xref ref="star-182-51" text="custom"><m>{\cdot}51</m></xref><xref ref="star-182-52" text="custom"><m>{\cdot}52</m></xref>)
+            <m>{\in}\,\bardownarrow\,\alpha = \hddown\descf\alpha \mathrel{.} {\in}\,\bardownarrow\pldescf\kappa = \hddown\pldescf\kappa \mathrel{.}
+            \Sigma\descf\kappa = s\descf\hddown\pldescf\kappa</m>. Thus the
+            notation of the present number might have been employed in dealing with
+            cardinal addition (<xref ref="star-112" text="custom"><m>{\ast}112</m></xref>) instead of the notation
+            <m>{\in}\,\bardownarrow\,\alpha</m>. The general notation
+            <m>P \bardownarrow x</m> was, however, required for other purposes
+            (cf. <m>{\ast}85</m><!-- XREF: Volume I, *85, not in this book -->) and could not have
+            been dispensed with.
+        </p>
+        <p>
+            In <xref ref="star-183" text="custom"><m>{\ast}183</m></xref> we shall put
+            <md>
+                \Sigma\mathrm{Nr}\descf P = \mathrm{Nr}\descf\Sigma\descf\hrdown\rsemi P,
+            </md>
+            and by <xref ref="star-182-52" text="custom"><m>{\ast}182{\cdot}52</m></xref> we have
+            <md>
+                \Sigma\mathrm{Nc}\descf\kappa = \mathrm{Nc}\descf s\descf\hddown\pldescf\kappa.
+            </md>
+            It will be seen that these formulae have the usual kind of analogy.
+        </p>
+    </paragraphs>
+    <!-- A short rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *182·01 -->
     <p>
-        Not yet transcribed (printed pages 472-480).
+        <md xml:id="star-182-01">
+            {\ast}\mathbf{182{\cdot}01}.\quad \hat{\fsign} = \hat{y}\hat{x}\,(y = x \fsign x) \quad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *182·02 -->
+    <p>
+        <md xml:id="star-182-02">
+            {\ast}\mathbf{182{\cdot}02}.\quad \vdash : y \mathbin{\hat{\fsign}} x \mathrel{.} \equiv \mathrel{.} y = x \fsign x
+            \qquad [({\ast}182{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *182·021 -->
+    <p>
+        <md xml:id="star-182-021">
+            {\ast}\mathbf{182{\cdot}021}.\quad \vdash \mathrel{.} \hat{\fsign}\descf x = x \fsign x
+            \qquad [{\ast}182{\cdot}02 \mathrel{.} {\ast}30{\cdot}3]
+        </md>
+        <!-- XREF: *30·3 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·022 -->
+    <p>
+        <md xml:id="star-182-022">
+            {\ast}\mathbf{182{\cdot}022}.\quad \vdash \mathrel{.} \mathrm{E}\,!\, \hat{\fsign}\descf x
+            \qquad [{\ast}182{\cdot}021 \mathrel{.} {\ast}14{\cdot}21]
+        </md>
+        <!-- XREF: *14·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·023 -->
+    <p>
+        <md xml:id="star-182-023">
+            {\ast}\mathbf{182{\cdot}023}.\quad \vdash : \hat{\fsign} \in 1 \to \mathrm{Cls} : (\alpha) \mathrel{.} \alpha \subset \convdom\descf\hat{\fsign}
+            \qquad [{\ast}182{\cdot}022 \mathrel{.} {\ast}71{\cdot}166 \mathrel{.} {\ast}33{\cdot}431]
+        </md>
+        <!-- "*71·166" is printed "*71 166": no point is visible at 540 dpi; read as *71·166. -->
+        <!-- XREF: *71·166, *33·431 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·03 -->
+    <p>
+        <md xml:id="star-182-03">
+            {\ast}\mathbf{182{\cdot}03}.\quad \vdash \mathrel{.} \hat{|}\descf R = R^2
+            \qquad [{\ast}182{\cdot}021 \mathrel{.} ({\ast}34{\cdot}02)]
+        </md>
+        <!-- XREF: *34·02 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Thus if <m>\lambda</m> is a class of relations, the class of their squares is <m>\hat{|}\pldescf\lambda</m>.
+    </p>
+    <!-- Original: *182·031 -->
+    <p>
+        <md xml:id="star-182-031">
+            {\ast}\mathbf{182{\cdot}031}.\quad \vdash \mathrel{.} \hat{\uparrow}\descf\alpha = \alpha \uparrow \alpha
+            \qquad [{\ast}182{\cdot}021]
+        </md>
+    </p>
+    <!-- Original: *182·032 -->
+    <p>
+        <md xml:id="star-182-032">
+            {\ast}\mathbf{182{\cdot}032}.\quad \vdash \mathrel{.} \hat{\downarrow}\descf x = x \downarrow x
+            \qquad [{\ast}182{\cdot}021]
+        </md>
+    </p>
+    <!-- Original: *182·033 -->
+    <p>
+        <md xml:id="star-182-033">
+            {\ast}\mathbf{182{\cdot}033}.\quad \vdash \mathrel{.} \dot{2} - 2_r = \mathrm{D}\descf\hat{\downarrow} = 1_s
+            \qquad [{\ast}56{\cdot}13 \mathrel{.} {\ast}182{\cdot}032 \mathrel{.} {\ast}153{\cdot}3]
+        </md>
+        <!-- XREF: *56·13 (Volume I, not in this book); star-153, *153·3 -->
+    </p>
+    <!-- Original: *182·04 -->
+    <p>
+        <md xml:id="star-182-04">
+            {\ast}\mathbf{182{\cdot}04}.\quad \vdash \mathrel{.} \hddown\descf\alpha = {\downarrow}\,\alpha\pldescf\alpha
+            \qquad [{\ast}182{\cdot}021 \mathrel{.} {\ast}38{\cdot}2]
+        </md>
+        <!-- XREF: *38·2 (Volume I, not in this book) -->
+    </p>
+    <p>
+        Observe that in <m>\hddown</m>, we first take <m>{\ddown}</m>, and then put a circumflex over it.
+        If we first took <m>\hat{\downarrow}</m>, we could not then place two commas under it, because <m>\hat{\downarrow}</m>
+        is a relation, not a double descriptive function, and two commas can only
+        significantly be placed under a double descriptive function.
+    </p>
+    <!-- Original: *182·05 -->
+    <p>
+        <md xml:id="star-182-05">
+            {\ast}\mathbf{182{\cdot}05}.\quad \vdash \mathrel{.} \hrdown\descf Q = {\downarrow}\, Q \rsemi Q = Q \rdown Q
+            \qquad [{\ast}182{\cdot}021 \mathrel{.} {\ast}150{\cdot}6]
+        </md>
+        <!-- XREF: star-150, *150·6 -->
+    </p>
+    <p>
+        The relation for the sake of which the above notation is chiefly introduced
+        is <m>\hrdown\rsemi P</m>, where <m>P</m> is a relation of relations. If <m>P</m> relates <m>Q</m> and <m>R</m>, then
+        <m>\hrdown\rsemi P</m> relates <m>{\downarrow}\, Q \rsemi Q</m> and <m>{\downarrow}\, R \rsemi R</m>.
+        This is stated in the following proposition:
+    </p>
+    <!-- Original: *182·1 -->
+    <p>
+        <md>
+            <mrow xml:id="star-182-1">
+                &amp; {\ast}\mathbf{182{\cdot}1}.\quad \vdash \mathrel{.} \hrdown\rsemi P = \hat{X}\hat{Y}\,\{(\exists Q, R) \mathrel{.} QPR \mathrel{.}
+                X = Q \rdown Q \mathrel{.} Y = R \rdown R\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}182{\cdot}023{\cdot}05 \mathrel{.} {\ast}150{\cdot}4]
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·4 -->
+    </p>
+
+    <!-- page 475 (PDF 511) -->
+    <!-- Original: *182·11 -->
+    <p>
+        <md xml:id="star-182-11">
+            {\ast}\mathbf{182{\cdot}11}.\quad \vdash \mathrel{.} C\descf\hrdown\rsemi P = \hrdown\pldescf C\descf P
+            \qquad [{\ast}150{\cdot}22]
+        </md>
+        <!-- XREF: star-150, *150·22 -->
+    </p>
+    <!-- Original: *182·12 -->
+    <p>
+        <md xml:id="star-182-12">
+            {\ast}\mathbf{182{\cdot}12}.\quad \vdash \mathrel{.} C\descf\hrdown\descf Q = {\downarrow}\, Q\pldescf C\descf Q = F \bardownarrow Q
+            \qquad [{\ast}182{\cdot}05 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} {\ast}33{\cdot}5 \mathrel{.} ({\ast}85{\cdot}5)]
+        </md>
+        <!-- XREF: star-150, *150·22; *33·5, *85·5 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·13 -->
+    <p>
+        <md xml:id="star-182-13">
+            {\ast}\mathbf{182{\cdot}13}.\quad \vdash \mathrel{.} C\pldescf C\descf\hrdown\rsemi P = F \bardownarrow\pldescf C\descf P
+            \qquad [{\ast}182{\cdot}11{\cdot}12]
+        </md>
+    </p>
+    <!-- Original: *182·14 -->
+    <p>
+        <md xml:id="star-182-14">
+            {\ast}\mathbf{182{\cdot}14}.\quad \vdash \mathrel{.} F \bardownarrow \in 1 \to 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}12 \mathrel{.} \qquad\qquad\quad \supset \vdash : F \bardownarrow Q = F \bardownarrow R \mathrel{.} \supset \mathrel{.}
+                {\downarrow}\, Q\pldescf C\descf Q = {\downarrow}\, R\pldescf C\descf R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}55{\cdot}232 \mathrel{.} {\ast}37{\cdot}45 \mathrel{.} \supset \vdash : F \bardownarrow Q = F \bardownarrow R \mathrel{.}
+                \dot{\exists} !\, Q \mathrel{.} \supset \mathrel{.} Q = R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}45 \mathrel{.} \qquad\qquad\quad \supset \vdash : {\downarrow}\, Q\pldescf C\descf Q = {\downarrow}\, R\pldescf C\descf R \mathrel{.}
+                Q = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} {\downarrow}\, R\pldescf C\descf R = \dot{\Lambda}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}45 \mathrel{.} {\ast}33{\cdot}241] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} R = \dot{\Lambda} \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \qquad\quad \supset \vdash : F \bardownarrow Q = F \bardownarrow R \mathrel{.} \supset \mathrel{.}
+                Q = R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- All three Λ of line (3) are printed with the dot over them (read at 570 dpi). -->
+        <!-- XREF: *55·232, *37·45, *33·241 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·15 -->
+    <p>
+        <md xml:id="star-182-15">
+            {\ast}\mathbf{182{\cdot}15}.\quad \vdash : \exists !\, F \bardownarrow Q \cap F \bardownarrow R \mathrel{.} \supset \mathrel{.} Q = R
+        </md>
+        <!-- The number is printed "*182 15": no point is visible at 600 dpi; read as *182·15. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \exists !\, {\downarrow}\, Q\pldescf C\descf Q \cap {\downarrow}\, R\pldescf C\descf R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}232] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} Q = R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·232 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·16 -->
+    <p>
+        <md xml:id="star-182-16">
+            {\ast}\mathbf{182{\cdot}16}.\quad \vdash \mathrel{.} \hrdown\rsemi P \in \mathrm{Rel}^2\,\mathrm{excl}
+            \qquad [{\ast}182{\cdot}12{\cdot}15]
+        </md>
+    </p>
+    <!-- Original: *182·161 -->
+    <p>
+        <md xml:id="star-182-161">
+            {\ast}\mathbf{182{\cdot}161}.\quad \vdash : \hrdown\descf Q = \hrdown\descf R \mathrel{.} \equiv \mathrel{.} Q = R
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}05 \mathrel{.} \supset \vdash : \hrdown\descf Q = \hrdown\descf R \mathrel{.} \equiv \mathrel{.}
+                Q \rdown Q = R \rdown R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}165{\cdot}23] &amp; \qquad\qquad\qquad\qquad\quad \supset \mathrel{.} Q = R \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}30{\cdot}37 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-165, *165·23; *30·37 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·162 -->
+    <p>
+        <md xml:id="star-182-162">
+            {\ast}\mathbf{182{\cdot}162}.\quad \vdash \mathrel{.} \hrdown \in 1 \to 1 \mathrel{.} \hrdown\rsemi P \mathrel{\mathrm{smor}} P
+            \qquad [{\ast}182{\cdot}161 \mathrel{.} {\ast}71{\cdot}57 \mathrel{.} {\ast}151{\cdot}243]
+        </md>
+        <!-- XREF: *71·57 (Volume I, not in this book); star-151, *151·243 -->
+    </p>
+    <!-- Original: *182·17 -->
+    <p>
+        <md xml:id="star-182-17">
+            {\ast}\mathbf{182{\cdot}17}.\quad \vdash \mathrel{.} C\descf\Sigma\descf\hrdown\rsemi P =
+            \hat{S}\,\{(\exists Q, x) \mathrel{.} Q \in C\descf P \mathrel{.} x \in C\descf Q \mathrel{.} S = x \downarrow Q\}
+        </md>
+        <!-- The number is printed "*182 17", with no point visible; read as *182·17. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}12 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} {\ast}40{\cdot}4 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} C\descf\Sigma\descf\hrdown\rsemi P =
+                \hat{S}\,\{(\exists Q) \mathrel{.} Q \in C\descf P \mathrel{.} S \in {\downarrow}\, Q\pldescf C\descf Q\}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}231] &amp; \qquad\qquad\qquad\quad =
+                \hat{S}\,\{(\exists Q, x) \mathrel{.} Q \in C\descf P \mathrel{.} x \in C\descf Q \mathrel{.} S = x \downarrow Q\}
+                \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·22; *40·4, *55·231 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·18 -->
+    <p>
+        <md xml:id="star-182-18">
+            {\ast}\mathbf{182{\cdot}18}.\quad \vdash \mathrel{.} \dot{s}\descf C\descf\Sigma\descf\hrdown\rsemi P = F \upharpoonright C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}17 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} \dot{s}\descf C\descf\Sigma\descf\hrdown\rsemi P =
+                \hat{y}\hat{R}\,\{(\exists Q, x) \mathrel{.} Q \in C\descf P \mathrel{.} x \in C\descf Q \mathrel{.} y\,(x \downarrow Q)\,R\}
+            </mrow>
+            <!-- page 476 (PDF 512) -->
+            <mrow>
+                [{\ast}55{\cdot}13] &amp; \qquad\qquad\qquad\quad =
+                \hat{y}\hat{R}\,\{(\exists Q, x) \mathrel{.} Q \in C\descf P \mathrel{.} x \in C\descf Q \mathrel{.} y = x \mathrel{.} R = Q\}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp; \qquad\qquad\qquad\quad = \hat{y}\hat{R}\,\{R \in C\descf P \mathrel{.} y \in C\descf R\}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}51] &amp; \qquad\qquad\qquad\quad = \hat{y}\hat{R}\,\{R \in C\descf P \mathrel{.} yFR\}
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}101] &amp; \qquad\qquad\qquad\quad = F \upharpoonright C\descf P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·13, *13·22, *33·51, *35·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·19 -->
+    <p>
+        <md xml:id="star-182-19">
+            {\ast}\mathbf{182{\cdot}19}.\quad \vdash \mathrel{.} s\descf\mathrm{D}\pldescf C\descf\Sigma\descf\hrdown\rsemi P = C\descf\Sigma\descf P \mathrel{.}
+            s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi P = C\descf P - \iota\descf\dot{\Lambda}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}43 \mathrel{.} {\ast}182{\cdot}18 \mathrel{.} \supset \vdash \mathrel{.}
+                s\descf\mathrm{D}\pldescf C\descf\Sigma\descf\hrdown\rsemi P = \mathrm{D}\descf(F \upharpoonright C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}23] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = C\descf\Sigma\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}41{\cdot}44 \mathrel{.} {\ast}182{\cdot}18 \mathrel{.} \supset \vdash \mathrel{.}
+                s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi P = \convdom\descf(F \upharpoonright C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}192] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = C\descf P - \iota\descf\dot{\Lambda} \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *41·43, *41·44 (Volume I, not in this book); star-162, *162·23; star-172, *172·192 -->
+    </p>
+    <!-- Original: *182·2 -->
+    <p>
+        <md xml:id="star-182-2">
+            {\ast}\mathbf{182{\cdot}2}.\quad \vdash \mathrel{.} \hrdown\descf Q = \Pi\descf(Q \downarrow Q) = \Pi\descf\hat{\downarrow}\descf Q
+            \qquad [{\ast}182{\cdot}05{\cdot}032 \mathrel{.} {\ast}172{\cdot}2]
+        </md>
+        <!-- XREF: star-172, *172·2 -->
+    </p>
+    <!-- Original: *182·21 -->
+    <p>
+        <md xml:id="star-182-21">
+            {\ast}\mathbf{182{\cdot}21}.\quad \vdash \mathrel{.} \hrdown\rsemi P = \Pi\rsemi\hat{\downarrow}\rsemi P
+            \qquad [{\ast}182{\cdot}2]
+        </md>
+    </p>
+    <p>
+        The following propositions lead up to
+        <xref ref="star-182-26" text="custom"><m>{\ast}182{\cdot}26</m></xref><xref ref="star-182-27" text="custom"><m>{\cdot}27</m></xref>.
+    </p>
+    <!-- Original: *182·22 -->
+    <p>
+        <md xml:id="star-182-22">
+            {\ast}\mathbf{182{\cdot}22}.\quad \vdash \mathrel{.} \mathrm{D}\rsemi\hrdown\descf Q = \mathrm{Prod}\descf\hat{\downarrow}\descf Q = \iota\rsemi Q
+            \qquad [{\ast}182{\cdot}2 \mathrel{.} {\ast}173{\cdot}1{\cdot}22]
+        </md>
+        <!-- XREF: star-173, *173·1, *173·22 -->
+    </p>
+    <!-- Original: *182·23 -->
+    <p>
+        <md xml:id="star-182-23">
+            {\ast}\mathbf{182{\cdot}23}.\quad \vdash \mathrel{.} \breve{\iota}\rsemi\mathrm{D}\rsemi\hrdown\descf Q = Q
+            \qquad [{\ast}182{\cdot}22 \mathrel{.} {\ast}151{\cdot}252]
+        </md>
+        <!-- XREF: star-151, *151·252 -->
+    </p>
+    <!-- Original: *182·24 -->
+    <p>
+        <md xml:id="star-182-24">
+            {\ast}\mathbf{182{\cdot}24}.\quad \vdash \mathrel{.} \breve{\iota}{\dagger}\rsemi\mathrm{D}{\dagger}\rsemi\hrdown\rsemi P = P
+            \qquad [{\ast}182{\cdot}23]
+        </md>
+    </p>
+    <!-- Original: *182·25 -->
+    <p>
+        <md xml:id="star-182-25">
+            {\ast}\mathbf{182{\cdot}25}.\quad \vdash \mathrel{.} \breve{\iota}\rsemi\mathrm{D}\rsemi\Sigma\descf\hrdown\rsemi P = \Sigma\descf P \mathrel{.}
+            C\descf\Sigma\descf\hrdown\rsemi P \subset \convdom\descf(\breve{\iota} \mid \mathrm{D})
+        </md>
+        <!-- The ";" after the first arrow is printed without its upper dot, like a comma (read at 600 dpi); read as ";". -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.} \breve{\iota}\descf\mathrm{D}\descf{\downarrow}\, Q\descf y = y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}43] &amp; \quad \supset \vdash \mathrel{.} {\downarrow}\, Q\descf y \in \convdom\descf(\breve{\iota} \mid \mathrm{D}) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}12] &amp; \quad \supset \vdash \mathrel{.} C\descf\hrdown\descf Q \subset \convdom\descf(\breve{\iota} \mid \mathrm{D}) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}22] &amp; \quad \supset \vdash \mathrel{.} C\descf\Sigma\descf\hrdown\rsemi P \subset \convdom\descf(\breve{\iota} \mid \mathrm{D}) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}162{\cdot}35] &amp; \quad \supset \vdash \mathrel{.} \breve{\iota}\rsemi\mathrm{D}\rsemi\Sigma\descf\hrdown\rsemi P =
+                \Sigma\descf\breve{\iota}{\dagger}\rsemi\mathrm{D}{\dagger}\rsemi\hrdown\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \Sigma\descf P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·15, *33·43 (Volume I, not in this book); star-162, *162·22, *162·35 -->
+    </p>
+    <!-- Original: *182·26 -->
+    <p>
+        <md xml:id="star-182-26">
+            {\ast}\mathbf{182{\cdot}26}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \breve{\iota} \mid \mathrm{D} \upharpoonright C\descf\Sigma\descf\hrdown\rsemi P \in
+            P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} \hrdown\rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}24{\cdot}25 \mathrel{.} \supset \vdash \mathrel{.}
+                P = (\breve{\iota} \mid \mathrm{D}){\dagger}\rsemi\hrdown\rsemi P \mathrel{.}
+                C\descf\Sigma\descf\hrdown\rsemi P \subset \convdom\descf(\breve{\iota} \mid \mathrm{D}) \tag{1}
+            </mrow>
+            <!-- page 477 (PDF 513) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}17 \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : S, T \in C\descf\Sigma\descf\hrdown\rsemi P \mathrel{.}
+                \breve{\iota}\descf\mathrm{D}\descf S = \breve{\iota}\descf\mathrm{D}\descf T \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad (\exists Q, R, x, y) \mathrel{.} Q, R \in C\descf P \mathrel{.} x \in C\descf Q \mathrel{.} y \in C\descf R \mathrel{.}
+                x = y \mathrel{.} S = x \downarrow Q \mathrel{.} T = y \downarrow R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195] &amp; \supset \mathrel{.} (\exists Q, R, x) \mathrel{.} Q, R \in C\descf P \mathrel{.}
+                x \in C\descf Q \cap C\descf R \mathrel{.} S = x \downarrow Q \mathrel{.} T = x \downarrow R \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}163{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} S, T \in C\descf\Sigma\descf\hrdown\rsemi P \mathrel{.}
+                \breve{\iota}\descf\mathrm{D}\descf S = \breve{\iota}\descf\mathrm{D}\descf T \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (\exists Q, R, x) \mathrel{.} Q = R \mathrel{.} S = x \downarrow Q \mathrel{.} T = x \downarrow R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195{\cdot}172] &amp; \supset \mathrel{.} S = T \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}71{\cdot}55 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \breve{\iota} \mid \mathrm{D} \upharpoonright C\descf\Sigma\descf\hrdown\rsemi P \in 1 \to 1 \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *55·15, *13·195, *13·172, *71·55 (Volume I, not in this book); star-163, *163·11; star-164, *164·18 -->
+    </p>
+    <!-- Original: *182·27 -->
+    <p>
+        <md xml:id="star-182-27">
+            {\ast}\mathbf{182{\cdot}27}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            P \mathrel{\mathrm{smor}\,\mathrm{smor}} \hrdown\rsemi P
+            \qquad [{\ast}182{\cdot}26]
+        </md>
+    </p>
+    <p>
+        The following propositions lead up to
+        <xref ref="star-182-33" text="custom"><m>{\ast}182{\cdot}33</m></xref><xref ref="star-182-34" text="custom"><m>{\cdot}34</m></xref>.
+    </p>
+    <!-- Original: *182·3 -->
+    <p>
+        <md xml:id="star-182-3">
+            {\ast}\mathbf{182{\cdot}3}.\quad \vdash : T \upharpoonright C\descf\Sigma\descf Q \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q
+            \mathrel{.} \supset \mathrel{.} (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}) \upharpoonright C\descf\Sigma\descf\hrdown\rsemi Q \in 1 \to 1
+        </md>
+        <!-- A speck below the first 1 of "1 → 1"; not a sign. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}74{\cdot}775 \frac{T, T{\dagger}, C\descf\Sigma\descf\hrdown\rsemi Q}{Q, R, \lambda} \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : T \upharpoonright s\descf\mathrm{D}\pldescf C\descf\Sigma\descf\hrdown\rsemi Q,
+                T{\dagger} \upharpoonright s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \in \mathrm{Cls} \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad s\descf\mathrm{D}\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \subset \convdom\descf T \mathrel{.}
+                s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \subset \convdom\descf T{\dagger} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad (T \mathbin{\|} \mathrm{Cnv}\descf\breve{T}) \upharpoonright C\descf\Sigma\descf\hrdown\rsemi Q \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}19 \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                T \upharpoonright s\descf\mathrm{D}\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}18{\cdot}13 \mathrel{.} \qquad\quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                T{\dagger} \upharpoonright C\descf Q \in 1 \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}19] &amp; \qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.}
+                T{\dagger} \upharpoonright s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \in 1 \to 1 \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} {\ast}182{\cdot}19 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                s\descf\mathrm{D}\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \subset \convdom\descf T \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}1 \mathrel{.} {\ast}33{\cdot}431 \mathrel{.} \supset \vdash \mathrel{.}
+                s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \subset \convdom\descf T{\dagger} \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Line (1): "Cnv‘T̆" is printed with a breve over the T (read at 590 dpi), where the proposition -->
+        <!-- has "Cnv‘T†"; kept as printed.  A speck above the last 1 of the line is not a sign. -->
+        <!-- XREF: *74·775, *33·431 (Volume I, not in this book); star-164, *164·18, *164·13; star-150, *150·1 -->
+    </p>
+    <!-- Original: *182·31 -->
+    <p>
+        <md xml:id="star-182-31">
+            {\ast}\mathbf{182{\cdot}31}.\quad \vdash : \mathrm{E}\,!!\, T\pldescf C\descf S \mathrel{.} \supset \mathrel{.}
+            \hrdown\descf T\rsemi S = (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger})\rsemi\hrdown\descf S
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}05 \mathrel{.} \supset \vdash \mathrel{.} \hrdown\descf T\rsemi S = (T\rsemi S) \rdown (T\rsemi S) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}165{\cdot}31 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \hrdown\descf T\rsemi S = T{\mid}\rsemi S \rdown (T\rsemi S)
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}1 \mathrel{.} {\ast}165{\cdot}321] &amp; = T{\mid}\rsemi({\mid}\mathrm{Cnv}\descf T{\dagger})\rsemi S \rdown S
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}13 \mathrel{.} {\ast}182{\cdot}05] &amp; = (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger})\rsemi\hrdown\descf S : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-165, *165·31, *165·321; star-150, *150·1, *150·13 -->
+    </p>
+
+    <!-- page 478 (PDF 514) -->
+    <!-- Original: *182·32 -->
+    <p>
+        <md xml:id="star-182-32">
+            {\ast}\mathbf{182{\cdot}32}.\quad \vdash : \mathrm{E}\,!!\, T\pldescf C\descf\Sigma\descf Q \mathrel{.} \supset \mathrel{.}
+            \hrdown\rsemi T{\dagger}\rsemi Q = (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}){\dagger}\rsemi\hrdown\rsemi Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : S \in C\descf Q \mathrel{.}
+                \supset_S \mathrel{.} \mathrm{E}\,!!\, T\pldescf C\descf S \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}31] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset_S \mathrel{.}
+                \hrdown\descf T\rsemi S = (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger})\rsemi\hrdown\descf S :
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}35{\cdot}1] &amp; \qquad\qquad\qquad \supset : \hrdown\rsemi T{\dagger}\rsemi S =
+                (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}){\dagger}\rsemi\hrdown\rsemi Q :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Last line: "T†;S" on the left, where the proposition has "T†;Q", as printed (read at 600 dpi). -->
+        <!-- XREF: star-162, *162·22; star-150, *150·35, *150·1 -->
+    </p>
+    <!-- Original: *182·33 -->
+    <p>
+        <md>
+            <mrow xml:id="star-182-33">
+                &amp; {\ast}\mathbf{182{\cdot}33}.\quad \vdash : T \upharpoonright C\descf\Sigma\descf P \in
+                P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}) \upharpoonright C\descf\Sigma\descf\hrdown\rsemi Q \in
+                (\hrdown\rsemi P) \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} (\hrdown\rsemi Q)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \convdom\descf T \subset C\descf\Sigma\descf Q \mathrel{.} T \upharpoonright C\descf\Sigma\descf P \in 1 \to 1 \mathrel{.}
+                P = T{\dagger}\rsemi Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}74{\cdot}11] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{E}\,!!\, T\pldescf C\descf\Sigma\descf Q \mathrel{.} P = T{\dagger}\rsemi Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}32] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}
+                \hrdown\rsemi P = (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}){\dagger}\rsemi\hrdown\rsemi Q \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}182{\cdot}3 \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-164, *164·18; *74·11 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·34 -->
+    <p>
+        <md xml:id="star-182-34">
+            {\ast}\mathbf{182{\cdot}34}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            \hrdown\rsemi P \mathrel{\mathrm{smor}\,\mathrm{smor}} \hrdown\rsemi Q
+            \qquad [{\ast}182{\cdot}33]
+        </md>
+    </p>
+    <p>
+        The converse of the above proposition is false. For example, if <m>Q = \hrdown\rsemi P</m>,
+        we shall have <m>\hrdown\rsemi P \mathrel{\mathrm{smor}\,\mathrm{smor}} \hrdown\rsemi Q</m>, by
+        <xref ref="star-182-16" text="custom"><m>{\ast}182{\cdot}16</m></xref><xref ref="star-182-27" text="custom"><m>{\cdot}27</m></xref>,
+        but we shall not have
+        <m>P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q</m> unless <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>, as appears from
+        <xref ref="star-182-16" text="custom"><m>{\ast}182{\cdot}16</m></xref> and
+        <m>{\ast}164{\cdot}23</m><!-- XREF: star-164, *164·23 -->.
+    </p>
+    <p>
+        <xref ref="star-182-411" text="custom"><m>{\ast}182{\cdot}411</m></xref><xref ref="star-182-412" text="custom"><m>{\cdot}412</m></xref>
+        are lemmas for <xref ref="star-182-413" text="custom"><m>{\ast}182{\cdot}413</m></xref>. All the following propositions
+        lead up to <xref ref="star-182-42" text="custom"><m>{\ast}182{\cdot}42</m></xref>, which leads to
+        <xref ref="star-182-44" text="custom"><m>{\ast}182{\cdot}44</m></xref>.
+    </p>
+    <!-- Original: *182·411 -->
+    <p>
+        <md xml:id="star-182-411">
+            {\ast}\mathbf{182{\cdot}411}.\quad \vdash \mathrel{.} \dot{s}\descf C\descf\hat{\downarrow}\rsemi P = I \upharpoonright C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \dot{s}\descf C\descf\hat{\downarrow}\rsemi P =
+                \dot{s}\descf\hat{\downarrow}\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}032] &amp; \qquad\qquad\qquad\qquad\quad = \dot{s}\descf\hat{R}\,\{(\exists y) \mathrel{.} y \in C\descf P \mathrel{.} R = y \downarrow y\}
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}11] &amp; \qquad\qquad\qquad\qquad\quad = \hat{x}\hat{z}\,\{(\exists y) \mathrel{.} y \in C\descf P \mathrel{.} x\,(y \downarrow y)\,z\}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}13 \mathrel{.} {\ast}13{\cdot}195] &amp; \qquad\qquad\qquad\qquad\quad = \hat{x}\hat{z}\,\{z \in C\descf P \mathrel{.} x = z\}
+            </mrow>
+            <mrow>
+                [{\ast}50{\cdot}1 \mathrel{.} {\ast}35{\cdot}101] &amp; \qquad\qquad\qquad\qquad\quad = I \upharpoonright C\descf P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22; *41·11, *55·13, *13·195, *50·1, *35·101 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·412 -->
+    <p>
+        <md xml:id="star-182-412">
+            {\ast}\mathbf{182{\cdot}412}.\quad \vdash \mathrel{.} F\rsemi\hat{\downarrow}\rsemi P = P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}11 \mathrel{.} {\ast}182{\cdot}032 \mathrel{.} \supset \vdash \mathrel{.} F\rsemi\hat{\downarrow}\rsemi P =
+                \hat{x}\hat{y}\,\{(\exists z, w) \mathrel{.} zPw \mathrel{.} xF(z \downarrow z) \mathrel{.} yF(w \downarrow w)\}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}51 \mathrel{.} {\ast}55{\cdot}15] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \hat{x}\hat{y}\,\{(\exists z, w) \mathrel{.} zPw \mathrel{.} x = z \mathrel{.} y = w\}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}22] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·11; *33·51, *55·15, *13·22 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·413 -->
+    <p>
+        <md xml:id="star-182-413">
+            {\ast}\mathbf{182{\cdot}413}.\quad \vdash \mathrel{.} \Sigma\descf\hat{\downarrow}\rsemi P = P \mathbin{\dot{\cup}} I \upharpoonright C\descf P
+            \qquad [{\ast}182{\cdot}411{\cdot}412 \mathrel{.} {\ast}162{\cdot}1]
+        </md>
+        <!-- XREF: star-162, *162·1 -->
+    </p>
+    <!-- Original: *182·414 -->
+    <p>
+        <md xml:id="star-182-414">
+            {\ast}\mathbf{182{\cdot}414}.\quad \vdash \mathrel{.} \hat{\downarrow}\rsemi P \in \mathrm{Rel}^2\,\mathrm{excl}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} C\descf\hat{\downarrow}\rsemi P = \hat{\downarrow}\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}032] &amp; \qquad\qquad\qquad\qquad\quad = \hat{Q}\,\{(\exists x) \mathrel{.} x \in C\descf P \mathrel{.} Q = x \downarrow x\} \tag{1}
+            </mrow>
+            <!-- page 479 (PDF 515) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash : Q, R \in C\descf\hat{\downarrow}\rsemi P \mathrel{.}
+                \exists !\, C\descf Q \cap C\descf R \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad (\exists x, y) \mathrel{.} x, y \in C\descf P \mathrel{.} Q = x \downarrow x \mathrel{.} R = y \downarrow y \mathrel{.}
+                \exists !\, \iota\descf x \cap \iota\descf y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}231 \mathrel{.} \mathrm{Transp}] &amp; \supset \mathrel{.} (\exists x, y) \mathrel{.} Q = x \downarrow x \mathrel{.} R = y \downarrow y \mathrel{.} x = y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}195{\cdot}172] &amp; \supset \mathrel{.} Q = R : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22; *55·15, *51·231, *13·195, *13·172 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·415 -->
+    <p>
+        <md xml:id="star-182-415">
+            {\ast}\mathbf{182{\cdot}415}.\quad \vdash : Q \in C\descf\hat{\downarrow}\rsemi P \mathrel{.} \supset \mathrel{.} C\descf Q \in 1
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                (\exists x) \mathrel{.} x \in C\descf P \mathrel{.} Q = x \downarrow x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}15] &amp; \qquad\qquad\qquad\qquad\quad \supset \mathrel{.} (\exists x) \mathrel{.} x \in C\descf P \mathrel{.} C\descf Q = \iota\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}52{\cdot}1] &amp; \qquad\qquad\qquad\qquad\quad \supset \mathrel{.} C\descf Q \in 1 : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·22; *55·15, *52·1 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The purpose of the above proposition is to enable us to apply
+        <m>{\ast}174{\cdot}221{\cdot}231</m><!-- XREF: star-174, *174·221, *174·231 -->
+        to <m>\Pi\descf\Pi\rsemi\hat{\downarrow}\rsemi P</m>, as is done in
+        <xref ref="star-182-42" text="custom"><m>{\ast}182{\cdot}42</m></xref><xref ref="star-182-43" text="custom"><m>{\cdot}43</m></xref><xref ref="star-182-431" text="custom"><m>{\cdot}431</m></xref>
+        below.
+        <!-- "done" carries an ink blot over its o. -->
+    </p>
+    <!-- Original: *182·42 -->
+    <p>
+        <md xml:id="star-182-42">
+            {\ast}\mathbf{182{\cdot}42}.\quad \vdash \mathrel{.} \Pi\descf P = \dot{s}\rsemi\mathrm{Prod}\descf\hrdown\rsemi P
+            = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\hrdown\rsemi P = \Pi\descf\Sigma\descf\hat{\downarrow}\rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}21 \mathrel{.} \supset \vdash \mathrel{.}
+                \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\hrdown\rsemi P = \dot{s}\rsemi\mathrm{D}\rsemi\Pi\descf\Pi\rsemi\hat{\downarrow}\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}174{\cdot}221 \mathrel{.} {\ast}182{\cdot}414{\cdot}415] &amp; \qquad = \Pi\descf\Sigma\descf\hat{\downarrow}\rsemi P \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}413] &amp; \qquad = \Pi\descf(P \mathbin{\dot{\cup}} I \upharpoonright C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}51] &amp; \qquad = \Pi\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}173{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-174, *174·221; star-172, *172·51; star-173, *173·1 -->
+    </p>
+    <!-- Original: *182·43 -->
+    <p>
+        <md xml:id="star-182-43">
+            {\ast}\mathbf{182{\cdot}43}.\quad \vdash \mathrel{.} \dot{s} \upharpoonright (C\descf\mathrm{Prod}\descf\hrdown\rsemi P) \in
+            (\Pi\descf P) \mathrel{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf\hrdown\rsemi P)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}174{\cdot}231 \mathrel{.} {\ast}182{\cdot}414{\cdot}415 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} \dot{s} \upharpoonright (C\descf\mathrm{Prod}\descf\Pi\rsemi\hat{\downarrow}\rsemi P) \in
+                (\Pi\descf\Sigma\descf\hat{\downarrow}\rsemi P) \mathrel{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf\Pi\rsemi\hat{\downarrow}\rsemi P) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}182{\cdot}21{\cdot}42 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-174, *174·231 -->
+    </p>
+    <!-- Original: *182·431 -->
+    <p>
+        <md>
+            <mrow xml:id="star-182-431">
+                &amp; {\ast}\mathbf{182{\cdot}431}.\quad \vdash \mathrel{.} \dot{s} \mid \mathrm{D} \upharpoonright (C\descf\Pi\descf\hrdown\rsemi P) \in
+                (\Pi\descf P) \mathrel{\overline{\mathrm{smor}}} (\Pi\descf\hrdown\rsemi P)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}174{\cdot}221 \mathrel{.} {\ast}182{\cdot}414{\cdot}415{\cdot}21{\cdot}42]
+            </mrow>
+        </md>
+        <!-- XREF: star-174, *174·221 -->
+    </p>
+    <!-- Original: *182·44 -->
+    <p>
+        <md xml:id="star-182-44">
+            {\ast}\mathbf{182{\cdot}44}.\quad \vdash \mathrel{.} \mathrm{Nr}\descf\Pi\descf P = \mathrm{Nr}\descf\mathrm{Prod}\descf\hrdown\rsemi P
+            = \mathrm{Nr}\descf\Pi\descf\hrdown\rsemi P
+            \qquad [{\ast}182{\cdot}43{\cdot}431 \mathrel{.} {\ast}152{\cdot}321]
+        </md>
+        <!-- XREF: star-152, *152·321 -->
+    </p>
+    <!-- Original: *182·45 -->
+    <p>
+        <md xml:id="star-182-45">
+            {\ast}\mathbf{182{\cdot}45}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            \mathrm{Nr}\descf\mathrm{Prod}\descf P = \mathrm{Nr}\descf\mathrm{Prod}\descf\hrdown\rsemi P
+            \qquad [{\ast}182{\cdot}44 \mathrel{.} {\ast}173{\cdot}16]
+        </md>
+        <!-- XREF: star-173, *173·16 -->
+    </p>
+    <p>
+        The following propositions are concerned with cardinals. They show
+        how to express the propositions and definitions of
+        <xref ref="star-112" text="custom"><m>{\ast}112</m></xref> in the notation of
+        this number, and they thereby illustrate the analogy of cardinal and ordinal
+        addition.
+    </p>
+    <!-- Original: *182·5 -->
+    <p>
+        <md xml:id="star-182-5">
+            {\ast}\mathbf{182{\cdot}5}.\quad \vdash \mathrel{.} {\in}\,\bardownarrow\,\alpha = \hddown\descf\alpha
+            \qquad [{\ast}182{\cdot}04 \mathrel{.} {\ast}85{\cdot}601]
+        </md>
+        <!-- XREF: *85·601 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *182·51 -->
+    <p>
+        <md xml:id="star-182-51">
+            {\ast}\mathbf{182{\cdot}51}.\quad \vdash \mathrel{.} {\in}\,\bardownarrow\pldescf\kappa = \hddown\pldescf\kappa
+            \qquad [{\ast}182{\cdot}5]
+        </md>
+    </p>
+
+    <!-- page 480 (PDF 516) -->
+    <!-- Original: *182·52 -->
+    <p>
+        <md xml:id="star-182-52">
+            {\ast}\mathbf{182{\cdot}52}.\quad \vdash \mathrel{.} \Sigma\descf\kappa = s\descf\hddown\pldescf\kappa \mathrel{.}
+            \Sigma\mathrm{Nc}\descf\kappa = \mathrm{Nc}\descf s\descf\hddown\pldescf\kappa
+            \qquad [{\ast}182{\cdot}51 \mathrel{.} {\ast}112{\cdot}1{\cdot}101]
+        </md>
+        <!-- XREF: star-112, *112·1, *112·101 -->
+    </p>
+    <!-- Original: *182·53 -->
+    <p>
+        <md>
+            <mrow xml:id="star-182-53">
+                &amp; {\ast}\mathbf{182{\cdot}53}.\quad \vdash : C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad ({\mid}\breve{C}) \upharpoonright (C\descf\Sigma\descf\hrdown\rsemi P) \in
+                (\hddown\pldescf C\pldescf C\descf P) \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (C\pldescf C\descf\hrdown\rsemi P)
+            </mrow>
+        </md>
+        <!-- A speck below the last "C‘" of the second line; not a sign. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}182{\cdot}18 \mathrel{.} {\ast}41{\cdot}44 \mathrel{.} \supset \vdash \mathrel{.}
+                s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi P = \convdom\descf(F \upharpoonright C\descf P)
+            </mrow>
+            <mrow>
+                [{\ast}35{\cdot}64] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \subset C\descf P \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}74{\cdot}75 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                ({\mid}\breve{C}) \upharpoonright C\descf\Sigma\descf\hrdown\rsemi P \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}55{\cdot}581 \frac{\breve{C}}{S} \mathrel{.} \supset \vdash \mathrel{.}
+                (x \downarrow Q) \mid \breve{C} = x \downarrow C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}38{\cdot}11] &amp; \qquad \supset \vdash \mathrel{.} {\mid}\breve{C}\descf{\downarrow}\, Q\descf x = {\downarrow}\,(C\descf Q)\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}182{\cdot}12{\cdot}04] &amp; \qquad \supset \vdash \mathrel{.} {\mid}\breve{C}\pldescf C\descf\hrdown\descf Q = \hddown\descf C\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}22] &amp; \qquad \supset \vdash \mathrel{.} {\mid}\breve{C}\trdescf C\pldescf C\descf\hrdown\rsemi P =
+                \hddown\pldescf C\pldescf C\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}111{\cdot}14 \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *41·44, *35·64, *74·75, *55·581, *38·11 (Volume I, not in this book); star-150, *150·22; star-111, *111·14; star-162, *162·22 -->
+    </p>
+    <!-- Original: *182·54 -->
+    <p>
+        <md>
+            <mrow xml:id="star-182-54">
+                &amp; {\ast}\mathbf{182{\cdot}54}.\quad \vdash : C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+                \mathrm{Nc}\descf C\descf\Sigma\descf\hrdown\rsemi P = \Sigma\mathrm{Nc}\descf C\pldescf C\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad [{\ast}182{\cdot}52{\cdot}53 \mathrel{.} {\ast}111{\cdot}44]
+            </mrow>
+        </md>
+        <!-- XREF: star-111, *111·44 -->
     </p>
 </chapter>
