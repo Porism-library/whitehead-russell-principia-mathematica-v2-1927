@@ -16,6 +16,8 @@
             \newcommand{\intcc}{\mathrel{\vdash\!\!\!\dashv}}
             \newcommand{\trdescf}{\mathord{\text{‘‘‘}}}
             \newcommand{\tpldescf}{\mathord{\text{‘‘‘}}}
+            \newcommand{\ddown}{\mathbin{\underset{,,}{\downarrow}}}
+            \newcommand{\ddcup}{\mathbin{\underset{,,}{\dot{\cup}}}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->
