@@ -2,7 +2,561 @@
 <!-- Original: *173. The product of the relations of a field (continued) -->
 <chapter xml:id="star-173" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The product of the relations of a field (continued)</title>
+    <!-- page 430 (PDF 466) -->
+    <!-- The heading is printed "*173. THE PRODUCT OF THE RELATIONS OF A FIELD (continued)", in capitals -->
+    <!-- with "(continued)" in italic. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first words are the -->
+    <!-- bold printed number, with an xml:id star-173-NNN; PreTeXt numbers none of them.  Proof steps (1), (2), -->
+    <!-- ... are hand tags.  References inside the mathematics cannot be links; a display that cites -->
+    <!-- propositions outside this entry is followed by an XREF comment listing them. -->
+    <!-- Notation: the relational product of *150 (D;P, a semicolon set close to its letters) is \rsemi; the -->
+    <!-- barred "smor" is \overline{\mathrm{smor}}; the "not equal" sign printed as = with a vertical stroke is -->
+    <!-- \neq; the dotted Λ (null relation) is \dot{\Lambda}; the addition of a term (*161, a horizontal arrow -->
+    <!-- with a vertical stroke) is \addtermr / \addterml; the sum of two relations (*160, an upward arrow with -->
+    <!-- a cross-stroke) is \sumrelup; T_ε, R_ε, D_ε (*37) are T_{\in}, R_{\in}, D_{\in}; the reversed D is \convdom. -->
+
+    <paragraphs xml:id="star-173-summary">
+        <title>Summary of <m>{\ast}173</m></title>
+        <p>
+            In this number, we shall consider the relation between the domains of
+            relations related by <m>\Pi\descf P</m>, <em>i.e.</em> we shall consider <m>\mathrm{D}\rsemi\Pi\descf P</m>. This relation bears
+            to <m>\Pi\descf P</m> a relation analogous to that which <m>\mathrm{Prod}\descf\kappa</m> bears to <m>{\in}_{\Delta}\descf\kappa</m>. We shall
+            denote it by <q><m>\mathrm{Prod}\descf P</m>.</q> When <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>, <m>\mathrm{Prod}\descf P</m> is like <m>\Pi\descf P</m>, and is often
+            more convenient than <m>\Pi\descf P</m>. When <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>, <m>\mathrm{Prod}\descf P</m> arranges the multiplicative
+            class of <m>C\pldescf C\descf P</m> by first differences, taking first differences to mean
+            that the earliest member <m>Q</m> of <m>C\descf P</m> for which <m>\mu \cap C\descf Q \neq \nu \cap C\descf Q</m> has the
+            <m>\mu</m>-member earlier than the <m>\nu</m>-member in the <m>Q</m>-series.
+        </p>
+        <p>
+            The properties of <m>\mathrm{Prod}\descf P</m> all result immediately from those of <m>\Pi\descf P</m>, and
+            offer no difficulty of any kind. The most important of them are:
+            <md>
+                {\ast}\mathbf{173{\cdot}14}.\quad \vdash : \exists !\, P \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+                C\descf\mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> if <m>P</m> is not null, and no two members of <m>C\descf P</m> have the same field,
+            then the field of <m>\mathrm{Prod}\descf P</m> is the product of the fields of <m>C\descf P</m>. Observe that
+            <m>C \upharpoonright C\descf P \in 1 \to 1</m> if <m>P \in \mathrm{Rel}^2\,\mathrm{excl}</m>.
+            <md>
+                <mrow>
+                    {\ast}\mathbf{173{\cdot}16}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad\qquad \mathrm{Prod}\descf P \mathrel{\mathrm{smor}} \Pi\descf P \mathrel{.}
+                    \mathrm{D} \upharpoonright C\descf\Pi\descf P \in (\mathrm{Prod}\descf P) \mathrel{\overline{\mathrm{smor}}} (\Pi\descf P)
+                </mrow>
+            </md>
+            <md>
+                {\ast}\mathbf{173{\cdot}2}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\dot{\Lambda} = \dot{\Lambda}
+            </md>
+            <md>
+                {\ast}\mathbf{173{\cdot}22}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf(P \downarrow P) = \iota\rsemi P
+            </md>
+            <md>
+                {\ast}\mathbf{173{\cdot}23}.\quad \vdash : P \neq Q \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf(P \downarrow Q) = C\rsemi(P \times Q)
+            </md>
+            <md>
+                <mrow>
+                    {\ast}\mathbf{173{\cdot}3}.\quad \vdash : T \upharpoonright C\descf\Sigma\descf Q \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+                </mrow>
+                <mrow>
+                    \qquad\qquad\qquad T_{\in} \upharpoonright C\descf\mathrm{Prod}\descf Q \in (\mathrm{Prod}\descf P) \mathrel{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf Q)
+                </mrow>
+            </md>
+            <!-- A speck stands over the "d" of the last "Prod" (PDF 466); not part of the sign. -->
+            <md>
+                {\ast}\mathbf{173{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf Q
+            </md>
+        </p>
+    </paragraphs>
+
+    <!-- A short rule separates the summary from the propositions. -->
+    <!-- Original: *173·01 -->
     <p>
-        Not yet transcribed (printed pages 430-433).
+        <md xml:id="star-173-01">
+            {\ast}\mathbf{173{\cdot}01}.\quad \mathrm{Prod}\descf P = \mathrm{D}\rsemi\Pi\descf P \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *173·1 -->
+    <p>
+        <md xml:id="star-173-1">
+            {\ast}\mathbf{173{\cdot}1}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf P = \mathrm{D}\rsemi\Pi\descf P \qquad [({\ast}175{\cdot}01)]
+        </md>
+        <!-- The page prints "*175·01" (checked at 600 dpi, PDF 466); kept as printed. -->
+    </p>
+    <!-- Original: *173·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-11">
+                {\ast}\mathbf{173{\cdot}11}.\quad \vdash : \mu \mathrel{(\mathrm{Prod}\descf P)} \nu \mathrel{.} \equiv \mathrel{.} (\exists M, N) \mathrel{.} M \mathrel{(\Pi\descf P)} N \mathrel{.}
+                \mu = \mathrm{D}\descf M \mathrel{.} \nu = \mathrm{D}\descf N
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}173{\cdot}1 \mathrel{.} {\ast}150{\cdot}51]
+            </mrow>
+        </md>
+        <!-- XREF: star-150, *150·51 -->
+    </p>
+    <!-- Original: *173·12 -->
+    <p>
+        <md xml:id="star-173-12">
+            {\ast}\mathbf{173{\cdot}12}.\quad \vdash \mathrel{.} C\descf\mathrm{Prod}\descf P \subset \mathrm{D}\pldescf F_{\Delta}\descf C\descf P
+            \qquad [{\ast}172{\cdot}12 \mathrel{.} {\ast}150{\cdot}202]
+        </md>
+        <!-- XREF: star-172, *172·12 -->
+        <!-- XREF: star-150, *150·202 -->
+    </p>
+    <!-- Original: *173·121 -->
+    <p>
+        <md xml:id="star-173-121">
+            {\ast}\mathbf{173{\cdot}121}.\quad \vdash \mathrel{.} C\descf\mathrm{Prod}\descf P = \mathrm{D}\pldescf C\descf\Pi\descf P
+            \qquad [{\ast}173{\cdot}1 \mathrel{.} {\ast}150{\cdot}22]
+        </md>
+        <!-- XREF: star-150, *150·22 -->
+    </p>
+    <!-- Original: *173·13 -->
+    <p>
+        <md xml:id="star-173-13">
+            {\ast}\mathbf{173{\cdot}13}.\quad \vdash : \exists !\, P \mathrel{.} \supset \mathrel{.} C\descf\mathrm{Prod}\descf P = \mathrm{D}\pldescf F_{\Delta}\descf C\descf P
+            \qquad [{\ast}172{\cdot}17 \mathrel{.} {\ast}173{\cdot}121]
+        </md>
+        <!-- XREF: star-172, *172·17 -->
+    </p>
+    <!-- page 431 (PDF 467) -->
+    <!-- Original: *173·14 -->
+    <p>
+        <md xml:id="star-173-14">
+            {\ast}\mathbf{173{\cdot}14}.\quad \vdash : \exists !\, P \mathrel{.} C \upharpoonright C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            C\descf\mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}85{\cdot}12 \mathrel{.} {\ast}33{\cdot}5 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{D}\pldescf F_{\Delta}\descf C\descf P = \mathrm{D}\pldescf {\in}_{\Delta}\descf C\pldescf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}13 \mathrel{.} {\ast}115{\cdot}1] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\descf\mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-115, *115·1 -->
+        <!-- XREF: *85·12, *33·5 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *173·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-15">
+                {\ast}\mathbf{173{\cdot}15}.\quad \vdash : \mathrm{D} \upharpoonright F_{\Delta}\descf C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+                \mathrm{D} \upharpoonright C\descf\Pi\descf P \in (\mathrm{Prod}\descf P) \mathrel{\overline{\mathrm{smor}}} (\Pi\descf P)
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}173{\cdot}1 \mathrel{.} {\ast}172{\cdot}12 \mathrel{.} {\ast}151{\cdot}231]
+            </mrow>
+        </md>
+        <!-- XREF: star-172, *172·12 -->
+        <!-- XREF: star-151, *151·231 -->
+    </p>
+    <!-- Original: *173·151 -->
+    <p>
+        <md xml:id="star-173-151">
+            {\ast}\mathbf{173{\cdot}151}.\quad \vdash : \mathrm{D} \upharpoonright F_{\Delta}\descf C\descf P \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf P \mathrel{\mathrm{smor}} \Pi\descf P \qquad [{\ast}173{\cdot}15]
+        </md>
+    </p>
+    <!-- Original: *173·16 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-16">
+                {\ast}\mathbf{173{\cdot}16}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad \mathrm{Prod}\descf P \mathrel{\mathrm{smor}} \Pi\descf P \mathrel{.}
+                \mathrm{D} \upharpoonright C\descf\Pi\descf P \in (\mathrm{Prod}\descf P) \mathrel{\overline{\mathrm{smor}}} (\Pi\descf P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}12 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} F \upharpoonright C\descf P \in \mathrm{Cls} \to 1 \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}81{\cdot}21] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mathrm{D} \upharpoonright F_{\Delta}\descf C\descf P \in 1 \to 1 \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}173{\cdot}151{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-163, *163·12 -->
+        <!-- XREF: *81·21 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *173·161 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-161">
+                {\ast}\mathbf{173{\cdot}161}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \exists !\, P \mathrel{.} \supset \mathrel{.}
+                C\descf\mathrm{Prod}\descf P = \mathrm{Prod}\descf C\pldescf C\descf P
+            </mrow>
+            <mrow>
+                \qquad\qquad [{\ast}173{\cdot}14 \mathrel{.} {\ast}163{\cdot}14]
+            </mrow>
+        </md>
+        <!-- XREF: star-163, *163·14 -->
+    </p>
+    <!-- Original: *173·17 -->
+    <p>
+        <md xml:id="star-173-17">
+            {\ast}\mathbf{173{\cdot}17}.\quad \vdash : \exists !\, \mathrm{Prod}\descf P \mathrel{.} \supset \mathrel{.} s\descf C\descf\mathrm{Prod}\descf P = C\descf\Sigma\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}13 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                s\descf C\descf\mathrm{Prod}\descf P = s\descf\mathrm{D}\pldescf F_{\Delta}\descf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}41{\cdot}43 \mathrel{.} {\ast}80{\cdot}42] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = \mathrm{D}\descf F \upharpoonright C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}401 \mathrel{.} {\ast}162{\cdot}23] &amp; \qquad\qquad\qquad\qquad\qquad\qquad = C\descf\Sigma\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-162, *162·23 -->
+        <!-- XREF: *41·43, *80·42, *37·401 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *173·2 -->
+    <p>
+        <md xml:id="star-173-2">
+            {\ast}\mathbf{173{\cdot}2}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf\dot{\Lambda} = \dot{\Lambda}
+            \qquad\qquad [{\ast}172{\cdot}13 \mathrel{.} {\ast}150{\cdot}42]
+        </md>
+        <!-- XREF: star-172, *172·13 -->
+        <!-- XREF: star-150, *150·42 -->
+    </p>
+    <!-- Original: *173·21 -->
+    <p>
+        <md xml:id="star-173-21">
+            {\ast}\mathbf{173{\cdot}21}.\quad \vdash : \exists !\, \mathrm{Prod}\descf P \mathrel{.} \equiv \mathrel{.} \exists !\, \Pi\descf P
+            \qquad [{\ast}173{\cdot}1 \mathrel{.} {\ast}150{\cdot}24 \mathrel{.} {\ast}33{\cdot}12]
+        </md>
+        <!-- XREF: star-150, *150·24 -->
+        <!-- XREF: *33·12 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *173·22 -->
+    <p>
+        <md xml:id="star-173-22">
+            {\ast}\mathbf{173{\cdot}22}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf(P \downarrow P) = \iota\rsemi P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}172{\cdot}2 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prod}\descf(P \downarrow P) &amp; = \mathrm{D}\rsemi{\downarrow}\, P\rsemi P
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}4] \qquad &amp; = \hat{\mu}\hat{\nu}\,\{(\exists x, y) \mathrel{.} xPy \mathrel{.} \mu = \mathrm{D}\descf(x \downarrow P) \mathrel{.} \nu = \mathrm{D}\descf(y \downarrow P)\}
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}16] \qquad &amp; = \hat{\mu}\hat{\nu}\,\{(\exists x, y) \mathrel{.} xPy \mathrel{.} \mu = \iota\descf x \mathrel{.} \nu = \iota\descf y\}
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}4] \qquad &amp; = \iota\rsemi P \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A stray speck stands after "[*150·4]" on the second line (PDF 467); not transcribed. -->
+        <!-- XREF: star-172, *172·2 -->
+        <!-- XREF: star-150, *150·4 -->
+        <!-- XREF: *55·16 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *173·23 -->
+    <p>
+        <md xml:id="star-173-23">
+            {\ast}\mathbf{173{\cdot}23}.\quad \vdash : P \neq Q \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf(P \downarrow Q) = C\rsemi(P \times Q)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}172{\cdot}21 \mathrel{.} \qquad\qquad\qquad\quad &amp; \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\rsemi(P \times Q) = C\rsemi{\dagger}(Q \downarrow P)\rsemi\Pi\descf(P \downarrow Q) \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} {\ast}150{\cdot}23 \mathrel{.} &amp; \supset \vdash : M \in F_{\Delta}\descf C\descf(Q \downarrow P) \mathrel{.} \supset \mathrel{.}
+                C\descf M\rsemi(Q \downarrow P) = \mathrm{D}\descf M :
+            </mrow>
+            <mrow>
+                [{\ast}55{\cdot}15 \mathrel{.} {\ast}150{\cdot}1] \qquad &amp; \supset \vdash : M \in F_{\Delta}\descf C\descf(P \downarrow Q) \mathrel{.} \supset \mathrel{.}
+                C\descf{\dagger}(Q \downarrow P)\descf M = \mathrm{D}\descf M :
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}12] \qquad &amp; \supset \vdash : M \in C\descf\Pi\descf(P \downarrow Q) \mathrel{.} \supset \mathrel{.}
+                C\descf{\dagger}(Q \downarrow P)\descf M = \mathrm{D}\descf M :
+            </mrow>
+            <mrow>
+                [{\ast}150{\cdot}35] \qquad &amp; \supset \vdash \mathrel{.} C\rsemi{\dagger}(Q \downarrow P)\rsemi\Pi\descf(P \downarrow Q) = \mathrm{D}\rsemi\Pi\descf(P \downarrow Q) \tag{2}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}173{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop} &amp;
+            </mrow>
+        </md>
+        <!-- XREF: star-172, *172·21, *172·12 -->
+        <!-- XREF: star-150, *150·23, *150·1, *150·35 -->
+        <!-- XREF: *80·14, *55·15 (Volume I, not in this book) -->
+    </p>
+    <!-- page 432 (PDF 468) -->
+    <!-- Original: *173·24 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-24">
+                {\ast}\mathbf{173{\cdot}24}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+                C \upharpoonright C\descf(P \times Q) \in \{\mathrm{Prod}\descf(P \downarrow Q)\} \mathrel{\overline{\mathrm{smor}}} (P \times Q) \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Prod}\descf(P \downarrow Q) \mathrel{\mathrm{smor}} P \times Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}12 \mathrel{.} \qquad\quad \supset \vdash \mathrel{.} C \upharpoonright C\descf(P \times Q) = C \upharpoonright (C\descf P \times C\descf Q) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}113{\cdot}148 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C \upharpoonright C\descf(P \times Q) \in 1 \to 1 \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}173{\cdot}23 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-166, *166·12 -->
+        <!-- XREF: star-113, *113·148 -->
+    </p>
+    <!-- Original: *173·25 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-25">
+                {\ast}\mathbf{173{\cdot}25}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} Z \mathrel{\sim\in} C\descf P \mathrel{.} C\descf Z \cap C\descf\Sigma\descf P = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad \mathrm{Prod}\descf(P \addtermr Z) \mathrel{\mathrm{smor}} (\mathrm{Prod}\descf P \times Z) \mathrel{.}
+                \mathrm{Prod}\descf(Z \addterml P) \mathrel{\mathrm{smor}} (Z \times \mathrm{Prod}\descf P)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}451 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} P \addtermr Z \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}16] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} \mathrm{Prod}\descf(P \addtermr Z) \mathrel{\mathrm{smor}} \Pi\descf(P \addtermr Z) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}32] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} \mathrm{Prod}\descf(P \addtermr Z) \mathrel{\mathrm{smor}} \Pi\descf P \times Z \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}16 \mathrel{.} {\ast}166{\cdot}23] &amp; \qquad\qquad\qquad\quad \supset \mathrel{.} \mathrm{Prod}\descf(P \addtermr Z) \mathrel{\mathrm{smor}} \mathrm{Prod}\descf P \times Z \tag{1}
+            </mrow>
+            <mrow>
+                \text{Similarly} &amp; \qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf(Z \addterml P) \mathrel{\mathrm{smor}} Z \times \mathrm{Prod}\descf P \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-163, *163·451 -->
+        <!-- XREF: star-172, *172·32 -->
+        <!-- XREF: star-166, *166·23 -->
+    </p>
+    <!-- Original: *173·26 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-26">
+                {\ast}\mathbf{173{\cdot}26}.\quad \vdash : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \exists !\, P \mathrel{.} \exists !\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.}
+                C\descf\Sigma\descf P \cap C\descf\Sigma\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Prod}\descf(P \sumrelup Q) \mathrel{\mathrm{smor}} \mathrm{Prod}\descf P \times \mathrm{Prod}\descf Q
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}163{\cdot}441 \mathrel{.} {\ast}173{\cdot}16 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                \mathrm{Prod}\descf(P \sumrelup Q) \mathrel{\mathrm{smor}} \Pi\descf(P \sumrelup Q) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad \supset \mathrel{.} \mathrm{Prod}\descf(P \sumrelup Q) \mathrel{\mathrm{smor}} \Pi\descf P \times \Pi\descf Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}16 \mathrel{.} {\ast}166{\cdot}23] &amp; \supset \mathrel{.} \mathrm{Prod}\descf(P \sumrelup Q) \mathrel{\mathrm{smor}} \mathrm{Prod}\descf P \times \mathrm{Prod}\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The raised point of "*173·16" in the last line is not printed (the page shows "*173 16", PDF 468). -->
+        <!-- XREF: star-163, *163·441 -->
+        <!-- XREF: star-172, *172·35 -->
+        <!-- XREF: star-166, *166·23 -->
+    </p>
+    <!-- Original: *173·27 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-27">
+                {\ast}\mathbf{173{\cdot}27}.\quad \vdash : C\descf P \cap C\descf Q = \Lambda \mathrel{.} C\descf P \cap C\descf R = \Lambda \mathrel{.} C\descf Q \cap C\descf R = \Lambda \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{Prod}\descf\{(P \downarrow Q) \addtermr R\} \mathrel{\mathrm{smor}} P \times Q \times R
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}173{\cdot}25 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} R \neq P \mathrel{.} R \neq Q \mathrel{.} \supset \mathrel{.} &amp;
+            </mrow>
+            <mrow>
+                &amp; \qquad \mathrm{Prod}\descf\{(P \downarrow Q) \addtermr R\} \mathrel{\mathrm{smor}} \{\mathrm{Prod}\descf(P \downarrow Q)\} \times R \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}24] \qquad &amp; \supset \mathrel{.} \mathrm{Prod}\descf\{(P \downarrow Q) \addtermr R\} \mathrel{\mathrm{smor}} P \times Q \times R \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}33{\cdot}241 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} R = P \mathrel{.} \supset \mathrel{.} R = \dot{\Lambda} \mathrel{.} P = \dot{\Lambda} \mathrel{.} &amp;
+            </mrow>
+            <mrow>
+                [{\ast}172{\cdot}14 \mathrel{.} {\ast}166{\cdot}13] \qquad &amp; \supset \mathrel{.} \Pi\descf\{(P \downarrow Q) \addtermr R\} = \dot{\Lambda} \mathrel{.} P \times Q \times R = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}1 \mathrel{.} {\ast}150{\cdot}42] \qquad &amp; \supset \mathrel{.} \mathrm{Prod}\descf\{(P \downarrow Q) \addtermr R\} = \dot{\Lambda} \mathrel{.} P \times Q \times R = \dot{\Lambda} \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}153{\cdot}101] \qquad &amp; \supset \mathrel{.} \mathrm{Prod}\descf\{(P \downarrow Q) \addtermr R\} \mathrel{\mathrm{smor}} (P \times Q \times R) \tag{2}
+            </mrow>
+            <mrow>
+                \text{Similarly} \quad \vdash : \mathrm{Hp} \mathrel{.} R = Q \mathrel{.} &amp; \supset \mathrel{.} \mathrm{Prod}\descf\{(P \downarrow Q) \addtermr R\} \mathrel{\mathrm{smor}} (P \times Q \times R) \tag{3}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop} &amp;
+            </mrow>
+        </md>
+        <!-- A speck stands over the P of "{Prod‘(P↓Q)} × R" in the second line (PDF 468); not part of the sign. -->
+        <!-- XREF: star-172, *172·14 -->
+        <!-- XREF: star-166, *166·13 -->
+        <!-- XREF: star-150, *150·42 -->
+        <!-- XREF: star-153, *153·101 -->
+        <!-- XREF: *33·241 (Volume I, not in this book) -->
+    </p>
+    <p>
+        The following proposition gives a correlator of <m>\mathrm{Prod}\descf P</m> and <m>\mathrm{Prod}\descf Q</m> when
+        we are given a double correlator of <m>P</m> and <m>Q</m>.
+    </p>
+    <!-- page 433 (PDF 469) -->
+    <!-- Original: *173·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-173-3">
+                {\ast}\mathbf{173{\cdot}3}.\quad \vdash : T \upharpoonright C\descf\Sigma\descf Q \in P \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                \qquad\qquad\qquad T_{\in} \upharpoonright C\descf\mathrm{Prod}\descf Q \in (\mathrm{Prod}\descf P) \mathrel{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf Q)
+            </mrow>
+        </md>
+        <!-- The m of the second barred "smor" is broken in the print (PDF 469); read as smor. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                \vdash \mathrel{.} {\ast}173{\cdot}11 \mathrel{.} {\ast}172{\cdot}43 \mathrel{.} \supset &amp;
+            </mrow>
+            <mrow>
+                \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \mu \mathrel{(\mathrm{Prod}\descf P)} \mu' \mathrel{.} &amp; \equiv \mathrel{.} (\exists N, N') \mathrel{.} N \mathrel{(\Pi\descf Q)} N' \mathrel{.}
+                \mu = \mathrm{D}\descf(T \mid N \mid \mathrm{Cnv}\descf T{\dagger}) \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mu' = \mathrm{D}\descf(T \mid N' \mid \mathrm{Cnv}\descf T{\dagger}) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}32{\cdot}321] \qquad &amp; \equiv \mathrel{.} (\exists N, N') \mathrel{.} N \mathrel{(\Pi\descf Q)} N' \mathrel{.} \mu = T\pldescf\mathrm{D}\descf N \mathrel{.} \mu' = T\pldescf\mathrm{D}\descf N' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}11] \qquad &amp; \equiv \mathrel{.} (\exists \nu, \nu') \mathrel{.} \nu \mathrel{(\mathrm{Prod}\descf Q)} \nu' \mathrel{.} \mu = T\pldescf\nu \mathrel{.} \mu' = T\pldescf\nu' \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}101] \qquad &amp; \equiv \mathrel{.} \mu \mathrel{(T_{\in}\rsemi\mathrm{Prod}\descf Q)} \mu' \tag{1}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} {\ast}173{\cdot}17 \mathrel{.} \supset \vdash \mathrel{.} s\descf C\descf\mathrm{Prod}\descf Q \subset C\descf\Sigma\descf Q &amp; \tag{2}
+            </mrow>
+            <mrow>
+                [{\ast}111{\cdot}12] \qquad \supset \vdash \mathrel{.} (T \upharpoonright C\descf\Sigma\descf Q)_{\in} \upharpoonright C\descf\mathrm{Prod}\descf Q = T_{\in} \upharpoonright C\descf\mathrm{Prod}\descf Q &amp; \tag{3}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}72{\cdot}451 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} T_{\in} \upharpoonright C\descf\mathrm{Prod}\descf Q \in 1 \to 1 &amp; \tag{4}
+            </mrow>
+            <mrow>
+                \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} {\ast}151{\cdot}231 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop} &amp;
+            </mrow>
+        </md>
+        <!-- XREF: star-172, *172·43 -->
+        <!-- XREF: star-111, *111·12 -->
+        <!-- XREF: star-151, *151·231 -->
+        <!-- XREF: *37·32·321, *37·101, *72·451 (Volume I, not in this book) -->
+    </p>
+    <!-- Original: *173·31 -->
+    <p>
+        <md xml:id="star-173-31">
+            {\ast}\mathbf{173{\cdot}31}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} \mathrm{Prod}\descf P \mathrel{\mathrm{smor}} \mathrm{Prod}\descf Q
+            \qquad [{\ast}173{\cdot}3]
+        </md>
+    </p>
+    <!-- Original: *173·32 -->
+    <p>
+        <md xml:id="star-173-32">
+            {\ast}\mathbf{173{\cdot}32}.\quad \vdash : R \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.} C\descf\Sigma\descf Q \subset \convdom\descf R \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf R{\dagger}\rsemi Q = R_{\in}\rsemi\mathrm{Prod}\descf Q
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                R \upharpoonright C\descf\Sigma\descf Q \in (R{\dagger}\rsemi Q) \mathrel{\overline{\mathrm{smor}}\,\overline{\mathrm{smor}}} Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}3] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} R_{\in} \upharpoonright C\descf\mathrm{Prod}\descf Q \in (\mathrm{Prod}\descf R{\dagger}\rsemi Q) \mathrel{\overline{\mathrm{smor}}} (\mathrm{Prod}\descf Q) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}22] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{Prod}\descf R{\dagger}\rsemi Q = R_{\in}\rsemi\mathrm{Prod}\descf Q : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-164, *164·18 -->
+        <!-- XREF: star-151, *151·22 -->
+    </p>
+    <!-- Original: *173·33 -->
+    <p>
+        <md xml:id="star-173-33">
+            {\ast}\mathbf{173{\cdot}33}.\quad \vdash : \mathrm{D} \upharpoonright C\descf\Sigma\descf Q \in 1 \to 1 \mathrel{.} \supset \mathrel{.}
+            \mathrm{Prod}\descf\mathrm{D}{\dagger}\rsemi Q = \mathrm{D}_{\in}\rsemi\mathrm{Prod}\descf Q
+            \left[{\ast}173{\cdot}32 \frac{\mathrm{D}}{R}\right].
+        </md>
+    </p>
+    <p>
+        The above proposition is used in proving the associative law for <q><m>\mathrm{Prod}</m></q>
+        (<m>{\ast}174{\cdot}401</m><!-- XREF: star-174, *174·401 -->).
     </p>
 </chapter>
