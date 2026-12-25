@@ -19,6 +19,8 @@
             \newcommand{\bardownarrow}{\mathord{\overline{\downarrow}}}
             \newcommand{\ddown}{\mathbin{\underset{,,}{\downarrow}}}
             \newcommand{\ddcup}{\mathbin{\underset{,,}{\dot{\cup}}}}
+            \newcommand{\dnarr}{\mathord{\underset{,,}{\downarrow}}}
+            \newcommand{\dnbar}{\mathord{\underline{\downarrow}}}
             \newcommand{\riota}{\mathord{\text{℩}}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
