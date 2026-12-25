@@ -35,6 +35,7 @@
             \newcommand{\rdown}{\mathbin{\underset{.,}{\downarrow}}}
             \newcommand{\dplusrarr}{\mathbin{{\dot{+}}\mkern-14mu{\rightarrow}}}
             \newcommand{\dpluslarr}{\mathbin{{\leftarrow}\mkern-14mu{\dot{+}}}}
+            \newcommand{\frdown}{\mathord{\overset{\frown}{\underset{.,}{\downarrow}}}}
         </macros>
         <!-- MathJax has no command for the reversed D (converse domain), the sign of *38 or    -->
         <!-- the field-limiting sign of *36, so the macros above use the characters themselves; -->

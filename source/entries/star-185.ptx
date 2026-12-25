@@ -2,7 +2,249 @@
 <!-- Original: *185. The product of the relation-numbers of a field -->
 <chapter xml:id="star-185" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>The product of the relation-numbers of a field</title>
+    <!-- page 490 (PDF 526) -->
+    <!-- The heading is printed "*185. THE PRODUCT OF THE RELATION-NUMBERS OF A FIELD", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-185-NNN; PreTeXt numbers none of them. -->
+    <!-- References inside the mathematics cannot be links; each display that cites propositions -->
+    <!-- of other numbers is followed by an XREF comment. -->
+    <!-- Signs: ΠNr is \Pi\mathrm{Nr}, as star-114 writes ΠNc; Λ with a dot over it (the null relation) -->
+    <!-- is \dot{\Lambda}; ∃! with a dot over the ∃ is \dot{\exists}!; the × with a dot over it (the -->
+    <!-- product of relation-numbers) is \dot{\times}; the upward arrow crossed by a bar (sum of two -->
+    <!-- relations, *160) is \relsum; +→ and ←+ (*161) are \plusrarr, \pluslarr; the C with a dot -->
+    <!-- inside is \dot{\subset}; the semicolon of Π;P is \rsemi; the downward arrow with an arc over -->
+    <!-- it and ".," beneath it (*185·12, the sign of *182·44) is the new macro \frdown. -->
+
+    <paragraphs xml:id="star-185-summary">
+        <title>Summary of <m>{\ast}185</m></title>
+        <p>
+            The subject of this number is analogous to part of the subject of
+            <xref ref="star-114" text="custom"><m>{\ast}114</m></xref>.
+            The propositions concerned are immediate consequences of previously proved
+            properties of <m>\Pi\descf P</m>, and offer no difficulty of any kind.
+        </p>
+    </paragraphs>
+    <!-- A rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *185·01 -->
     <p>
-        Not yet transcribed (printed pages 490-491).
+        <md xml:id="star-185-01">
+            {\ast}\mathbf{185{\cdot}01}.\quad \Pi\mathrm{Nr}\descf P = \mathrm{Nr}\descf\Pi\descf P \quad \mathrm{Df}
+        </md>
     </p>
+    <!-- Original: *185·1 -->
+    <p>
+        <md xml:id="star-185-1">
+            {\ast}\mathbf{185{\cdot}1}.\quad \vdash \mathrel{.} \Pi\mathrm{Nr}\descf P = \mathrm{Nr}\descf\Pi\descf P
+            \qquad [({\ast}185{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *185·11 -->
+    <p>
+        <md xml:id="star-185-11">
+            {\ast}\mathbf{185{\cdot}11}.\quad \vdash : P \mathrel{\mathrm{smor}\,\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.}
+            \Pi\mathrm{Nr}\descf P = \Pi\mathrm{Nr}\descf Q
+            \qquad [{\ast}172{\cdot}44]
+        </md>
+        <!-- XREF: star-172, *172·44 -->
+    </p>
+    <!-- Original: *185·12 -->
+    <p>
+        <md xml:id="star-185-12">
+            {\ast}\mathbf{185{\cdot}12}.\quad \vdash \mathrel{.} \Pi\mathrm{Nr}\descf P = \mathrm{Nr}\descf\mathrm{Prod}\descf \frdown \rsemi P
+            = \mathrm{Nr}\descf\Pi\descf \frdown \rsemi P
+            \qquad [{\ast}182{\cdot}44]
+        </md>
+        <!-- XREF: star-182, *182·44 -->
+        <!-- The sign after "Prod‘" and after "Π‘" is a downward arrow with an arc over it and a dot and -->
+        <!-- a comma beneath it; written \frdown (see the head comment). -->
+    </p>
+    <!-- Original: *185·2 -->
+    <p>
+        <md xml:id="star-185-2">
+            {\ast}\mathbf{185{\cdot}2}.\quad \vdash \mathrel{.} \Pi\mathrm{Nr}\descf\dot{\Lambda} = 0_r
+            \qquad [{\ast}172{\cdot}13]
+        </md>
+        <!-- XREF: star-172, *172·13 -->
+    </p>
+    <!-- Original: *185·21 -->
+    <p>
+        <md xml:id="star-185-21">
+            {\ast}\mathbf{185{\cdot}21}.\quad \vdash \mathrel{.} \Pi\mathrm{Nr}\descf(P \downarrow P) = \mathrm{Nr}\descf P
+            \qquad [{\ast}172{\cdot}2 \mathrel{.} {\ast}165{\cdot}251]
+        </md>
+        <!-- XREF: star-172, *172·2 -->
+        <!-- XREF: star-165, *165·251 -->
+    </p>
+    <!-- Original: *185·22 -->
+    <p>
+        <md xml:id="star-185-22">
+            {\ast}\mathbf{185{\cdot}22}.\quad \vdash \mathrel{.} \Pi\mathrm{Nr}\descf(\dot{\Lambda} \downarrow \dot{\Lambda}) = 0_r
+            \qquad [{\ast}185{\cdot}21]
+        </md>
+    </p>
+    <!-- Original: *185·23 -->
+    <p>
+        <md xml:id="star-185-23">
+            {\ast}\mathbf{185{\cdot}23}.\quad \vdash : \dot{\Lambda} \in C\descf P \mathrel{.} \supset \mathrel{.} \Pi\mathrm{Nr}\descf P = 0_r
+            \qquad [{\ast}172{\cdot}14]
+        </md>
+        <!-- XREF: star-172, *172·14 -->
+    </p>
+    <!-- Original: *185·25 -->
+    <p>
+        <md xml:id="star-185-25">
+            {\ast}\mathbf{185{\cdot}25}.\quad \vdash :: \mathrm{Mult\,ax} \mathrel{.} \supset :. \Pi\mathrm{Nr}\descf P = 0_r \mathrel{.} \equiv :
+            \dot{\Lambda} \in C\descf P \mathrel{.} \vee \mathrel{.} P = \dot{\Lambda}
+            \qquad [{\ast}172{\cdot}182]
+        </md>
+        <!-- XREF: star-172, *172·182 -->
+    </p>
+    <!-- Original: *185·27 -->
+    <p>
+        <md>
+            <mrow xml:id="star-185-27">
+                &amp; {\ast}\mathbf{185{\cdot}27}.\quad \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                \exists !\, P \mathrel{\overline{\mathrm{smor}}} Q \cap \mathrm{Rl}\descf\mathrm{smor} \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\mathrm{Nr}\descf P = \Pi\mathrm{Nr}\descf Q
+                \qquad [{\ast}172{\cdot}45]
+            </mrow>
+        </md>
+        <!-- XREF: star-172, *172·45 -->
+    </p>
+    <!-- Original: *185·28 -->
+    <p>
+        <md>
+            <mrow xml:id="star-185-28">
+                &amp; {\ast}\mathbf{185{\cdot}28}.\quad \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : P, Q \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                P, Q \in \mathrm{Nr}\descf R \mathrel{.} C\descf P, C\descf Q \in \mathrm{Cl}\descf\mathrm{Nr}\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\mathrm{Nr}\descf P = \Pi\mathrm{Nr}\descf Q
+                \qquad [{\ast}164{\cdot}48 \mathrel{.} {\ast}185{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: star-164, *164·48 -->
+    </p>
+    <!-- Original: *185·29 -->
+    <p>
+        <md>
+            <mrow xml:id="star-185-29">
+                &amp; {\ast}\mathbf{185{\cdot}29}.\quad \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.}
+                P \in \mathrm{Nr}\descf R \mathrel{.} C\descf P \subset \mathrm{Nr}\descf S \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \Pi\mathrm{Nr}\descf P = \mathrm{Nr}\descf(S \exp R)
+                \qquad [{\ast}176{\cdot}24]
+            </mrow>
+        </md>
+        <!-- XREF: star-176, *176·24 -->
+    </p>
+    <!-- Original: *185·31 -->
+    <p>
+        <md>
+            <mrow xml:id="star-185-31">
+                &amp; {\ast}\mathbf{185{\cdot}31}.\quad \vdash : \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset \mathrel{.}
+                \Pi\mathrm{Nr}\descf(P \relsum Q) = \Pi\mathrm{Nr}\descf P \mathbin{\dot{\times}} \Pi\mathrm{Nr}\descf Q
+            </mrow>
+            <mrow>
+                &amp; \qquad\quad [{\ast}172{\cdot}35]
+            </mrow>
+        </md>
+        <!-- XREF: star-172, *172·35 -->
+    </p>
+    <!-- Original: *185·32 -->
+    <p>
+        <md xml:id="star-185-32">
+            {\ast}\mathbf{185{\cdot}32}.\quad \vdash : Z \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+            \Pi\mathrm{Nr}\descf(P \plusrarr Z) = \Pi\mathrm{Nr}\descf P \mathbin{\dot{\times}} \mathrm{Nr}\descf Z
+            \qquad [{\ast}172{\cdot}32]
+        </md>
+        <!-- XREF: star-172, *172·32 -->
+    </p>
+    <!-- Original: *185·321 -->
+    <p>
+        <md xml:id="star-185-321">
+            {\ast}\mathbf{185{\cdot}321}.\quad \vdash : Z \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.}
+            \Pi\mathrm{Nr}\descf(Z \pluslarr P) = \mathrm{Nr}\descf Z \mathbin{\dot{\times}} \Pi\mathrm{Nr}\descf P
+            \qquad [{\ast}172{\cdot}321]
+        </md>
+        <!-- XREF: star-172, *172·321 -->
+    </p>
+    <!-- Original: *185·35 -->
+    <p>
+        <md xml:id="star-185-35">
+            {\ast}\mathbf{185{\cdot}35}.\quad \vdash : P \neq Q \mathrel{.} \supset \mathrel{.}
+            \Pi\mathrm{Nr}\descf(P \downarrow Q) = \mathrm{Nr}\descf P \mathbin{\dot{\times}} \mathrm{Nr}\descf Q
+            \qquad [{\ast}172{\cdot}23]
+        </md>
+        <!-- XREF: star-172, *172·23 -->
+        <!-- The sign between P and Q is the = crossed by an upright stroke; written \neq. -->
+    </p>
+    <!-- Original: *185·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-185-4">
+                &amp; {\ast}\mathbf{185{\cdot}4}.\quad \vdash :. P \in \mathrm{Rel}^2\,\mathrm{excl} : QPQ \mathrel{.} \supset_Q \mathrel{.} C\descf Q \in 0 \cup 1 : \supset \mathrel{.}
+                \Pi\mathrm{Nr}\descf\Pi\rsemi P = \Pi\mathrm{Nr}\descf\Sigma\descf P
+            </mrow>
+            <mrow>
+                &amp; \qquad\quad [{\ast}174{\cdot}241]
+            </mrow>
+        </md>
+        <!-- XREF: star-174, *174·241 -->
+        <!-- A speck is printed below the 2 of "*174·241"; not a mark of the text. -->
+    </p>
+    <!-- Original: *185·41 -->
+    <p>
+        <md xml:id="star-185-41">
+            {\ast}\mathbf{185{\cdot}41}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.}
+            \Pi\mathrm{Nr}\descf\Pi\rsemi P = \Pi\mathrm{Nr}\descf\Sigma\descf P
+            \qquad [{\ast}174{\cdot}25]
+        </md>
+        <!-- XREF: star-174, *174·25 -->
+        <!-- A speck is printed above the R of "Rel²"; read as the plain R of Rel²excl. -->
+    </p>
+
+    <!-- page 491 (PDF 527) -->
+    <p>
+        The following proposition gives the connection between ordinal and
+        cardinal multiplication.
+        <!-- A small mark is printed in the right margin after "and"; not a mark of the text. -->
+    </p>
+    <!-- Original: *185·5 -->
+    <p>
+        <md xml:id="star-185-5">
+            {\ast}\mathbf{185{\cdot}5}.\quad \vdash : P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
+            C\pldescf\Pi\mathrm{Nr}\descf P = \Pi\mathrm{Nc}\descf C\pldescf C\descf P
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}173{\cdot}16 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
+                C\pldescf\Pi\mathrm{Nr}\descf P = C\pldescf\mathrm{Nr}\descf\mathrm{Prod}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}152{\cdot}7] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nc}\descf C\descf\mathrm{Prod}\descf P
+            </mrow>
+            <mrow>
+                [{\ast}173{\cdot}161] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{Nc}\descf\mathrm{Prod}\descf C\pldescf C\descf P
+            </mrow>
+            <mrow>
+                [{\ast}163{\cdot}16 \mathrel{.} {\ast}115{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad
+                = \Pi\mathrm{Nc}\descf C\pldescf C\descf P : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-173, *173·16 -->
+        <!-- XREF: star-152, *152·7 -->
+        <!-- XREF: star-173, *173·161 -->
+        <!-- XREF: star-163, *163·16 -->
+        <!-- XREF: star-115, *115·12 -->
+        <!-- A small mark is printed in the left margin before "Dem."; not a mark of the text. -->
+    </p>
+    <!-- The rest of PDF 527 is blank; *186 begins on PDF 528. -->
 </chapter>
