@@ -2,7 +2,867 @@
 <!-- Original: *214. Dedekindian relations -->
 <chapter xml:id="star-214" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Dedekindian relations</title>
+    <!-- page 659 (PDF 695) -->
+    <!-- The heading is printed "*214. DEDEKINDIAN RELATIONS", in capitals. -->
+    <!-- Propositions keep their printed numbers (conventions.md): each is a display whose first -->
+    <!-- words are the bold printed number, with an xml:id star-214-NNN; PreTeXt numbers none of them. -->
+    <!-- Proof steps (1), (2), ... are hand tags.  References inside the mathematics cannot be links; -->
+    <!-- each display that cites propositions outside this entry is followed by an XREF comment. -->
+    <!-- Notation: the reversed D (C‘max_P, "classes which have a maximum") is \convdom; the dotted -->
+    <!-- cap (P_ε ∩ I, P ∩ J with a dot) is \mathbin{\dot{\cap}}; the dotted minus (P ∸ P²) is -->
+    <!-- \mathbin{\dot{-}}, and as a prefix (x ∸P² y, *214·53) \dot{-}; the dotted inclusion (*214·52) -->
+    <!-- is \mathrel{\dot{\subset}}; the dotted ∃ (*214·32-·34) is \dot{\exists}; the dotted Λ -->
+    <!-- (*214·73) is \dot{\Lambda}; the sigma-shaped s of ς‘P_* and ς‘P is \varsigma; P with a small -->
+    <!-- epsilon suffix is P_{\epsilon}, with an asterisk suffix P_{\ast}; the field-limiting sign -->
+    <!-- (barbs at top and foot, *214·74) is \fieldlim; the barred = is \neq; "semi Ded" is -->
+    <!-- \mathrm{semi\,Ded}. -->
+
+    <paragraphs xml:id="star-214-summary">
+        <title>Summary of <m>{\ast}214</m></title>
+        <p>
+            We call a relation <q>Dedekindian</q> when it is such that every class has
+            either a maximum or a sequent with respect to it. As a rule, the hypothesis
+            that a relation is Dedekindian is only important in the case of serial relations.
+            Dedekindian series have considerable importance, especially in connection
+            with limits.
+        </p>
+        <p>
+            When <m>P</m> is transitive, the hypothesis that <m>P</m> is Dedekindian is equivalent
+            to the hypothesis that every section of <m>P</m> has a maximum or a sequent
+            (<xref ref="star-214-13" text="custom"><m>{\ast}214{\cdot}13</m></xref>); it is also equivalent to the assumption that every segment of <m>P</m>
+            has a maximum or a sequent (<xref ref="star-214-131" text="custom"><m>{\ast}214{\cdot}131</m></xref>), <em>i.e.</em> to the assumption that every
+            segment of <m>P</m> which has no maximum has a limit, <em>i.e.</em> to
+            <md>
+                \mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I) \subset \convdom\descf\mathrm{lt}_P.
+            </md>
+            <!-- "When P is": a speck stands at the top right of the P (OCR "P'"); no accent is meant. -->
+            When <m>P</m> is a series, the hypothesis that it is Dedekindian is equivalent
+            to the hypothesis that every segment has a sequent (<xref ref="star-214-15" text="custom"><m>{\ast}214{\cdot}15</m></xref>), <em>i.e.</em> to the
+            hypothesis that the class of segments is the class <m>\overrightarrow{P}\pldescf C\descf P</m> (<xref ref="star-214-151" text="custom"><m>{\ast}214{\cdot}151</m></xref>). If <m>P</m>
+            is a Dedekindian series, so is <m>\breve{P}</m>, and vice versa (<xref ref="star-214-14" text="custom"><m>{\ast}214{\cdot}14</m></xref>). Whenever <m>P</m> is
+            connected and not null, <m>\varsigma\descf P_{\ast}</m> is a Dedekindian series (<xref ref="star-214-32" text="custom"><m>{\ast}214{\cdot}32</m></xref>), and so is
+            <m>\mathrm{sgm}\descf P</m> if it exists (<xref ref="star-214-34" text="custom"><m>{\ast}214{\cdot}34</m></xref>); whenever <m>P</m> is transitive and connected and not
+            <!-- "Dedekindian", "already": the e's are broken on the page (OCR "Dedckindian", "alrcady"). -->
+            null, <m>\varsigma\descf P</m> is a Dedekindian series (<xref ref="star-214-33" text="custom"><m>{\ast}214{\cdot}33</m></xref>). All these propositions have been
+            virtually proved already: almost the only thing new in the present number is
+            the definition, which is
+            <md>
+                \mathrm{Ded} = \hat{P}\,\{(\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P\} \quad \mathrm{Df}.
+            </md>
+        </p>
+        <p>
+            <xref ref="star-214-4" text="custom"><m>{\ast}214{\cdot}4</m></xref><mdash/><xref ref="star-214-43" text="custom"><m>{\cdot}43</m></xref> give properties of series which have Dedekindian continuity.
+            We have
+        </p>
+        <p>
+            <md>
+                {\ast}\mathbf{214{\cdot}4}.\quad \vdash :. P^2 = P \mathrel{.} P \in \mathrm{connex} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \convdom\descf\mathrm{max}_P = -\convdom\descf\mathrm{seq}_P
+            </md>
+            <md>
+                {\ast}\mathbf{214{\cdot}41}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : P^2 = P \mathrel{.} P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \convdom\descf\mathrm{max}_P = -\convdom\descf\mathrm{seq}_P
+            </md>
+        </p>
+        <p>
+            <em>I.e.</em> in a series, Dedekindian continuity is equivalent to the assumption
+            that the classes which have a maximum are the same as the classes which
+            have no sequent.
+            <md>
+                {\ast}\mathbf{214{\cdot}42}.\quad \vdash : P \in \mathrm{Ser} \cap \mathrm{Ded} \mathrel{.} P^2 = P \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \supset \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf(C\descf P - \alpha)
+            </md>
+        </p>
+        <p>
+            This proposition is important in dealing with Dedekind <q>cuts.</q>
+            <md>
+                <mrow>
+                    &amp; {\ast}\mathbf{214{\cdot}43}.\quad \vdash :. P \in \mathrm{Ser} \cap \mathrm{Ded} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \supset :
+                </mrow>
+                <mrow>
+                    &amp; \qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf(C\descf P - \alpha) \mathrel{.} \vee \mathrel{.} \mathrm{max}_P\descf\alpha \mathrel{P_1} \mathrm{min}_P\descf(C\descf P - \alpha)
+                </mrow>
+            </md>
+        </p>
+        <p>
+            <xref ref="star-214-5" text="custom"><m>{\ast}214{\cdot}5</m></xref> shows that a Dedekindian relation has a beginning and an end;
+            the following propositions deal with <m>P \mathbin{\dot{\cap}} J</m> when <m>P</m> is Dedekindian.
+        </p>
+        <!-- page 660 (PDF 696) -->
+        <p>
+            <xref ref="star-214-6" text="custom"><m>{\ast}214{\cdot}6</m></xref> shows that a relation which is similar to a Dedekindian relation is
+            Dedekindian.
+        </p>
+        <p>
+            We call a relation <q>semi-Dedekindian</q> if it becomes Dedekindian by
+            the addition of one term at the end; the definition is
+            <md>
+                {\ast}\mathbf{214{\cdot}02}.\quad \mathrm{semi\,Ded} = \hat{P}\,(\mathrm{sect}\descf P - \iota\descf C\descf P \subset \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P) \quad \mathrm{Df}
+            </md>
+        </p>
+    </paragraphs>
+    <!-- A short rule is printed here, between the summary and the propositions. -->
+
+    <!-- Original: *214·01 -->
     <p>
-        Not yet transcribed (printed pages 659-664).
+        <md xml:id="star-214-01">
+            {\ast}\mathbf{214{\cdot}01}.\quad \mathrm{Ded} = \hat{P}\,\{(\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P\} \qquad \mathrm{Df}
+        </md>
+    </p>
+    <!-- Original: *214·02 -->
+    <p>
+        <md xml:id="star-214-02">
+            {\ast}\mathbf{214{\cdot}02}.\quad \mathrm{semi\,Ded} = \hat{P}\,(\mathrm{sect}\descf P - \iota\descf C\descf P \subset \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P) \quad \mathrm{Df}
+        </md>
+        <!-- A speck like a comma follows the full stop of the number ("*214·02.,"); left out. -->
+    </p>
+    <!-- Original: *214·1 -->
+    <p>
+        <md xml:id="star-214-1">
+            {\ast}\mathbf{214{\cdot}1}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P \quad [({\ast}214{\cdot}01)]
+        </md>
+    </p>
+    <!-- Original: *214·101 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-101">
+                &amp; {\ast}\mathbf{214{\cdot}101}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} -\convdom\descf\mathrm{max}_P \subset \convdom\descf\mathrm{seq}_P \mathrel{.} \equiv \mathrel{.} -\convdom\descf\mathrm{max}_P \subset \convdom\descf\mathrm{lt}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}214{\cdot}1 \mathrel{.} {\ast}24{\cdot}312 \mathrel{.} {\ast}207{\cdot}12]
+            </mrow>
+        </md>
+        <!-- XREF: *24·312, Volume I, not in this book; star-207, *207·12 -->
+    </p>
+    <!-- Original: *214·11 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-11">
+                &amp; {\ast}\mathbf{214{\cdot}11}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{lt}_P \mathrel{.} \equiv \mathrel{.} (\alpha) \mathrel{.} \alpha \in \convdom\descf\mathrm{limax}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}214{\cdot}1 \mathrel{.} {\ast}207{\cdot}14{\cdot}44]
+            </mrow>
+        </md>
+        <!-- XREF: star-207, *207·14·44 -->
+    </p>
+    <!-- Original: *214·12 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-12">
+                &amp; {\ast}\mathbf{214{\cdot}12}.\quad \vdash :. P \in \mathrm{Ded} \mathrel{.} \equiv : \alpha \subset C\descf P \mathrel{.} \supset_{\alpha} \mathrel{.} \alpha \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}214{\cdot}1 \mathrel{.} {\ast}205{\cdot}151 \mathrel{.} {\ast}206{\cdot}131]
+            </mrow>
+        </md>
+        <!-- XREF: star-205, *205·151; star-206, *206·131 -->
+    </p>
+    <!-- Original: *214·13 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-13">
+                &amp; {\ast}\mathbf{214{\cdot}13}.\quad \vdash :. P \in \mathrm{trans} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \mathrm{sect}\descf P \subset \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}211{\cdot}272 \mathrel{.} {\ast}214{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·272 -->
+    </p>
+    <!-- Original: *214·131 -->
+    <p>
+        <md xml:id="star-214-131">
+            {\ast}\mathbf{214{\cdot}131}.\quad \vdash :. P \in \mathrm{trans} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I) \subset \convdom\descf\mathrm{seq}_P \quad [{\ast}211{\cdot}47 \mathrel{.} {\ast}214{\cdot}1]
+        </md>
+        <!-- XREF: star-211, *211·47 -->
+    </p>
+    <!-- Original: *214·132 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-132">
+                &amp; {\ast}\mathbf{214{\cdot}132}.\quad \vdash :. P \in \mathrm{trans} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \mathrm{D}\descf P_{\epsilon} \subset \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}214{\cdot}131 \mathrel{.} {\ast}211{\cdot}42]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·42 -->
+    </p>
+    <!-- Original: *214·14 -->
+    <p>
+        <md xml:id="star-214-14">
+            {\ast}\mathbf{214{\cdot}14}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \breve{P} \in \mathrm{Ded} \quad [{\ast}206{\cdot}57 \mathrel{.} {\ast}214{\cdot}1]
+        </md>
+        <!-- XREF: star-206, *206·57 -->
+    </p>
+    <!-- Original: *214·141 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-141">
+                &amp; {\ast}\mathbf{214{\cdot}141}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} (\alpha) \mathrel{.} p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \in \convdom\descf\mathrm{max}_P \cup \convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}206{\cdot}56 \mathrel{.} {\ast}214{\cdot}1]
+            </mrow>
+        </md>
+        <!-- XREF: star-206, *206·56 -->
+    </p>
+    <!-- Original: *214·15 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-15">
+                &amp; {\ast}\mathbf{214{\cdot}15}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \mathrm{D}\descf P_{\epsilon} \subset \convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}206{\cdot}36 \mathrel{.} {\ast}214{\cdot}1 \mathrel{.} {\ast}211{\cdot}11]
+            </mrow>
+        </md>
+        <!-- XREF: star-206, *206·36; star-211, *211·11 -->
+    </p>
+    <!-- Original: *214·151 -->
+    <p>
+        <md xml:id="star-214-151">
+            {\ast}\mathbf{214{\cdot}151}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \mathrm{D}\descf P_{\epsilon} = \overrightarrow{P}\pldescf C\descf P \qquad [{\ast}211{\cdot}38 \mathrel{.} {\ast}214{\cdot}1]
+        </md>
+        <!-- XREF: star-211, *211·38 -->
+    </p>
+    <!-- Original: *214·2 -->
+    <p>
+        <md xml:id="star-214-2">
+            {\ast}\mathbf{214{\cdot}2}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \cap \mathrm{Ded} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\epsilon} \subset \convdom\descf\mathrm{seq}_P \quad [{\ast}211{\cdot}371]
+        </md>
+        <!-- XREF: star-211, *211·371 -->
+    </p>
+    <!-- Original: *214·21 -->
+    <p>
+        <md xml:id="star-214-21">
+            {\ast}\mathbf{214{\cdot}21}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \cap \mathrm{Ded} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P_{\epsilon} = \overrightarrow{P}\pldescf C\descf P \quad [{\ast}211{\cdot}372]
+        </md>
+        <!-- XREF: star-211, *211·372 -->
+    </p>
+    <!-- Original: *214·22 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-22">
+                &amp; {\ast}\mathbf{214{\cdot}22}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \cap \mathrm{Ded} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf(P_{\epsilon} \mathbin{\dot{\cap}} I) = \overrightarrow{P}\pldescf\{C\descf P - \convdom\descf(P \mathbin{\dot{-}} P^2)\}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}211{\cdot}46]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·46 -->
+    </p>
+    <!-- Original: *214·23 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-23">
+                &amp; {\ast}\mathbf{214{\cdot}23}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \cap \mathrm{Ded} \mathrel{.} {\sim}\mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{seq}_P\descf\alpha = \mathrm{max}_P\descf(\alpha \cup \iota\descf\mathrm{seq}_P\descf\alpha) \mathrel{.} \mathrm{E}!\, \mathrm{max}_P\descf(\alpha \cup \iota\descf\mathrm{seq}_P\descf\alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}101 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{E}!\, \mathrm{seq}_P\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}47] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mathrm{seq}_P\descf\alpha = \mathrm{max}_P\descf(\alpha \cup \iota\descf\mathrm{seq}_P\descf\alpha) \mathrel{.} \tag{1}
+            </mrow>
+            <mrow>
+                [{\ast}14{\cdot}21] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mathrm{E}!\, \mathrm{max}_P\descf(\alpha \cup \iota\descf\mathrm{seq}_P\descf\alpha) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-206, *206·47; *14·21, Volume I, not in this book -->
+    </p>
+    <!-- page 661 (PDF 697) -->
+    <!-- Original: *214·24 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-24">
+                &amp; {\ast}\mathbf{214{\cdot}24}.\quad \vdash : P \in \mathrm{connex} \cap \mathrm{Ded} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf(C\descf P - \alpha)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}211{\cdot}721]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·721 -->
+    </p>
+    <!-- Original: *214·241 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-241">
+                &amp; {\ast}\mathbf{214{\cdot}241}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \breve{P} \in \mathrm{Ded} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \overrightarrow{\mathrm{prec}}_P\descf(C\descf P - \alpha)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad \left[{\ast}214{\cdot}24 \frac{\breve{P}}{P} \mathrel{.} {\ast}211{\cdot}7\right]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·7 -->
+    </p>
+    <!-- Original: *214·3 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-3">
+                &amp; {\ast}\mathbf{214{\cdot}3}.\quad \vdash :: \alpha, \beta \in \kappa \mathrel{.} \supset_{\alpha, \beta} : \alpha \subset \beta \mathrel{.} \vee \mathrel{.} \beta \subset \alpha :.
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \kappa \mathrel{{\sim}\in} 1 \mathrel{.} Q = \hat{\alpha}\hat{\beta}\,(\alpha, \beta \in \kappa \mathrel{.} \alpha \subset \beta \mathrel{.} \alpha \neq \beta) :. \supset :.
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \lambda \subset \kappa \mathrel{.} \supset_{\lambda} \mathrel{.} s\descf\lambda \in \kappa : \supset \mathrel{.} Q \in \mathrm{Ser} \cap \mathrm{Ded}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}210{\cdot}12{\cdot}253]
+            </mrow>
+        </md>
+        <!-- A round dot stands above the first ⊃ (the one suffixed α, β); it is larger than the -->
+        <!-- dots of the type and no dotted ⊃ occurs elsewhere, so it is taken for a speck. -->
+        <!-- XREF: star-210, *210·12·253 -->
+    </p>
+    <!-- Original: *214·31 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-31">
+                &amp; {\ast}\mathbf{214{\cdot}31}.\quad \vdash :. \mathrm{Hp}\,{\ast}214{\cdot}3 : \lambda \subset \kappa \mathrel{.} \supset_{\lambda} \mathrel{.} p\descf\lambda \cap s\descf\kappa \in \kappa : \supset \mathrel{.} Q \in \mathrm{Ser} \cap \mathrm{Ded}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}210{\cdot}12{\cdot}254]
+            </mrow>
+        </md>
+        <!-- XREF: star-210, *210·12·254 -->
+    </p>
+    <!-- Original: *214·32 -->
+    <p>
+        <md xml:id="star-214-32">
+            {\ast}\mathbf{214{\cdot}32}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} \varsigma\descf P_{\ast} \in \mathrm{Ser} \cap \mathrm{Ded} \qquad [{\ast}212{\cdot}3{\cdot}35]
+        </md>
+        <!-- XREF: star-212, *212·3·35 -->
+    </p>
+    <!-- Original: *214·33 -->
+    <p>
+        <md xml:id="star-214-33">
+            {\ast}\mathbf{214{\cdot}33}.\quad \vdash : P \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.} \varsigma\descf P \in \mathrm{Ser} \cap \mathrm{Ded} \quad [{\ast}212{\cdot}31{\cdot}44]
+        </md>
+        <!-- XREF: star-212, *212·31·44 -->
+    </p>
+    <!-- Original: *214·34 -->
+    <p>
+        <md xml:id="star-214-34">
+            {\ast}\mathbf{214{\cdot}34}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \dot{\exists}!\, \mathrm{sgm}\descf P \mathrel{.} \supset \mathrel{.} \mathrm{sgm}\descf P \in \mathrm{Ser} \cap \mathrm{Ded} \quad [{\ast}212{\cdot}3{\cdot}54]
+        </md>
+        <!-- A speck stands above the 4 of the number. -->
+        <!-- XREF: star-212, *212·3·54 -->
+    </p>
+    <!-- Original: *214·4 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-4">
+                &amp; {\ast}\mathbf{214{\cdot}4}.\quad \vdash :. P^2 = P \mathrel{.} P \in \mathrm{connex} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \convdom\descf\mathrm{max}_P = -\convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}211{\cdot}53]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·53 -->
+    </p>
+    <!-- Original: *214·41 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-41">
+                &amp; {\ast}\mathbf{214{\cdot}41}.\quad \vdash :. P \in \mathrm{Ser} \mathrel{.} \supset : P^2 = P \mathrel{.} P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} \convdom\descf\mathrm{max}_P = -\convdom\descf\mathrm{seq}_P
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}211{\cdot}552]
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·552 -->
+    </p>
+    <!-- Original: *214·42 -->
+    <p>
+        <md xml:id="star-214-42">
+            {\ast}\mathbf{214{\cdot}42}.\quad \vdash : P \in \mathrm{Ser} \cap \mathrm{Ded} \mathrel{.} P^2 = P \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \supset \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf(C\descf P - \alpha)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}721 \mathrel{.} \quad \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf(C\descf P - \alpha) :
+            </mrow>
+            <mrow>
+                [{\ast}214{\cdot}101] &amp; \qquad\qquad\qquad \supset : {\sim}\mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{lt}_P\descf\alpha = \mathrm{min}_P\descf(C\descf P - \alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}726 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\alpha = \mathrm{prec}_P\descf(C\descf P - \alpha) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}14{\cdot}41 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, \mathrm{prec}_P\descf(C\descf P - \alpha) \mathrel{.} \supset \mathrel{.} {\sim}\mathrm{E}!\, \mathrm{max}_P\descf(C\descf P - \alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}207{\cdot}12] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{prec}_P\descf(C\descf P - \alpha) = \mathrm{tl}_P\descf(C\descf P - \alpha) \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{max}_P\descf\alpha = \mathrm{tl}_P\descf(C\descf P - \alpha) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (4) \mathrel{.} {\ast}207{\cdot}46 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :. \mathrm{Hp} \mathrel{.} \supset : \mathrm{limax}_P\descf\alpha = \mathrm{min}_P\descf(C\descf P - \alpha) \mathrel{.} \vee \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{tl}_P\descf(C\descf P - \alpha) :
+            </mrow>
+            <mrow>
+                [{\ast}207{\cdot}46] &amp; \supset : \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf(C\descf P - \alpha) :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- A speck stands below the 2 of "*214·14·41" (OCR "*214·1441"). -->
+        <!-- XREF: star-211, *211·721, *211·726; star-207, *207·12, *207·46 -->
+    </p>
+    <!-- Original: *214·43 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-43">
+                &amp; {\ast}\mathbf{214{\cdot}43}.\quad \vdash :. P \in \mathrm{Ser} \cap \mathrm{Ded} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf(C\descf P - \alpha) \mathrel{.} \vee \mathrel{.} \mathrm{max}_P\descf\alpha \mathrel{P_1} \mathrm{min}_P\descf(C\descf P - \alpha)
+            </mrow>
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}11 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : {\sim}\mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \mathrm{limax}_P\descf\alpha = \mathrm{seq}_P\descf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}211{\cdot}715] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{min}_P\descf(C\descf P - \alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}726 \mathrel{.} \supset \vdash : \mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} {\sim}\mathrm{E}!\, \mathrm{min}_P\descf(C\descf P - \alpha) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{tl}_P\descf(C\descf P - \alpha) \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}207{\cdot}46 \mathrel{.} \supset \vdash :. \mathrm{Hp} : {\sim}\mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \vee \mathrel{.} {\sim}\mathrm{E}!\, \mathrm{min}_P\descf(C\descf P - \alpha) : \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{limax}_P\descf\alpha = \mathrm{limin}_P\descf(C\descf P - \alpha) \tag{3}
+            </mrow>
+            <!-- page 662 (PDF 698) -->
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}726 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{E}!\, \mathrm{min}_P\descf(C\descf P - \alpha) \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \mathrm{E}!\, \mathrm{max}_P\descf\alpha \mathrel{.} \mathrm{E}!\, \mathrm{seq}_P\descf\alpha \mathrel{.} \mathrm{seq}_P\descf\alpha = \mathrm{min}_P\descf(C\descf P - \alpha) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}5] &amp; \qquad\qquad\qquad \supset \mathrel{.} \mathrm{max}_P\descf\alpha \mathrel{P_1} \mathrm{min}_P\descf(C\descf P - \alpha) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-211, *211·715, *211·726; star-207, *207·46; star-206, *206·5 -->
+    </p>
+    <p>
+        The following propositions are no longer mere restatements of previous
+        results.
+    </p>
+    <!-- Original: *214·5 -->
+    <p>
+        <md xml:id="star-214-5">
+            {\ast}\mathbf{214{\cdot}5}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{B}\descf P \mathrel{.} \exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \overrightarrow{B}\descf P = \overrightarrow{\mathrm{seq}}_P\descf\Lambda \mathrel{.} \overrightarrow{B}\descf\breve{P} = \overrightarrow{\mathrm{max}}_P\descf C\descf P
+        </md>
+        <!-- A speck stands above the line, over the full stop after the second B‘P̆. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}161 \mathrel{.} {\ast}214{\cdot}101 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}_P\descf\Lambda \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, \overrightarrow{B}\descf P \mathrel{.} \overrightarrow{B}\descf P = \overrightarrow{\mathrm{seq}}_P\descf\Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}18{\cdot}2 \mathrel{.} \quad \supset \vdash \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf C\descf P = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} {\ast}214{\cdot}1 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{max}}_P\descf C\descf P \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}117] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, \overrightarrow{B}\descf\breve{P} \mathrel{.} \overrightarrow{B}\descf\breve{P} = \overrightarrow{\mathrm{max}}_P\descf C\descf P \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- The label (2) is damaged on the page (its 2 is misshapen); read as (2), which the last -->
+        <!-- step but one cites. -->
+        <!-- XREF: star-205, *205·161; star-206, *206·14, *206·18·2; *93·117, Volume I, not in this book -->
+    </p>
+    <!-- Original: *214·51 -->
+    <p>
+        <md xml:id="star-214-51">
+            {\ast}\mathbf{214{\cdot}51}.\quad \vdash :. P \in \mathrm{Ded} \mathrel{.} \supset : {\sim}(xPx) \mathrel{.} \vee \mathrel{.} x \in \mathrm{D}\descf(P \mathbin{\dot{-}} P^2)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}1 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \exists !\, \overrightarrow{\mathrm{max}}_P\descf\iota\descf x \mathrel{.} \vee \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}_P\descf\iota\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}301 \mathrel{.} {\ast}206{\cdot}42] &amp; \quad \supset : \exists !\, \iota\descf x - \overrightarrow{P}\descf x \mathrel{.} \vee \mathrel{.} \exists !\, \overleftarrow{P \mathbin{\dot{-}} P^2}\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}31 \mathrel{.} {\ast}33{\cdot}4] &amp; \quad \supset : {\sim}(xPx) \mathrel{.} \vee \mathrel{.} x \in \mathrm{D}\descf(P \mathbin{\dot{-}} P^2) :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *53·301, *51·31, *33·4, Volume I, not in this book; star-206, *206·42 -->
+    </p>
+    <!-- Original: *214·52 -->
+    <p>
+        <md xml:id="star-214-52">
+            {\ast}\mathbf{214{\cdot}52}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} P \mathrel{\dot{\subset}} P^2 \mathrel{.} \supset \mathrel{.} P \mathrel{\dot{\subset}} J \quad [{\ast}214{\cdot}51]
+        </md>
+    </p>
+    <!-- Original: *214·53 -->
+    <p>
+        <md xml:id="star-214-53">
+            {\ast}\mathbf{214{\cdot}53}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P = \mathrm{D}\descf(P \mathbin{\dot{\cap}} J)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}51 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} xPx \mathrel{.} \supset \mathrel{.} x \in \mathrm{D}\descf(P \mathbin{\dot{-}} P^2) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}13] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists y) \mathrel{.} xPy \mathrel{.} x \mathrel{\dot{-}P^2} y \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}34{\cdot}54 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad \supset \mathrel{.} (\exists y) \mathrel{.} xPy \mathrel{.} x \neq y \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}13{\cdot}195 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : (\exists y) \mathrel{.} xPy \mathrel{.} \supset \mathrel{.} (\exists y) \mathrel{.} xPy \mathrel{.} x \neq y :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}13] &amp; \qquad\qquad\qquad \supset : \mathrm{D}\descf P \subset \mathrm{D}\descf(P \mathbin{\dot{\cap}} J) :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}25] &amp; \qquad\qquad\qquad \supset : \mathrm{D}\descf P = \mathrm{D}\descf(P \mathbin{\dot{\cap}} J) :. \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- "x ∸P² y": the dotted minus stands before P² with no P before it (checked at 600 dpi), -->
+        <!-- the negation of the relation P², as printed. -->
+        <!-- XREF: *33·13, *34·54, *13·195, *33·25, Volume I, not in this book -->
+    </p>
+    <!-- Original: *214·531 -->
+    <p>
+        <md xml:id="star-214-531">
+            {\ast}\mathbf{214{\cdot}531}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \supset \mathrel{.} C\descf P = C\descf(P \mathbin{\dot{\cap}} J)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}93{\cdot}12 \mathrel{.} \supset \vdash :. x \in \overrightarrow{B}\descf\breve{P} \mathrel{.} \supset : x \mathrel{{\sim}\in} \mathrm{D}\descf P : (\exists y) \mathrel{.} yPx :
+            </mrow>
+            <mrow>
+                [{\ast}13{\cdot}14] &amp; \qquad\qquad\qquad \supset : (\exists y) \mathrel{.} yPx \mathrel{.} x \neq y :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}13] &amp; \qquad\qquad\qquad \supset : x \in \convdom\descf(P \mathbin{\dot{\cap}} J) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}214{\cdot}53 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{D}\descf P \cup \overrightarrow{B}\descf\breve{P} \subset C\descf(P \mathbin{\dot{\cap}} J) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}93{\cdot}12] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\descf P \subset C\descf(P \mathbin{\dot{\cap}} J) \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}252] &amp; \qquad\qquad\qquad \supset \mathrel{.} C\descf P = C\descf(P \mathbin{\dot{\cap}} J) : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: *93·12, *13·14, *33·13, *33·252, Volume I, not in this book -->
+    </p>
+    <!-- page 663 (PDF 699) -->
+    <!-- Original: *214·532 -->
+    <p>
+        <md xml:id="star-214-532">
+            {\ast}\mathbf{214{\cdot}532}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \supset \mathrel{.} \convdom\descf P = \convdom\descf(P \mathbin{\dot{\cap}} J)
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}34{\cdot}54 \mathrel{.} \quad \supset \vdash : \overrightarrow{P}\descf x = \iota\descf x \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x = P\pldescf\overrightarrow{P}\descf x \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}123] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\iota\descf x = \Lambda \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}134 \mathrel{.} \supset \vdash : \overrightarrow{P}\descf x = \iota\descf x \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{P}\descf x = C\descf P \cap \hat{y}\,\{\iota\descf x \subset \overrightarrow{P}\descf y \mathrel{.} \overrightarrow{P}\descf y \subset -p\descf\overleftarrow{P}\pldescf\iota\descf x\}
+            </mrow>
+            <mrow>
+                [{\ast}53{\cdot}301{\cdot}01] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = C\descf P \cap \hat{y}\,\{\iota\descf x \subset \overrightarrow{P}\descf y \mathrel{.} \overrightarrow{P}\descf y \subset -\overleftarrow{P}\descf x\}
+            </mrow>
+            <mrow>
+                [\mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = C\descf P \cap \hat{y}\,\{\iota\descf x \subset \overrightarrow{P}\descf y \mathrel{.} \overrightarrow{P}\descf y \subset -\iota\descf x\}
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}161] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad = \Lambda \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \quad \supset \vdash : \overrightarrow{P}\descf x = \iota\descf x \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\overrightarrow{P}\descf x = \Lambda \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\overrightarrow{P}\descf x = \Lambda \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : (x) \mathrel{.} \overrightarrow{P}\descf x \neq \iota\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}51{\cdot}401 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad \supset : (x) : \exists !\, \overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{P}\descf x - \iota\descf x :
+            </mrow>
+            <mrow>
+                [{\ast}33{\cdot}41] &amp; \qquad\qquad \supset : x \in \convdom\descf P \mathrel{.} \supset \mathrel{.} x \in \convdom\descf(P \mathbin{\dot{\cap}} J) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}33{\cdot}251 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks: a dot before the label (1), and dots under the ⊢ of the step (3) and under the 3 of -->
+        <!-- "*33·251"; none is part of the text. -->
+        <!-- XREF: *34·54, *53·301·01, *51·161, *51·401, *33·41, *33·251, Volume I, not in this book; -->
+        <!-- star-205, *205·123; star-206, *206·134 -->
+    </p>
+    <!-- Original: *214·54 -->
+    <p>
+        <md xml:id="star-214-54">
+            {\ast}\mathbf{214{\cdot}54}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} \supset \mathrel{.} P \mathbin{\dot{\cap}} J \in \mathrm{Ded}
+        </md>
+        <!-- A second dot follows the full stop of the number ("*214·54. ."); taken for a speck. -->
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}111{\cdot}195 \mathrel{.} \supset \vdash \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha \subset \alpha \cap C\descf(P \mathbin{\dot{\cap}} J) - P\pldescf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}37{\cdot}201] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \subset \alpha \cap C\descf(P \mathbin{\dot{\cap}} J) - (P \mathbin{\dot{\cap}} J)\pldescf\alpha
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}111] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\quad \subset \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}24{\cdot}59] &amp; \qquad\qquad \supset \vdash : {\sim}\exists !\, \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.} \supset \mathrel{.} {\sim}\exists !\, \overrightarrow{\mathrm{max}}_P\descf\alpha \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}214{\cdot}1 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}_P\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}206{\cdot}2{\cdot}17 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash :. x \mathrel{\mathrm{seq}_P} \alpha \mathrel{.} \equiv : y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} yPx \mathrel{.} y \neq x : x \in C\descf P :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad yPx \mathrel{.} \supset_y \mathrel{.} (\exists z) \mathrel{.} z \in \alpha \mathrel{.} {\sim}(zPy) :
+            </mrow>
+            <mrow>
+                [{\ast}214{\cdot}531] &amp; \quad \equiv : y \in \alpha \cap C\descf(P \mathbin{\dot{\cap}} J) \mathrel{.} \supset_y \mathrel{.} y \, (P \mathbin{\dot{\cap}} J) \, x : x \in C\descf(P \mathbin{\dot{\cap}} J) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad yPx \mathrel{.} \supset_y \mathrel{.} (\exists z) \mathrel{.} z \in \alpha \mathrel{.} {\sim}(zPy) :
+            </mrow>
+            <mrow>
+                [{\ast}23{\cdot}43 \mathrel{.} {\ast}3{\cdot}14] &amp; \supset : y \in \alpha \cap C\descf(P \mathbin{\dot{\cap}} J) \mathrel{.} \supset_y \mathrel{.} y \, (P \mathbin{\dot{\cap}} J) \, x : x \in C\descf(P \mathbin{\dot{\cap}} J) :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad y \, (P \mathbin{\dot{\cap}} J) \, x \mathrel{.} \supset_y \mathrel{.} (\exists z) \mathrel{.} z \in \alpha \mathrel{.} {\sim}\{z \, (P \mathbin{\dot{\cap}} J) \, y\} :
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}17] &amp; \qquad \supset : x \mathrel{\mathrm{seq}\,(P \mathbin{\dot{\cap}} J)} \alpha \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}214{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks: a dot under the 4 of "*24·59" and under the x of "x seq_P α". -->
+        <!-- XREF: star-205, *205·111·195, *205·111; *37·201, *24·59, *23·43, *3·14, Volume I, not in -->
+        <!-- this book; star-206, *206·2·17, *206·17 -->
+    </p>
+    <!-- Original: *214·6 -->
+    <p>
+        <md xml:id="star-214-6">
+            {\ast}\mathbf{214{\cdot}6}.\quad \vdash : P \in \mathrm{Ded} \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} Q \in \mathrm{Ded}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}207{\cdot}65 \mathrel{.} {\ast}214{\cdot}11 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : P \in \mathrm{Ded} \mathrel{.} S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} (\alpha) \mathrel{.} \breve{S}\pldescf\alpha \in \convdom\descf\mathrm{limax}_Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}71{\cdot}481] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{Cl}\descf\convdom\descf S \subset \convdom\descf\mathrm{limax}_Q \mathrel{.}
+            </mrow>
+            <mrow>
+                [{\ast}151{\cdot}11 \mathrel{.} {\ast}214{\cdot}12] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} Q \in \mathrm{Ded} : \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- XREF: star-207, *207·65; *71·481, Volume I, not in this book; star-151, *151·11 -->
+    </p>
+    <!-- page 664 (PDF 700) -->
+    <!-- Original: *214·7 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-7">
+                &amp; {\ast}\mathbf{214{\cdot}7}.\quad \vdash :. P \in \mathrm{semi\,Ded} \mathrel{.} \equiv : \alpha \in \mathrm{sect}\descf P \mathrel{.} \alpha \neq C\descf P \mathrel{.} \supset_{\alpha} \mathrel{.} \exists !\, (\overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha)
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [({\ast}214{\cdot}02)]
+            </mrow>
+        </md>
+    </p>
+    <!-- Original: *214·71 -->
+    <p>
+        <md xml:id="star-214-71">
+            {\ast}\mathbf{214{\cdot}71}.\quad \vdash \mathrel{.} \mathrm{Ded} \subset \mathrm{semi\,Ded} \quad [{\ast}214{\cdot}1{\cdot}7]
+        </md>
+    </p>
+    <!-- Original: *214·72 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-72">
+                &amp; {\ast}\mathbf{214{\cdot}72}.\quad \vdash :. P \in \mathrm{trans} \mathrel{.} \supset : P \in \mathrm{Ded} \mathrel{.} \equiv \mathrel{.} P \in \mathrm{semi\,Ded} \mathrel{.} \exists !\, \overrightarrow{B}\descf\breve{P}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}214{\cdot}7{\cdot}13 \mathrel{.} {\ast}205{\cdot}121]
+            </mrow>
+        </md>
+        <!-- A speck stands above the full stop after "Ded" in "semi Ded". -->
+        <!-- XREF: star-205, *205·121 -->
+    </p>
+    <!-- Original: *214·73 -->
+    <p>
+        <md xml:id="star-214-73">
+            {\ast}\mathbf{214{\cdot}73}.\quad \vdash \mathrel{.} \mathrm{semi\,Ded} - \iota\descf\dot{\Lambda} \subset \convdom\descf B \quad [{\ast}206{\cdot}14 \mathrel{.} {\ast}211{\cdot}44 \mathrel{.} {\ast}214{\cdot}7]
+        </md>
+        <!-- XREF: star-206, *206·14; star-211, *211·44 -->
+    </p>
+    <p>
+        The proof of the following proposition is given in a somewhat compressed
+        form, since, if given with the usual fullness, it would require various lemmas
+        not required elsewhere.
+    </p>
+    <!-- Original: *214·74 -->
+    <p>
+        <md xml:id="star-214-74">
+            {\ast}\mathbf{214{\cdot}74}.\quad \vdash : P \in \mathrm{Ser} \cap \mathrm{semi\,Ded} \mathrel{.} \supset \mathrel{.} P \fieldlim \overleftarrow{P}_{\ast}\descf x \in \mathrm{semi\,Ded}
+        </md>
+    </p>
+    <p>
+        <em>Dem.</em>
+        <md>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}7 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \alpha \neq C\descf P \mathrel{.} \supset \mathrel{.} \exists !\, (\overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha) \tag{1}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}261 \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp}\,(1) \mathrel{.} \overleftarrow{P}_{\ast}\descf x \mathrel{{\sim}\in} 1 \mathrel{.} x \in \alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}\,(P \fieldlim \overleftarrow{P}_{\ast}\descf x)\descf\alpha = \overrightarrow{\mathrm{max}}_P\descf(\alpha \cap \overleftarrow{P}_{\ast}\descf x)
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}262] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{max}}_P\descf\alpha \tag{2}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}75{\cdot}56 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} C\descf P - \alpha \subset \overleftarrow{P}_{\ast}\descf x \tag{3}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}211{\cdot}715 \mathrel{.} \supset \vdash : \mathrm{Hp}\,(2) \mathrel{.} Q = P \fieldlim \overleftarrow{P}_{\ast}\descf x \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf(\overleftarrow{P}_{\ast}\descf x - \alpha)
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}261] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}_Q\descf(-\alpha)
+            </mrow>
+            <mrow>
+                [{\ast}211{\cdot}715 \mathrel{.} {\ast}206{\cdot}25] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}_Q\descf(\alpha \cap \overleftarrow{P}_{\ast}\descf x) \tag{4}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \supset
+            </mrow>
+            <mrow>
+                &amp; \vdash : \mathrm{Hp}\,(4) \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha \cup \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{max}}_Q\descf(\alpha \cap \overleftarrow{P}_{\ast}\descf x) \cup \overrightarrow{\mathrm{seq}}_Q\descf(\alpha \cap \overleftarrow{P}_{\ast}\descf x) \tag{5}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} (5) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \in \mathrm{sect}\descf P \mathrel{.} \alpha \neq C\descf P \mathrel{.} \overleftarrow{P}_{\ast}\descf x \mathrel{{\sim}\in} 1 \mathrel{.} x \in \alpha \mathrel{.} Q = P \fieldlim \overleftarrow{P}_{\ast}\descf x \mathrel{.} \supset \mathrel{.}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \exists !\, \{\overrightarrow{\mathrm{max}}_Q\descf(\alpha \cap \overleftarrow{P}_{\ast}\descf x) \cup \overrightarrow{\mathrm{seq}}_Q\descf(\alpha \cap \overleftarrow{P}_{\ast}\descf x)\} \tag{6}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}211{\cdot}715 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \overleftarrow{P}_{\ast}\descf x \mathrel{{\sim}\in} 1 \mathrel{.} \alpha = \overrightarrow{P}\descf x \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\alpha = \overrightarrow{\mathrm{min}}_P\descf\overleftarrow{P}_{\ast}\descf x
+            </mrow>
+            <mrow>
+                [{\ast}205{\cdot}261] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{min}}\,(P \fieldlim \overleftarrow{P}_{\ast}\descf x)\descf\overleftarrow{P}_{\ast}\descf x
+            </mrow>
+            <mrow>
+                [{\ast}206{\cdot}14] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{seq}}\,(P \fieldlim \overleftarrow{P}_{\ast}\descf x)\descf\Lambda \tag{7}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (7) \mathrel{.} {\ast}206{\cdot}401 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \overleftarrow{P}_{\ast}\descf x \mathrel{{\sim}\in} 1 \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}\,(P \fieldlim \overleftarrow{P}_{\ast}\descf x)\descf\Lambda \tag{8}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (6) \mathrel{.} (8) \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \overleftarrow{P}_{\ast}\descf x \mathrel{{\sim}\in} 1 \mathrel{.} Q = P \fieldlim \overleftarrow{P}_{\ast}\descf x \mathrel{.} \supset :
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\qquad\qquad\qquad \beta \in \mathrm{sect}\descf Q - \iota\descf C\descf Q \mathrel{.} \supset_{\beta} \mathrel{.} \exists !\, (\overrightarrow{\mathrm{max}}_Q\descf\beta \cup \overrightarrow{\mathrm{seq}}_Q\descf\beta) :
+            </mrow>
+            <mrow>
+                [{\ast}214{\cdot}7] &amp; \qquad\qquad\qquad \supset : Q \in \mathrm{semi\,Ded} \tag{9}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} {\ast}214{\cdot}7 \mathrel{.} {\ast}200{\cdot}35 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \overleftarrow{P}_{\ast}\descf x \in 1 \mathrel{.} \supset \mathrel{.} P \fieldlim \overleftarrow{P}_{\ast}\descf x \in \mathrm{semi\,Ded} \tag{10}
+            </mrow>
+            <mrow>
+                &amp; \vdash \mathrel{.} (9) \mathrel{.} (10) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+            </mrow>
+        </md>
+        <!-- Specks: a dot on the arrow over seq_Q in (5), a dot after the x before "⊃" in the step -->
+        <!-- (6), and a tick over the ∃ of (8); none is part of the text. -->
+        <!-- XREF: star-205, *205·261, *205·262; star-211, *211·75·56, *211·715; star-206, *206·25, -->
+        <!-- *206·14, *206·401; star-200, *200·35 -->
+    </p>
+    <!-- Original: *214·75 -->
+    <p>
+        <md>
+            <mrow xml:id="star-214-75">
+                &amp; {\ast}\mathbf{214{\cdot}75}.\quad \vdash : P \in \mathrm{semi\,Ded} \mathrel{.} P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} Q \in \mathrm{semi\,Ded}
+            </mrow>
+            <mrow>
+                &amp; \qquad\qquad\quad [{\ast}205{\cdot}8 \mathrel{.} {\ast}206{\cdot}61 \mathrel{.} {\ast}212{\cdot}7]
+            </mrow>
+        </md>
+        <!-- XREF: star-205, *205·8; star-206, *206·61; star-212, *212·7 -->
     </p>
 </chapter>
