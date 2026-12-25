@@ -830,7 +830,7 @@
                 &amp; {\ast}\mathbf{233{\cdot}434}.\quad \vdash : P \in \mathrm{Ser} \mathrel{.} Q_{\ast} \upharpoonright \overrightarrow{Q}\descf a \in \mathrm{connex} \mathrel{.} R\pldescf\overrightarrow{Q}\descf a \subset C\descf P \mathrel{.} \mathrm{E}!\, R\,(PQ)\descf a \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad \mathrm{E}!\, R\,(\breve{P}Q)\descf a \mathrel{.} \supset \mathrel{.} \{R\,(PQ)\descf a\} \mathrel{(P_1 \cup \breve{P}_{\ast})} \{R\,(\breve{P}Q)\descf a\} \quad [{\ast}233{\cdot}43{\cdot}431{\cdot}433]
+                &amp; \qquad \mathrm{E}!\, R\,(\breve{P}Q)\descf a \mathrel{.} \supset \mathrel{.} \{R\,(PQ)\descf a\} \mathrel{(P_1 \mathbin{\dot{\cup}} \breve{P}_{\ast})} \{R\,(\breve{P}Q)\descf a\} \quad [{\ast}233{\cdot}43{\cdot}431{\cdot}433]
             </mrow>
         </md>
     </p>
