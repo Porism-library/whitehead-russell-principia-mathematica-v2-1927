@@ -1656,7 +1656,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-212-corrected-1">The original prints <m>\beta</m> in the last formula, an apparent misprint. Proposition *212·62, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{limax}_P\descf\alpha \in \beta \mathrel{.} \supset \mathrel{.} \dot{\exists}\,!\, P \mathrel{.} \mathrm{limax}_P\descf\alpha \in \beta \mathrel{.}
@@ -1674,7 +1674,7 @@
                 &amp; \qquad\qquad\qquad\qquad\qquad \dot{\exists}\,!\, P \mathrel{.} \mathrm{limax}\,(\segser\descf P)\descf\overrightarrow{P}\pldescf\alpha \in \overrightarrow{P}\pldescf\beta \cap \overrightarrow{P}\pldescf C\descf P \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}212{\cdot}62] &amp; \quad \supset \mathrel{.} \mathrm{limax}\,(\segser\descf P)\descf\overrightarrow{P}\pldescf\alpha \in \overrightarrow{P}\pldescf\beta \mathrel{.} \mathrm{limax}\,(\segser\descf P)\descf\overrightarrow{P}\pldescf\beta = \overrightarrow{P}\descf\mathrm{limax}_P\descf\alpha \mathrel{.}
+                [{\ast}212{\cdot}62] &amp; \quad \supset \mathrel{.} \mathrm{limax}\,(\segser\descf P)\descf\overrightarrow{P}\pldescf\alpha \in \overrightarrow{P}\pldescf\beta \mathrel{.} \mathrm{limax}\,(\segser\descf P)\descf\overrightarrow{P}\pldescf\alpha = \overrightarrow{P}\descf\mathrm{limax}_P\descf\alpha \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}72{\cdot}512 \mathrel{.} {\ast}204{\cdot}34] &amp; \quad \supset \mathrel{.} \mathrm{limax}_P\descf\alpha \in \beta \tag{2}
@@ -2126,10 +2126,10 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-212-corrected-2">The original prints <m>\mathrm{lt}_P</m> in the last formula, an apparent misprint. Proposition *212·631, which is cited, has it.</fn>
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}212{\cdot}631 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x = \mathrm{lt}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x = \mathrm{lt}_P\descf\overrightarrow{P}\pldescf\alpha \tag{1}
+                &amp; \vdash \mathrel{.} {\ast}212{\cdot}631 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x = \mathrm{lt}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x = \mathrm{lt}\,(\segser\descf P)\descf\overrightarrow{P}\pldescf\alpha \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}212{\cdot}663 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}

@@ -161,7 +161,7 @@
             limit of the function for the class <m>Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)</m>, if <m>x</m> is a member of
             <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>, it is its maximum (<xref ref="star-232-352" text="custom"><m>{\ast}232{\cdot}352</m></xref>), while if <m>x</m> is not a member of
             <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>, it is its sequent (<xref ref="star-232-356" text="custom"><m>{\ast}232{\cdot}356</m></xref>), assuming <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P</m>,
-            which, as we saw (<m>{\ast}233{\cdot}22</m><!-- XREF: star-233, *233·22 (so printed; probably meant *232·22, which this entry gives above) -->), is generally the case, and assuming also <m>P \in \mathrm{Ser}</m>.
+            which, as we saw (<m>{\ast}232{\cdot}22</m><fn xml:id="star-232-corrected-1">The original prints *233·22, an apparent typo. The proposition was given just before.</fn><!-- XREF: star-233, *233·22 (so printed; probably meant *232·22, which this entry gives above) -->), is generally the case, and assuming also <m>P \in \mathrm{Ser}</m>.
             On the other hand, if <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> has no maximum, <m>x</m> is the minimum of
             <m>(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>; and if <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> has a maximum other than <m>x</m>, this is <m>P_1\descf x</m>
             <!-- page 710 (PDF 746) -->
@@ -623,7 +623,7 @@
         <!-- XREF: *24·482 (Volume I, not in this book) -->
     </p>
     <!-- Original: *232·341 -->
-    <p>
+    <p><fn xml:id="star-232-corrected-2">The original prints <m>R</m> without a bar, both times in the last formula, an apparent misprint. The summary has the bars.</fn>
         <md>
             <mrow xml:id="star-232-341">
                 &amp; {\ast}\mathbf{232{\cdot}341}.\quad \vdash : P_{\ast} \in \mathrm{connex} \mathrel{.}
@@ -631,9 +631,8 @@
                 (P\overline{R}Q)_{\mathrm{os}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R) \in 1 \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                <!-- As printed: in the second sentence of this line R has no bar, both times (the summary prints the bars). -->
                 &amp; \qquad (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (P\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
-                \mathrel{.} (\breve{P}RQ)_{\mathrm{sc}}\descf\alpha = (\breve{P}RQ)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
+                \mathrel{.} (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)
             </mrow>
             <mrow>
                 &amp; \qquad\qquad [{\ast}231{\cdot}192 \mathrel{.} {\ast}232{\cdot}31 \mathrel{.} {\ast}60{\cdot}38]
@@ -830,7 +829,7 @@
         <!-- XREF: star-206, *206·5 -->
     </p>
     <!-- Original: *232·36 -->
-    <p>
+    <p><fn xml:id="star-232-corrected-3">The original prints the breve on <m>P</m> in the first term, in the last equation of the line, an apparent misprint. The line that follows is the converse case.</fn>
         <md>
             <mrow xml:id="star-232-36">
                 &amp; {\ast}\mathbf{232{\cdot}36}.\quad \vdash :\mathrel{.} P \in \mathrm{Ser} \mathrel{.}
@@ -844,9 +843,8 @@
                 x = \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{min}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha :
             </mrow>
             <mrow>
-                <!-- As printed: the breve stands over the P of the max term, not of the prec term. -->
                 &amp; \qquad x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha - (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.}
-                x = \mathrm{max}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{prec}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha :
+                x = \mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{prec}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha :
             </mrow>
             <mrow>
                 &amp; \qquad x \in (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha - (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.}
@@ -866,7 +864,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-232-corrected-4">The original prints no subscript after the bracket in the last formula, an apparent typo. Proposition *232·356, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}232{\cdot}358 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset
@@ -883,9 +881,8 @@
                 \mathrel{.} \supset \mathrel{.} x \mathrel{\sim\in} (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.}
             </mrow>
             <mrow>
-                <!-- As printed: (P R-bar Q) here has no suffix sc. -->
                 [{\ast}232{\cdot}356] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
-                x = \mathrm{seq}_P\descf(P\overline{R}Q)\descf\alpha \tag{2}
+                x = \mathrm{seq}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}207{\cdot}46 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}

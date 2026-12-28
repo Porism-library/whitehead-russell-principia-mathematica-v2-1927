@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints 'seq (P ∩̇ J)‘α' with no arrow (the arrow is only over the earlier max); the transcription had supplied one. Now \\mathrm{seq} as printed, with an XML comment marking the misprint."
+  - pdf_page: 699
+    where: 'p. 663, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\exists !\, \mathrm{seq}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \tag{4}'
+    corrected: '\exists !\, \overrightarrow{\mathrm{seq}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \tag{4}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error: an arrow silently added over 'seq' in step (4) of *214·54, now kept as printed with a misprint comment. The worker's \\sim check is PM's standard negation sign and was rejected."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

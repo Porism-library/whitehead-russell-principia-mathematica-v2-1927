@@ -834,10 +834,10 @@
     </p>
     <p>
         <!-- In (1), printed "C'P =" with a blank space after the P, where a subscript would stand (600 dpi); kept as printed. -->
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-213-corrected-1">The original prints <m>P</m> and a blank space in the left side, an apparent misprint.</fn>
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}213{\cdot}156 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf P = \convdom\descf P_{\varsigma} \tag{1}
+                &amp; \vdash \mathrel{.} {\ast}213{\cdot}156 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf P_{\varsigma} = \convdom\descf P_{\varsigma} \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}213{\cdot}162 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -1630,7 +1630,7 @@
                 [{\ast}161{\cdot}11] &amp; \equiv : Q \, \{P_{\varsigma} \plusrarr (P \plusrarr x)\} \, R \tag{1}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}213{\cdot}3 \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} (P \plusrarr x)_{\varsigma} = \dot{\Lambda} \mathrel{.} P_{\varsigma} \plusrarr (P \plusrarr \alpha) = \dot{\Lambda} \tag{2}
+                &amp; \vdash \mathrel{.} {\ast}213{\cdot}3 \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} (P \plusrarr x)_{\varsigma} = \dot{\Lambda} \mathrel{.} P_{\varsigma} \plusrarr (P \plusrarr x) = \dot{\Lambda} \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -1814,7 +1814,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-213-corrected-2">The original prints <m>Q</m> without a subscript in the last alternative but one, an apparent misprint. The last line has it.</fn><fn xml:id="star-213-corrected-3">The original prints <m>Q</m> in the first alternative, an apparent misprint. The relation holds between <m>R</m> and <m>S</m>.</fn><fn xml:id="star-213-corrected-4">The original prints <m>\beta</m> in the fourth alternative, an apparent misprint. The alternative begins with the existence of <m>\gamma</m>.</fn><fn xml:id="star-213-corrected-5">The original prints <m>\beta</m> in the third alternative, an apparent misprint. The alternative begins with the existence of <m>\gamma</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}213{\cdot}1 \mathrel{.} {\ast}211{\cdot}841 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :. R \, (P \relsum Q)_{\varsigma} \, S \mathrel{.} \equiv :
@@ -1829,19 +1829,19 @@
                 [{\ast}213{\cdot}531] &amp;
             </mrow>
             <mrow>
-                &amp; \equiv : (\exists \alpha, \beta) \mathrel{.} \alpha, \beta \in \mathrm{sect}\descf P - \iota\descf\Lambda \mathrel{.} \exists\,!\,\beta - \alpha \mathrel{.} R = P \fieldlim \alpha \mathrel{.} Q = P \fieldlim \beta \mathrel{.} \vee \mathrel{.}
+                &amp; \equiv : (\exists \alpha, \beta) \mathrel{.} \alpha, \beta \in \mathrm{sect}\descf P - \iota\descf\Lambda \mathrel{.} \exists\,!\,\beta - \alpha \mathrel{.} R = P \fieldlim \alpha \mathrel{.} S = P \fieldlim \beta \mathrel{.} \vee \mathrel{.}
             </mrow>
             <mrow>
                 &amp; \quad (\exists \alpha) \mathrel{.} \alpha \in \mathrm{sect}\descf P - \iota\descf\Lambda \mathrel{.} R = P \fieldlim \alpha \mathrel{.} S = P \plusrarr B\descf Q \mathrel{.} \vee \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \quad (\exists \alpha, \gamma) \mathrel{.} \alpha \in \mathrm{sect}\descf P - \iota\descf\Lambda \mathrel{.} R = P \fieldlim \alpha \mathrel{.} \beta \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.}
+                &amp; \quad (\exists \alpha, \gamma) \mathrel{.} \alpha \in \mathrm{sect}\descf P - \iota\descf\Lambda \mathrel{.} R = P \fieldlim \alpha \mathrel{.} \gamma \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.}
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad S = P \relsum Q \fieldlim \gamma \mathrel{.} \vee \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \quad (\exists \gamma) \mathrel{.} R = P \plusrarr B\descf Q \mathrel{.} \beta \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.} S = P \relsum Q \fieldlim \gamma \mathrel{.} \vee \mathrel{.}
+                &amp; \quad (\exists \gamma) \mathrel{.} R = P \plusrarr B\descf Q \mathrel{.} \gamma \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.} S = P \relsum Q \fieldlim \gamma \mathrel{.} \vee \mathrel{.}
             </mrow>
             <mrow>
                 &amp; \quad (\exists \gamma, \delta) \mathrel{.} \gamma, \delta \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.} \exists\,!\,\delta - \gamma \mathrel{.} R = P \relsum Q \fieldlim \gamma \mathrel{.}
@@ -1856,7 +1856,7 @@
                 &amp; \equiv : RP_{\varsigma}S \mathrel{.} \vee \mathrel{.} R \in C\descf P_{\varsigma} \mathrel{.} S = P \plusrarr B\descf Q \mathrel{.} \vee \mathrel{.} R = P \plusrarr B\descf Q \mathrel{.} S \in P \relsum\pldescf\convdom\descf Q_{\varsigma} \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\quad \vee \mathrel{.} R, S \in (P \relsum\pldescf) \, \convdom\descf Q_{\varsigma} \mathrel{.} R \, (P \relsum \rsemi Q) \, S \mathrel{.} \vee \mathrel{.} R \in C\descf P_{\varsigma} \mathrel{.} S \in P \relsum\pldescf\convdom\descf Q_{\varsigma} :
+                &amp; \qquad\quad \vee \mathrel{.} R, S \in (P \relsum\pldescf) \, \convdom\descf Q_{\varsigma} \mathrel{.} R \, (P \relsum \rsemi Q_{\varsigma}) \, S \mathrel{.} \vee \mathrel{.} R \in C\descf P_{\varsigma} \mathrel{.} S \in P \relsum\pldescf\convdom\descf Q_{\varsigma} :
             </mrow>
             <mrow>
                 [{\ast}161{\cdot}11 \mathrel{.} {\ast}211{\cdot}133 \mathrel{.} {\ast}160{\cdot}11] &amp;

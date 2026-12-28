@@ -14,4 +14,14 @@ decisions:
     verdict: fixed
     cause: paragraph
     note: "The page runs '... have the same field.) Suppose we now wish to find a relation ...' on in one paragraph, with the figure set in its right margin. The two p's are joined again and the figure is moved to just before the paragraph, with its comment updated."
+  - pdf_page: 432
+    where: 'p. 396, the second relation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\amp MN\,[\hat{M}, \hat{N} \in'
+    corrected: '\amp \hat{M}\hat{N}\,[M, N \in'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings. The paragraph split around the inset figure on PDF 429 was real and is fixed: the paragraph is one again and the figure now comes before it. The \\sim on PDF 428 is the printed negation tilde in 'x ∼ε C‘P' and is right as it stands."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the negation tilde ∼ before ∈ in both places (Λ̇ ∼∈ C‘P↓;Q and Λ̇ ∼∈ (C‘P)↓“C‘Q). \\sim is the ordinary form of that sign, and other entries (star-103, star-104, star-161, star-163, star-171, ...) already write ∼∈ as \\mathrel{\\sim\\in}. No new rule is needed."
+  - pdf_page: 413
+    where: 'p. 377, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'xPy \mathrel{.} z \in C\descf Q \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow w :'
+    corrected: 'xPy \mathrel{.} z \in C\descf Q \mathrel{.} M = x \downarrow z \mathrel{.} N = y \downarrow z :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 419
+    where: 'p. 383, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\rsemi Q = (\| R){\dagger} \rsemi'
+    corrected: '\rsemi Q = (R \mid){\dagger} \rsemi'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer reported nothing. The one finding from the worker's checks, \\sim in *165·245, matches the page (Principia's negation sign, written the same way across the book), so I rejected it. The transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

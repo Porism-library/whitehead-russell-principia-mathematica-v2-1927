@@ -15,4 +15,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the tilde negation sign: '~ε' (not a member) on PDF 169 and '~∃!' on PDF 172. \\sim is that printed tilde, and no other sign could be meant. This is the plain negation sign of the book, not a glyph that conventions.md writes some other way."
+  - pdf_page: 172
+    where: 'p. 136'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'T \upharpoonright \dot{s}\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}'
+    corrected: 'T \upharpoonright s\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 173
+    where: 'p. 137, the first condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R\pldescf\gamma \in \mathrm{Cls}^3\,\mathrm{excl}'
+    corrected: 'R\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "I checked both findings on the page images and rejected both. The quotation marks around the display on PDF 169 are kept as text because PreTeXt cannot nest a display in q, and every \\sim matches the tilde of negation printed on PDF 169 and 172. The transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

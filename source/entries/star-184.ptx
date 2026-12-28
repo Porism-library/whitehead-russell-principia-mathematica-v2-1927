@@ -324,7 +324,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-184-corrected-1">The original prints <m>Q</m> in the first bracket, an apparent misprint. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}180{\cdot}3 \mathrel{.} {\ast}184{\cdot}13 \mathrel{.} \supset
@@ -342,7 +342,7 @@
                 [{\ast}184{\cdot}14 \mathrel{.} {\ast}180{\cdot}12] &amp; = \mathrm{Nr}\descf(P \times R) \mathbin{\dot{+}} \mathrm{Nr}\descf(Q \times R)
             </mrow>
             <mrow>
-                [{\ast}184{\cdot}13] &amp; = (\mathrm{Nr}\descf P \mathbin{\dot{\times}} \mathrm{Nr}\descf Q) \mathbin{\dot{+}} (\mathrm{Nr}\descf Q \mathbin{\dot{\times}} \mathrm{Nr}\descf R) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
+                [{\ast}184{\cdot}13] &amp; = (\mathrm{Nr}\descf P \mathbin{\dot{\times}} \mathrm{Nr}\descf R) \mathbin{\dot{+}} (\mathrm{Nr}\descf Q \mathbin{\dot{\times}} \mathrm{Nr}\descf R) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
         <!-- XREF: star-180, *180·3, *180·1, *180·11, *180·32, *180·12 -->
@@ -416,7 +416,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-184-corrected-2">The original prints 1 without a dot in the last formula, an apparent typo. Steps (2) and (4) have the dot.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}166{\cdot}53 \mathrel{.} {\ast}180{\cdot}32 \mathrel{.} {\ast}165{\cdot}251 \mathrel{.} \supset
@@ -444,7 +444,7 @@
                 &amp; \vdash \mathrel{.} {\ast}184{\cdot}111 \mathrel{.} {\ast}181{\cdot}4 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash : \sim(\mu \in \mathrm{NR} \mathrel{.} \nu \in \mathrm{NR} - \iota\descf\Lambda) \mathrel{.} \supset \mathrel{.} (\nu \mathbin{\dot{+}} 1) \mathbin{\dot{\times}} \mu = \Lambda \mathrel{.} (\nu \mathbin{\dot{\times}} \mu) \mathbin{\dot{+}} \mu = \Lambda \tag{5}
+                &amp; \vdash : \sim(\mu \in \mathrm{NR} \mathrel{.} \nu \in \mathrm{NR} - \iota\descf\Lambda) \mathrel{.} \supset \mathrel{.} (\nu \mathbin{\dot{+}} \dot{1}) \mathbin{\dot{\times}} \mu = \Lambda \mathrel{.} (\nu \mathbin{\dot{\times}} \mu) \mathbin{\dot{+}} \mu = \Lambda \tag{5}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}

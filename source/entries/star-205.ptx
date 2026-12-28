@@ -111,9 +111,9 @@
             <md>
                 P \fieldlim \alpha = \dot{\Lambda},
             </md>
-            so that we have
+            so that we have<fn xml:id="star-205-corrected-1">The original prints <m>\dot{\Lambda}</m> with a dot, an apparent misprint. It is a class.</fn>
             <md>
-                \overrightarrow{\mathrm{min}}_P\descf\alpha = \dot{\Lambda} \quad\text{when}\quad \alpha \in 1 \mathrel{.} \alpha \subset C\descf P.
+                \overrightarrow{\mathrm{min}}_P\descf\alpha = \Lambda \quad\text{when}\quad \alpha \in 1 \mathrel{.} \alpha \subset C\descf P.
             </md>
             This necessitates the addition of the hypothesis <m>\alpha \mathrel{\sim\in} 1</m> (as in <m>{\ast}204{\cdot}45</m><!-- XREF: star-204, *204·45 --> above,
             for example) in cases where, with our definition, no such hypothesis is
@@ -503,7 +503,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-205-corrected-2">The original prints no inverted comma after <m>\mathrm{min}_P</m> in the last formula, an apparent misprint. Steps (2) and (3) have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}202{\cdot}103 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : x = y \mathrel{.} \vee \mathrel{.} xPy \mathrel{.} \vee \mathrel{.} yPx \tag{1}
@@ -515,7 +515,7 @@
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}182 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} xPy \mathrel{.} \supset \mathrel{.} \mathrm{min}_P\descf(\iota\descf x \cup \iota\descf y) = x \tag{3}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}205{\cdot}182 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} yPx \mathrel{.} \supset \mathrel{.} \mathrm{min}_P(\iota\descf x \cup \iota\descf y) = y \tag{4}
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}182 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} yPx \mathrel{.} \supset \mathrel{.} \mathrm{min}_P\descf(\iota\descf x \cup \iota\descf y) = y \tag{4}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} (4) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -812,11 +812,10 @@
         <!-- XREF: *202·524 (star-202, *202·524) -->
     </p>
     <!-- Original: *205·254 -->
-    <p>
+    <p><fn xml:id="star-205-corrected-3">The original prints the arrow over min pointing left in the left side, an apparent typo. The other classes of minima have it so.</fn>
         <md xml:id="star-205-254">
-            {\ast}\mathbf{205{\cdot}254}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{E}\,!\, B\descf P \mathrel{.} \supset \mathrel{.} \overleftarrow{\mathrm{min}}_P\descf\convdom\descf P = \overleftarrow{P \mathbin{\dot{-}} P^2}\descf B\descf P \qquad [{\ast}205{\cdot}253{\cdot}25]
+            {\ast}\mathbf{205{\cdot}254}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \mathrm{E}\,!\, B\descf P \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\convdom\descf P = \overleftarrow{P \mathbin{\dot{-}} P^2}\descf B\descf P \qquad [{\ast}205{\cdot}253{\cdot}25]
         </md>
-        <!-- As printed (checked at 600 dpi): the arrow over "min" points to the left, where every other -->
         <!-- class of minima has an arrow pointing right; and "P ∸ P²" under its arrow has no brackets. -->
     </p>
     <!-- Original: *205·255 -->
@@ -1099,7 +1098,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-205-corrected-4">The original prints the subscript <m>x</m> in the last implication, an apparent misprint. The other lines have <m>y</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}31 \mathrel{.} {\ast}71{\cdot}36 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :. x = \mathrm{min}_P\descf\alpha \mathrel{.} \equiv : x \mathbin{\mathrm{min}_P} \alpha :
@@ -1111,7 +1110,7 @@
                 [{\ast}37{\cdot}105] &amp; \equiv : x \in \alpha \cap C\descf P : y \in \alpha \cap C\descf P \mathrel{.} \supset_y \mathrel{.} {\sim}(yPx) :
             </mrow>
             <mrow>
-                [{\ast}51{\cdot}221] &amp; \equiv : x \in \alpha \cap C\descf P : y = x \mathrel{.} \supset_y \mathrel{.} {\sim}(yPx) : y \in \alpha \cap C\descf P - \iota\descf x \mathrel{.} \supset_x \mathrel{.} {\sim}(yPx) \tag{1}
+                [{\ast}51{\cdot}221] &amp; \equiv : x \in \alpha \cap C\descf P : y = x \mathrel{.} \supset_y \mathrel{.} {\sim}(yPx) : y \in \alpha \cap C\descf P - \iota\descf x \mathrel{.} \supset_y \mathrel{.} {\sim}(yPx) \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}200{\cdot}36 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : yPz \mathrel{.} \supset_{z, y} \mathrel{.} y \neq z :
@@ -1379,13 +1378,13 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-205-corrected-5">The original prints <m>P</m> without a breve in the last term, an apparent misprint. The minimum is defined with the converse of <m>P</m>.</fn><fn xml:id="star-205-corrected-6">The original prints <m>P</m> without a breve, twice in the last formula, an apparent misprint. The minimum is defined with the converse of <m>P</m>.</fn>
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}37{\cdot}2 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} -P\pldescf\beta \subset -P\pldescf\alpha \mathrel{.}
+                &amp; \vdash \mathrel{.} {\ast}37{\cdot}2 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} -\breve{P}\pldescf\beta \subset -\breve{P}\pldescf\alpha \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}205{\cdot}11 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{min}_P\descf\beta \in \alpha - P\pldescf\alpha \mathrel{.}
+                [{\ast}205{\cdot}11 \mathrel{.} \mathrm{Hp}] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{min}_P\descf\beta \in \alpha - \breve{P}\pldescf\alpha \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}205{\cdot}1] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{min}_P\descf\beta \in \overrightarrow{\mathrm{min}}_P\descf\alpha \tag{1}
@@ -1957,13 +1956,13 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-205-corrected-7">The original prints no arrow over min in the last formula, an apparent typo. It is a class; (2), (3) and (4) have the arrow.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}74 \mathrel{.} \supset \vdash : \alpha \cap C\descf P = \iota\descf B\descf\breve{P} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{min}}_P\descf\alpha = \iota\descf B\descf\breve{P} \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}93{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, \mathrm{min}_P\descf\alpha - \mathrm{D}\descf P \tag{1}
+                [{\ast}93{\cdot}101] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{min}}_P\descf\alpha - \mathrm{D}\descf P \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}741 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists !\, \overrightarrow{\mathrm{min}}_P\descf\alpha - \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.} \alpha \cap C\descf P \in 1 \tag{2}
@@ -2099,7 +2098,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-205-corrected-8">The original prints two inverted commas before <m>\alpha</m> in the last line, an apparent misprint. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}161{\cdot}11 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : x \in \alpha \mathrel{.} \supset_x \mathrel{.} {\sim}\{x \mathbin{(P \plusrarr z)} z\} :
@@ -2111,10 +2110,9 @@
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}22{\cdot}621 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \iota\descf z = C\descf(P \plusrarr z) \cap \alpha - \{\mathrm{Cnv}\descf(P \plusrarr z)\}\pldescf\alpha
             </mrow>
             <mrow>
-                [{\ast}205{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{\mathrm{min}}\,(P \plusrarr z)\pldescf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+                [{\ast}205{\cdot}11] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{\mathrm{min}}\,(P \plusrarr z)\descf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
-        <!-- As printed: the last line has the double inverted comma, "min (P +→ z)“α", where the statement has ‘. -->
         <!-- XREF: *161·11 (star-161, *161·11); *37·1, *22·621 (Volume I, not in this book) -->
     </p>
     <p>
@@ -2127,7 +2125,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-205-corrected-9">The original prints <m>\breve{P}</m> with a breve in the last bracket, an apparent misprint. The maximum is defined with <m>P</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \Lambda \mathrel{.} \overrightarrow{\mathrm{max}}\,(P \plusrarr z)\descf\alpha = \Lambda \tag{1}
@@ -2136,7 +2134,7 @@
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} {\ast}161{\cdot}11{\cdot}14 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash : \mathrm{Hp} \mathrel{.} \exists !\, C\descf P \cap \alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}\,(P \plusrarr z)\descf\alpha = \alpha \cap (C\descf P \cup \iota\descf z) - (\breve{P}\pldescf\alpha \cup \iota\descf z)
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \exists !\, C\descf P \cap \alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}\,(P \plusrarr z)\descf\alpha = \alpha \cap (C\descf P \cup \iota\descf z) - (P\pldescf\alpha \cup \iota\descf z)
             </mrow>
             <mrow>
                 [{\ast}24{\cdot}495 \mathrel{.} {\ast}205{\cdot}111] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad = \overrightarrow{\mathrm{max}}_P\descf\alpha \tag{2}

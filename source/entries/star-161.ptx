@@ -580,7 +580,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-161-corrected-1">The original prints <m>\cup</m> in the second equation, an apparent misprint.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}151{\cdot}11{\cdot}131 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
@@ -589,7 +589,7 @@
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
                 \mathrm{D}\descf S \cap \mathrm{D}\descf(x \downarrow y) = \Lambda \mathrel{.}
-                \convdom\descf S \cup \convdom\descf(x \downarrow y) = \Lambda \mathrel{.} \tag{2}
+                \convdom\descf S \cap \convdom\descf(x \downarrow y) = \Lambda \mathrel{.} \tag{2}
             </mrow>
             <mrow>
                 [{\ast}72{\cdot}182 \mathrel{.} {\ast}71{\cdot}242] &amp; \qquad\qquad

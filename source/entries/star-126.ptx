@@ -235,11 +235,10 @@
 
     <!-- A short rule separates the summary from the propositions. -->
     <!-- Original: *126·01 -->
-    <p>
+    <p><fn xml:id="star-126-corrected-1">The original prints Nc with a small c in the right side, an apparent typo. The summary of this number has it.</fn>
         <md xml:id="star-126-01">
-            {\ast}\mathbf{126{\cdot}01}.\quad \mathrm{NC\ ind} = \mathrm{Nc\ induct} - \iota\descf\Lambda \quad \mathrm{Df}
+            {\ast}\mathbf{126{\cdot}01}.\quad \mathrm{NC\ ind} = \mathrm{NC\ induct} - \iota\descf\Lambda \quad \mathrm{Df}
         </md>
-        <!-- As printed: "Nc induct", with a small c, where the copy of this definition in the summary (PDF 323) has "NC induct". -->
     </p>
     <p>
         Whenever the symbol NC ind is used the <em>Rule of Indefinite Numbers</em> is

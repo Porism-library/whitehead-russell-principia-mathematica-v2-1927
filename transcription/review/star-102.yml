@@ -13,4 +13,23 @@ decisions:
     severity: minor
     verdict: fixed
     note: "At 300 dpi the mark after 'of' is a tiny baseline speck, much smaller than the book's commas, and a comma makes no grammatical sense there. Kept the text without a comma and added an XML comment saying what the page shows."
+  - pdf_page: 68
+    where: 'p. 32, the third step'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\iota\pldescf\alpha \in \mathrm{Nc}\,\{(t\descf\alpha)_\alpha\}\descf\gamma'
+    corrected: '\iota\pldescf\gamma \in \mathrm{Nc}\,\{(t\descf\alpha)_\alpha\}\descf\gamma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 69
+    where: 'p. 33, the last condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.} \zeta \in t\descf\alpha'
+    corrected: '\gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.} \gamma \in t\descf\alpha'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings. The \\sim check is rejected because the page prints the plain tilde negation sign. The speck after 'of' on PDF 66 is read as ink, not a comma, and now has a comment saying so; the text did not change."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

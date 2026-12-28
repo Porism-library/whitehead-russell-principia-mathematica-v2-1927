@@ -1585,22 +1585,22 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-206-corrected-1">The original prints the arrow over <m>P</m> pointing left in the left side, an apparent misprint. The proposition and line (6) have it so.</fn><fn xml:id="star-206-corrected-2">The original prints the arrow over <m>P</m> pointing left in the left side, an apparent misprint. The proposition and line (6) have it so.</fn><fn xml:id="star-206-corrected-3">The original prints the arrow over <m>P</m> pointing left in the left side, an apparent misprint. The proposition and line (6) have it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}206{\cdot}172 \mathrel{.} {\ast}201{\cdot}51 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P = \overrightarrow{P}\descf x\} \tag{1}
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \cap C\descf P = \overrightarrow{P}\descf x\} \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}40{\cdot}62 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \exists !\,(\alpha \cap C\descf P) \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{P}\descf x\} \tag{2}
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = C\descf P \cap \hat{x}\,\{p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \overrightarrow{P}\descf x\} \tag{2}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}205{\cdot}16 \mathrel{.} {\ast}206{\cdot}53 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) = \Lambda \tag{3}
+                &amp; \vdash \mathrel{.} {\ast}205{\cdot}16 \mathrel{.} {\ast}206{\cdot}53 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) = \Lambda \tag{3}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}40{\cdot}2 \mathrel{.} \supset \vdash : \alpha \cap C\descf P = \Lambda \mathrel{.} \supset \mathrel{.}
@@ -1881,7 +1881,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-206-corrected-4">The original prints the arrows after both signs <m>p</m> pointing right in the line before (4), an apparent misprint. Proposition *206·134, which is applied next, has it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}51{\cdot}222 \mathrel{.} \supset \vdash : y \mathrel{\sim\in} \beta \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{seq}}_P\descf\beta = \overrightarrow{\mathrm{seq}}_P\descf(\beta - \iota\descf y) \tag{1}
@@ -1902,7 +1902,7 @@
                 &amp; \vdash \mathrel{.} (3) \mathrel{.} {\ast}206{\cdot}7 \mathrel{.} \supset \vdash :. \mathrm{Hp}\,(2) \mathrel{.} \supset :
             </mrow>
             <mrow>
-                &amp; \qquad \beta \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overrightarrow{P}\pldescf\beta \mathrel{.} \equiv \mathrel{.} \beta - \iota\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overrightarrow{P}\pldescf(\beta - \iota\descf y) :
+                &amp; \qquad \beta \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf\beta \mathrel{.} \equiv \mathrel{.} \beta - \iota\descf y \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf(\beta - \iota\descf y) :
             </mrow>
             <mrow>
                 [{\ast}206{\cdot}134] &amp; \supset : x \mathrel{\mathrm{seq}_P} \beta \mathrel{.} \equiv \mathrel{.} x \mathrel{\mathrm{seq}_P} (\beta - \iota\descf y) \tag{4}

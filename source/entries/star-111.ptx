@@ -1297,13 +1297,13 @@
         <!-- XREF: *100·5 (star-100-5); *73·1 (Volume I, not in this book) -->
     </p>
     <!-- Original: *111·53 -->
-    <p>
+    <p><fn xml:id="star-111-corrected-1">The original prints no sign of implication before <m>\kappa \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda</m>, an apparent misprint.</fn>
         <!-- PDF 128: printed ". κ sm sm λ" at the end, with no ⊃ before it; kept as printed.  A stray -->
         <!-- dot is printed below the line, under the dot after NC; not transcribed. -->
         <md>
             <mrow xml:id="star-111-53">
                 {\ast}\mathbf{111{\cdot}53}.\quad \vdash :. \mathrm{Mult\,ax} \mathrel{.} \supset : \mu, \nu \in \mathrm{NC}
-                \mathrel{.} \kappa, \lambda \in \mu \cap \mathrm{Cl\,excl}\descf\nu \mathrel{.} \kappa
+                \mathrel{.} \kappa, \lambda \in \mu \cap \mathrm{Cl\,excl}\descf\nu \mathrel{.} \supset \mathrel{.} \kappa
                 \mathrel{\mathrm{sm}\,\mathrm{sm}} \lambda
             </mrow>
             <mrow>

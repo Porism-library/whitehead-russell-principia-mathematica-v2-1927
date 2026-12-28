@@ -7,4 +7,77 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's negation tilde before the membership epsilon (e.g. *181·32 'x ∼ε C‘P', zoomed on PDF 503), i.e. 'is not a member of'. \\sim\\in is the faithful rendering and matches the earlier entries (*161, *165, *170-*174); every \\sim here occurs only in that combination, so no new sign or rule is involved."
+  - pdf_page: 505
+    where: 'p. 469'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mu \dotplus 1 \in \mathrm{NR} \tag{1}'
+    corrected: '\mu \dotplus \dot{1} \in \mathrm{NR} \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 505
+    where: 'p. 469'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mu \dotplus 1 = \Lambda \mathrel{.}'
+    corrected: '\mu \dotplus \dot{1} = \Lambda \mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 505
+    where: 'p. 469'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mu \dotplus 1 \in \mathrm{NR} \tag{2}'
+    corrected: '\mu \dotplus \dot{1} \in \mathrm{NR} \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 505
+    where: 'p. 469, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\vdash : \mu \dotplus 1 = \mathrm{N}_0\mathrm{r}\descf Z'
+    corrected: '\vdash : \mu \dotplus \dot{1} = \mathrm{N}_0\mathrm{r}\descf Z'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 505
+    where: 'p. 469, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Z \in \mu \dotplus 1 \qquad'
+    corrected: 'Z \in \mu \dotplus \dot{1} \qquad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 506
+    where: 'p. 470, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'Y \in (\mu \dotplus \nu) \dplusrarr \dot{1}'
+    corrected: 'Y \in (\mu \dotplus \nu) \dotplus \dot{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 506
+    where: 'p. 470, the last bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\descf Q \dotplus 1) \mathrel{.}'
+    corrected: '\descf Q \dotplus \dot{1}) \mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 507
+    where: 'p. 471, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C\pldescf(1 \dotplus \mu)'
+    corrected: 'C\pldescf(\dot{1} \dotplus \mu)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding, the checks' flag on \\sim, is rejected: the page prints the negation tilde in ∼ε, which \\sim\\in renders correctly, as the other entries do. The Claude reviewer found no errors, so the transcription is unchanged."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

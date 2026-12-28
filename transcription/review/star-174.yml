@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the usual Principia negation tilde ∼ (here ∼ε, 'is not a member of'). \\sim is the right reading. The conventions have no entry for it because it is not a sign that could be mistaken for another, so no new rule is needed."
+  - pdf_page: 471
+    where: 'p. 435'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\text{ by } {\ast}41{\cdot}33,'
+    corrected: '\text{ by } {\ast}41{\cdot}43,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings. The faint separator in the *174·12 proof is kept as a comma, with a comment saying what the page shows. The \\sim flagged by the checks is the ordinary negation tilde and is correct."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

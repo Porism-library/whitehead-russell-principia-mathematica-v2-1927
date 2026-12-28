@@ -558,13 +558,13 @@
         <!-- XREF: *64·53, *37·61, *63·5 (Volume I, not in this book) -->
     </p>
     <!-- Original: *110·2 -->
-    <p>
+    <p><fn xml:id="star-110-corrected-1">The original prints <m>\alpha</m> in the second condition, an apparent misprint.</fn>
         <!-- As printed: "ν = N₀c‘α" (not N₀c‘β), confirmed on a 600-dpi zoom; compare *110·02. -->
         <md>
             <mrow xml:id="star-110-2">
                 &amp; {\ast}\mathbf{110{\cdot}2}.\quad \vdash : \xi \in \mu +_{\mathrm{c}} \nu \mathrel{.} \equiv \mathrel{.}
                 (\exists \alpha, \beta) \mathrel{.} \mu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.}
-                \nu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \xi \mathrel{\mathrm{sm}} (\alpha + \beta)
+                \nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \xi \mathrel{\mathrm{sm}} (\alpha + \beta)
             </mrow>
             <mrow>
                 &amp; \qquad\qquad [({\ast}110{\cdot}02)]

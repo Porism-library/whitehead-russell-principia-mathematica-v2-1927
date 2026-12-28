@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The only \\sim in the entry. The page prints Principia's negation sign ∼ in front of (ν ⩾ μ), and \\sim is the usual way to write it. No other sign is meant and no new rule is needed."
+  - pdf_page: 324
+    where: 'p. 288, the right side'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\mathrm{NC\ ind} = \mathrm{Nc\ induct} - \iota\descf\Lambda \quad'
+    corrected: '\mathrm{NC\ ind} = \mathrm{NC\ induct} - \iota\descf\Lambda \quad'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found no errors. The one automated check (an unnamed \\sim on PDF 326) is the negation sign the page prints, so it is rejected and the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

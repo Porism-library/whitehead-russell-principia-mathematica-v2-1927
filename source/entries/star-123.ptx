@@ -1274,7 +1274,7 @@
         <!-- XREF: star-122, *122·34 -->
     </p>
     <!-- page 268 (PDF 304) -->
-    <p>
+    <p><fn xml:id="star-123-corrected-1">The original prints <m>(\mu +_{\mathrm{c}} 1)_Q</m> in the first member of <m>Y</m>, an apparent misprint. The first member belongs to <m>P</m>, as in the formula for <m>X</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}
@@ -1290,7 +1290,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} (\exists \mu, \nu) \mathrel{.}
-                X = \mu_P \downarrow \nu_Q \mathrel{.} Y = (\mu +_{\mathrm{c}} 1)_Q \downarrow (\nu -_{\mathrm{c}} 1)_Q :
+                X = \mu_P \downarrow \nu_Q \mathrel{.} Y = (\mu +_{\mathrm{c}} 1)_P \downarrow (\nu -_{\mathrm{c}} 1)_Q :
                 X R Y' \mathrel{.} X' R Y : \supset \mathrel{.}
             </mrow>
             <mrow>

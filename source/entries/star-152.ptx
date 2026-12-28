@@ -510,17 +510,16 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-152-corrected-1">The original prints NC with a capital C in the second line, an apparent typo.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}152{\cdot}71 \mathrel{.} \qquad\qquad \supset \vdash \mathrel{.}
                 C\trdescf\mathrm{NR} \subset \mathrm{NC} \tag{1}
             </mrow>
             <mrow>
-                <!-- "NC‘α" (capital C) is as printed, where Nc‘α is meant; kept. -->
                 &amp; \vdash \mathrel{.} {\ast}152{\cdot}7 \mathrel{.} {\ast}50{\cdot}5{\cdot}52 \mathrel{.} \supset \vdash :
                 \mu \in \mathrm{NC} \mathrel{.} \alpha \in \mu \mathrel{.} \supset \mathrel{.}
-                C\pldescf\mathrm{Nr}\descf(I \upharpoonright \alpha) = \mathrm{NC}\descf\alpha \mathrel{.}
+                C\pldescf\mathrm{Nr}\descf(I \upharpoonright \alpha) = \mathrm{Nc}\descf\alpha \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}100{\cdot}45] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.}

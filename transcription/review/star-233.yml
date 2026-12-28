@@ -15,4 +15,32 @@ decisions:
     verdict: rejected
     cause: settled
     note: "conventions.md (ε entry) already names the tilde: '∼ε' is \\mathrel{{\\sim}\\in}; the negation ∼ is the same printed sign, and the file uses {\\sim} throughout"
+  - pdf_page: 756
+    where: 'p. 720, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\breve{P}RQ)_{\mathrm{lmx}}\descf\alpha = (\breve{P}RQ)_{\mathrm{lmx}}\descf Q_{\ast}'
+    corrected: '(\breve{P}\overline{R}Q)_{\mathrm{lmx}}\descf\alpha = (\breve{P}\overline{R}Q)_{\mathrm{lmx}}\descf Q_{\ast}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 756
+    where: 'p. 720, the first formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{max}_P\descf(P\overline{R}Q)\descf\alpha \mathrel{P_1} x'
+    corrected: '\mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{P_1} x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 757
+    where: 'p. 721, the hypothesis'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{max}_Q\descf(\alpha \cap \convdom\descf R) \in C\descf P'
+    corrected: '\mathrm{max}_Q\descf(\overrightarrow{Q}\descf a \cap \convdom\descf R) \in C\descf P'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error: the dotted union of relations in *233·434 was transcribed as a plain ∪ and is now fixed. The worker's check on \\sim is rejected, since the conventions already write the tilde as {\\sim}."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

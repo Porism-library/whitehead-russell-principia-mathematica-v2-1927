@@ -606,7 +606,7 @@
     </p>
     <!-- Original: *106·31 -->
     <!-- The last clause reads "↓x“α ∩ ↓x“β = Λ" on the page (zoomed at 600 dpi), with x, not y, in the second term: kept as printed. -->
-    <p>
+    <p><fn xml:id="star-106-corrected-1">The original prints <m>\downarrow x\pldescf\beta</m> in the last clause, an apparent misprint. The clause before it has <m>\downarrow y</m> with <m>\beta</m>.</fn>
         <md>
             <mrow xml:id="star-106-31">
                 &amp; {\ast}\mathbf{106{\cdot}31}.\quad \vdash : x, y \in t_0\descf\alpha \mathrel{.} t_0\descf\alpha =
@@ -615,7 +615,7 @@
             <mrow>
                 &amp; \qquad\qquad \downarrow x\pldescf\alpha \in \mathrm{N}_{00}\mathrm{c}\descf\alpha \mathrel{.}
                 \downarrow y\pldescf\beta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.}
-                \downarrow x\pldescf\alpha \cap \downarrow x\pldescf\beta = \Lambda
+                \downarrow x\pldescf\alpha \cap \downarrow y\pldescf\beta = \Lambda
             </mrow>
             <mrow>
                 &amp; \qquad\qquad [{\ast}106{\cdot}2 \mathrel{.} {\ast}55{\cdot}233]

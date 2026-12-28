@@ -120,9 +120,9 @@
             <md>
                 {\ast}\mathbf{210{\cdot}23}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa - \lambda \mathrel{.} \supset \mathrel{.}
                 p\descf\lambda = \mathrm{prec}_Q\descf\lambda = \mathrm{tl}_Q\descf\lambda
-            </md>
+            </md><fn xml:id="star-210-corrected-1">The original prints the subscript <m>P</m> in the last term, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
             <md>
-                {\ast}\mathbf{210{\cdot}232}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} p\descf\lambda = \mathrm{limin}_P\descf\lambda
+                {\ast}\mathbf{210{\cdot}232}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} p\descf\lambda = \mathrm{limin}_Q\descf\lambda
             </md>
             <md>
                 <mrow>
@@ -499,7 +499,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-210-corrected-2">The original prints <m>\kappa</m> in the last clause, an apparent misprint. The next line needs it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}10{\cdot}1 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \alpha \in \kappa \mathrel{.} \lambda \subset \kappa \mathrel{.} \supset :\mathrel{.}
@@ -517,7 +517,7 @@
             </mrow>
             <mrow>
                 &amp; \qquad \vdash :: \mathrm{Hp} \mathrel{.} \alpha \in \kappa \mathrel{.} \lambda \subset \kappa \mathrel{.} \supset :\mathrel{.} \beta \in \lambda \mathrel{.} \supset_{\beta} \mathrel{.} \beta \subset \alpha : \vee :
-                (\exists \beta) \mathrel{.} \beta \in \kappa \mathrel{.} \alpha \subset \beta :\mathrel{.}
+                (\exists \beta) \mathrel{.} \beta \in \lambda \mathrel{.} \alpha \subset \beta :\mathrel{.}
             </mrow>
             <mrow>
                 &amp; [{\ast}40{\cdot}151{\cdot}13] \qquad\qquad\qquad\qquad \supset :\mathrel{.} s\descf\lambda \subset \alpha \mathrel{.} \vee \mathrel{.} \alpha \subset s\descf\lambda \tag{3}
@@ -779,20 +779,18 @@
         <!-- "In": the n is damaged in the print (it looks like "Ir"). -->
     </p>
     <!-- Original: *210·232 -->
-    <p>
+    <p><fn xml:id="star-210-corrected-3">The original prints the subscript <m>P</m> in the last term, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md xml:id="star-210-232">
-            {\ast}\mathbf{210{\cdot}232}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} p\descf\lambda = \mathrm{limin}_P\descf\lambda
+            {\ast}\mathbf{210{\cdot}232}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} p\descf\lambda = \mathrm{limin}_{Q}\descf\lambda
             \qquad [{\ast}210{\cdot}21{\cdot}23]
         </md>
-        <!-- As printed, "limin_P" with subscript P (600 dpi), here and in the summary on PDF 631. -->
     </p>
     <!-- Original: *210·233 -->
-    <p>
+    <p><fn xml:id="star-210-corrected-4">The original prints the subscript <m>P</m> in the last term, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md xml:id="star-210-233">
-            {\ast}\mathbf{210{\cdot}233}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} s\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} s\descf\lambda = \mathrm{limax}_P\descf\lambda
+            {\ast}\mathbf{210{\cdot}233}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} s\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} s\descf\lambda = \mathrm{limax}_Q\descf\lambda
             \qquad [{\ast}210{\cdot}211{\cdot}231]
         </md>
-        <!-- As printed, "limax_P" with subscript P (600 dpi). -->
     </p>
     <!-- Original: *210·24 -->
     <p>
@@ -1099,7 +1097,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-210-corrected-5">The original prints the subscript <m>P</m> in the last formula, an apparent misprint. Lines (2) and (4) have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}210{\cdot}251 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \lambda \subset \kappa \mathrel{.} \supset_{\lambda} \mathrel{.}
@@ -1114,7 +1112,7 @@
             </mrow>
             <mrow>
                 &amp; [{\ast}210{\cdot}26] \qquad\qquad\qquad\qquad\quad \supset : \lambda \subset \kappa \mathrel{.} p\descf\lambda \mathrel{\sim\in} \lambda \mathrel{.} \supset \mathrel{.}
-                \exists ! \overrightarrow{\mathrm{prec}}_P\descf\lambda \tag{3}
+                \exists ! \overrightarrow{\mathrm{prec}}_Q\descf\lambda \tag{3}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \quad \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \lambda \subset \kappa \mathrel{.} \supset \mathrel{.}
@@ -1170,7 +1168,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-210-corrected-6">The original prints no opening bracket in the second term, an apparent typo.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}37{\cdot}61 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \lambda \subset \kappa \mathrel{.} \supset_{\lambda} \mathrel{.} s\descf\lambda \in \kappa :
@@ -1184,7 +1182,7 @@
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}22{\cdot}43 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \exists ! \{\overrightarrow{\mathrm{max}}_Q\descf(\lambda \cap \kappa) \cup \overrightarrow{\mathrm{seq}}_Q\descf\lambda \cap \kappa)\} \mathrel{.}
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \exists ! \{\overrightarrow{\mathrm{max}}_Q\descf(\lambda \cap \kappa) \cup \overrightarrow{\mathrm{seq}}_Q\descf(\lambda \cap \kappa)\} \mathrel{.}
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad\qquad\qquad\qquad \exists ! \{\overrightarrow{\mathrm{min}}_Q\descf(\lambda \cap \kappa) \cup \overrightarrow{\mathrm{prec}}_Q\descf(\lambda \cap \kappa)\} \mathrel{.}
@@ -1240,18 +1238,18 @@
         <m>Q</m> is Dedekindian both upwards and downwards.
     </p>
     <!-- Original: *210·29 -->
-    <p>
+    <p><fn xml:id="star-210-corrected-7">The original prints the subscript <m>P</m> both times in the two limits, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md xml:id="star-210-29">
-            {\ast}\mathbf{210{\cdot}29}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}251 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_P \cap \convdom\descf\mathrm{limin}_P
+            {\ast}\mathbf{210{\cdot}29}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}251 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_Q \cap \convdom\descf\mathrm{limin}_Q
             \qquad [{\ast}210{\cdot}28 \mathrel{.} {\ast}207{\cdot}44]
         </md>
         <!-- XREF: star-207, *207·44 -->
     </p>
     <!-- Original: *210·291 -->
-    <p>
+    <p><fn xml:id="star-210-corrected-8">The original prints the subscript <m>P</m> both times in the two limits, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md>
             <mrow xml:id="star-210-291">
-                {\ast}\mathbf{210{\cdot}291}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}252 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_P \cap \convdom\descf\mathrm{limin}_P
+                {\ast}\mathbf{210{\cdot}291}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}252 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_Q \cap \convdom\descf\mathrm{limin}_Q
             </mrow>
             <mrow>
                 \qquad\qquad [{\ast}210{\cdot}282 \mathrel{.} {\ast}207{\cdot}44]

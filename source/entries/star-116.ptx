@@ -1316,7 +1316,7 @@
         while <m>\mathrm{D}\pldescf\lambda</m> represents the rows.
     </p>
     <p>
-        We prove, in <xref ref="star-116-41" text="custom"><m>{\ast}116{\cdot}41</m></xref>, that <m>\overrightarrow{T}\pldescf\gamma</m>, the class of rows, has double similarity
+        We prove, in <xref ref="star-116-41" text="custom"><m>{\ast}116{\cdot}41</m></xref>, that <m>\overrightarrow{T}\pldescf\gamma</m>, the class of columns, has double<fn xml:id="star-116-corrected-1">The original prints <q>rows</q>, an apparent typo. The paragraph before says that this class represents the columns.</fn> similarity
         with <m>\lambda \dnarr \pldescf\gamma</m>, or, what comes to the same thing, with <m>\kappa \dnarr \pldescf\gamma</m>. Hence it follows
         that <m>T\pldescf\gamma</m>, which is the whole class of dots, is similar to <m>\gamma \times \lambda</m> or <m>\gamma \times \kappa</m>, and
         that <m>\mathrm{Nc}\descf\epsilon_{\Delta}\descf\overrightarrow{T}\pldescf\gamma</m>, which is the product of the numbers of the columns, is equal
@@ -1364,7 +1364,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-116-corrected-2">The original prints <m>Q</m> in the last formula, an apparent misprint. The members of <m>\lambda</m> are called <m>R</m> and <m>S</m> here.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : x W P \mathrel{.} x W Q \mathrel{.} \equiv \mathrel{.}
@@ -1396,7 +1396,7 @@
             </mrow>
             <mrow>
                 &amp; \qquad\qquad (\exists R, S, z, w) \mathrel{.} R, S \in \lambda \mathrel{.} x = R\descf z \mathrel{.} y = S\descf w \mathrel{.}
-                P = R \downarrow z = Q \downarrow w \mathrel{.}
+                P = R \downarrow z = S \downarrow w \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}55{\cdot}202] &amp; \supset \mathrel{.} (\exists R, S, z, w) \mathrel{.} R, S \in \lambda \mathrel{.} x = R\descf z \mathrel{.} y = S\descf w \mathrel{.}
@@ -2965,10 +2965,10 @@
         <!-- XREF: *37·401, *85·601 (Volume I, not in this book) -->
     </p>
     <!-- Original: *116·659 -->
-    <p>
+    <p><fn xml:id="star-116-corrected-3">The original prints no assertion sign after the number in the beginning, an apparent typo.</fn>
         <md>
             <mrow xml:id="star-116-659">
-                {\ast}\mathbf{116{\cdot}659}.\quad T = \hat{\nu}\hat{\mu}\,\{(\exists \beta) \mathrel{.} \beta \in \kappa \mathrel{.} \mu \in \alpha \exp \beta \mathrel{.}
+                {\ast}\mathbf{116{\cdot}659}.\quad \vdash : T = \hat{\nu}\hat{\mu}\,\{(\exists \beta) \mathrel{.} \beta \in \kappa \mathrel{.} \mu \in \alpha \exp \beta \mathrel{.}
                 \nu = {\mid}(\mathrm{Cnv}\descf{\downarrow}\, \beta)\pldescf\mu\} \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
@@ -3073,12 +3073,11 @@
         <!-- XREF: star-115, *115·51; star-112, *112·1; *85·61 (Volume I, not in this book) -->
     </p>
     <!-- Original: *116·661 -->
-    <p>
+    <p><fn xml:id="star-116-corrected-4">The original prints <m>\Sigma\mathrm{N}</m> in the exponent, an apparent misprint. The summary of this number has it.</fn>
         <md xml:id="star-116-661">
-            {\ast}\mathbf{116{\cdot}661}.\quad \vdash \mathrel{.} \Pi\mathrm{Nc}\descf(\alpha \exp)\pldescf\kappa = (\mathrm{Nc}\descf\alpha)^{\Sigma\mathrm{N}}
+            {\ast}\mathbf{116{\cdot}661}.\quad \vdash \mathrel{.} \Pi\mathrm{Nc}\descf(\alpha \exp)\pldescf\kappa = (\mathrm{Nc}\descf\alpha)^{\Sigma\mathrm{Nc}\descf\kappa}
             \qquad [{\ast}116{\cdot}66{\cdot}657 \mathrel{.} {\ast}115{\cdot}12 \mathrel{.} {\ast}112{\cdot}101]
         </md>
-        <!-- PDF 195: the exponent is printed "ΣN" (checked at 600 dpi), where the summary (PDF 176) has ΣNc‘κ; kept as printed. -->
         <!-- XREF: star-115, *115·12; star-112, *112·101 -->
     </p>
     <p>

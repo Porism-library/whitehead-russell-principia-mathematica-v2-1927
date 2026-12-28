@@ -372,21 +372,21 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-181-corrected-1">The original prints 1 without a dot, an apparent typo. The statement has the dot.</fn><fn xml:id="star-181-corrected-2">The original prints 1 without a dot, an apparent typo. The statement has the dot.</fn><fn xml:id="star-181-corrected-3">The original prints 1 without a dot, an apparent typo. The statement has the dot.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}181{\cdot}3 \mathrel{.} \supset \vdash : \mu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.}
                 (\exists P, x) \mathrel{.} \mu \dotplus \dot{1} = \mathrm{Nr}\descf(P \dplusrarr x) \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}152{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \dotplus 1 \in \mathrm{NR} \tag{1}
+                [{\ast}152{\cdot}4] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \dotplus \dot{1} \in \mathrm{NR} \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}181{\cdot}4 \mathrel{.} \supset \vdash : \mu \mathrel{\sim\in} \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.}
-                \mu \dotplus 1 = \Lambda \mathrel{.}
+                \mu \dotplus \dot{1} = \Lambda \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}154{\cdot}242] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \dotplus 1 \in \mathrm{NR} \tag{2}
+                [{\ast}154{\cdot}242] &amp; \qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} \mu \dotplus \dot{1} \in \mathrm{NR} \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -397,12 +397,11 @@
         <!-- XREF: star-154, *154·242 -->
     </p>
     <!-- Original: *181·43 -->
-    <p>
+    <p><fn xml:id="star-181-corrected-4">The original prints 1 without a dot in the right side, an apparent typo. The sum is one of ordinals.</fn><fn xml:id="star-181-corrected-5">The original prints 1 without a dot in the left side, an apparent typo. The sum is one of ordinals.</fn>
         <md xml:id="star-181-43">
-            {\ast}\mathbf{181{\cdot}43}.\quad \vdash : \mu \dotplus 1 = \mathrm{N}_0\mathrm{r}\descf Z \mathrel{.} \equiv \mathrel{.}
-            Z \in \mu \dotplus 1 \qquad [{\ast}155{\cdot}26 \mathrel{.} {\ast}181{\cdot}42]
+            {\ast}\mathbf{181{\cdot}43}.\quad \vdash : \mu \dotplus \dot{1} = \mathrm{N}_0\mathrm{r}\descf Z \mathrel{.} \equiv \mathrel{.}
+            Z \in \mu \dotplus \dot{1} \qquad [{\ast}155{\cdot}26 \mathrel{.} {\ast}181{\cdot}42]
         </md>
-        <!-- As printed: both 1's have no dot. -->
         <!-- XREF: star-155, *155·26 -->
     </p>
     <p>
@@ -470,11 +469,11 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-181-corrected-6">The original prints 1 without a dot in the last bracket, an apparent typo.</fn><fn xml:id="star-181-corrected-7">The original prints the plus sign with an arrow in the left side, an apparent typo. The conclusion of the proof has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}181{\cdot}2 \mathrel{.} {\ast}180{\cdot}2 \mathrel{.} \supset \vdash :
-                Y \in (\mu \dotplus \nu) \dplusrarr \dot{1} \mathrel{.} \equiv \mathrel{.}
+                Y \in (\mu \dotplus \nu) \dotplus \dot{1} \mathrel{.} \equiv \mathrel{.}
             </mrow>
             <mrow>
                 &amp; \qquad\qquad (\exists P, Q, R, x) \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.} \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.}
@@ -533,7 +532,7 @@
             </mrow>
             <mrow>
                 [{\ast}180{\cdot}3 \mathrel{.} {\ast}181{\cdot}3] &amp; \equiv \mathrel{.} (\exists P, Q, x) \mathrel{.} \mathrm{N}_0\mathrm{r}\descf P = \mu \mathrel{.}
-                \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.} Y \in \mathrm{N}_0\mathrm{r}\descf P \dotplus (\mathrm{N}_0\mathrm{r}\descf Q \dotplus 1) \mathrel{.}
+                \mathrm{N}_0\mathrm{r}\descf Q = \nu \mathrel{.} Y \in \mathrm{N}_0\mathrm{r}\descf P \dotplus (\mathrm{N}_0\mathrm{r}\descf Q \dotplus \dot{1}) \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}13{\cdot}193 \mathrel{.} {\ast}155{\cdot}2] &amp; \equiv \mathrel{.} \mu, \nu \in \mathrm{N}_0\mathrm{R} \mathrel{.}
@@ -728,7 +727,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-181-corrected-8">The original prints 1 without a dot in the left side, an apparent typo.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}153{\cdot}16 \mathrel{.} {\ast}152{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
@@ -746,7 +745,7 @@
                 [{\ast}13{\cdot}193] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} C\pldescf(\mu \dotplus \dot{1}) = C\pldescf\mu +_{\mathrm{c}} 1 \tag{1}
             </mrow>
             <mrow>
-                \text{Similarly} &amp; \qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\pldescf(1 \dotplus \mu) = 1 +_{\mathrm{c}} C\pldescf\mu \tag{2}
+                \text{Similarly} &amp; \qquad\qquad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\pldescf(\dot{1} \dotplus \mu) = 1 +_{\mathrm{c}} C\pldescf\mu \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}110{\cdot}51 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}

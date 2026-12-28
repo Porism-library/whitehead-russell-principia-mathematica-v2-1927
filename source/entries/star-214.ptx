@@ -656,7 +656,7 @@
         <!-- A second dot follows the full stop of the number ("*214·54. ."); taken for a speck. -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-214-corrected-1">The original prints no arrow over seq in the last formula, an apparent typo. It is a class, as with max before it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}111{\cdot}195 \mathrel{.} \supset \vdash \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha \subset \alpha \cap C\descf(P \mathbin{\dot{\cap}} J) - P\pldescf\alpha
@@ -697,9 +697,8 @@
             <mrow>
                 [{\ast}206{\cdot}17] &amp; \qquad \supset : x \mathrel{\mathrm{seq}\,(P \mathbin{\dot{\cap}} J)} \alpha \tag{3}
             </mrow>
-            <!-- Misprint kept as printed: the page prints no arrow over the last "seq" in (4), though the sense calls for one. -->
             <mrow>
-                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \mathrm{seq}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \tag{4}
+                &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \overrightarrow{\mathrm{max}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \mathrel{.} \supset \mathrel{.} \exists !\, \overrightarrow{\mathrm{seq}}\,(P \mathbin{\dot{\cap}} J)\descf\alpha \tag{4}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (4) \mathrel{.} {\ast}214{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}

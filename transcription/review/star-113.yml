@@ -50,4 +50,32 @@ decisions:
     verdict: rejected
     cause: settled
     note: "Missing point in print; sensible reading *55·21 kept with a comment recording the page."
+  - pdf_page: 147
+    where: 'p. 111, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\exists !\, \alpha \cap \beta :\mathrel{.}'
+    corrected: '\exists !\, \beta \cap \gamma :\mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 148
+    where: 'p. 112, the second line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\nu^{(1)} = \mathrm{sm}_{\nu}\pldescf\mu \mathrel{.}'
+    corrected: '\nu^{(1)} = \mathrm{sm}_{\nu}\pldescf\nu \mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 152
+    where: 'p. 116, the definition of $T$'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P = x \downarrow (y \downarrow z)\} \mathrel{.} \supset'
+    corrected: 'P = x \downarrow (z \downarrow y)\} \mathrel{.} \supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "No changes to the transcription. The six missing points in star numbers are real on the page but do not change the sense; the transcription already keeps the evident reading with a comment, as the standing rules ask. The \\sim check is the plain negation sign, correctly transcribed."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

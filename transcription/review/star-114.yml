@@ -7,4 +7,59 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the negation tilde before ε ('α ∼ ε κ' in *114·33): the ordinary negation sign ∼ of Principia. It cannot be confused with anything else, so \\sim (in \\mathrel{\\sim\\in}) is the right transcription and no new rule is needed."
+  - pdf_page: 159
+    where: 'p. 123, the line after (2)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R \in \epsilon_{\Delta}\descf\kappa \mathrel{.} \supset \mathrel{.} T \mid R'
+    corrected: 'R \in \epsilon_{\Delta}\descf\lambda \mathrel{.} \supset \mathrel{.} T \mid R'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 159
+    where: 'p. 123, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(T \parallel \breve{T}_{\epsilon}) \upharpoonright \epsilon_{\Delta}\descf\kappa = (S \parallel \breve{S}_{\epsilon}) \upharpoonright \epsilon_{\Delta}\descf\kappa :.'
+    corrected: '(T \parallel \breve{T}_{\epsilon}) \upharpoonright \epsilon_{\Delta}\descf\lambda = (S \parallel \breve{S}_{\epsilon}) \upharpoonright \epsilon_{\Delta}\descf\lambda :.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 160
+    where: 'p. 124, the line that *114·56 is applied to'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\Pi\mathrm{Nc}\descf\epsilon \downarrow \pldescf\kappa = \Pi\mathrm{Nc}\descf\epsilon \downarrow \pldescf\lambda'
+    corrected: '\Pi\mathrm{Nc}\descf\epsilon \bardownarrow \pldescf\kappa = \Pi\mathrm{Nc}\descf\epsilon \bardownarrow \pldescf\lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 163
+    where: 'p. 127, the right side'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\equiv \mathrel{.} S^{\times}\descf\alpha \in \mathrm{D}\descf S_{\times}'
+    corrected: '\equiv \mathrel{.} S_{\times}\descf\alpha \in \mathrm{D}\descf S_{\times}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 163
+    where: 'p. 127, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\convdom\descf P\descf S^{\times}\descf\alpha \tag{5}'
+    corrected: '\convdom\descf P\descf S_{\times}\descf\alpha \tag{5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 165
+    where: 'p. 129, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\epsilon_{\Delta}\descf\alpha \times \epsilon_{\Delta}\descf\alpha'
+    corrected: '\epsilon_{\Delta}\descf\gamma \times \epsilon_{\Delta}\descf\gamma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing. The one check finding (\\sim not named in the conventions) was rejected: the page prints the plain negation tilde, and \\sim is right. The entry is unchanged."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

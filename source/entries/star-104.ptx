@@ -518,12 +518,11 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-104-corrected-1">The original prints the 1 as a subscript in the first line, an apparent typo. Proposition *104·2, which is cited, has it.</fn>
         <md>
             <mrow>
-                <!-- As printed: "N" with a subscript 1 ("N₁c‘α") in this line, where *104·2 has N¹c‘α. -->
                 &amp; \vdash \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset
-                \mathrel{.} \iota\pldescf\beta \in \mathrm{N}_1\mathrm{c}\descf\alpha \mathrel{.}
+                \mathrel{.} \iota\pldescf\beta \in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}104{\cdot}101] &amp; \qquad\qquad\qquad \supset \mathrel{.} \iota\pldescf\beta \mathrel{\mathrm{sm}}

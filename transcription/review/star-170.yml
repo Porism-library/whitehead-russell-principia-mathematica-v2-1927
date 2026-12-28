@@ -7,4 +7,68 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's negation sign as a tilde (x ∼ ε C‘P in *170·64), and \\sim is the right transcription and the one 33 entries of the book already use; conventions.md does not list it because it is the unambiguous standard sign, not a doubtful glyph. A maintainer may still add it to the glyph list, but no change is needed here."
+  - pdf_page: 442
+    where: 'p. 406, the second term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cup \iota\descf y) \downarrow \iota\descf\Lambda'
+    corrected: '\cup \iota\descf y) \downarrow \Lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 442
+    where: 'p. 406, the subscript of the implication'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\supset_z \mathrel{.} y \in \alpha :'
+    corrected: '\supset_y \mathrel{.} y \in \alpha :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 443
+    where: 'p. 407, the first condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha, \beta \in \mathrm{Cl}\descf(x \pluslarr P) : (\exists z)'
+    corrected: '\alpha, \beta \in \mathrm{Cl}\descf C\descf(x \pluslarr P) : (\exists z)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 443
+    where: 'p. 407, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x \pluslarr P)_{\mathrm{cl}} = \Lambda \tag{6}'
+    corrected: '(x \pluslarr P)_{\mathrm{cl}} = \dot{\Lambda} \tag{6}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 409, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{Q}\descf y \cap \delta \subset \beta :'
+    corrected: '\overrightarrow{Q}\descf y \cap \delta \subset \gamma :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 409, the left side'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '&amp; \rho (P \relsum Q) \sigma'
+    corrected: '&amp; \rho (P \relsum Q)_{\mathrm{cl}} \sigma'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 445
+    where: 'p. 409, the left side'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\rho (P \relsum Q) \sigma \mathrel{.} \equiv :'
+    corrected: '\rho (P \relsum Q)_{\mathrm{cl}} \sigma \mathrel{.} \equiv :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found no departures from the page. The one worker check (\\sim not named in the conventions) is rejected: the scan shows the tilde negation sign, which \\sim renders, as in the rest of the book. The transcription is unchanged."
+corrections: "2026-12-28: 7 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

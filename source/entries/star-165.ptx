@@ -139,7 +139,7 @@
         </p>
         <p>
             From <xref ref="star-165-3" text="custom"><m>{\ast}165{\cdot}3</m></xref> to
-            <m>{\ast}165{\cdot}372</m><!-- As printed: the number has no *165·372; its last proposition of this group is *165·37. -->,
+            <m>{\ast}165{\cdot}372</m>,
             we are concerned with constructing a double correlator of <m>P \rdown \rsemi Q</m>
             and <m>P' \rdown \rsemi Q'</m> when we are given simple correlators of <m>P</m>
             with <m>P'</m> and of <m>Q</m> with <m>Q'</m>. The result
@@ -329,7 +329,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-165-corrected-1">The original prints <m>w</m> in the last formula, an apparent misprint. <m>w</m> is not among the variables of this clause.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}165{\cdot}161{\cdot}162 \mathrel{.} {\ast}162{\cdot}11 \mathrel{.} \supset
@@ -340,8 +340,7 @@
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad\qquad (\exists x, y, z) \mathrel{.} xPy \mathrel{.} z \in C\descf Q \mathrel{.}
-                M = x \downarrow z \mathrel{.} N = y \downarrow w :
-                <!-- As printed: "N = y ↓ w", though w is not bound in this clause. -->
+                M = x \downarrow z \mathrel{.} N = y \downarrow z :
             </mrow>
             <mrow>
                 [{\ast}13{\cdot}195] &amp; \qquad\qquad \equiv : (\exists x, y, z, w) \mathrel{.} x, y \in C\descf P \mathrel{.} zQw \mathrel{.}
@@ -1230,7 +1229,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-165-corrected-2">The original prints <m>\| R</m> in the right side, an apparent misprint. Proposition *165·311, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} {\ast}165{\cdot}35 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
@@ -1242,8 +1241,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} {\ast}165{\cdot}311 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
-                P \rdown \rsemi Q = (\| R){\dagger} \rsemi P' \rdown \rsemi Q \tag{3}
-                <!-- As printed: "(‖ R)", two strokes before R, where (R|) of *165·311 would be expected. -->
+                P \rdown \rsemi Q = (R \mid){\dagger} \rsemi P' \rdown \rsemi Q \tag{3}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}

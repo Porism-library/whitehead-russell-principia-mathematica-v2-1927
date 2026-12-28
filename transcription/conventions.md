@@ -28,3 +28,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 ## References
 
 - **references to whole entries**: A printed reference to a whole entry of this book (a Section, a Part summary) is an `xref` to that entry's chapter id with `text="custom"` and the printed words, even while the entry is still a placeholder: its id is fixed and resolves now. A reference to something inside an entry not yet transcribed (a star number, a proposition) keeps the printed words with an `<!-- XREF: ... -->` comment; a reference outside this volume (Volume I, Volume III) is always printed words with an `<!-- XREF: ... -->` comment. (see PDF 39: "(Section A)", "*63")
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

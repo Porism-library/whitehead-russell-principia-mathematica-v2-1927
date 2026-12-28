@@ -14,4 +14,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's tilde negation sign (∼∃! in *207·13, zoomed). \\sim is the right reading, and 21 other entries already write it as {\\sim}. It is not a different glyph, and there is no other sign it could be confused with."
+  - pdf_page: 613
+    where: 'p. 577'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'S \in P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{lt}}_P\descf\alpha = S'
+    corrected: 'S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{lt}}_P\descf\alpha = S'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 614
+    where: 'p. 578, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{P}\descf x \subset -p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.}'
+    corrected: '\overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 616
+    where: 'p. 580, the last line'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\quad = \mathrm{lt}_P\descf P_{\ast}'
+    corrected: '\quad = \overrightarrow{\mathrm{lt}}_P\descf P_{\ast}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error fixed: the full stop after 'Df' was missing from the three summary definitions on PDF 611. The \\sim check was rejected because the page prints the ordinary negation tilde, which the book writes as \\sim throughout."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

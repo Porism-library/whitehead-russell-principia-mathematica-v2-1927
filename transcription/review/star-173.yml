@@ -23,4 +23,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the ordinary tilde of negation before ε ('Z ∼ ε C‘P', not a member); \\sim\\in is the right reading and the only \\sim in the entry."
+  - pdf_page: 466
+    where: 'p. 430, the reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '[({\ast}175{\cdot}01)]'
+    corrected: '[({\ast}173{\cdot}01)]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one real error was the dotted existential sign ∃̇ ! (existence of a relation), written plain in nine places on PDF 466-468; now \\dot{\\exists}. The repaired citation point and the negation tilde were already right."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

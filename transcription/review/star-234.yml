@@ -14,4 +14,77 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints '[*234·25' with no closing bracket; the supplied ']' was removed and the comment now says the misprint is kept as printed."
+  - pdf_page: 770
+    where: 'p. 734, the second brace'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{(C\descf P - \breve{P}\overline{R}_{\mathrm{sc}}Q) \cap \overrightarrow{\mathrm{min}}'
+    corrected: '\{(C\descf P - \breve{P}\overline{R}_{\mathrm{sc}}Q) \cup \overrightarrow{\mathrm{min}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 773
+    where: 'p. 737, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\pldescf(\alpha \cap \overrightarrow{Q_{\ast}}\descf y) \subset \overrightarrow{P_{\mathrm{po}}}\descf w'
+    corrected: '\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y) \subset \overrightarrow{P_{\mathrm{po}}}\descf w'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 766
+    where: 'p. 730, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\supset \mathrel{.} \mathrm{sc}\,(\breve{P}, Q)\descf R \tag{2}'
+    corrected: '\supset \mathrel{.} x \in \mathrm{sc}\,(\breve{P}, Q)\descf R \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 763
+    where: 'p. 727'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '<m>\mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)</m> is a unit'
+    corrected: '<m>\mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)\descf R</m> is a unit'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 775
+    where: 'p. 739, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{Q}\descf a) = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}322]'
+    corrected: '\overrightarrow{Q}\descf a)\descf R = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}322]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 775
+    where: 'p. 739, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{Q}\descf a) = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}331]'
+    corrected: '\overrightarrow{Q}\descf a)\descf R = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}331]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 776
+    where: 'p. 740, the left side'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{Q}\descf a) = \iota\descf R\descf a'
+    corrected: '\overrightarrow{Q}\descf a)\descf R = \iota\descf R\descf a'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 778
+    where: 'p. 742, the reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\qquad [({\ast}234{\cdot}04)]'
+    corrected: '\qquad [({\ast}234{\cdot}05)]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One fix: the closing bracket the transcription supplied in *234·33 is taken out, so the line follows the page, with a comment noting the misprint. The worker's flag on \\sim is rejected: it is the ordinary negation tilde."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

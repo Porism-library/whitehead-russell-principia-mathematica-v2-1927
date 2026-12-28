@@ -1019,7 +1019,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-118-corrected-1">The original prints <m>\nu \times \varpi</m> in the left side, an apparent misprint. The other lines of the proof have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}116{\cdot}52 \mathrel{.} \supset \vdash : \mu \neq 0 \mathrel{.} \supset \mathrel{.}
@@ -1053,7 +1053,7 @@
             </mrow>
             <mrow>
                 \text{Similarly} &amp; \vdash : \varpi \in \mathrm{N}_0\mathrm{C} - \iota\descf 0 \mathrel{.} \nu = 0 \mathrel{.}
-                \mu = 0 \mathrel{.} \supset \mathrel{.} (\mu^{\nu \times\ \varpi})_{\xi}
+                \mu = 0 \mathrel{.} \supset \mathrel{.} (\mu^{\nu +_{\mathrm{c}} \varpi})_{\xi}
                 = \{(\mu^{\nu})_{\xi} \times_{\mathrm{c}} (\mu^{\varpi})_{\xi}\}_{\xi} \tag{5}
             </mrow>
             <mrow>

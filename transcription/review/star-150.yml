@@ -7,4 +7,59 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The only \\sim in the entry is in *150·75. The page prints the tilde negation sign there, ∼(yQy), which is Principia's usual negation. \\sim is the plain LaTeX for it and nothing else on the page looks like it, so no new rule is needed."
+  - pdf_page: 338
+    where: 'p. 302'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv \mathrel{.} MQT :'
+    corrected: '\equiv \mathrel{.} MQN :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 343
+    where: 'p. 307, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\equiv \mathrel{.} MQY : \supset \vdash'
+    corrected: '\equiv \mathrel{.} MQN : \supset \vdash'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 341
+    where: 'p. 305, the first equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha = C\descf R \mathrel{.} \beta'
+    corrected: '\alpha = C\descf P \mathrel{.} \beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 309, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\qquad\qquad = \mathrel{.} S \in \dot{s}\pldescf\lambda'
+    corrected: '\qquad\qquad \equiv \mathrel{.} S \in \dot{s}\pldescf\lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 308, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\rsemi Q = S\ \pldescf C\pldescf C\descf Q'
+    corrected: '\rsemi Q = S_{\epsilon}\pldescf C\pldescf C\descf Q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 345
+    where: 'p. 309, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(S \upharpoonright \alpha)_{\epsilon}\rsemi R = S\rsemi R'
+    corrected: '(S \upharpoonright \alpha)_{\epsilon}\rsemi R = S_{\epsilon}\rsemi R'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing. The one automatic check, the \\sim in *150·75 that the conventions do not name, matches the negation sign printed on PDF 342, so it is rejected and the transcription is unchanged."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

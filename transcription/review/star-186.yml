@@ -15,4 +15,23 @@ decisions:
     verdict: rejected
     cause: pretext-limit
     note: "The page prints '(cf. *177)' on the line of the *186·4 display, inside the formula's line. An xref cannot stand inside an md. Moving the words out of the display would put them on a line of their own, which the page does not do. The XREF comment naming star-177 follows the display, so the link can be made later."
+  - pdf_page: 529
+    where: 'p. 493, the exponents'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P^{{\downarrow}\,(\Lambda \cap C\descf P) \rsemi \iota \rsemi Q} \times P^{(\Lambda \cap C\descf P)'
+    corrected: 'P^{{\downarrow}\,(\Lambda \cap C\descf R) \rsemi \iota \rsemi Q} \times P^{(\Lambda \cap C\descf Q)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 530
+    where: 'p. 494, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\exp_r (\beta + \dot{1}) ='
+    corrected: '\exp_r (\beta \dotplus \dot{1}) ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings, both on PDF 528, and both rejected. The negation sign \\sim matches the swung dash on the page. The '(cf. *177)' inside the *186·4 display cannot hold an xref, and its XREF comment is already there. The transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

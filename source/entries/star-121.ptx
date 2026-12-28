@@ -926,7 +926,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-121-corrected-1">The original prints <m>R</m> in the last condition, an apparent misprint. The argument is about <m>P</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}120{\cdot}428 \mathrel{.} {\ast}121{\cdot}11 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.}
@@ -938,7 +938,7 @@
             </mrow>
             <mrow>
                 [{\ast}121{\cdot}103 \mathrel{.} {\ast}91{\cdot}542] &amp; \qquad\qquad \supset \mathrel{.} (\exists z) \mathrel{.}
-                xP_{\mathrm{po}}z \mathrel{.} zR_{\ast}y \mathrel{.}
+                xP_{\mathrm{po}}z \mathrel{.} zP_{\ast}y \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}91{\cdot}574] &amp; \qquad\qquad \supset \mathrel{.} xP_{\mathrm{po}}y : \supset \vdash \mathrel{.} \mathrm{Prop}
