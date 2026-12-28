@@ -1,3 +1,13 @@
 entry: star-160
-decisions: []
+decisions:
+  - pdf_page: 379
+    where: 'p. 343, the line after (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\dot{s}\descf{\relsum}R\pldescf\lambda) \mathrel{.} \equiv'
+    corrected: '(\dot{s}\descf{\relsum}R\pldescf\lambda) y \mathrel{.} \equiv'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings on PDF pages 377-382, and I have nothing to add; the transcription is left unchanged. Printed slips are already kept as printed with comments, and references outside the entry carry XREF comments."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

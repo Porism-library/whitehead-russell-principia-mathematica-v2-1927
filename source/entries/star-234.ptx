@@ -223,8 +223,7 @@
                 R\,(PQ)\descf a = \mathrm{limin}_P\descf\mathrm{sc}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)\descf R \quad ({\ast}234{\cdot}422),
             </md>
             <!-- XREF: star-234, *234·422 -->
-            and if <m>P</m> is a series and <m>\mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)</m> is a unit class, its only member is both
-            <!-- "os(P, Q_* ⥏ Q‘a) is a unit class": printed without a following ‘R. A speck stands at the left of the next line. -->
+            and if <m>P</m> is a series and <m>\mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)\descf R</m> is a unit<fn xml:id="star-234-corrected-1">The original prints nothing after the bracket, an apparent typo. The formulas above have it.</fn> class, its only member is both
             <m>R\,(PQ)\descf a</m> and <m>R\,(\breve{P}Q)\descf a</m>, <em>i.e.</em> is the limit of the function for approaches to <m>a</m>
             from below (<xref ref="star-234-43" text="custom"><m>{\ast}234{\cdot}43</m></xref>). The following proposition sums up our results:
             <md>
@@ -543,7 +542,7 @@
                 &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad x \in \mathrm{os}\,(P, Q)\descf R
             </mrow>
         </md>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-234-corrected-2">The original prints no <m>x \in</m> in the last formula, an apparent misprint. Line (1) has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}230{\cdot}211 \mathrel{.} \supset
@@ -558,7 +557,7 @@
                 [{\ast}234{\cdot}1] &amp; \quad \supset :. x \in \mathrm{sc}\,(P, Q)\descf R \tag{1}
             </mrow>
             <mrow>
-                \text{Similarly} &amp; \quad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{sc}\,(\breve{P}, Q)\descf R \tag{2}
+                \text{Similarly} &amp; \quad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} x \in \mathrm{sc}\,(\breve{P}, Q)\descf R \tag{2}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -1092,13 +1091,13 @@
                 &amp; \qquad\qquad\qquad\qquad\qquad\qquad \{\overrightarrow{\mathrm{max}}_P\descf(P\overline{R}_{\mathrm{sc}}Q) \cap \overrightarrow{\mathrm{min}}_P\descf(\breve{P}\overline{R}_{\mathrm{sc}}Q)\}
             </mrow>
         </md>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-234-corrected-3">The original prints <m>\cap</m> in the second brace, an apparent misprint. Proposition *234·181, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}234{\cdot}181 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \mathrm{os}\,(P, Q)\descf R = \{(C\descf P - P\overline{R}_{\mathrm{sc}}Q) \cup \overrightarrow{\mathrm{max}}_P\descf(P\overline{R}_{\mathrm{sc}}Q)\} \cap
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \{(C\descf P - \breve{P}\overline{R}_{\mathrm{sc}}Q) \cap \overrightarrow{\mathrm{min}}_P\descf(\breve{P}\overline{R}_{\mathrm{sc}}Q)\} \tag{1}
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad\qquad \{(C\descf P - \breve{P}\overline{R}_{\mathrm{sc}}Q) \cup \overrightarrow{\mathrm{min}}_P\descf(\breve{P}\overline{R}_{\mathrm{sc}}Q)\} \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}231{\cdot}201 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} (C\descf P - P\overline{R}_{\mathrm{sc}}Q) \cap (C\descf P - \breve{P}\overline{R}_{\mathrm{sc}}Q) = \Lambda \tag{2}
@@ -1490,13 +1489,13 @@
         <!-- Specks stand at the left of the second line and over "propositions", "the" and "substitute". -->
     </p>
     <!-- Original: *234·3 -->
-    <p>
+    <p><fn xml:id="star-234-corrected-4">The original prints the arrow over <m>Q_{\ast}</m> pointing right in the last formula, an apparent misprint. Proposition *234·1, which is cited, has it so.</fn>
         <md>
             <mrow xml:id="star-234-3">
                 &amp; {\ast}\mathbf{234{\cdot}3}.\quad \vdash :. x \in \mathrm{sc}\,(P, Q_{\ast} \fieldlim \alpha)\descf R \mathrel{.} \equiv :
             </mrow>
             <mrow>
-                &amp; \qquad\qquad x \in C\descf P : xP_{\mathrm{po}}w \mathrel{.} \supset_w \mathrel{.} (\exists y) \mathrel{.} y \in \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{.} R\pldescf(\alpha \cap \overrightarrow{Q_{\ast}}\descf y) \subset \overrightarrow{P_{\mathrm{po}}}\descf w
+                &amp; \qquad\qquad x \in C\descf P : xP_{\mathrm{po}}w \mathrel{.} \supset_w \mathrel{.} (\exists y) \mathrel{.} y \in \alpha \cap C\descf Q \cap \convdom\descf R \mathrel{.} R\pldescf(\alpha \cap \overleftarrow{Q_{\ast}}\descf y) \subset \overrightarrow{P_{\mathrm{po}}}\descf w
             </mrow>
             <mrow>
                 &amp; \qquad\qquad [{\ast}234{\cdot}1]
@@ -1788,16 +1787,15 @@
         <!-- XREF: star-233, *233·13 -->
     </p>
     <!-- Original: *234·43 -->
-    <p>
+    <p><fn xml:id="star-234-corrected-5">The original prints nothing after the bracket in the left side, an apparent typo. It is the class of oscillation of <m>R</m>.</fn>
         <md>
             <mrow xml:id="star-234-43">
                 &amp; {\ast}\mathbf{234{\cdot}43}.\quad \vdash : \mathrm{Hp}\,{\ast}234{\cdot}42 \mathrel{.} \mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)\descf R \in 1 \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a) = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}322]
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)\descf R = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}322]
             </mrow>
         </md>
-        <!-- The second line is printed "os (P, Q_* ⥏ Q‘a) = ...", without a following ‘R; kept as printed. -->
     </p>
     <!-- Original: *234·439 -->
     <p>
@@ -1825,16 +1823,15 @@
         </md>
     </p>
     <!-- Original: *234·441 -->
-    <p>
+    <p><fn xml:id="star-234-corrected-6">The original prints nothing after the bracket in the left side, an apparent typo. It is the class of oscillation of <m>R</m>.</fn>
         <md>
             <mrow xml:id="star-234-441">
                 &amp; {\ast}\mathbf{234{\cdot}441}.\quad \vdash : \mathrm{Hp}\,{\ast}234{\cdot}42 \mathrel{.} R\,(PQ)\descf a = R\,(\breve{P}Q)\descf a \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a) = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}331]
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)\descf R = \iota\descf R\,(PQ)\descf a = \iota\descf R\,(\breve{P}Q)\descf a \quad [{\ast}234{\cdot}331]
             </mrow>
         </md>
-        <!-- The second line is printed "os (P, Q_* ⥏ Q‘a) = ...", without a following ‘R; kept as printed. -->
     </p>
     <!-- Original: *234·45 -->
     <p>
@@ -1935,10 +1932,10 @@
         </md>
     </p>
     <!-- Original: *234·521 -->
-    <p>
+    <p><fn xml:id="star-234-corrected-7">The original prints nothing after the bracket in the left side, an apparent typo. It is the class of oscillation of <m>R</m>.</fn>
         <md>
             <mrow xml:id="star-234-521">
-                &amp; {\ast}\mathbf{234{\cdot}521}.\quad \vdash : \mathrm{Hp}\,{\ast}234{\cdot}52 \mathrel{.} a \in \mathrm{ct}\,(PQ)\descf R \mathrel{.} \supset \mathrel{.} \mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a) = \iota\descf R\descf a
+                &amp; {\ast}\mathbf{234{\cdot}521}.\quad \vdash : \mathrm{Hp}\,{\ast}234{\cdot}52 \mathrel{.} a \in \mathrm{ct}\,(PQ)\descf R \mathrel{.} \supset \mathrel{.} \mathrm{os}\,(P, Q_{\ast} \fieldlim \overrightarrow{Q}\descf a)\descf R = \iota\descf R\descf a
             </mrow>
             <mrow>
                 &amp; \qquad\qquad [{\ast}234{\cdot}441{\cdot}52]
@@ -2188,16 +2185,15 @@
     </p>
     <!-- page 742 (PDF 778) -->
     <!-- Original: *234·7 -->
-    <p>
+    <p><fn xml:id="star-234-corrected-8">The original prints *234·04 in the reference, an apparent typo. The definition is *234·05.</fn>
         <md>
             <mrow xml:id="star-234-7">
                 &amp; {\ast}\mathbf{234{\cdot}7}.\quad \vdash : R \in P \mathrel{\overline{\mathrm{contin}}} Q \mathrel{.} \equiv \mathrel{.} \exists !\, C\descf Q \cap \convdom\descf R \mathrel{.} C\descf Q \cap \convdom\descf R \subset \mathrm{contin}\,(PQ)\descf R
             </mrow>
             <mrow>
-                &amp; \qquad\qquad [({\ast}234{\cdot}04)]
+                &amp; \qquad\qquad [({\ast}234{\cdot}05)]
             </mrow>
         </md>
-        <!-- The bracket cites *234·04, as printed; the definition of P contin Q is *234·05. -->
     </p>
     <!-- Original: *234·71 -->
     <p>

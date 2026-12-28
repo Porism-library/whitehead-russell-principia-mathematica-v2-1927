@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's negation tilde, e.g. '~(∃x)' in *208·43 and '~(Q smor P)' in *208·47; \\sim (and \\sim\\in for the negated membership) is the standard and only sensible LaTeX for it. The conventions are silent on it because the sign is unambiguous; no other glyph is confused with it here."
+  - pdf_page: 625
+    where: 'p. 589, the first class'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\exists\,!\, \mathrm{min}_P\descf\hat{x}\,\{(S\descf x) \, Px'
+    corrected: '\exists\,!\, \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{(S\descf x) \, Px'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 625
+    where: 'p. 589, the first class'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\exists\,!\, \mathrm{min}_P\descf\hat{x}\,\{xP \, (S\descf x)'
+    corrected: '\exists\,!\, \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{xP \, (S\descf x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found no errors. The one check finding (\\sim not named in the conventions) is rejected: the page prints the ordinary negation tilde and \\sim transcribes it correctly. No changes to the entry."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

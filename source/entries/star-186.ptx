@@ -171,7 +171,7 @@
         <!-- A speck is printed above the "=" of this line; it is a plain "=" (as in the summary). -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-186-corrected-1">The original prints <m>C\descf P</m> in both exponents, in the exponents, an apparent misprint. The definition *180·01 of <m>Q + R</m> has it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}180{\cdot}4 \mathrel{.} {\ast}186{\cdot}111 \mathrel{.} \supset
@@ -189,7 +189,7 @@
                 &amp; \vdash \mathrel{.} {\ast}176{\cdot}42 \mathrel{.} {\ast}180{\cdot}11 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash : \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P^{Q + R} = \mathrm{Nr}\descf(P^{{\downarrow}\,(\Lambda \cap C\descf P) \rsemi \iota \rsemi Q} \times P^{(\Lambda \cap C\descf P) {\downarrow} \rsemi \iota \rsemi R})
+                &amp; \vdash : \mathrm{Hp} \mathrel{.} \mathrm{Hp}\,(2) \mathrel{.} \supset \mathrel{.} \mathrm{Nr}\descf P^{Q + R} = \mathrm{Nr}\descf(P^{{\downarrow}\,(\Lambda \cap C\descf R) \rsemi \iota \rsemi Q} \times P^{(\Lambda \cap C\descf Q) {\downarrow} \rsemi \iota \rsemi R})
             </mrow>
             <mrow>
                 [{\ast}180{\cdot}12 \mathrel{.} {\ast}176{\cdot}22 \mathrel{.} {\ast}166{\cdot}23] &amp; \qquad = \mathrm{Nr}\descf(P^Q \times P^R)
@@ -300,11 +300,10 @@
     </p>
     <!-- page 494 (PDF 530) -->
     <!-- Original: *186·22 -->
-    <p>
+    <p><fn xml:id="star-186-corrected-2">The original prints <m>+</m> without a dot in the left side, an apparent misprint. The proof and the summary have the dot.</fn>
         <md xml:id="star-186-22">
-            {\ast}\mathbf{186{\cdot}22}.\quad \vdash \mathrel{.} \alpha \exp_r (\beta + \dot{1}) = (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha
+            {\ast}\mathbf{186{\cdot}22}.\quad \vdash \mathrel{.} \alpha \exp_r (\beta \dotplus \dot{1}) = (\alpha \exp_r \beta) \mathbin{\dot{\times}} \alpha
         </md>
-        <!-- As printed: the + of this heading has no dot over it (checked at 800 dpi), though the summary -->
         <!-- and the proof below print the dotted +. -->
     </p>
     <p>

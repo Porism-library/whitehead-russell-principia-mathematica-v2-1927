@@ -436,10 +436,10 @@
 
     <!-- page 387 (PDF 423) -->
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-166-corrected-1">The original prints *116·113 in the reference, an apparent typo.</fn><fn xml:id="star-166-corrected-2">The original prints *116·12 in the reference, an apparent typo.</fn><fn xml:id="star-166-corrected-3">The original prints *116·111 in the first reference, an apparent typo.</fn>
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}116{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} M \, \{(P \times Q) \times R\} \, M' \mathrel{.} \equiv : (\exists N, N', z, z') :
+                &amp; \vdash \mathrel{.} {\ast}166{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} M \, \{(P \times Q) \times R\} \, M' \mathrel{.} \equiv : (\exists N, N', z, z') :
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad N, N' \in C\descf(P \times Q) \mathrel{.} z, z' \in C\descf R : N \, (P \times Q) \, N' \mathrel{.} \vee \mathrel{.} N = N' \mathrel{.} z R z' :
@@ -448,7 +448,7 @@
                 &amp; \qquad\qquad\qquad M = z \downarrow N \mathrel{.} M' = z' \downarrow N' :
             </mrow>
             <mrow>
-                [{\ast}116{\cdot}12 \mathrel{.} {\ast}113{\cdot}101] &amp; \equiv : (\exists N, N', x, x', y, y', z, z') :
+                [{\ast}166{\cdot}12 \mathrel{.} {\ast}113{\cdot}101] &amp; \equiv : (\exists N, N', x, x', y, y', z, z') :
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R \mathrel{.} N = y \downarrow x \mathrel{.} N' = y' \downarrow x' :
@@ -457,7 +457,7 @@
                 &amp; \qquad\qquad\qquad N (P \times Q) N' \mathrel{.} \vee \mathrel{.} N = N' \mathrel{.} z R z' : M = z \downarrow N \mathrel{.} M' = z' \downarrow N' :
             </mrow>
             <mrow>
-                [{\ast}13{\cdot}22 \mathrel{.} {\ast}116{\cdot}113] &amp; \equiv : (\exists x, x', y, y', z, z') : x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R :
+                [{\ast}13{\cdot}22 \mathrel{.} {\ast}166{\cdot}113] &amp; \equiv : (\exists x, x', y, y', z, z') : x, x' \in C\descf P \mathrel{.} y, y' \in C\descf Q \mathrel{.} z, z' \in C\descf R :
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad x P x' \mathrel{.} \vee \mathrel{.} x = x' \mathrel{.} y Q y' \mathrel{.} \vee \mathrel{.} y \downarrow x = y' \downarrow x' \mathrel{.} z R z' :
@@ -785,14 +785,13 @@
         </md>
     </p>
     <!-- Original: *166·472 -->
-    <p>
+    <p><fn xml:id="star-166-corrected-4">The original prints <m>\downarrow</m> in the last term, an apparent misprint. Lines (1) and (3) of the proof have it.</fn>
         <md xml:id="star-166-472">
-            {\ast}\mathbf{166{\cdot}472}.\quad \vdash \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \downarrow C\descf Q)
+            {\ast}\mathbf{166{\cdot}472}.\quad \vdash \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \uparrow C\descf Q)
         </md>
-        <!-- As printed (zoomed at 600 dpi): "C‘P ↓ C‘Q" with a downward arrow, here and in line (2) of the proof; lines (1) and (3) have "C‘P ↑ C‘Q". -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-166-corrected-5">The original prints <m>\downarrow</m> in the last term, an apparent misprint. Lines (1) and (3) have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}166{\cdot}471 \mathrel{.} {\ast}35{\cdot}85 \mathrel{.} \supset
@@ -813,7 +812,7 @@
                 &amp; \vdash : Q = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} P \relsum Q = P \mathrel{.} R \times Q = \dot{\Lambda} \mathrel{.} R \times (C\descf P \uparrow C\descf Q) = \dot{\Lambda} \mathrel{.}
             </mrow>
             <mrow>
-                &amp; [{\ast}25{\cdot}24] \quad \supset \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \downarrow C\descf Q) \tag{2}
+                &amp; [{\ast}25{\cdot}24] \quad \supset \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \uparrow C\descf Q) \tag{2}
             </mrow>
             <mrow>
                 &amp; \text{Similarly}

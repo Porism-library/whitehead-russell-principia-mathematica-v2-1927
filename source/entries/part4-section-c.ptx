@@ -382,12 +382,12 @@
             Further, we may drop the restriction to one-many relations. It will be
             observed that if <m>(M\descf y) \, P \, (N\descf y)</m>, we have
             <m>y \, (\breve{M} \mathbin{|} P \mathbin{|} N) \, y</m>. Thus we may consider
-            the relation
+            the relation<fn xml:id="part4-section-c-corrected-1">The original prints <m>MN\,[\hat{M}, \hat{N}</m> in the second relation, an apparent misprint. The formulas above and below it have the circumflexes before the bracket.</fn>
             <!-- As printed: "MN [M̂, N̂ ∈", with the circumflexes on the M, N inside the bracket, not on the -->
             <!-- MN before it (zoomed); kept. -->
             <md>
                 <mrow>
-                    \amp MN\,[\hat{M}, \hat{N} \in \mathrm{Rl}\descf(C\descf P \uparrow C\descf Q) :.
+                    \amp \hat{M}\hat{N}\,[M, N \in \mathrm{Rl}\descf(C\descf P \uparrow C\descf Q) :.
                 </mrow>
                 <mrow>
                     \amp \qquad\qquad (\exists y) : y \, (\breve{M} \mathbin{|} P \mathbin{|} N) \, y : xQy \mathrel{.}

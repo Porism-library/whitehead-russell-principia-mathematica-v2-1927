@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's negation sign, a tilde (e.g. ~(xP_po x) in the display on PDF 282). \\sim is the right LaTeX for it, and the other entries of the book use it the same way. No new rule is needed."
+  - pdf_page: 282
+    where: 'p. 246'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>\sim(xPx)</m>'
+    corrected: '<m>\sim(xP_{\mathrm{po}}x)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing. The worker's one check, about the unnamed \\sim, is rejected: the scan shows the negation tilde, and \\sim is the right way to write it. The transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

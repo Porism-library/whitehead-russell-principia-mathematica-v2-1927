@@ -680,7 +680,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-114-corrected-1">The original prints <m>\epsilon_{\Delta}\descf\kappa</m> twice in the last line, an apparent misprint. The proposition has <m>\lambda</m>.</fn><fn xml:id="star-114-corrected-2">The original prints <m>\epsilon_{\Delta}\descf\kappa</m> in the line after (2), an apparent misprint. The proposition and line (1) have <m>\lambda</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} {\ast}83{\cdot}21 \mathrel{.} \supset
@@ -709,13 +709,13 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset :
-                R \in \epsilon_{\Delta}\descf\kappa \mathrel{.} \supset \mathrel{.} T \mid R \mid \breve{T}_{\epsilon}
+                R \in \epsilon_{\Delta}\descf\lambda \mathrel{.} \supset \mathrel{.} T \mid R \mid \breve{T}_{\epsilon}
                 = S \mid R \mid \breve{S}_{\epsilon} :
             </mrow>
             <mrow>
                 [{\ast}35{\cdot}71] &amp; \qquad \supset : (T \parallel \breve{T}_{\epsilon}) \upharpoonright
-                \epsilon_{\Delta}\descf\kappa = (S \parallel \breve{S}_{\epsilon}) \upharpoonright
-                \epsilon_{\Delta}\descf\kappa :. \supset \vdash \mathrel{.} \mathrm{Prop}
+                \epsilon_{\Delta}\descf\lambda = (S \parallel \breve{S}_{\epsilon}) \upharpoonright
+                \epsilon_{\Delta}\descf\lambda :. \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
         <!-- The last two lines print kappa ("R ∈ ε_Δ‘κ", "↾ ε_Δ‘κ") where the proposition and line (1) have lambda: kept as printed. -->
@@ -870,7 +870,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-114-corrected-3">The original prints the two arrows without a bar in the line that *114·56 is applied to, an apparent typo. Proposition *114·56, which is cited, has the barred arrow.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}114{\cdot}562{\cdot}52 \mathrel{.} \supset
@@ -881,8 +881,8 @@
                 \convdom\descf S = \lambda \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad \Pi\mathrm{Nc}\descf\epsilon \downarrow \pldescf\kappa =
-                \Pi\mathrm{Nc}\descf\epsilon \downarrow \pldescf\lambda \mathrel{.}
+                &amp; \qquad\qquad\qquad\qquad \Pi\mathrm{Nc}\descf\epsilon \bardownarrow \pldescf\kappa =
+                \Pi\mathrm{Nc}\descf\epsilon \bardownarrow \pldescf\lambda \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}114{\cdot}56] &amp; \qquad\qquad \supset \mathrel{.} \Pi\mathrm{Nc}\descf\kappa =
@@ -1342,7 +1342,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-114-corrected-4">The original prints the cross as a superscript in the last term, an apparent typo.</fn><fn xml:id="star-114-corrected-5">The original prints the cross as a superscript in the right side, an apparent typo. The end of the line has it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}72{\cdot}181{\cdot}13{\cdot}131 \mathrel{.} {\ast}80{\cdot}14 \mathrel{.}
@@ -1369,7 +1369,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}114{\cdot}601 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset :
-                \alpha \in \gamma \mathrel{.} \equiv \mathrel{.} S^{\times}\descf\alpha \in \mathrm{D}\descf S_{\times} \mathrel{.}
+                \alpha \in \gamma \mathrel{.} \equiv \mathrel{.} S_{\times}\descf\alpha \in \mathrm{D}\descf S_{\times} \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}83{\cdot}2] &amp; \qquad\qquad\qquad\qquad \equiv \mathrel{.} \mathrm{E} !\, P\descf S_{\times}\descf\alpha \tag{4}
@@ -1385,7 +1385,7 @@
             </mrow>
             <mrow>
                 [{\ast}52{\cdot}15] &amp; \qquad\qquad\qquad\qquad \supset \mathrel{.} \mathrm{E} !\,
-                \breve{\iota}\descf\convdom\descf P\descf S^{\times}\descf\alpha \tag{5}
+                \breve{\iota}\descf\convdom\descf P\descf S_{\times}\descf\alpha \tag{5}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} (5) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp}
@@ -1634,14 +1634,13 @@
     </p>
     <!-- page 129 (PDF 165) -->
     <!-- Original: *114·631 -->
-    <p>
+    <p><fn xml:id="star-114-corrected-6">The original prints <m>\epsilon_{\Delta}\descf\alpha \times \epsilon_{\Delta}\descf\alpha</m> in the right side, an apparent misprint. <m>\alpha</m> is only a variable of the left side.</fn>
         <md xml:id="star-114-631">
             {\ast}\mathbf{114{\cdot}631}.\quad \vdash \mathrel{.} \epsilon_{\Delta}\descf\hat{\mu}\,\{(\exists \alpha) \mathrel{.}
             \alpha \in \gamma \mathrel{.} \mu = \alpha \times \alpha\} \mathrel{\mathrm{sm}}
-            \epsilon_{\Delta}\descf\alpha \times \epsilon_{\Delta}\descf\alpha
+            \epsilon_{\Delta}\descf\gamma \times \epsilon_{\Delta}\descf\gamma
             \qquad \left[{\ast}114{\cdot}63 \frac{I}{S}\right]
         </md>
-        <!-- The right-hand side is printed "ε_Δ‘α × ε_Δ‘α" (alpha, not gamma): kept as printed. -->
     </p>
     <!-- Original: *114·632 -->
     <p>

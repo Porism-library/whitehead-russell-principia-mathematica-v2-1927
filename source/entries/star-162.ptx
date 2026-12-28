@@ -345,11 +345,10 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
-        <!-- The first step cites *160·1, as printed (checked at 600 dpi). -->
+        <em>Dem.</em><fn xml:id="star-162-corrected-1">The original prints *160·1 in the first reference, an apparent typo. Proposition *162·1 defines the sum.</fn>
         <md>
             <mrow>
-                &amp; \vdash \mathrel{.} {\ast}160{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) =
+                &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) =
                 \dot{s}\descf C\descf(Q \downarrow R) \mathbin{\dot{\cup}} F \rsemi (Q \downarrow R)
             </mrow>
             <mrow>
@@ -377,7 +376,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-162-corrected-2">The original prints *162·123 in the second reference, an apparent typo. There is no *162·123.</fn>
         <!-- The second step cites "*162·123", as printed; there is no *162·123 (probably *162·1·23 is meant). -->
         <md>
             <mrow>
@@ -386,7 +385,7 @@
                 C\descf\Sigma\descf R
             </mrow>
             <mrow>
-                [{\ast}162{\cdot}123] &amp; \qquad = \dot{s}\descf C\descf Q \mathbin{\dot{\cup}} F \rsemi Q \mathbin{\dot{\cup}}
+                [{\ast}162{\cdot}1{\cdot}23] &amp; \qquad = \dot{s}\descf C\descf Q \mathbin{\dot{\cup}} F \rsemi Q \mathbin{\dot{\cup}}
                 \dot{s}\descf C\descf R \mathbin{\dot{\cup}} F \rsemi R \mathbin{\dot{\cup}} (F\pldescf C\descf Q) \uparrow
                 (F\pldescf C\descf R)
             </mrow>
@@ -763,10 +762,10 @@
     </p>
     <!-- Original: *162·372 -->
     <!-- As printed: the parenthesis closes after ι‘P, not after β. -->
-    <p>
+    <p><fn xml:id="star-162-corrected-3">The original prints the bracket closed after <m>\iota\descf P</m> in the left side, an apparent misprint. Proposition *162·371 has it so.</fn>
         <md xml:id="star-162-372">
             {\ast}\mathbf{162{\cdot}372}.\quad \vdash : \exists !\, \beta \mathrel{.} \supset \mathrel{.}
-            \Sigma\descf(\iota\descf P) \uparrow \beta = P \relsum \dot{s}\descf\beta
+            \Sigma\descf(\iota\descf P \uparrow \beta) = P \relsum \dot{s}\descf\beta
         </md>
     </p>
     <!-- Original: *162·4 -->

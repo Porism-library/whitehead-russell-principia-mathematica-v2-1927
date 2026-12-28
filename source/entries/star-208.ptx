@@ -420,19 +420,18 @@
         <m>\mathrm{D}\descf S = \convdom\descf S = C\descf P</m>, so that <m>S \in P \mathrel{\overline{\mathrm{smor}}} P</m>. Hence we are led to <xref ref="star-208-3" text="custom"><m>{\ast}208{\cdot}3</m></xref>.
     </p>
     <!-- Original: *208·3 -->
-    <p>
+    <p><fn xml:id="star-208-corrected-1">The original prints no arrow over min in the first class, an apparent typo. What exists is a class, as with max.</fn><fn xml:id="star-208-corrected-2">The original prints no arrow over min in the first class, an apparent typo. What exists is a class, as with max.</fn>
         <md>
             <mrow xml:id="star-208-3">
                 &amp; {\ast}\mathbf{208{\cdot}3}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} P^2 \mathrel{\dot{\subset}} J \mathrel{.} S \in P \mathrel{\overline{\mathrm{smor}}} P \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad {\sim}\exists\,!\, \mathrm{min}_P\descf\hat{x}\,\{(S\descf x) \, Px\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} \mathrel{.}
+                &amp; \qquad\qquad {\sim}\exists\,!\, \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{(S\descf x) \, Px\} \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad {\sim}\exists\,!\, \mathrm{min}_P\descf\hat{x}\,\{xP \, (S\descf x)\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{xP \, (S\descf x)\}
+                &amp; \qquad\qquad {\sim}\exists\,!\, \overrightarrow{\mathrm{min}}_P\descf\hat{x}\,\{xP \, (S\descf x)\} \mathrel{.} {\sim}\exists\,!\, \overrightarrow{\mathrm{max}}_P\descf\hat{x}\,\{xP \, (S\descf x)\}
             </mrow>
         </md>
-        <!-- As printed: arrows over the two "max" only, none over the two "min" (600 dpi); in *208·32 all four have arrows. -->
     </p>
     <p>
         <em>Dem.</em>

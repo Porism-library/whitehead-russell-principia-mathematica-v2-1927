@@ -14,4 +14,23 @@ decisions:
     verdict: fixed
     cause: added
     note: "The page prints '*154·84' with no full stop; the supplied stop is removed and the comment now says it is kept as printed (as for *112·12)."
+  - pdf_page: 367
+    where: 'p. 331, the last term'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\Lambda \in \mathrm{NC}\,(C\descf P)\pldescf'
+    corrected: '\Lambda \in \mathrm{Nc}\,(C\descf P)\pldescf'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 368
+    where: 'p. 332, the end'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\descf\dot{s}\descf t^{11}\descf P)'
+    corrected: '\descf\dot{s}\descf t^{11}\descf P)\descf P'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real departure fixed: a full stop the page lacks after *154·84 was removed. The checks finding on \\sim was rejected because the page prints ~ε at *154·55, written the way the book's other entries write it."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

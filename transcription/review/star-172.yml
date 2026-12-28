@@ -7,4 +7,41 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the negation sign of Principia as a plain tilde (Λ ∼ ε C‘P in *172·181, Z ∼ ε C‘P in *172·32, ∼{M (Π‘P) N}, ∼(N ⊂̇ B)); it can be read no other way and \\sim is its only natural form. That conventions.md does not list it is not an error; maintainers may add a rule naming \\sim for ∼ if they wish."
+  - pdf_page: 460
+    where: 'p. 424, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Pi\descf(Z \pluslarr C\descf P) \mathrel{\mathrm{smor}}'
+    corrected: '\Pi\descf(Z \pluslarr P) \mathrel{\mathrm{smor}}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 460
+    where: 'p. 424, the last equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'M = S \mathbin{\dot{\cup}} T \mathrel{.} M'' = S'' \mathbin{\dot{\cup}} T'''
+    corrected: 'M = S \mathbin{\dot{\cup}} T \mathrel{.} N = S'' \mathbin{\dot{\cup}} T'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 461
+    where: 'p. 425, the last line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'M = S \mathbin{\dot{\cup}} T , M'' = S'''
+    corrected: 'M = S \mathbin{\dot{\cup}} T , N = S'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 464
+    where: 'p. 428, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R'' = T{;}S \mathrel{.} S'' \neq'
+    corrected: 'R'' = T{;}S'' \mathrel{.} S'' \neq'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer found nothing, and the one automatic check (the unlisted \\sim) is rejected: the scan shows the ordinary tilde negation sign, rightly transcribed as \\sim. The transcription is unchanged."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

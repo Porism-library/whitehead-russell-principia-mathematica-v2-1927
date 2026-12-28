@@ -1163,7 +1163,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-102-corrected-1">The original prints <m>\alpha</m> in the third step, an apparent misprint. Steps (1) and (2) have <m>\gamma</m>.</fn>
         <!-- As printed: "ι“α ∈ Nc{(t‘α)_α}‘γ" in the third line, where (1) and (2) speak of ι“γ (confirmed at 600 dpi). -->
         <!-- The point of "[*10·24]" is faint. -->
         <md>
@@ -1177,7 +1177,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} (2) \mathrel{.} {\ast}102{\cdot}46 \mathrel{.} \supset \vdash : \gamma \in t\descf\alpha \mathrel{.}
-                \supset \mathrel{.} \iota\pldescf\alpha \in \mathrm{Nc}\,\{(t\descf\alpha)_\alpha\}\descf\gamma \mathrel{.}
+                \supset \mathrel{.} \iota\pldescf\gamma \in \mathrm{Nc}\,\{(t\descf\alpha)_\alpha\}\descf\gamma \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}10{\cdot}24] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.}
@@ -1415,7 +1415,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-102-corrected-2">The original prints <m>\zeta</m> in the last condition, an apparent misprint. The line before has <m>\gamma</m>.</fn>
         <!-- A stray dot is printed beside "Dem."; not transcribed. -->
         <!-- As printed: "ζ ∈ t‘α" at the end of the [*73·37] line, where the line before has "γ ∈ t‘α" (confirmed at 600 dpi). -->
         <md>
@@ -1433,7 +1433,7 @@
             </mrow>
             <mrow>
                 [{\ast}73{\cdot}37] &amp; \qquad\qquad \supset \mathrel{.} (\exists \zeta) \mathrel{.} \zeta \mathrel{\mathrm{sm}} \eta \mathrel{.}
-                \zeta \in t\descf\xi \mathrel{.} \gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.} \zeta \in t\descf\alpha \mathrel{.}
+                \zeta \in t\descf\xi \mathrel{.} \gamma \mathrel{\mathrm{sm}} \zeta \mathrel{.} \gamma \in t\descf\alpha \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}37{\cdot}1] &amp; \qquad\qquad \supset \mathrel{.} \gamma \in \mathrm{sm}_\alpha\pldescf\mathrm{sm}_\xi\pldescf\mu \tag{1}

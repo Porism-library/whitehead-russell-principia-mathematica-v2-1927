@@ -212,11 +212,10 @@
             that the limit, or the limax, of the correlates is the correlate of the limit
             or limax, <em>i.e.</em>
         </p>
-        <p>
+        <p><fn xml:id="star-207-corrected-1">The original prints smor without a bar, an apparent typo. The proposition itself has it.</fn>
             <md>
-                {\ast}\mathbf{207{\cdot}6}.\quad \vdash : S \in P \mathrel{\mathrm{smor}} Q \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{lt}}_P\descf\alpha = S\pldescf\overrightarrow{\mathrm{lt}}_Q\descf\breve{S}\pldescf\alpha
+                {\ast}\mathbf{207{\cdot}6}.\quad \vdash : S \in P \mathrel{\overline{\mathrm{smor}}} Q \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{lt}}_P\descf\alpha = S\pldescf\overrightarrow{\mathrm{lt}}_Q\descf\breve{S}\pldescf\alpha
             </md>
-            <!-- As printed: no bar over "smor" here (checked at 600 dpi), though *207·64 below and -->
             <!-- the proposition itself (PDF 619) print the barred smor. -->
         </p>
         <p>
@@ -387,13 +386,13 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-207-corrected-2">The original prints the arrow over <m>P</m> pointing right in the last term, an apparent misprint. Step (1) has it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}200{\cdot}53 \mathrel{.} \supset \vdash : P^2 \mathrel{\dot{\subset}} J \mathrel{.} \supset \mathrel{.} P\pldescf\alpha \subset -p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \tag{1}
             </mrow>
             <mrow>
-                &amp; \vdash \mathrel{.} (1) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} x \in C\descf P \mathrel{.} \alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overrightarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.}
+                &amp; \vdash \mathrel{.} (1) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} x \in C\descf P \mathrel{.} \alpha \cap C\descf P \subset \overrightarrow{P}\descf x \mathrel{.} \overrightarrow{P}\descf x \subset -p\descf\overleftarrow{P}\pldescf(\alpha \cap C\descf P) \mathrel{.}
             </mrow>
             <mrow>
                 [{\ast}206{\cdot}134] &amp; \qquad\qquad\qquad \supset \mathrel{.} x \mathrel{\mathrm{seq}_P} \alpha \tag{2}
@@ -678,16 +677,15 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-207-corrected-3">The original prints no arrow over lt in the last line, an apparent typo. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}207{\cdot}16{\cdot}28 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{lt}}_P\descf\alpha = \overrightarrow{\mathrm{lt}}_P\descf\{(\alpha \cup P\pldescf\alpha) \cap C\descf P\}
             </mrow>
             <mrow>
-                [{\ast}201{\cdot}52] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \mathrm{lt}_P\descf P_{\ast}\pldescf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
+                [{\ast}201{\cdot}52] &amp; \qquad\qquad\qquad\qquad\qquad\qquad\qquad\quad = \overrightarrow{\mathrm{lt}}_P\descf P_{\ast}\pldescf\alpha : \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
-        <!-- As printed: no arrow over the lt of the last line (checked at 600 dpi). -->
         <!-- XREF: star-201, *201·52 -->
     </p>
     <!-- Original: *207·291 -->

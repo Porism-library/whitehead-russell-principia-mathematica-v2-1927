@@ -28,4 +28,41 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints a comma after *211·24 ('*211·24 , Transp'). It is now kept as printed, with a comment marking it as a misprint."
+  - pdf_page: 657
+    where: 'p. 621, the second condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{sect}\descf P - \mathrm{D}\descf P \mathrel{.} \supset \mathrel{.} \mathrm{E}\,!\, \mathrm{max}'
+    corrected: '\mathrm{sect}\descf P - \mathrm{D}\descf P_\epsilon \mathrel{.} \supset \mathrel{.} \mathrm{E}\,!\, \mathrm{max}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 659
+    where: 'p. 623, the last bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\convdom\descf\mathrm{prec}_P \cup \{\mathrm{sect}\descf P - \mathrm{D}\descf(\breve{P})_\epsilon\}'
+    corrected: '\convdom\descf\mathrm{prec}_P \cup \{\mathrm{sect}\descf \breve{P} - \mathrm{D}\descf(\breve{P})_\epsilon\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 659
+    where: 'p. 623, the last bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\cup \{\mathrm{sect}\descf P - \mathrm{D}\descf(\breve{P})_\epsilon\} :'
+    corrected: '\cup \{\mathrm{sect}\descf \breve{P} - \mathrm{D}\descf(\breve{P})_\epsilon\} :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 663
+    where: 'p. 627, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\iota\descf y \mathrel{\sim\in} \mathrm{sect}\descf P \tag{6}'
+    corrected: '\iota\descf y \mathrel{\sim\in} \mathrm{sect}\descf (x \downarrow y) \tag{6}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "All three reviewer findings were real and are fixed: a breve added in the summary display, an arrow added over seq in the proof of *211·22, and a printed comma mended to a dot in the proof of *211·713. The check's \\sim finding is rejected because \\sim is the book's negation sign."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

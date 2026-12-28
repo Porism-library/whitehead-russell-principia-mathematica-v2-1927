@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's tilde negation sign (∼∈, 'is not a member of'); \\sim inside \\mathrel{\\sim\\in} is the right rendering of that glyph, used the same way in the book's other entries. It is not a new sign and needs no change."
+  - pdf_page: 80
+    where: 'p. 44, the first line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\in \mathrm{N}_1\mathrm{c}\descf\alpha \mathrel{.}'
+    corrected: '\in \mathrm{N}^1\mathrm{c}\descf\alpha \mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer found no errors. The one automated check (an unnamed \\sim) is the book's ordinary negation sign ∼, correctly transcribed, so it is rejected and the entry is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

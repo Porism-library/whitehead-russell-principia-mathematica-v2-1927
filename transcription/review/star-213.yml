@@ -28,4 +28,50 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The last term is printed (P +→ α), clearly unlike the x earlier in the line. The transcription had silently corrected it to x. It is now kept as printed, with a misprint comment."
+  - pdf_page: 686
+    where: 'p. 650, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'C\descf P = \convdom\descf P_{\varsigma} \tag{1}'
+    corrected: 'C\descf P_{\varsigma} = \convdom\descf P_{\varsigma} \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 692
+    where: 'p. 656, the third alternative'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrel{.} \beta \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.}'
+    corrected: '\mathrel{.} \gamma \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 692
+    where: 'p. 656, the fourth alternative'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrel{.} \beta \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.} S = P'
+    corrected: '\mathrel{.} \gamma \in \mathrm{sect}\descf Q - \iota\descf\Lambda - \iota\descf\iota\descf B\descf Q \mathrel{.} S = P'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 692
+    where: 'p. 656, the first alternative'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R = P \fieldlim \alpha \mathrel{.} Q = P \fieldlim \beta \mathrel{.} \vee'
+    corrected: 'R = P \fieldlim \alpha \mathrel{.} S = P \fieldlim \beta \mathrel{.} \vee'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 692
+    where: 'p. 656, the last alternative but one'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R \, (P \relsum \rsemi Q) \, S'
+    corrected: 'R \, (P \relsum \rsemi Q_{\varsigma}) \, S'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error: a misprinted α in *213·51 (2) had been silently corrected to x. It is now restored as printed, with a comment. The two missing raised points (*40·69, *213·25) are already handled with comments, and \\sim is the page's negation sign."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

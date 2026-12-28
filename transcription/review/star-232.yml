@@ -15,4 +15,41 @@ decisions:
     cause: glyph
     glyphs: ["\\overleftarrow{Q_{\\ast}}", "\\overrightarrow{Q_{\\ast}}"]
     note: "The page clearly prints a right-pointing arrow over Q_* before ‘z, and the proof needs it: (2) covers u before z and (3) covers u from z on, so the two together cover all of Q→‘x. It is not a misprint, so it is set as printed with no comment."
+  - pdf_page: 745
+    where: 'p. 709'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'which, as we saw (<m>{\ast}233{\cdot}22</m>'
+    corrected: 'which, as we saw (<m>{\ast}232{\cdot}22</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 748
+    where: 'p. 712, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\breve{P}RQ)_{\mathrm{sc}}\descf\alpha = (\breve{P}RQ)_{\mathrm{sc}}\descf Q_{\ast}'
+    corrected: '(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf Q_{\ast}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 749
+    where: 'p. 713, the last equation of the line'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{max}_P\descf(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{prec}_P\descf(P\overline{R}Q)'
+    corrected: '\mathrm{max}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha = \mathrm{prec}_P\descf(\breve{P}\overline{R}Q)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 750
+    where: 'p. 714, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{seq}_P\descf(P\overline{R}Q)\descf\alpha \tag{2}'
+    corrected: '\mathrm{seq}_P\descf(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error, fixed: the arrow over Q_* in line (3) of the proof of *232·53 had been set pointing the wrong way. The checks finding about \\sim was rejected, since that is PM's ordinary negation sign, transcribed correctly."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

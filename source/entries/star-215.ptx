@@ -81,11 +81,9 @@
     <!-- A rule is printed here, between the summary and the propositions. -->
 
     <!-- Original: *215·01 -->
-    <p>
-        <!-- The page prints "α (α ⊂ ..." here with no circumflex over the first α (600 dpi), though the -->
-        <!-- summary's display of the same definition has α̂. Kept as printed. -->
+    <p><fn xml:id="star-215-corrected-1">The original prints the first <m>\alpha</m> without a circumflex in the right side, an apparent misprint. The summary has it.</fn>
         <md xml:id="star-215-01">
-            {\ast}\mathbf{215{\cdot}01}.\quad \mathrm{str}\descf P = \alpha\,(\alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \cap \breve{P}\pldescf\alpha \subset \alpha) \qquad \mathrm{Df}
+            {\ast}\mathbf{215{\cdot}01}.\quad \mathrm{str}\descf P = \hat{\alpha}\,(\alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \cap \breve{P}\pldescf\alpha \subset \alpha) \qquad \mathrm{Df}
         </md>
     </p>
     <!-- Original: *215·1 -->
@@ -396,11 +394,10 @@
     </p>
     <!-- page 668 (PDF 704) -->
     <!-- Original: *215·17 -->
-    <p>
+    <p><fn xml:id="star-215-corrected-2">The original prints the first <m>P</m> without a breve in the conclusion, an apparent misprint. Step (1) of the proof has it.</fn>
         <!-- The statement prints "P“α ∩ P“β" with no breve over either P (600 dpi), though step (1) of -->
-        <!-- the proof has P“β ∈ sect‘P . P̆“α ∈ sect‘P̆. Kept as printed. -->
         <md xml:id="star-215-17">
-            {\ast}\mathbf{215{\cdot}17}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} P\pldescf\alpha \cap P\pldescf\beta \in \mathrm{str}\descf P
+            {\ast}\mathbf{215{\cdot}17}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} \breve{P}\pldescf\alpha \cap P\pldescf\beta \in \mathrm{str}\descf P
         </md>
     </p>
     <p>
@@ -831,7 +828,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-215-corrected-3">The original prints <m>\mu</m> in the last formula, an apparent misprint.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}84{\cdot}12 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha, \beta \in \mu \mathrel{.} \alpha \neq \beta \mathrel{.} \supset \mathrel{.} \alpha \cap \beta = \Lambda : \tag{1}
@@ -843,10 +840,9 @@
                 [{\ast}215{\cdot}3 \mathrel{.} \mathrm{Transp}] &amp; \qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \exists !\, \beta - P\pldescf\alpha \mathrel{.}
             </mrow>
             <mrow>
-                [(1) \mathrel{.} {\ast}170{\cdot}102] &amp; \qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \alpha \, P_{\mathrm{lc}} \, \mu :. \supset \vdash \mathrel{.} \mathrm{Prop}
+                [(1) \mathrel{.} {\ast}170{\cdot}102] &amp; \qquad\qquad\qquad\qquad\qquad\quad \equiv \mathrel{.} \alpha, \beta \in \mu \mathrel{.} \alpha \, P_{\mathrm{lc}} \, \beta :. \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>
-        <!-- The last line prints "α P_lc μ" (600 dpi), where "α P_lc β" might be expected. Kept as printed. -->
         <!-- Specks on the H of the first "Hp", by the 1 of "[*170·1]", and on the 0 of "*170·102"; ignored. -->
         <!-- XREF: star-170, *170·1, *170·102 -->
         <!-- XREF: *84·12, Volume I, not in this book -->

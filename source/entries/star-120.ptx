@@ -1362,7 +1362,7 @@
         <!-- The page shows "*120 41", the point not visible; it is supplied. -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-120-corrected-1">The original prints <m>=</m> in the last formula, an apparent misprint.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}118{\cdot}25
@@ -1450,7 +1450,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}120{\cdot}15 \mathrel{.} \supset \vdash :: \nu \in \mathrm{N}_{\eta}\mathrm{C\ induct}
-                - \iota\descf\Lambda \mathrel{.} \supset :. \mathrm{sm}_{\xi}\pldescf\nu = \mathrm{N}_{\xi}\mathrm{C\ induct} :.
+                - \iota\descf\Lambda \mathrel{.} \supset :. \mathrm{sm}_{\xi}\pldescf\nu \in \mathrm{N}_{\xi}\mathrm{C\ induct} :.
             </mrow>
             <mrow>
                 [(8)] &amp; \supset :. (\alpha +_{\mathrm{c}} \mathrm{sm}_{\xi}\pldescf\nu)_{\xi} = \Lambda : \vee :
@@ -1666,10 +1666,10 @@
         <!-- XREF: star-119, *119·34 -->
     </p>
     <!-- Original: *120·417 -->
-    <p>
+    <p><fn xml:id="star-120-corrected-2">The original prints <m>\mu</m> in the hypothesis, an apparent misprint. The rest of the proposition is about <m>\gamma</m>.</fn>
         <md>
             <mrow xml:id="star-120-417">
-                &amp; {\ast}\mathbf{120{\cdot}417}.\quad \vdash : \mu \in \mathrm{N}_0\mathrm{C} - \iota\descf 0
+                &amp; {\ast}\mathbf{120{\cdot}417}.\quad \vdash : \gamma \in \mathrm{N}_0\mathrm{C} - \iota\descf 0
                 \mathrel{.} \exists !\, \mathrm{sm}_{\xi}\pldescf\gamma \mathrel{.} \supset \mathrel{.} \alpha
                 +_{\mathrm{c}} \gamma = (\alpha +_{\mathrm{c}} 1) +_{\mathrm{c}} (\gamma -_{\mathrm{c}} 1)_{\xi}
             </mrow>
@@ -2410,7 +2410,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-120-corrected-3">The original prints <m>\alpha' + \beta'</m> three times in the line after (1), an apparent misprint. These are cardinals, and the rest of the proof has the sum of cardinals.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}120{\cdot}414{\cdot}124 \mathrel{.} {\ast}110{\cdot}42 \mathrel{.}
@@ -2423,8 +2423,8 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}120{\cdot}124 \mathrel{.} \supset \vdash :.
-                \mathrm{Hp} \mathrel{.} \supset : \gamma = \{(\alpha' + \beta')_{\xi} -_{\mathrm{c}} 1\}_{\xi}
-                \mathrel{.} (\alpha' + \beta')_{\xi} \neq 0 \mathrel{.} \exists !\, (\alpha' + \beta')_{\xi} :
+                \mathrm{Hp} \mathrel{.} \supset : \gamma = \{(\alpha' +_{\mathrm{c}} \beta')_{\xi} -_{\mathrm{c}} 1\}_{\xi}
+                \mathrel{.} (\alpha' +_{\mathrm{c}} \beta')_{\xi} \neq 0 \mathrel{.} \exists !\, (\alpha' +_{\mathrm{c}} \beta')_{\xi} :
             </mrow>
             <mrow>
                 [{\ast}120{\cdot}425] &amp; \supset : \gamma = \{\alpha' +_{\mathrm{c}} (\beta' -_{\mathrm{c}}

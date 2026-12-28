@@ -643,7 +643,7 @@
         <!-- A speck below the first 1 of "1 → 1"; not a sign. -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-182-corrected-1">The original prints <m>\breve{T}</m>, an apparent misprint. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}74{\cdot}775 \frac{T, T{\dagger}, C\descf\Sigma\descf\hrdown\rsemi Q}{Q, R, \lambda} \mathrel{.} \supset
@@ -657,7 +657,7 @@
                 s\descf\convdom\pldescf C\descf\Sigma\descf\hrdown\rsemi Q \subset \convdom\descf T{\dagger} \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad (T \mathbin{\|} \mathrm{Cnv}\descf\breve{T}) \upharpoonright C\descf\Sigma\descf\hrdown\rsemi Q \in 1 \to 1 \tag{1}
+                &amp; \qquad\qquad\qquad\qquad (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}) \upharpoonright C\descf\Sigma\descf\hrdown\rsemi Q \in 1 \to 1 \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}182{\cdot}19 \mathrel{.} {\ast}164{\cdot}18 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
@@ -725,7 +725,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-182-corrected-2">The original prints <m>S</m> in the last line, an apparent misprint. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : S \in C\descf Q \mathrel{.}
@@ -736,7 +736,7 @@
                 \hrdown\descf T\rsemi S = (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger})\rsemi\hrdown\descf S :
             </mrow>
             <mrow>
-                [{\ast}150{\cdot}35{\cdot}1] &amp; \qquad\qquad\qquad \supset : \hrdown\rsemi T{\dagger}\rsemi S =
+                [{\ast}150{\cdot}35{\cdot}1] &amp; \qquad\qquad\qquad \supset : \hrdown\rsemi T{\dagger}\rsemi Q =
                 (T \mathbin{\|} \mathrm{Cnv}\descf T{\dagger}){\dagger}\rsemi\hrdown\rsemi Q :. \supset \vdash \mathrel{.} \mathrm{Prop}
             </mrow>
         </md>

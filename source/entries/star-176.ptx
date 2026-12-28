@@ -538,7 +538,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-176-corrected-1">The original prints <m>\Lambda</m> without a dot in the hypothesis, an apparent misprint. <m>Q</m> is a relation.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}116{\cdot}131 \mathrel{.} {\ast}176{\cdot}14 \mathrel{.} \supset
@@ -556,7 +556,7 @@
                 &amp; \vdash \mathrel{.} {\ast}176{\cdot}151 \mathrel{.} {\ast}150{\cdot}42 \mathrel{.} {\ast}72{\cdot}1 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash : Q = \Lambda \mathrel{.} \supset \mathrel{.} \dot{s} \upharpoonright C\descf(P \exp Q) \in (P^Q) \mathrel{\overline{\mathrm{smor}}} (P \exp Q) \tag{3}
+                &amp; \vdash : Q = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \dot{s} \upharpoonright C\descf(P \exp Q) \in (P^Q) \mathrel{\overline{\mathrm{smor}}} (P \exp Q) \tag{3}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} (3) \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -667,14 +667,14 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-176-corrected-2">The original prints <m>\breve{U} \parallel W</m> in the last line of step (1), an apparent misprint. The line before has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}176{\cdot}2{\cdot}18 \mathrel{.} {\ast}151{\cdot}401 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
                 \dot{s} \rsemi (U \parallel \breve{W})_{\epsilon} \upharpoonright C\descf(R \exp S) \in (P^Q) \mathrel{\overline{\mathrm{smor}}} (R^S)
             </mrow>
             <mrow>
-                [{\ast}150{\cdot}961] &amp; \qquad\qquad \supset \mathrel{.} (\breve{U} \parallel W) \upharpoonright \dot{s}\pldescf C\descf(R \exp S) \in (P^Q) \mathrel{\overline{\mathrm{smor}}} (R^S) \tag{1}
+                [{\ast}150{\cdot}961] &amp; \qquad\qquad \supset \mathrel{.} (U \parallel \breve{W}) \upharpoonright \dot{s}\pldescf C\descf(R \exp S) \in (P^Q) \mathrel{\overline{\mathrm{smor}}} (R^S) \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} {\ast}176{\cdot}11 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -984,11 +984,11 @@
         </md>
     </p>
     <!-- Original: *176·42 -->
-    <p>
+    <p><fn xml:id="star-176-corrected-3">The original prints an empty space before <m>\relsum R</m> in the exponent, an apparent misprint.</fn>
         <md>
             <mrow xml:id="star-176-42">
                 &amp; {\ast}\mathbf{176{\cdot}42}.\quad \vdash : \dot{\exists}!\, Q \mathrel{.} \dot{\exists}!\, R \mathrel{.} C\descf Q \cap C\descf R = \Lambda \mathrel{.} \supset \mathrel{.}
-                P^Q \times P^R \mathrel{\mathrm{smor}} P^{\relsum R} \mathrel{.}
+                P^Q \times P^R \mathrel{\mathrm{smor}} P^{Q \relsum R} \mathrel{.}
             </mrow>
             <mrow>
                 &amp; \qquad\qquad (P \exp Q) \times (P \exp R) \mathrel{\mathrm{smor}} P \exp (Q \relsum R)
@@ -1049,7 +1049,7 @@
         <!-- PDF 488: the s of *176·43 and of its proof is printed without a dot (600 dpi), unlike the ṡ of *176·18; kept as printed. -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-176-corrected-4">The original prints <m>C\descf(P \exp)</m> in the last line, an apparent misprint. The two lines before have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}165{\cdot}22 \mathrel{.} {\ast}163{\cdot}3 \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \dot{\exists}!\, P \mathrel{.} \supset \mathrel{.}
@@ -1092,7 +1092,7 @@
                 \mathrel{\overline{\mathrm{smor}}} \{\mathrm{Prod}\descf(P \exp) \rsemi S\} \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}176{\cdot}1] &amp; \supset \mathrel{.} s \upharpoonright C\descf(P \exp) \rsemi S \in \{P \exp (\Sigma\descf S)\}
+                [{\ast}176{\cdot}1] &amp; \supset \mathrel{.} s \upharpoonright C\descf\mathrm{Prod}\descf(P \exp) \rsemi S \in \{P \exp (\Sigma\descf S)\}
                 \mathrel{\overline{\mathrm{smor}}} \{\mathrm{Prod}\descf(P \exp) \rsemi S\} \tag{7}
             </mrow>
             <mrow>

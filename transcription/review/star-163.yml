@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the tilde-shaped negation sign of Principia (∼, here in ∼ε, 'is not a member of'); \\sim is its only reading and is what the file has. conventions.md does not list it, but the glyph is unambiguous, so no new rule is needed to settle this entry."
+  - pdf_page: 394
+    where: 'p. 358'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrel{.} Q \neq P \mathrel{.} \supset_{Q, R}'
+    corrected: '\mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing; the one worker check (\\sim not named in the conventions) was checked on PDF 397, where the printed sign is the negation tilde, so the transcription stands unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -8,4 +8,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the ordinary negation tilde of Principia (clear in *184·111 on PDF 522: '⊢ : ~(μ, ν ε N₀R)'), and also in the compound ~ε 'is not a member of'. \\sim is the standard transcription of that sign, and \\sim\\in is how the earlier entries write ~ε (see the header comment). Neither is a misread glyph. conventions.md does not list the sign, but since the reading is not in doubt, no new rule is needed for this entry."
+  - pdf_page: 524
+    where: 'p. 488, the first bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= (\mathrm{Nr}\descf P \mathbin{\dot{\times}} \mathrm{Nr}\descf Q) \mathbin{\dot{+}} (\mathrm{Nr}\descf Q \mathbin{\dot{\times}} \mathrm{Nr}\descf R) \mathrel{.} \supset'
+    corrected: '= (\mathrm{Nr}\descf P \mathbin{\dot{\times}} \mathrm{Nr}\descf R) \mathbin{\dot{+}} (\mathrm{Nr}\descf Q \mathbin{\dot{\times}} \mathrm{Nr}\descf R) \mathrel{.} \supset'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 525
+    where: 'p. 489, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\nu \mathbin{\dot{+}} 1) \mathbin{\dot{\times}} \mu = \Lambda'
+    corrected: '(\nu \mathbin{\dot{+}} \dot{1}) \mathbin{\dot{\times}} \mu = \Lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported nothing. The one automatic check, about \\sim not being named in the conventions, is rejected: the page prints the ordinary negation tilde, which \\sim transcribes. The file is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

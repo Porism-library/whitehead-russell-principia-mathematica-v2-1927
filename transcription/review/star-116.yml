@@ -31,4 +31,41 @@ decisions:
     verdict: fixed
     cause: convention
     note: "The page prints '*55 202' with no point. The point was supplied without the usual comment, so the comment is now added."
+  - pdf_page: 184
+    where: 'p. 148, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'P = R \downarrow z = Q \downarrow w'
+    corrected: 'P = R \downarrow z = S \downarrow w'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 183
+    where: 'p. 147'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'gamma</m>, the class of rows, has double'
+    corrected: 'gamma</m>, the class of columns, has double'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 195
+    where: 'p. 159, the beginning'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathbf{116{\cdot}659}.\quad T = \hat'
+    corrected: '\mathbf{116{\cdot}659}.\quad \vdash : T = \hat'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 195
+    where: 'p. 159, the exponent'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '^{\Sigma\mathrm{N}}'
+    corrected: '^{\Sigma\mathrm{Nc}\descf\kappa}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Three of the four findings were real and are fixed: the *85 barred arrow (bar on top, now \\bardownarrow on PDF 177 and 195), a paragraph wrongly split at the top of p. 140, and a missing 'printed without a visible point' comment. The \\sim check was rejected because the sign is the ordinary negation tilde."
+corrections: "2026-12-28: 4 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1124,7 +1124,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-170-corrected-1">The original prints <m>\iota\descf\Lambda</m> in the second term, an apparent misprint. Proposition *170·51 has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}55{\cdot}15 \mathrel{.} \supset \vdash \mathrel{.}
@@ -1136,7 +1136,7 @@
             </mrow>
             <mrow>
                 [{\ast}55{\cdot}52] &amp; \qquad = (\iota\descf x \cup \iota\descf y) \downarrow \iota\descf y
-                \mathbin{\dot{\cup}} (\iota\descf x \cup \iota\descf y) \downarrow \iota\descf\Lambda
+                \mathbin{\dot{\cup}} (\iota\descf x \cup \iota\descf y) \downarrow \Lambda
                 \mathbin{\dot{\cup}} \iota\descf x \downarrow \iota\descf y \mathbin{\dot{\cup}} \iota\descf x \downarrow \Lambda \tag{1}
             </mrow>
             <mrow>
@@ -1188,7 +1188,7 @@
         <!-- mathematics, where it cannot be a link: it is *170·64 of this entry, star-170-64. -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-170-corrected-2">The original prints the subscript <m>z</m> in the subscript of the implication, an apparent misprint. The other lines have <m>y</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}161{\cdot}111 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
@@ -1227,7 +1227,7 @@
             </mrow>
             <mrow>
                 &amp; \qquad \alpha, \beta \in \mathrm{Cl}\descf(C\descf P \cup \iota\descf x) : (\exists z) : z \in \alpha - \beta :
-                y \in \beta \mathrel{.} y (x \pluslarr P) z \mathrel{.} \supset_z \mathrel{.} y \in \alpha :
+                y \in \beta \mathrel{.} y (x \pluslarr P) z \mathrel{.} \supset_y \mathrel{.} y \in \alpha :
             </mrow>
             <mrow>
                 [(1) \mathrel{.} (2)] &amp; \equiv : \alpha, \beta \in \mathrm{Cl}\descf(C\descf P \cup \iota\descf x) : (\exists z) :
@@ -1321,7 +1321,7 @@
         <!-- The point of the number is faint in print ("170 63"); read as 170·63. -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-170-corrected-3">The original prints nothing between <m>\mathrm{Cl}\descf</m> and the bracket in the first condition, an apparent misprint. Line (1) has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}24{\cdot}49 \mathrel{.} {\ast}161{\cdot}14 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset :
@@ -1341,7 +1341,7 @@
                 \alpha (x \pluslarr P)_{\mathrm{cl}} \beta \mathrel{.} \equiv :
             </mrow>
             <mrow>
-                &amp; \qquad\qquad \alpha, \beta \in \mathrm{Cl}\descf(x \pluslarr P) : (\exists z) : z \in \alpha - \beta :
+                &amp; \qquad\qquad \alpha, \beta \in \mathrm{Cl}\descf C\descf(x \pluslarr P) : (\exists z) : z \in \alpha - \beta :
                 y \in \beta \mathrel{.} y (x \pluslarr P) z \mathrel{.} \supset_y \mathrel{.} y \in \alpha :
             </mrow>
             <mrow>
@@ -1363,7 +1363,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-170-corrected-4">The original prints <m>\Lambda</m> without a dot in the last term, an apparent misprint. It is a relation, as in (7).</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}170{\cdot}61{\cdot}62{\cdot}63{\cdot}37 \mathrel{.} \supset
@@ -1412,7 +1412,7 @@
                 x \pluslarr P = \dot{\Lambda} \mathrel{.}
             </mrow>
             <mrow>
-                [{\ast}170{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (x \pluslarr P)_{\mathrm{cl}} = \Lambda \tag{6}
+                [{\ast}170{\cdot}35] &amp; \qquad\qquad\qquad\qquad\qquad\qquad \supset \mathrel{.} (x \pluslarr P)_{\mathrm{cl}} = \dot{\Lambda} \tag{6}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}150{\cdot}42 \mathrel{.} {\ast}160{\cdot}22 \mathrel{.} {\ast}170{\cdot}35 \mathrel{.} \supset \vdash :
@@ -1638,7 +1638,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-170-corrected-5">The original prints <m>\beta</m> in the last term, an apparent misprint. Proposition *170·652, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}170{\cdot}11 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
@@ -1654,7 +1654,7 @@
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad\qquad\qquad\qquad \beta \subset \alpha : (\exists y) \mathrel{.} y \in \gamma - \delta \mathrel{.}
-                \overrightarrow{Q}\descf y \cap \delta \subset \beta :
+                \overrightarrow{Q}\descf y \cap \delta \subset \gamma :
             </mrow>
             <mrow>
                 [{\ast}170{\cdot}11] &amp; \equiv : \alpha P_{\mathrm{cl}} \beta \mathrel{.} \vee \mathrel{.} \beta \subset \alpha \mathrel{.}
@@ -1673,14 +1673,14 @@
         <!-- XREF: *4·44 (Volume I, not in this book) -->
     </p>
     <!-- Original: *170·66 -->
-    <p>
+    <p><fn xml:id="star-170-corrected-6">The original prints no subscript after the bracket in the left side, an apparent typo. The proof has it.</fn>
         <md>
             <mrow xml:id="star-170-66">
                 &amp; {\ast}\mathbf{170{\cdot}66}.\quad \vdash :\mathrel{.} \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.}
                 C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset :
             </mrow>
             <mrow>
-                &amp; \rho (P \relsum Q) \sigma \mathrel{.} \equiv \mathrel{.} (\exists \alpha, \beta, \gamma, \delta) \mathrel{.}
+                &amp; \rho (P \relsum Q)_{\mathrm{cl}} \sigma \mathrel{.} \equiv \mathrel{.} (\exists \alpha, \beta, \gamma, \delta) \mathrel{.}
                 (\gamma \downarrow \alpha) (P_{\mathrm{cl}} \times Q_{\mathrm{cl}}) (\delta \downarrow \beta) \mathrel{.}
                 \rho = \alpha \cup \gamma \mathrel{.} \sigma = \beta \cup \delta
             </mrow>
@@ -1743,11 +1743,11 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-170-corrected-7">The original prints no subscript after the bracket in the left side, an apparent typo. The proposition is about it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}170{\cdot}66 \mathrel{.} {\ast}13{\cdot}22 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.}
-                \rho (P \relsum Q) \sigma \mathrel{.} \equiv :
+                \rho (P \relsum Q)_{\mathrm{cl}} \sigma \mathrel{.} \equiv :
             </mrow>
             <mrow>
                 &amp; \qquad\qquad (\exists \alpha, \beta, \gamma, \delta, R, S) \mathrel{.} R = \gamma \downarrow \alpha \mathrel{.}

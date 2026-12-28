@@ -1092,10 +1092,10 @@
         <!-- XREF: *161·2 (star-161, *161·2); *166·13 (star-166, *166·13); *153·101 (star-153, *153·101) -->
     </p>
     <!-- Original: *172·321 -->
-    <p>
+    <p><fn xml:id="star-172-corrected-1">The original prints <m>C\descf P</m> in the left side, an apparent misprint. The summary of this number has it.</fn>
         <md>
             <mrow xml:id="star-172-321">
-                &amp; {\ast}\mathbf{172{\cdot}321}.\quad \vdash : Z \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.} \Pi\descf(Z \pluslarr C\descf P) \mathrel{\mathrm{smor}} Z \times \Pi\descf P
+                &amp; {\ast}\mathbf{172{\cdot}321}.\quad \vdash : Z \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.} \Pi\descf(Z \pluslarr P) \mathrel{\mathrm{smor}} Z \times \Pi\descf P
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad\qquad [\text{Proof by similar stages to those in proof of } {\ast}172{\cdot}32]
@@ -1108,7 +1108,7 @@
         proving <xref ref="star-172-35" text="custom"><m>{\ast}172{\cdot}35</m></xref> (as well as <m>{\ast}176{\cdot}4</m><!-- XREF: star-176, *176·4 -->).
     </p>
     <!-- Original: *172·33 -->
-    <p>
+    <p><fn xml:id="star-172-corrected-2">The original prints <m>M'</m> in the last equation, an apparent misprint. The left side has <m>N</m>.</fn>
         <md>
             <mrow xml:id="star-172-33">
                 &amp; {\ast}\mathbf{172{\cdot}33}.\quad \vdash :: \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset :.
@@ -1117,13 +1117,12 @@
                 &amp; M \, \{\Pi\descf(P \relsum Q)\} \, N \mathrel{.} \equiv : (\exists S, T, S', T') : S, S' \in F_{\Delta}\descf C\descf P \mathrel{.} T, T' \in F_{\Delta}\descf C\descf Q :
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad S \, (\Pi\descf P) \, S' \mathrel{.} \vee \mathrel{.} S = S' \mathrel{.} T \, (\Pi\descf Q) \, T' : M = S \mathbin{\dot{\cup}} T \mathrel{.} M' = S' \mathbin{\dot{\cup}} T'
+                &amp; \qquad\qquad\qquad\qquad S \, (\Pi\descf P) \, S' \mathrel{.} \vee \mathrel{.} S = S' \mathrel{.} T \, (\Pi\descf Q) \, T' : M = S \mathbin{\dot{\cup}} T \mathrel{.} N = S' \mathbin{\dot{\cup}} T'
             </mrow>
         </md>
-        <!-- The last clause is printed "M' = S' ∪̇ T'" (M', where the left side has N); as printed. -->
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-172-corrected-3">The original prints <m>M'</m> in the last line, an apparent misprint. The line before has it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}80{\cdot}66 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : M \in F_{\Delta}\descf(C\descf P \cup C\descf Q) \mathrel{.} \equiv \mathrel{.}
@@ -1178,7 +1177,7 @@
                 &amp; [{\ast}172{\cdot}11 \mathrel{.} {\ast}71{\cdot}35 \mathrel{.} {\ast}80{\cdot}14]
             </mrow>
             <mrow>
-                &amp; \equiv :. (\exists S, T, S', T') :. S, S' \in F_{\Delta}\descf C\descf P \mathrel{.} T, T' \in F_{\Delta}\descf C\descf Q \mathrel{.} M = S \mathbin{\dot{\cup}} T , M' = S' \mathbin{\dot{\cup}} T' :.
+                &amp; \equiv :. (\exists S, T, S', T') :. S, S' \in F_{\Delta}\descf C\descf P \mathrel{.} T, T' \in F_{\Delta}\descf C\descf Q \mathrel{.} M = S \mathbin{\dot{\cup}} T , N = S' \mathbin{\dot{\cup}} T' :.
             </mrow>
             <mrow>
                 &amp; \qquad\qquad\qquad\qquad S \, (\Pi\descf P) \, S' \mathrel{.} \vee \mathrel{.} S = S' \mathrel{.} T \, (\Pi\descf Q) \, T' ::. \supset \vdash \mathrel{.} \mathrm{Prop}
@@ -1611,7 +1610,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-172-corrected-4">The original prints <m>S</m> in the second equation, an apparent misprint.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : C\descf P = T{\dagger}\pldescf C\descf Q :
@@ -1650,7 +1649,7 @@
                 [{\ast}172{\cdot}41{\cdot}402] &amp; \equiv :. M, M' \in F_{\Delta}\descf C\descf P :. (\exists S, R) : S \in C\descf Q \mathrel{.} R = T{;}S \mathrel{.} (M\descf R) \, R \, (M'\descf R) :
             </mrow>
             <mrow>
-                &amp; \qquad\qquad\qquad\qquad\qquad\qquad S'QS \mathrel{.} R' = T{;}S \mathrel{.} S' \neq S \mathrel{.} \supset_{S', R'} \mathrel{.} M\descf R' = M'\descf R' :.
+                &amp; \qquad\qquad\qquad\qquad\qquad\qquad S'QS \mathrel{.} R' = T{;}S' \mathrel{.} S' \neq S \mathrel{.} \supset_{S', R'} \mathrel{.} M\descf R' = M'\descf R' :.
             </mrow>
             <mrow>
                 [{\ast}10{\cdot}23 \mathrel{.} (3) \mathrel{.} (5)] &amp; \equiv :. M, M' \in F_{\Delta}\descf C\descf P :. (\exists S, R) : S \in C\descf Q \mathrel{.} R = T{;}S \mathrel{.} (M\descf R) \, R \, (M'\descf R) :

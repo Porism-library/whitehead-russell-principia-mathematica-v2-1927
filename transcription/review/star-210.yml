@@ -15,4 +15,77 @@ decisions:
     verdict: fixed
     cause: convention
     note: "conventions.md (References) says a reference outside this volume always keeps the printed words with an XREF comment. Added '<!-- XREF: *N (Volume I, not in this book) -->' after each display that cites Volume I propositions, in the form star-205 uses. The header comment on PDF 630 now says that Volume I citations get comments too. The mathematics is unchanged."
+  - pdf_page: 633
+    where: 'p. 597, the last clause'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrel{.} \beta \in \kappa \mathrel{.} \alpha \subset \beta :\mathrel{.}'
+    corrected: '\mathrel{.} \beta \in \lambda \mathrel{.} \alpha \subset \beta :\mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 631
+    where: 'p. 595, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrel{.} p\descf\lambda = \mathrm{limin}_P\descf\lambda'
+    corrected: '\mathrel{.} p\descf\lambda = \mathrm{limin}_Q\descf\lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 635
+    where: 'p. 599, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrel{.} p\descf\lambda = \mathrm{limin}_{P}\descf\lambda'
+    corrected: '\mathrel{.} p\descf\lambda = \mathrm{limin}_{Q}\descf\lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 635
+    where: 'p. 599, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 's\descf\lambda = \mathrm{limax}_P\descf\lambda'
+    corrected: 's\descf\lambda = \mathrm{limax}_Q\descf\lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 638
+    where: 'p. 602, the two limits'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Hp}\,{\ast}210{\cdot}251 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_P \cap \convdom\descf\mathrm{limin}_P'
+    corrected: '\mathrm{Hp}\,{\ast}210{\cdot}251 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_Q \cap \convdom\descf\mathrm{limin}_Q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 638
+    where: 'p. 602, the two limits'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Hp}\,{\ast}210{\cdot}252 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_P \cap \convdom\descf\mathrm{limin}_P'
+    corrected: '\mathrm{Hp}\,{\ast}210{\cdot}252 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_Q \cap \convdom\descf\mathrm{limin}_Q'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 637
+    where: 'p. 601, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{\mathrm{prec}}_P\descf\lambda \tag{3}'
+    corrected: '\overrightarrow{\mathrm{prec}}_Q\descf\lambda \tag{3}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 638
+    where: 'p. 602, the second term'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: '\overrightarrow{\mathrm{seq}}_Q\descf\lambda \cap \kappa)\}'
+    corrected: '\overrightarrow{\mathrm{seq}}_Q\descf(\lambda \cap \kappa)\}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The negation tilde \\sim is right as transcribed. The one real finding was the missing XREF comments for Volume I citations in the proofs, which are now added on PDF 632-638; the header comment on PDF 630 is updated to match."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

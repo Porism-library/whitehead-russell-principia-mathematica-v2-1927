@@ -7,4 +7,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's negation sign, a swung dash (~), as in '⊢ :. ξ ~ε Cls induct' (*120·491) and '~ ∃ !' later; it is no other glyph, and \\sim is its standard transcription. conventions.md simply does not list it; a maintainer may add a line naming ~ (negation) as \\sim, but no change to the entry is needed."
+  - pdf_page: 245
+    where: 'p. 209, the last formula'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{sm}_{\xi}\pldescf\nu = \mathrm{N}_{\xi}\mathrm{C\ induct} :.'
+    corrected: '\mathrm{sm}_{\xi}\pldescf\nu \in \mathrm{N}_{\xi}\mathrm{C\ induct} :.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 246
+    where: 'p. 210, the hypothesis'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathbf{120{\cdot}417}.\quad \vdash : \mu \in \mathrm{N}_0\mathrm{C} - \iota\descf 0'
+    corrected: '\mathbf{120{\cdot}417}.\quad \vdash : \gamma \in \mathrm{N}_0\mathrm{C} - \iota\descf 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 250
+    where: 'p. 214, the line after (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\{(\alpha'' + \beta'')_{\xi} -_{\mathrm{c}} 1\}_{\xi} \mathrel{.} (\alpha'' + \beta'')_{\xi} \neq 0 \mathrel{.} \exists !\, (\alpha'' + \beta'')_{\xi} :'
+    corrected: '\{(\alpha'' +_{\mathrm{c}} \beta'')_{\xi} -_{\mathrm{c}} 1\}_{\xi} \mathrel{.} (\alpha'' +_{\mathrm{c}} \beta'')_{\xi} \neq 0 \mathrel{.} \exists !\, (\alpha'' +_{\mathrm{c}} \beta'')_{\xi} :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing; the one worker check (\\sim not named in the conventions) was checked on PDF 238 and rejected: the printed sign is the negation tilde, correctly written \\sim. The transcription is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

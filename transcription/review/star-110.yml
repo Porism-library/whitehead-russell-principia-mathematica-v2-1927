@@ -36,4 +36,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "The page prints '110·42.' with no asterisk. The asterisk had been added. The number is now kept as printed, with a comment marking the misprint (conventions: printed numbers kept as printed)."
+  - pdf_page: 111
+    where: 'p. 75, the second condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\nu = \mathrm{N}_0\mathrm{c}\descf\alpha \mathrel{.} \xi \mathrel{\mathrm{sm}} (\alpha + \beta)'
+    corrected: '\nu = \mathrm{N}_0\mathrm{c}\descf\beta \mathrel{.} \xi \mathrel{\mathrm{sm}} (\alpha + \beta)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Four of the five findings were fixed, all minor: three cross-entry prose references became xrefs (and one stale XREF comment was updated), the asterisk added to '110·42' was removed so the misprint stays as printed, and the point supplied in '·57' now has a comment. The worker check's \\sim finding was rejected: the sign is the negation tilde."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

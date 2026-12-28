@@ -23,4 +23,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Zoomed, the page clearly shows a semicolon after ≡, not a faint mark. The transcription had silently changed it to a colon. It is now kept as printed (≡ ;), with a comment calling it a misprint."
+  - pdf_page: 96
+    where: 'p. 60, the last clause'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\downarrow y\pldescf\beta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.} \downarrow x\pldescf\alpha \cap \downarrow x\pldescf\beta'
+    corrected: '\downarrow y\pldescf\beta \in \mathrm{N}_{00}\mathrm{c}\descf\beta \mathrel{.} \downarrow x\pldescf\alpha \cap \downarrow y\pldescf\beta'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single real finding was a printed semicolon in *106·22 Dem. that had been mended into a colon; it is now kept as printed, with a misprint comment. The \\sim check and the supplied points in star numbers were rejected: the first is already right, and the conventions settle the second."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

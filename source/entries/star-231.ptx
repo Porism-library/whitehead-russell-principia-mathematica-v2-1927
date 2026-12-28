@@ -324,11 +324,10 @@
     </p>
     <!-- page 702 (PDF 738) -->
     <!-- Original: *231·133 -->
-    <p>
+    <p><fn xml:id="star-231-corrected-1">The original prints <m>P</m> in the hypothesis, an apparent misprint.</fn>
         <md xml:id="star-231-133">
-            {\ast}\mathbf{231{\cdot}133}.\quad \vdash : C\descf P \cap \convdom\descf R = \Lambda \mathrel{.} \supset \mathrel{.} P\overline{R}_{\mathrm{sc}}Q = C\descf P \quad [{\ast}231{\cdot}12 \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} {\ast}40{\cdot}2]
+            {\ast}\mathbf{231{\cdot}133}.\quad \vdash : C\descf Q \cap \convdom\descf R = \Lambda \mathrel{.} \supset \mathrel{.} P\overline{R}_{\mathrm{sc}}Q = C\descf P \quad [{\ast}231{\cdot}12 \mathrel{.} {\ast}37{\cdot}29 \mathrel{.} {\ast}40{\cdot}2]
         </md>
-        <!-- As printed: "C‘P ∩ Ɑ‘R = Λ" (C‘P, not C‘Q), read at 600 dpi. -->
         <!-- XREF: *37·29, *40·2 (Volume I, not in this book) -->
     </p>
     <!-- Original: *231·134 -->
@@ -655,13 +654,13 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-231-corrected-2">The original prints <m>\beta Q_{\mathrm{cn}}R</m>, an apparent misprint. Line (2) has it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}231{\cdot}11 \mathrel{.} {\ast}211{\cdot}13 \mathrel{.} \supset
             </mrow>
             <mrow>
-                &amp; \vdash :. x \in P\overline{R}_{\mathrm{sc}}Q \mathrel{.} \supset : \beta Q_{\mathrm{cn}}R \mathrel{.} \beta \in \mathrm{sect}\descf P \mathrel{.} \supset_{\beta} \mathrel{.} x \in \beta : x \in C\descf P \tag{1}
+                &amp; \vdash :. x \in P\overline{R}_{\mathrm{sc}}Q \mathrel{.} \supset : RQ_{\mathrm{cn}}\beta \mathrel{.} \beta \in \mathrm{sect}\descf P \mathrel{.} \supset_{\beta} \mathrel{.} x \in \beta : x \in C\descf P \tag{1}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}231{\cdot}171 \mathrel{.} \supset

@@ -306,13 +306,12 @@
         <!-- XREF: *63·108, *4·73, *20·43, *37·6 (Volume I, not in this book) -->
     </p>
     <!-- Original: *154·23 -->
-    <p>
+    <p><fn xml:id="star-154-corrected-1">The original prints NC with a capital C in the last term, an apparent typo. Step (1) of the proof has it.</fn>
         <md xml:id="star-154-23">
             {\ast}\mathbf{154{\cdot}23}.\quad \vdash : \Lambda \in \mathrm{NR}^{Q}(P) \mathrel{.} \equiv \mathrel{.} \Lambda \in
-            \mathrm{NC}^{C\descf Q}(C\descf P) \mathrel{.} \equiv \mathrel{.} \Lambda \in \mathrm{NC}\,(C\descf P)\pldescf
+            \mathrm{NC}^{C\descf Q}(C\descf P) \mathrel{.} \equiv \mathrel{.} \Lambda \in \mathrm{Nc}\,(C\descf P)\pldescf
             t\descf C\descf Q
         </md>
-        <!-- The last term is printed "NC (C‘P)“t‘C‘Q", with a capital C; step (1) of the proof has "Nc" (see notes). -->
     </p>
     <p>
         <em>Dem.</em>
@@ -594,12 +593,11 @@
         <!-- XREF: star-150, *150·22; *64·23 (Volume I, not in this book) -->
     </p>
     <!-- Original: *154·331 -->
-    <p>
+    <p><fn xml:id="star-154-corrected-2">The original prints nothing after the bracket in the end, an apparent typo. Propositions *154·311 and *154·321 have it.</fn>
         <md xml:id="star-154-331">
-            {\ast}\mathbf{154{\cdot}331}.\quad \vdash \mathrel{.} \exists !\, \mathrm{Nr}\,(t^{11}\descf\dot{s}\descf t^{11}\descf P)
+            {\ast}\mathbf{154{\cdot}331}.\quad \vdash \mathrel{.} \exists !\, \mathrm{Nr}\,(t^{11}\descf\dot{s}\descf t^{11}\descf P)\descf P
             \qquad [{\ast}154{\cdot}33 \mathrel{.} {\ast}152{\cdot}62 \mathrel{.} {\ast}63{\cdot}18]
         </md>
-        <!-- As printed: no "‘P" follows the closing bracket (compare *154·311, *154·321; see notes). -->
         <!-- XREF: star-152, *152·62; *63·18 (Volume I, not in this book) -->
     </p>
     <!-- Original: *154·4 -->

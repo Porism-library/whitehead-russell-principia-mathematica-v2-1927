@@ -388,7 +388,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-160-corrected-1">The original prints no <m>y</m> after the bracket in the line after (1), an apparent misprint.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}41{\cdot}11 \mathrel{.} \supset \vdash :\mathrel{.} x (\dot{s}\descf{\relsum}R
@@ -413,7 +413,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (1) \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :\mathrel{.} x
-                (\dot{s}\descf{\relsum}R\pldescf\lambda) \mathrel{.} \equiv : x (\dot{s}\descf\lambda) y \mathrel{.} \vee
+                (\dot{s}\descf{\relsum}R\pldescf\lambda) y \mathrel{.} \equiv : x (\dot{s}\descf\lambda) y \mathrel{.} \vee
                 \mathrel{.} x R y \mathrel{.} \vee \mathrel{.} x \in C\descf\dot{s}\descf\lambda \mathrel{.} y \in C\descf R :
             </mrow>
             <mrow>

@@ -7,4 +7,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints Principia's tilde negation sign (∼, as in '∼ε' and '∼(zPx)'); \\sim is its natural form, and 42 entries of the book already write it so. It is not a doubtful glyph, so no new rule is needed."
+  - pdf_page: 571
+    where: 'p. 535'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Nr}\descf(z \plusrarr R) \tag{6}'
+    corrected: '\mathrm{Nr}\descf(z \pluslarr R) \tag{6}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 571
+    where: 'p. 535'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'B\descf(z \plusrarr R) :'
+    corrected: 'B\descf(z \pluslarr R) :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found no errors on PDF 565-576. The single automated check, on \\sim, was rejected: the scan shows the ordinary negation sign, which \\sim renders correctly. The transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

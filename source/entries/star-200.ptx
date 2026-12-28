@@ -309,7 +309,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-200-corrected-1">The original prints <m>\cap</m> in the bracket, an apparent misprint. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}51{\cdot}15 \mathrel{.} \qquad \supset \vdash : y \in \overrightarrow{P}\descf x \cap \iota\descf x \mathrel{.} \supset \mathrel{.} xPx \tag{1}
@@ -328,7 +328,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} (2) \mathrel{.} (4) \mathrel{.} \qquad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
-                \overrightarrow{P}\descf x \cap (\iota\descf x \cap \overleftarrow{P}\descf x) = \Lambda \tag{5}
+                \overrightarrow{P}\descf x \cap (\iota\descf x \cup \overleftarrow{P}\descf x) = \Lambda \tag{5}
             </mrow>
             <mrow>
                 &amp; \text{Similarly} \qquad\quad \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}
@@ -606,12 +606,11 @@
         <!-- XREF: *50·24, *24·37, *24·57, *30·37, Volume I, not in this book -->
     </p>
     <!-- Original: *200·423 -->
-    <p>
+    <p><fn xml:id="star-200-corrected-2">The original prints <m>\Lambda</m> without a dot in the second condition, an apparent misprint. The members of <m>C\descf P</m> are relations.</fn>
         <md xml:id="star-200-423">
-            {\ast}\mathbf{200{\cdot}423}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \Lambda \mathrel{\sim\in} C\descf P \mathrel{.} \supset :
+            {\ast}\mathbf{200{\cdot}423}.\quad \vdash :\mathrel{.} P \in \mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\Lambda} \mathrel{\sim\in} C\descf P \mathrel{.} \supset :
             \Sigma\descf P \mathrel{\dot{\subset}} J \mathrel{.} \equiv \mathrel{.} P \mathrel{\dot{\subset}} J \mathrel{.} C\descf P \subset \mathrm{Rl}\descf J
         </md>
-        <!-- "Λ ∼ε C‘P": the Λ is printed without a dot (600 dpi); kept as printed. -->
     </p>
     <p>
         <em>Dem.</em>

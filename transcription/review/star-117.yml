@@ -35,4 +35,14 @@ decisions:
     verdict: fixed
     cause: mended
     note: "Every ∪ in these lines is printed undotted (dots over ∩̇, Λ̇ and ∸ nearby are clear); the transcription had supplied ∪̇. Restored \\cup throughout, with a comment that the relational sign is meant."
+  - pdf_page: 212
+    where: 'p. 176, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\alpha'' - \beta'') \cap (\sigma \cap \alpha'') \cup'
+    corrected: '\alpha'' - \beta'') \cup (\sigma \cap \alpha'') \cup'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The undotted ∪ printed between relations in *117·68 (PDF 213) and *117·682 (PDF 214) had been silently dotted; it is now kept as printed, with a comment. The two supplied full stops after proposition numbers and the ~ check were rejected: the full stops follow the file's standing treatment of labels, and ~ is the printed negation sign."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

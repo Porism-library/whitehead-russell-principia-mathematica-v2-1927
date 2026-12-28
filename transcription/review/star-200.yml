@@ -23,4 +23,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "At 300 dpi the figure has both loops closed and looks like an 8, but the proof has no step (8), and the line cites the step (3) just above it. The same 3 is read as 8 elsewhere in this scan (the *200·22 step (3) on PDF 539). So this is a filled or worn 3, not a printed misprint. The file keeps (3), and an existing comment records how it looks on the page."
+  - pdf_page: 540
+    where: 'p. 504, the bracket'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\iota\descf x \cap \overleftarrow{P}\descf x) = \Lambda \tag{5}'
+    corrected: '(\iota\descf x \cup \overleftarrow{P}\descf x) = \Lambda \tag{5}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 542
+    where: 'p. 506, the second condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \Lambda \mathrel{\sim\in} C\descf P \mathrel{.} \supset :'
+    corrected: '\mathrm{Rel}^2\,\mathrm{excl} \mathrel{.} \dot{\Lambda} \mathrel{\sim\in} C\descf P \mathrel{.} \supset :'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error, fixed: the dotted cap in *200·38 had been written as a dotted minus, in the Summary and in the proposition. The doubtful (3) in the proof of *200·5 and the checker's flag on \\sim were rejected: the file already gives the sense the page prints."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

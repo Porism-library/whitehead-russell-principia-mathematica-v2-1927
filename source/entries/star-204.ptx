@@ -949,7 +949,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-204-corrected-1">The original prints <m>\plusrarr</m>, an apparent misprint. <m>z</m> is added at the beginning, as in the second half of (7).</fn><fn xml:id="star-204-corrected-2">The original prints <m>\plusrarr</m>, an apparent misprint. <m>z</m> is added at the beginning, as in the second half of (7).</fn>
         <md>
             <mrow>
                 <!-- A dot is printed above the point after the first ⊢; not transcribed. -->
@@ -985,14 +985,12 @@
                 &amp; \vdash \mathrel{.} {\ast}181{\cdot}11{\cdot}12{\cdot}32 \mathrel{.} \supset \vdash : \mathrm{Nr}\descf P = \dot{1} \dotplus \mathrm{Nr}\descf Q \mathrel{.} \supset \mathrel{.}
             </mrow>
             <mrow>
-                <!-- "z +→ R": the page prints the sign with the plus at the left and the arrowhead at the right, -->
-                <!-- here and in the first half of (7); the second half of (7) has "z ←+ R".  Kept as printed. -->
                 &amp; \qquad\qquad\qquad (\exists R, z) \mathrel{.} R \mathrel{\mathrm{smor}} Q \mathrel{.} z \mathrel{\sim\in} C\descf R \mathrel{.}
-                \mathrm{Nr}\descf P = \mathrm{Nr}\descf(z \plusrarr R) \tag{6}
+                \mathrm{Nr}\descf P = \mathrm{Nr}\descf(z \pluslarr R) \tag{6}
             </mrow>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}161{\cdot}15{\cdot}12 \mathrel{.} \supset \vdash :\mathrel{.} \dot{\exists}!\, R \mathrel{.} z \mathrel{\sim\in} C\descf R \mathrel{.}
-                \supset : \mathrm{E}!\, B\descf(z \plusrarr R) :
+                \supset : \mathrm{E}!\, B\descf(z \pluslarr R) :
             </mrow>
             <mrow>
                 [{\ast}151{\cdot}5] &amp; \qquad\qquad\qquad\qquad\qquad \supset : \mathrm{Nr}\descf P = \mathrm{Nr}\descf(z \pluslarr R) \mathrel{.}

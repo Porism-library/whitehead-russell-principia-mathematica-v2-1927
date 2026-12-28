@@ -7,4 +7,50 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The only \\sim in the entry; the page prints Principia's negation tilde ∼ there, and {\\sim} is how the book writes it everywhere (97 uses across 29 entries). It is the ordinary sign of negation, not a new sign."
+  - pdf_page: 423
+    where: 'p. 387, the first reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{\ast}116{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} M \, \{(P'
+    corrected: '{\ast}166{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} M \, \{(P'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 423
+    where: 'p. 387, the reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '[{\ast}116{\cdot}12 \mathrel{.} {\ast}113{\cdot}101]'
+    corrected: '[{\ast}166{\cdot}12 \mathrel{.} {\ast}113{\cdot}101]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 423
+    where: 'p. 387, the reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\mathrel{.} {\ast}116{\cdot}113]'
+    corrected: '\mathrel{.} {\ast}166{\cdot}113]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 425
+    where: 'p. 389, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R \times (C\descf P \downarrow C\descf Q)'
+    corrected: 'R \times (C\descf P \uparrow C\descf Q)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 425
+    where: 'p. 389, the last term'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'R \times (C\descf P \downarrow C\descf Q) \tag{2}'
+    corrected: 'R \times (C\descf P \uparrow C\descf Q) \tag{2}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing. The one check finding, the \\sim in the proof of *166·16, matches the page: it is the negation tilde, written {\\sim} throughout the book. No change was made to the entry."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

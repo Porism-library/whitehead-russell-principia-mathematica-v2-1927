@@ -7,4 +7,32 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the tilde of negation joined to the membership epsilon ('Λ̇ ~ε Ɑ‘P', 'Λ̇ ~ε D‘P'), the usual Principia sign for 'is not a member of'; \\mathrel{\\sim\\in} renders exactly that. These are the only two uses of \\sim in the entry. No glyph is misread; the conventions simply do not list this sign yet."
+  - pdf_page: 390
+    where: 'p. 354, the first reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '{\ast}160{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) ='
+    corrected: '{\ast}162{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 390
+    where: 'p. 354, the second reference'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '[{\ast}162{\cdot}123]'
+    corrected: '[{\ast}162{\cdot}1{\cdot}23]'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 392
+    where: 'p. 356, the left side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Sigma\descf(\iota\descf P) \uparrow \beta ='
+    corrected: '\Sigma\descf(\iota\descf P \uparrow \beta) ='
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The Claude reviewer found nothing. The one automated check (\\sim not named in the conventions) was checked at zoom: the page prints the negation tilde before ε in *162·212 and *162·213, so the transcription stands. The source file is unchanged."
+corrections: "2026-12-28: 3 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

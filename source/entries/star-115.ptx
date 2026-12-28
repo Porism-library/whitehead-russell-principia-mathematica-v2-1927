@@ -1160,7 +1160,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em>
+        <em>Dem.</em><fn xml:id="star-115-corrected-1">The original prints <m>\dot{s}</m> with a dot, an apparent misprint. The proposition and line (1) have it without the dot.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}35{\cdot}75 \mathrel{.} \supset \vdash : {\sim}\exists !\,
@@ -1183,7 +1183,7 @@
             </mrow>
             <mrow>
                 &amp; \vdash : \mathrm{Hp} \mathrel{.} {\sim}\exists !\, \mathrm{Prod}\descf\lambda \mathrel{.} \supset
-                \mathrel{.} T \upharpoonright \dot{s}\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}\descf\kappa)
+                \mathrel{.} T \upharpoonright s\descf\mathrm{Prod}\descf\lambda \in (\mathrm{Prod}\descf\kappa)
                 \mathrel{\overline{\mathrm{sm}}\,\overline{\mathrm{sm}}} (\mathrm{Prod}\descf\lambda) \tag{3}
             </mrow>
             <mrow>
@@ -1319,7 +1319,7 @@
         <!-- The page shows "*115 601", the point not visible; it is supplied. -->
     </p>
     <!-- Original: *115·61 -->
-    <p>
+    <p><fn xml:id="star-115-corrected-2">The original prints the superscript 3 in the first condition, an apparent typo.</fn>
         <md>
             <mrow xml:id="star-115-61">
                 &amp; {\ast}\mathbf{115{\cdot}61}.\quad \vdash :\mathrel{.} (R\pldescf\gamma) \upharpoonleft R, S
@@ -1327,7 +1327,7 @@
                 \subset \convdom\descf S \mathrel{.} R\pldescf\gamma \cap S\pldescf\gamma = \Lambda :
             </mrow>
             <mrow>
-                &amp; \qquad\qquad R\pldescf\gamma \in \mathrm{Cls}^3\,\mathrm{excl} \mathrel{.} \vee \mathrel{.}
+                &amp; \qquad\qquad R\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl} \mathrel{.} \vee \mathrel{.}
                 S\pldescf\gamma \in \mathrm{Cls}^2\,\mathrm{excl} : \supset \mathrel{.}
             </mrow>
             <mrow>

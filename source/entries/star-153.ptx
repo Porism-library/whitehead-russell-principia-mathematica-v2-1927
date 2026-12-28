@@ -182,20 +182,18 @@
         <!-- XREF: *51·161 (Volume I, not in this book) -->
     </p>
     <!-- Original: *153·13 -->
-    <p>
-        <!-- The second Lambda is printed without a dot (checked at 600 dpi). -->
+    <p><fn xml:id="star-153-corrected-1">The original prints <m>\Lambda</m> without a dot in the last clause, an apparent misprint. The members of <m>0_r</m> are relations.</fn>
         <md xml:id="star-153-13">
             {\ast}\mathbf{153{\cdot}13}.\quad \vdash \mathrel{.} \exists !\, 0_r \cap \mathrm{Rl}\descf R \mathrel{.}
-            \Lambda \in 0_r \cap \mathrm{Rl}\descf R
+            \dot{\Lambda} \in 0_r \cap \mathrm{Rl}\descf R
             \qquad [{\ast}61{\cdot}3]
         </md>
         <!-- XREF: *61·3 (Volume I, not in this book) -->
     </p>
     <!-- Original: *153·14 -->
-    <p>
-        <!-- The Lambda is printed without a dot here (checked at 600 dpi), with a dot in the last line of the proof. -->
+    <p><fn xml:id="star-153-corrected-2">The original prints <m>\Lambda</m> without a dot in the right side, an apparent misprint. The last line of the proof has the dot.</fn>
         <md xml:id="star-153-14">
-            {\ast}\mathbf{153{\cdot}14}.\quad \vdash : \mathrm{Nr}\descf P = 0_r \mathrel{.} \equiv \mathrel{.} P = \Lambda
+            {\ast}\mathbf{153{\cdot}14}.\quad \vdash : \mathrm{Nr}\descf P = 0_r \mathrel{.} \equiv \mathrel{.} P = \dot{\Lambda}
         </md>
     </p>
     <p>

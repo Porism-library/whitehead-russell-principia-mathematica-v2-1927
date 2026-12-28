@@ -14,4 +14,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the usual Principia negation sign ∼ (e.g. '∼(yP_po y)' on PDF 262). \\sim is the right transcription for it and needs no new rule."
+  - pdf_page: 268
+    where: 'p. 232, the last condition'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'xP_{\mathrm{po}}z \mathrel{.} zR_{\ast}y \mathrel{.}'
+    corrected: 'xP_{\mathrm{po}}z \mathrel{.} zP_{\ast}y \mathrel{.}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two findings. The doubtful 'x to a' on PDF 262 is a broken x: kept x and added a comment. The \\sim check is the ordinary negation sign, already transcribed correctly."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

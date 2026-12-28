@@ -8,4 +8,23 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the Principia negation tilde (e.g. '(x↓y ∪ y↓x) ∼ε 2_r', '⊃ . ∼∃̇!P'); \\sim is its standard LaTeX form and is used for the same sign throughout the book's other entries (star-103 to star-118 etc.). Not a new sign; no change."
+  - pdf_page: 361
+    where: 'p. 325, the last clause'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\Lambda \in 0_r \cap \mathrm{Rl}\descf R'
+    corrected: '\dot{\Lambda} \in 0_r \cap \mathrm{Rl}\descf R'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 361
+    where: 'p. 325, the right side'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '= 0_r \mathrel{.} \equiv \mathrel{.} P = \Lambda'
+    corrected: '= 0_r \mathrel{.} \equiv \mathrel{.} P = \dot{\Lambda}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The only finding (the worker's check on \\sim) is rejected: the scan shows the negation sign ∼, correctly written \\sim as elsewhere in the book. The reviewer found nothing else; the transcription is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

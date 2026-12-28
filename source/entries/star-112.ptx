@@ -996,12 +996,11 @@
         </md>
     </p>
     <!-- Original: *112·331 -->
-    <p>
+    <p><fn xml:id="star-112-corrected-1">The original prints an arrow without a bar in the last term, an apparent typo. Proposition *112·32, which is cited, has the barred arrow.</fn>
         <!-- The page prints here the plain arrow of *55 (ε ↓ β), without the bar at its head that -->
-        <!-- the arrow of ε⤓ has everywhere else in this entry, including *112·32 and *112·33.  Kept as printed. -->
         <md xml:id="star-112-331">
             {\ast}\mathbf{112{\cdot}331}.\quad \vdash \mathrel{.} \Sigma\descf(\kappa \cup \iota\descf\beta)
-            = \Sigma\descf\kappa \cup {\in}\,{\downarrow}\,\beta
+            = \Sigma\descf\kappa \cup {\in}\,\bardownarrow\,\beta
             \qquad [{\ast}112{\cdot}31{\cdot}32]
         </md>
     </p>

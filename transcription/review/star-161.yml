@@ -7,4 +7,14 @@ decisions:
     verdict: rejected
     cause: already-right
     note: "The page prints the tilde negation sign of Principia (x ∼ε C‘P in *161·15, *161·31); \\sim is its direct rendering and the form used throughout the book's other entries. No other glyph is involved, so no new rule is needed."
+  - pdf_page: 386
+    where: 'p. 350, the second equation'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\convdom\descf S \cup \convdom\descf(x \downarrow y) = \Lambda'
+    corrected: '\convdom\descf S \cap \convdom\descf(x \downarrow y) = \Lambda'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The reviewer found nothing, and the one automatic check (the unnamed \\sim) turns out to be the printed tilde negation sign, already transcribed correctly. The transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
