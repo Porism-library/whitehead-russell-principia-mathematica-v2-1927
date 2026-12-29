@@ -1,0 +1,9 @@
+figure: part3-section-b-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation group [S]"
+    scan_shows: "The text treats S as the one-one correlator of kappa with lambda, and the row arrows S_1 to S_4 as separate correlators, one for each pair kappa_n sm lambda_n. Choosing one of them for every row is where the multiplicative axiom comes in."
+    redraw_shows: "The group header reads 'The correlator S: one curved arrow S above ... and one below ..., and the four row arrows S one to S four'. That puts S_1 to S_4 under S as if they were parts of it. I would give S_1 to S_4 their own group, or reword the header, e.g. 'The correlator S, and the row correlators S one to S four'."
+    confidence: medium
+summary: "Every line, dot, arrow and label of the scan is in the redraw, in the right place, with the same skew of the rectangle and the same bend and arrowheads on the curved S arrows; the kappa labels, cut off by the crop, are restored correctly from the text. The only finding is a minor one: the annotations group the row arrows S_1 to S_4 under 'the correlator S'."

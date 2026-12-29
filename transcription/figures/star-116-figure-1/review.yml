@@ -1,0 +1,15 @@
+figure: star-116-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "the arrowheads on all five R arrows, midway (y = 420 to 436) and at the top (y = 532 to 537)"
+    scan_shows: "Open, barbed arrowheads: two thin strokes like a chevron on the line, the shaft running through them."
+    redraw_shows: "Solid filled triangle arrowheads (arrow-width 5). They sit in the right places and point up, but they look heavier than the printed barbs."
+    confidence: medium
+  - kind: place
+    severity: minor
+    where: "the delta oval, right side, y = 230 to 330"
+    scan_shows: "A smooth, nearly symmetric upright oval, widest near mid-height. The right edge is at about x = 118 near y = 245."
+    redraw_shows: "The right edge is at about x = 114 to 115 near y = 250, and it bulges most lower down, near (117, 184). That makes the right side slightly flatter and more lopsided than the print. All four dots are still inside, and the top and bottom points match."
+    confidence: medium
+summary: "Faithful. All 25 dots of gamma and kappa, the five double-headed R arrows, both braces, the delta oval with its four dots, and every label and equation are present and placed correctly, and the annotations are correct and complete for the text. The only differences are the filled arrowheads against the scan's open barbs, and a slightly flattened right side on the delta oval."

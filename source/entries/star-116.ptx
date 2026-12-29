@@ -1288,7 +1288,8 @@
     <!-- PDF 183: the figure is printed between "accompanying" and "figure, in which"; it is set after the paragraph. -->
     <figure xml:id="star-116-figure-1">
         <caption/>
-        <image source="star-116-figure-1" width="60%">
+        <image width="60%">
+            <!-- Redrawn in PreFigure from the scan's crop, assets/star-116-figure-1.pdf, which stays beside it. -->
             <description>
                 <p>
                     Four rows of five dots, under a top row of five dots enclosed in an oval, whose first dot is labelled z.
@@ -1300,6 +1301,202 @@
                     left, an upright oval labelled delta holds four dots, the first labelled w.
                 </p>
             </description>
+            <prefigure xmlns="https://prefigure.org" label="star-116-figure-1-diagram">
+                <diagram dimensions="(1092,600)" margins="(0,0,0,0)">
+                  <coordinates bbox="(0,0,1092,600)">
+                    <!-- gamma: the top row, in an oval -->
+                    <definition>Z1=(232.5,545.5)</definition>
+                    <definition>Z2=(318,547)</definition>
+                    <definition>Z3=(408.5,543.5)</definition>
+                    <definition>Z4=(493,541.5)</definition>
+                    <definition>Z5=(588.5,547)</definition>
+                    <!-- the four rows of kappa -->
+                    <definition>A1=(232,376)</definition>
+                    <definition>A2=(318.5,379.7)</definition>
+                    <definition>A3=(409,380.5)</definition>
+                    <definition>A4=(494,380.5)</definition>
+                    <definition>A5=(590,382.7)</definition>
+                    <definition>B1=(229,285)</definition>
+                    <definition>B2=(319,286.5)</definition>
+                    <definition>B3=(408,287.6)</definition>
+                    <definition>B4=(494.5,287.2)</definition>
+                    <definition>B5=(589.5,288.7)</definition>
+                    <definition>C1=(227,196)</definition>
+                    <definition>C2=(317.5,198.6)</definition>
+                    <definition>C3=(408.5,199.4)</definition>
+                    <definition>C4=(493.5,201.5)</definition>
+                    <definition>C5=(588.5,202)</definition>
+                    <definition>E1=(229,107.5)</definition>
+                    <definition>E2=(316,105.5)</definition>
+                    <definition>E3=(408.5,109.8)</definition>
+                    <definition>E4=(498.5,109.5)</definition>
+                    <definition>E5=(590.5,110)</definition>
+                    <!-- delta -->
+                    <definition>W1=(80.5,376)</definition>
+                    <definition>W2=(80.5,285)</definition>
+                    <definition>W3=(86.5,194)</definition>
+                    <definition>W4=(89,106.5)</definition>
+
+                    <ellipse at="gamma-oval" center="(411.5,541.5)" axes="(208,45)" rotate="0.5" degrees="yes" stroke="black" thickness="3"/>
+                    <group at="gamma-dots">
+                      <point at="Z1" p="Z1" size="5" fill="black"/>
+                      <point at="Z2" p="Z2" size="5" fill="black"/>
+                      <point at="Z3" p="Z3" size="5" fill="black"/>
+                      <point at="Z4" p="Z4" size="5" fill="black"/>
+                      <point at="Z5" p="Z5" size="5" fill="black"/>
+                    </group>
+                    <label at="lab-z" anchor="(251,549)" alignment="c" scale="1.8"><m>z</m></label>
+
+                    <group at="row1">
+                      <point at="A1" p="A1" size="5" fill="black"/>
+                      <point p="A2" size="5" fill="black"/>
+                      <point p="A3" size="5" fill="black"/>
+                      <point p="A4" size="5" fill="black"/>
+                      <point p="A5" size="5" fill="black"/>
+                    </group>
+                    <group at="row2">
+                      <point at="B1" p="B1" size="5" fill="black"/>
+                      <point p="B2" size="5" fill="black"/>
+                      <point p="B3" size="5" fill="black"/>
+                      <point p="B4" size="5" fill="black"/>
+                      <point p="B5" size="5" fill="black"/>
+                    </group>
+                    <group at="row3">
+                      <point at="C1" p="C1" size="5" fill="black"/>
+                      <point p="C2" size="5" fill="black"/>
+                      <point p="C3" size="5" fill="black"/>
+                      <point p="C4" size="5" fill="black"/>
+                      <point p="C5" size="5" fill="black"/>
+                    </group>
+                    <group at="row4">
+                      <point at="E1" p="E1" size="5" fill="black"/>
+                      <point p="E2" size="5" fill="black"/>
+                      <point p="E3" size="5" fill="black"/>
+                      <point p="E4" size="5" fill="black"/>
+                      <point p="E5" size="5" fill="black"/>
+                    </group>
+                    <label at="lab-Rz" anchor="(231,356)" alignment="c" scale="1.8"><m>\mathsf{R}\text{\unicode{x2018}}z</m></label>
+                    <label at="lab-Tz" anchor="(242,86)" alignment="c" scale="1.8"><m>\vec{\mathsf{T}}\text{\unicode{x2018}}z</m></label>
+
+                    <!-- the correlators R: each arrow from a dot of the first row up to the dot above it, with a second arrowhead midway -->
+                    <group at="arrow1">
+                      <line endpoints="((230.7,391),(230.7,423))" thickness="3" arrows="1" arrow-width="5"/>
+                      <line endpoints="((230.7,423),(230.5,534.5))" thickness="3" arrows="1" arrow-width="5"/>
+                    </group>
+                    <group at="arrow2">
+                      <line endpoints="((317.5,390),(317.5,423))" thickness="3" arrows="1" arrow-width="5"/>
+                      <line endpoints="((317.5,423),(317,537))" thickness="3" arrows="1" arrow-width="5"/>
+                    </group>
+                    <group at="arrow3">
+                      <line endpoints="((408.7,397),(408.6,421))" thickness="3" arrows="1" arrow-width="5"/>
+                      <line endpoints="((408.6,421),(407,533))" thickness="3" arrows="1" arrow-width="5"/>
+                    </group>
+                    <group at="arrow4">
+                      <line endpoints="((495.3,395),(495,423))" thickness="3" arrows="1" arrow-width="5"/>
+                      <line endpoints="((495,423),(493,532))" thickness="3" arrows="1" arrow-width="5"/>
+                    </group>
+                    <group at="arrow5">
+                      <line endpoints="((590.3,394),(590.2,432))" thickness="3" arrows="1" arrow-width="5"/>
+                      <line endpoints="((590.2,432),(588,537))" thickness="3" arrows="1" arrow-width="5"/>
+                    </group>
+                    <label at="lab-R1" anchor="(219,452)" alignment="c" scale="1.8"><m>\mathsf{R}</m></label>
+                    <label at="lab-R2" anchor="(302,451)" alignment="c" scale="1.8"><m>\mathsf{R}</m></label>
+                    <label at="lab-R3" anchor="(392,451)" alignment="c" scale="1.8"><m>\mathsf{R}</m></label>
+                    <label at="lab-R4" anchor="(480,453)" alignment="c" scale="1.8"><m>\mathsf{R}</m></label>
+                    <label at="lab-R5" anchor="(578,458)" alignment="c" scale="1.8"><m>\mathsf{R}</m></label>
+
+                    <!-- brace to the right of the four rows -->
+                    <group at="kappa-brace">
+                      <path start="(600,372.8)" stroke="black" thickness="5">
+                        <cubic-bezier controls="((605,368),(608.8,358),(608.8,345))"/>
+                        <lineto point="(607.2,262)"/>
+                        <cubic-bezier controls="((607.5,252),(615,246),(626.2,245.9))"/>
+                        <cubic-bezier controls="((615,245),(607.5,240),(607.5,230))"/>
+                        <lineto point="(609.8,140)"/>
+                        <cubic-bezier controls="((609.8,128),(606,120),(600.8,113.6))"/>
+                      </path>
+                    </group>
+                    <!-- brace under the last row -->
+                    <group at="column-brace">
+                      <path start="(231.5,64.9)" stroke="black" thickness="5">
+                        <cubic-bezier controls="((236,58.5),(243,56),(254,55.7))"/>
+                        <lineto point="(398,57.5)"/>
+                        <cubic-bezier controls="((404,57.5),(408,53),(409.2,47.8))"/>
+                        <cubic-bezier controls="((410.5,53),(414,56.5),(420,56.5))"/>
+                        <lineto point="(552,60.5)"/>
+                        <cubic-bezier controls="((566,61),(578,68),(586,78))"/>
+                      </path>
+                    </group>
+                    <label at="lab-Tgamma" anchor="(420,30)" alignment="c" scale="1.8"><m>\vec{\mathsf{T}}\text{\unicode{x2018}\unicode{x2018}}\gamma</m></label>
+
+                    <!-- delta, an upright oval on the left -->
+                    <spline at="delta-oval" closed="yes" points="((77.6,396.4),(60.8,368),(52.2,318.8),(51.3,262.5),(56.3,195),(67.5,127.5),(91.1,88.1),(105.8,116.2),(117,183.7),(114.8,251.2),(105.8,330),(94.5,375),(77.6,396.4))" stroke="black" thickness="3"/>
+                    <group at="delta-dots">
+                      <point at="W1" p="W1" size="5" fill="black"/>
+                      <point p="W2" size="5" fill="black"/>
+                      <point p="W3" size="5" fill="black"/>
+                      <point p="W4" size="5" fill="black"/>
+                    </group>
+                    <label at="lab-w" anchor="(81.5,359.5)" alignment="c" scale="1.8"><m>w</m></label>
+                    <label at="lab-delta" anchor="(32,252)" alignment="c" scale="1.8"><m>\delta</m></label>
+
+                    <!-- equations on the right -->
+                    <label at="lab-eq-gamma" anchor="(748,542)" alignment="c" scale="1.8"><m>\gamma = \text{ᗡ}\text{\unicode{x2018}}R</m></label>
+                    <label at="lab-eq-R" anchor="(750,461)" alignment="c" scale="1.8"><m>R = M\text{\unicode{x2018}}w</m></label>
+                    <label at="lab-eq-DR" anchor="(745,386)" alignment="c" scale="1.8"><m>\mathrm{D}\text{\unicode{x2018}}R = \mathrm{D}\text{\unicode{x2018}}M\text{\unicode{x2018}}w</m></label>
+                    <label at="lab-eq-kappa1" anchor="(754,263)" alignment="c" scale="1.8"><m>\kappa = \mathrm{D}\text{\unicode{x2018}\unicode{x2018}}\lambda</m></label>
+                    <label at="lab-eq-kappa2" anchor="(793,224)" alignment="c" scale="1.8"><m>= \mathrm{D}\text{\unicode{x2018}\unicode{x2018}}M\text{\unicode{x2018}\unicode{x2018}}\delta</m></label>
+                  </coordinates>
+                  <annotations>
+                    <annotation ref="figure" text="Rows and columns. A class gamma of five dots in an oval; four rows of five dots below it, the class kappa, each correlated with gamma by arrows R; the columns below the dots of gamma, gathered by a brace; an oval delta of four dots on the left. Five parts.">
+                      <annotation ref="gamma-group" text="The class gamma: the top row of five dots, enclosed in an oval. Beside it, gamma equals the converse domain of R.">
+                        <annotation ref="gamma-oval" text="The oval enclosing gamma; beside it is printed gamma equals the converse domain of R."><annotation ref="lab-eq-gamma"/></annotation>
+                        <annotation ref="Z1" text="z, the first dot of gamma, at the left."><annotation ref="lab-z"/></annotation>
+                        <annotation ref="Z2" text="The second dot of gamma."/>
+                        <annotation ref="Z3" text="The third dot of gamma."/>
+                        <annotation ref="Z4" text="The fourth dot of gamma."/>
+                        <annotation ref="Z5" text="The fifth dot of gamma."/>
+                      </annotation>
+                      <annotation ref="kappa-group" text="The class kappa: four rows of five dots, each row a member of kappa. A brace on their right gathers them as kappa.">
+                        <annotation ref="row1" text="The first row, the member of kappa that R correlates with gamma. Beside it, D of R equals D of M of w.">
+                          <annotation ref="A1" text="R of z, the first dot of the first row, below z."><annotation ref="lab-Rz"/></annotation>
+                          <annotation ref="lab-eq-DR"/>
+                        </annotation>
+                        <annotation ref="row2" text="The second row of five dots."/>
+                        <annotation ref="row3" text="The third row of five dots."/>
+                        <annotation ref="row4" text="The fourth and last row of five dots."/>
+                        <annotation ref="kappa-brace" text="A brace on the right of the four rows, labelled kappa equals D of lambda, equals D of M of delta, with double inverted commas.">
+                          <annotation ref="lab-eq-kappa1"/>
+                          <annotation ref="lab-eq-kappa2"/>
+                        </annotation>
+                      </annotation>
+                      <annotation ref="arrows" text="The correlator R: from each dot of the first row an arrow rises to the dot of gamma above it, with an arrowhead midway and one at the top. Beside them, R equals M of w.">
+                        <annotation ref="arrow1" text="The arrow from R of z up to z, labelled R."><annotation ref="lab-R1"/></annotation>
+                        <annotation ref="arrow2" text="The second arrow, labelled R."><annotation ref="lab-R2"/></annotation>
+                        <annotation ref="arrow3" text="The third arrow, labelled R."><annotation ref="lab-R3"/></annotation>
+                        <annotation ref="arrow4" text="The fourth arrow, labelled R."><annotation ref="lab-R4"/></annotation>
+                        <annotation ref="arrow5" text="The fifth arrow, labelled R."><annotation ref="lab-R5"/></annotation>
+                        <annotation ref="lab-eq-R"/>
+                      </annotation>
+                      <annotation ref="column-brace" text="T arrow of gamma, with double inverted commas: a brace under the last row gathering the five columns, one below each member of gamma; each column is T arrow of its member.">
+                        <annotation ref="lab-Tgamma"/>
+                        <annotation ref="column-z" text="T arrow of z: the column below z, its four dots from R of z down to the last row. The label stands at its foot.">
+                          <annotation ref="lab-Tz"/>
+                          <annotation ref="A1" text="R of z, top of the column, in the first row."/>
+                          <annotation ref="B1" text="The second dot of the column, in the second row."/>
+                          <annotation ref="C1" text="The third dot of the column, in the third row."/>
+                          <annotation ref="E1" text="The foot of the column, in the last row."/>
+                        </annotation>
+                      </annotation>
+                      <annotation ref="delta-group" text="The class delta: an upright oval on the left holding four dots, labelled delta.">
+                        <annotation ref="delta-oval" text="The oval delta."><annotation ref="lab-delta"/></annotation>
+                        <annotation ref="W1" text="w, the top dot of delta."><annotation ref="lab-w"/></annotation>
+                        <annotation ref="delta-dots" text="The four dots of delta, one above another, w at the top."/>
+                      </annotation>
+                    </annotation>
+                  </annotations>
+                </diagram>
+            </prefigure>
         </image>
     </figure>
     <p>

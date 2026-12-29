@@ -1,0 +1,9 @@
+figure: part4-section-c-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "arrowheads of all five arrows (rows at x ~ 460, and P at x ~ 507, y ~ 32)"
+    scan_shows: "Open arrowheads drawn as two barb strokes (row 2's thin and slightly curled); on P the barbs join the shaft near y = 41 and the shaft runs on to about y = 31, giving a Y shape"
+    redraw_shows: "Filled triangular arrowheads, tip at y = 32 on P"
+    confidence: medium
+summary: "I found no must-fix differences. All 28 dots, the 4 squares, the 4 circles, the 5 arrows and the labels Q, R and P are where the scan has them, and the annotations correctly say which dot each square and circle encloses. The only difference is that the redraw's arrowheads are filled triangles, while the scan's are open barbs."

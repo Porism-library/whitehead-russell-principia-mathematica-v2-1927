@@ -1597,7 +1597,8 @@
     <!-- the paragraph is split around it, since a figure cannot stand inside a p. -->
     <figure xml:id="star-121-figure-1">
         <caption/>
-        <image source="star-121-figure-1" width="45%">
+        <image width="45%">
+            <!-- Redrawn in PreFigure from the scan's crop, assets/star-121-figure-1.pdf, which stays beside it. -->
             <description><p>
                 A circle of points joined by arrows running clockwise, the cyclic part of a relation R. A
                 tail of points enters the circle from the left, starting at a point labelled x, with an arrow
@@ -1605,6 +1606,125 @@
                 comes down onto the circle. On the right of the circle two consecutive points are labelled a and,
                 below it, z, with an arrow from a to z.
             </p></description>
+            <prefigure xmlns="https://prefigure.org" label="star-121-figure-1-diagram">
+                <diagram dimensions="(625,383)" margins="(0,0,0,0)">
+                  <coordinates bbox="(0,0,625,383)">
+                    <definition>X=(50,155.6)</definition>
+                    <definition>T1=(122.5,155.6)</definition>
+                    <definition>T2=(181.3,155.6)</definition>
+                    <definition>T3=(245,156.5)</definition>
+                    <definition>C0=(306,158)</definition>
+                    <definition>C1=(323,222.5)</definition>
+                    <definition>C2=(366,267)</definition>
+                    <definition>C3=(432.5,283)</definition>
+                    <definition>C4=(508.5,260.5)</definition>
+                    <definition>A=(555,187)</definition>
+                    <definition>Z=(547,107)</definition>
+                    <definition>C7=(484,41)</definition>
+                    <definition>C8=(395,35.5)</definition>
+                    <definition>C9=(326,89)</definition>
+
+                    <group at="tail">
+                      <line at="tail-arrow-1" endpoints="((57,156),(112,156.5))" thickness="3" arrows="1"/>
+                      <line at="tail-arrow-2" endpoints="((132,156),(175,156.5))" thickness="3" arrows="1"/>
+                      <line at="tail-arrow-3" endpoints="((188,156.5),(235,156.5))" thickness="3" arrows="1"/>
+                      <line at="tail-arrow-4" endpoints="((258,156),(295,156))" thickness="3" arrows="1"/>
+                    </group>
+
+                    <group at="cycle">
+                      <spline at="arrow-c0" points="((305,170),(309,190),(316,211))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-c1" points="((329,231.5),(340,245),(355,260))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-c2" points="((375,271),(396,279),(419,283))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-c3" points="((444.5,284),(470,278),(501,265))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-c4" points="((515,253),(535,230),(552,199))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-a" points="((556,178),(559,150),(553.5,119.5))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-z" points="((540,95),(520,66),(502.5,51.5))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-c7" points="((473,39),(440,30),(406,32))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-c8" points="((381,41),(355,56),(332,81))" stroke="black" thickness="3" arrows="1"/>
+                      <spline at="arrow-c9" points="((318,99),(310,125),(302,147))" stroke="black" thickness="3" arrows="1"/>
+                    </group>
+
+                    <line at="top-arrow" endpoints="((432,345.5),(432,290))" thickness="3" arrows="1"/>
+                    <line at="stray" endpoints="((494.5,236),(496.5,231))" thickness="3"/>
+
+                    <point at="X" p="X" size="2.2" fill="black"/>
+                    <point at="T1" p="T1" size="2.2" fill="black"/>
+                    <point at="T2" p="T2" size="2.2" fill="black"/>
+                    <point at="T3" p="T3" size="2.2" fill="black"/>
+                    <point at="C0" p="C0" size="2.2" fill="black"/>
+                    <point at="C1" p="C1" size="2.2" fill="black"/>
+                    <point at="C2" p="C2" size="2.2" fill="black"/>
+                    <point at="C3" p="C3" size="2.2" fill="black"/>
+                    <point at="C4" p="C4" size="2.2" fill="black"/>
+                    <point at="A" p="A" size="2.2" fill="black"/>
+                    <point at="Z" p="Z" size="2.2" fill="black"/>
+                    <point at="C7" p="C7" size="2.2" fill="black"/>
+                    <point at="C8" p="C8" size="2.2" fill="black"/>
+                    <point at="C9" p="C9" size="2.2" fill="black"/>
+
+                    <label at="lab-x" anchor="(47,170)" alignment="c"><m>x</m></label>
+                    <label at="lab-R-tail" anchor="(174.4,177)" alignment="c"><m>\mathrm{R}</m></label>
+                    <label at="lab-R-top" anchor="(396,294)" alignment="c"><m>\mathrm{R}</m></label>
+                    <label at="lab-a" anchor="(571,189.5)" alignment="c"><m>a</m></label>
+                    <label at="lab-z" anchor="(560.5,98)" alignment="c"><m>z</m></label>
+                  </coordinates>
+                  <annotations>
+                    <annotation ref="figure" text="A relation R drawn as dots joined by arrows: a straight tail of dots starting at x runs right into a cycle, a ring of ten dots traversed clockwise, on which a is followed by z. Four parts.">
+                      <annotation ref="tail" text="The tail: four dots in a row from x, each with an arrow to the right; the last arrow reaches the leftmost dot of the cycle.">
+                        <annotation ref="X" text="x, the first dot of the tail, at the left. An arrow leads right to the second dot.">
+                          <annotation ref="lab-x"/>
+                          <annotation ref="tail-arrow-1" text="Arrow from x to the second dot."/>
+                        </annotation>
+                        <annotation ref="T1" text="The second dot of the tail. Its arrow to the third dot is marked R.">
+                          <annotation ref="tail-arrow-2" text="Arrow from the second dot to the third, marked R above its head."><annotation ref="lab-R-tail"/></annotation>
+                        </annotation>
+                        <annotation ref="T2" text="The third dot of the tail, with an arrow to the fourth.">
+                          <annotation ref="tail-arrow-3" text="Arrow from the third dot to the fourth."/>
+                        </annotation>
+                        <annotation ref="T3" text="The fourth dot of the tail, with an arrow into the cycle.">
+                          <annotation ref="tail-arrow-4" text="Arrow from the fourth dot to the leftmost dot of the cycle, where the tail joins it."/>
+                        </annotation>
+                      </annotation>
+                      <annotation ref="cycle" text="The cycle: ten dots on a ring, each with an arrow to the next, clockwise, starting from the leftmost dot where the tail enters.">
+                        <annotation ref="C0" text="First dot of the cycle, the leftmost, where the tail arrives and the cycle's last arrow returns. Its arrow goes up the left side.">
+                          <annotation ref="arrow-c0" text="Arrow up the left side to the second dot."/>
+                        </annotation>
+                        <annotation ref="C1" text="Second dot of the cycle, on the upper left.">
+                          <annotation ref="arrow-c1" text="Arrow on to the third dot."/>
+                        </annotation>
+                        <annotation ref="C2" text="Third dot of the cycle. Its arrow to the top dot is marked R.">
+                          <annotation ref="arrow-c2" text="Arrow to the top dot, marked R above its head."><annotation ref="lab-R-top"/></annotation>
+                        </annotation>
+                        <annotation ref="C3" text="Fourth dot, at the top of the cycle, onto which the short vertical arrow comes down.">
+                          <annotation ref="arrow-c3" text="Arrow from the top dot down the right side to the fifth dot."/>
+                        </annotation>
+                        <annotation ref="C4" text="Fifth dot of the cycle, on the upper right.">
+                          <annotation ref="arrow-c4" text="Arrow to a."/>
+                        </annotation>
+                        <annotation ref="A" text="a, sixth dot, the rightmost of the cycle; its arrow goes down to z.">
+                          <annotation ref="lab-a"/>
+                          <annotation ref="arrow-a" text="Arrow from a down to z."/>
+                        </annotation>
+                        <annotation ref="Z" text="z, seventh dot, just below a on the lower right.">
+                          <annotation ref="lab-z"/>
+                          <annotation ref="arrow-z" text="Arrow from z down to the eighth dot."/>
+                        </annotation>
+                        <annotation ref="C7" text="Eighth dot of the cycle, at the lower right.">
+                          <annotation ref="arrow-c7" text="Arrow left along the bottom to the ninth dot."/>
+                        </annotation>
+                        <annotation ref="C8" text="Ninth dot of the cycle, at the bottom.">
+                          <annotation ref="arrow-c8" text="Arrow up to the tenth dot, on the lower left."/>
+                        </annotation>
+                        <annotation ref="C9" text="Tenth dot of the cycle, on the lower left.">
+                          <annotation ref="arrow-c9" text="Arrow back up to the leftmost dot, closing the cycle."/>
+                        </annotation>
+                      </annotation>
+                      <annotation ref="top-arrow" text="A short vertical arrow from above, coming down onto the top dot of the cycle. Unlabelled."/>
+                      <annotation ref="stray" text="A short stroke inside the ring, below the fifth dot, as printed; the text does not mention it."/>
+                    </annotation>
+                  </annotations>
+                </diagram>
+            </prefigure>
         </image>
     </figure>
     <!-- No label or caption on the page. -->

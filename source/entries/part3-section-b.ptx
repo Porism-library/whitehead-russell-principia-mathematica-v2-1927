@@ -501,7 +501,8 @@
             <!-- PDF 105: the figure has no caption and no number; it is set at the right of the text, beside -->
             <!-- the lines from "It affirms that the sum of" to "κ, λ ∈ Cl‘μ". -->
             <caption/>
-            <image source="part3-section-b-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/part3-section-b-figure-1.pdf, which stays beside it. -->
                 <description><p>
                     A rectangle divided by one vertical line into a left and a right column, and by three
                     horizontal lines into four rows. The rows are labelled kappa 1 to kappa 4 at the left and
@@ -509,6 +510,108 @@
                     point in the left column to a point in the right column. A curved arrow labelled S runs
                     from left to right above the rectangle, and another below it.
                 </p></description>
+                <prefigure xmlns="https://prefigure.org" label="part3-section-b-figure-1-diagram">
+                    <diagram dimensions="(508,800)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,508,800)">
+                        <!-- outer rectangle, slightly skewed as printed -->
+                        <definition>TL=(22,661.5)</definition>
+                        <definition>TR=(380.8,666)</definition>
+                        <definition>BR=(386.5,127.3)</definition>
+                        <definition>BL=(28,123)</definition>
+                        <polygon at="box" points="(TL,TR,BR,BL)" closed="yes" stroke="black" thickness="3"/>
+                        <line at="divider" endpoints="((202.3,663),(207,125.2))" thickness="2.5"/>
+                        <group at="row-lines">
+                          <line endpoints="((23,527.5),(382,531))" thickness="3"/>
+                          <line endpoints="((24.6,393),(383.6,396.5))" thickness="3"/>
+                          <line endpoints="((26.3,257),(385,261))" thickness="3"/>
+                        </group>
+
+                        <!-- row 1 -->
+                        <point at="k1-dot" p="(99.3,592)" size="2.3" fill="black"/>
+                        <line at="S1-arrow" endpoints="((116,592.5),(291,595))" thickness="2.5" arrows="1"/>
+                        <point at="l1-dot" p="(305.2,595)" size="2.3" fill="black"/>
+                        <label at="lab-S1" anchor="(278,614)" alignment="c"><m>S_1</m></label>
+                        <!-- row 2 -->
+                        <point at="k2-dot" p="(100,460)" size="2.3" fill="black"/>
+                        <line at="S2-arrow" endpoints="((118,461),(292.5,462.5))" thickness="2.5" arrows="1"/>
+                        <point at="l2-dot" p="(305,463.3)" size="2.3" fill="black"/>
+                        <label at="lab-S2" anchor="(283,480)" alignment="c"><m>S_2</m></label>
+                        <!-- row 3 -->
+                        <point at="k3-dot" p="(100.3,326.3)" size="2.3" fill="black"/>
+                        <line at="S3-arrow" endpoints="((115,327.3),(292.5,329))" thickness="2.5" arrows="1"/>
+                        <point at="l3-dot" p="(307,331)" size="2.3" fill="black"/>
+                        <label at="lab-S3" anchor="(286,346)" alignment="c"><m>S_3</m></label>
+                        <!-- row 4 -->
+                        <point at="k4-dot" p="(99.8,190.5)" size="2.3" fill="black"/>
+                        <line at="S4-arrow" endpoints="((120.6,192),(291.5,195.5))" thickness="2.5" arrows="1"/>
+                        <point at="l4-dot" p="(308.5,196)" size="2.3" fill="black"/>
+                        <label at="lab-S4" anchor="(286,210)" alignment="c"><m>S_4</m></label>
+
+                        <!-- kappa labels: the crop cuts them at the left edge; drawn in full inside the margin -->
+                        <label at="lab-kappa1" anchor="(0,600)" alignment="e"><m>\kappa_1</m></label>
+                        <label at="lab-kappa2" anchor="(0,460)" alignment="e"><m>\kappa_2</m></label>
+                        <label at="lab-kappa3" anchor="(0,321)" alignment="e"><m>\kappa_3</m></label>
+                        <label at="lab-kappa4" anchor="(0,181)" alignment="e"><m>\kappa_4</m></label>
+
+                        <label at="lab-lambda1" anchor="(414,595)" alignment="c"><m>\lambda_1</m></label>
+                        <label at="lab-lambda2" anchor="(414,458)" alignment="c"><m>\lambda_2</m></label>
+                        <label at="lab-lambda3" anchor="(415,318)" alignment="c"><m>\lambda_3</m></label>
+                        <label at="lab-lambda4" anchor="(417,178)" alignment="c"><m>\lambda_4</m></label>
+
+                        <!-- curved arrows S above and below -->
+                        <spline at="S-top" points="((127.8,700.8),(147.9,726),(179,742.2),(214.1,743.8),(246.5,730.3),(271.5,702))" stroke="black" thickness="2.5" arrows="1"/>
+                        <label at="lab-S-top" anchor="(197.5,765)" alignment="c"><m>S</m></label>
+                        <spline at="S-bottom" points="((135.9,85),(161.1,57.1),(194.5,43.3),(230.6,44.8),(262.7,61.5),(282.7,86.3))" stroke="black" thickness="2.5" arrows="1"/>
+                        <label at="lab-S-bottom" anchor="(213.5,24)" alignment="c"><m>S</m></label>
+                      </coordinates>
+
+                      <annotations>
+                        <annotation ref="figure" text="A rectangle in two columns, kappa on the left and lambda on the right, and four rows. In each row an arrow, S one to S four, runs from left to right; a curved arrow S runs left to right above and below. Four parts.">
+                          <annotation ref="frame" text="The rectangle, its vertical dividing line, and the three horizontal lines making four rows.">
+                            <annotation ref="box" text="The outer rectangle."/>
+                            <annotation ref="divider" text="The vertical line dividing the left column, for kappa, from the right column, for lambda."/>
+                            <annotation ref="row-lines" text="Three horizontal lines across both columns, making four rows."/>
+                          </annotation>
+                          <annotation ref="kappa" text="The left column, kappa: its four rows are labelled kappa one to kappa four at the left, members of kappa.">
+                            <annotation ref="kappa1" text="Kappa one, the top row on the left."><annotation ref="lab-kappa1"/></annotation>
+                            <annotation ref="kappa2" text="Kappa two, the second row on the left."><annotation ref="lab-kappa2"/></annotation>
+                            <annotation ref="kappa3" text="Kappa three, the third row on the left."><annotation ref="lab-kappa3"/></annotation>
+                            <annotation ref="kappa4" text="Kappa four, the bottom row on the left."><annotation ref="lab-kappa4"/></annotation>
+                          </annotation>
+                          <annotation ref="lambda" text="The right column, lambda: its four rows are labelled lambda one to lambda four at the right, the members of lambda correlated by S with kappa one to kappa four.">
+                            <annotation ref="lambda1" text="Lambda one, the top row on the right."><annotation ref="lab-lambda1"/></annotation>
+                            <annotation ref="lambda2" text="Lambda two, the second row on the right."><annotation ref="lab-lambda2"/></annotation>
+                            <annotation ref="lambda3" text="Lambda three, the third row on the right."><annotation ref="lab-lambda3"/></annotation>
+                            <annotation ref="lambda4" text="Lambda four, the bottom row on the right."><annotation ref="lab-lambda4"/></annotation>
+                          </annotation>
+                          <annotation ref="S" text="The correlator S: one curved arrow S above the rectangle and one below, both running from the kappa side to the lambda side, and the four row arrows S one to S four.">
+                            <annotation ref="S-top" text="Curved arrow S above the rectangle, from left to right."><annotation ref="lab-S-top"/></annotation>
+                            <annotation ref="S-bottom" text="Curved arrow S below the rectangle, from left to right."><annotation ref="lab-S-bottom"/></annotation>
+                            <annotation ref="S1" text="S one, an arrow in the top row from beside a dot in kappa one, across the dividing line, to beside a dot in lambda one.">
+                              <annotation ref="S1-arrow" text="The arrow S one."><annotation ref="lab-S1"/></annotation>
+                              <annotation ref="k1-dot" text="The dot in kappa one, just behind the tail of S one."/>
+                              <annotation ref="l1-dot" text="The dot in lambda one, just beyond the head of S one."/>
+                            </annotation>
+                            <annotation ref="S2" text="S two, an arrow in the second row from a dot in kappa two to a dot in lambda two.">
+                              <annotation ref="S2-arrow" text="The arrow S two."><annotation ref="lab-S2"/></annotation>
+                              <annotation ref="k2-dot" text="The dot in kappa two, just behind the tail of S two."/>
+                              <annotation ref="l2-dot" text="The dot in lambda two, just beyond the head of S two."/>
+                            </annotation>
+                            <annotation ref="S3" text="S three, an arrow in the third row from a dot in kappa three to a dot in lambda three.">
+                              <annotation ref="S3-arrow" text="The arrow S three."><annotation ref="lab-S3"/></annotation>
+                              <annotation ref="k3-dot" text="The dot in kappa three, just behind the tail of S three."/>
+                              <annotation ref="l3-dot" text="The dot in lambda three, just beyond the head of S three."/>
+                            </annotation>
+                            <annotation ref="S4" text="S four, an arrow in the bottom row from a dot in kappa four to a dot in lambda four.">
+                              <annotation ref="S4-arrow" text="The arrow S four."><annotation ref="lab-S4"/></annotation>
+                              <annotation ref="k4-dot" text="The dot in kappa four, just behind the tail of S four."/>
+                              <annotation ref="l4-dot" text="The dot in lambda four, just beyond the head of S four."/>
+                            </annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>
