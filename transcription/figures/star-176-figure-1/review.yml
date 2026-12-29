@@ -1,0 +1,9 @@
+figure: star-176-figure-1
+findings:
+  - kind: annotation
+    severity: minor
+    where: "annotation nodes series-P and series-Q"
+    scan_shows: "two rows (series P and series Q), each a natural group of dots, labels and arrow"
+    redraw_shows: "the annotations refer to series-P and series-Q, but diagram.xml has no <group at=\"series-P\"> or <group at=\"series-Q\"> around the elements, so these tree nodes may not highlight anything when a listener reaches them. ./fig annotations still walks them correctly, so this may be harmless."
+    confidence: low
+summary: "Faithful redraw. All nine dots, nine labels, both arrows and the labels P and Q match the scan in place (within about a unit) and in style, and the annotation tree describes the two series correctly. The only possible issue is that the series-P and series-Q annotation refs have no matching group elements."

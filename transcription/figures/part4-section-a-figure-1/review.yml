@@ -1,0 +1,15 @@
+figure: part4-section-a-figure-1
+findings:
+  - kind: style
+    severity: minor
+    where: "all arrowheads; most visible on the heavy S arrow (x = 39, y = 94) and S-converse arrow (x = 257, y = 222)"
+    scan_shows: "Open, barbed V-shaped arrowheads (two strokes splaying back from the tip), on the heavy vertical arrows and on the thin P, Q and row-end arrows alike."
+    redraw_shows: "Filled solid triangular arrowheads. Direction and position are right, so the reading is the same; only a side-by-side look shows the difference."
+    confidence: high
+  - kind: annotation
+    severity: minor
+    where: "annotation tree, the 'correlator' group"
+    scan_shows: "The text treats the lower row (the series of Q, C'Q) as a counterpart to the upper row: two series that S correlates."
+    redraw_shows: "The lower row and the Q arrow are nested inside the 'correlator' group, one level deeper than the upper row and the P arrow, so the two series are not siblings. Every part and incidence can still be found and is stated correctly; this is a grouping choice only."
+    confidence: medium
+summary: "Every dot, arrow and label of the scan is present, in the right place, with the right topology and the right characters, and the annotations are accurate. The only differences are filled arrowheads where the print has open V-heads, and a lower row nested one level deeper than the upper row in the annotation tree."

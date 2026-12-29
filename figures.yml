@@ -1,0 +1,137 @@
+# The figures of this book: redrawn in PreFigure, or still the scan's crop.
+# Written by porism-worker's figures job; the catalog reads it.  A figure is settled
+# when it is redrawn, or after 2 jobs without a redraw that passed its review.
+count: 6
+settled: 6
+figures:
+  part3-section-b-figure-1:
+    entry: part3-section-b
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 1.26
+    review:
+      findings: 1
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: label
+          where: left of the rectangle, x = 0 to 8, at y = 597, 457, 318, 178 (the kappa labels)
+          what: "scan shows: The crop cuts off the kappas, but the subscripts 1, 2, 3, 4 are printed in full at the left edge (x about 0 to 6) and are clearly readable as row labels. redraw shows: Each \\kappa_i label is anchored at x = 8 with alignment w, so it is set almost entirely outside the bbox. Only a sliver of each subscript shows, far smaller and fainter than the scan's subscripts, and no kappa shows at a"
+        - job: 1
+          round: 1
+          kind: annotation
+          where: annotation 'kappa'
+          what: "scan shows: n/a redraw shows: Says 'The labels are cut by the edge of the scan, only their subscripts showing.' This describes the scan, not the redraw, and a listener cannot use it. Once the labels are drawn in full, this sentence should be removed. If they stay cut, it is still wrong, because in the redraw the subscripts barely show either."
+    match:
+      scan_ink_matched: 0.95
+      redraw_ink_matched: 0.992
+      renderer: rsvg-convert
+    note: "Every line, dot, arrow and label of the scan is in the redraw, in the right place, with the same skew of the rectangle and the same bend and arrowheads on the curved S arrows; the kappa labels, cut off by the crop, are restored correctly from the text. The only finding is a minor one: the annotations group the row arrows S_1 to S_4 under 'the correlator S'."
+  part4-section-a-figure-1:
+    entry: part4-section-a
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.53
+    review:
+      findings: 2
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.835
+      redraw_ink_matched: 0.995
+      renderer: rsvg-convert
+    note: Every dot, arrow and label of the scan is present, in the right place, with the right topology and the right characters, and the annotations are accurate. The only differences are filled arrowheads where the print has open V-heads, and a lower row nested one level deeper than the upper row in the annotation tree.
+  part4-section-c-figure-1:
+    entry: part4-section-c
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.62
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.978
+      redraw_ink_matched: 1.0
+      renderer: rsvg-convert
+    note: I found no must-fix differences. All 28 dots, the 4 squares, the 4 circles, the 5 arrows and the labels Q, R and P are where the scan has them, and the annotations correctly say which dot each square and circle encloses. The only difference is that the redraw's arrowheads are filled triangles, while the scan's are open barbs.
+  star-116-figure-1:
+    entry: star-116
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 4
+      cost_usd: 2.1
+    review:
+      findings: 2
+      must_fix: 0
+      caught:
+        - job: 1
+          round: 1
+          kind: annotation
+          where: row4 annotation and lab-Tz; the first column, x = 227-233, y = 107-376
+          what: 'scan shows: The label T-arrow of z printed at the foot of the column below z. The text right after the figure says that T relates to z every member of the column below z, i.e. T-arrow of z is that whole column (R of z, the dots below it, down to the last row). redraw shows: The column below z is not a part anywhere in the tree, so a listener cannot find it. The only mention is the row4 annotation,'
+    match:
+      scan_ink_matched: 0.955
+      redraw_ink_matched: 0.984
+      renderer: rsvg-convert
+    note: Faithful. All 25 dots of gamma and kappa, the five double-headed R arrows, both braces, the delta oval with its four dots, and every label and equation are present and placed correctly, and the annotations are correct and complete for the text. The only differences are the filled arrowheads against the scan's open barbs, and a slightly flattened right side on the delta oval.
+  star-121-figure-1:
+    entry: star-121
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.8
+    review:
+      findings: 0
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.975
+      redraw_ink_matched: 0.999
+      renderer: rsvg-convert
+    note: "The redraw matches the scan part by part: x and three more tail dots with four rightward arrows, ten cycle dots with ten clockwise arrows, the vertical arrow onto the top dot, the stray stroke, and the labels x, R (twice), a and z, all in the scan's places and with arrowheads at the scan's ends. The annotations describe it correctly in the text's terms, including a's arrow to z, the tail joining the cycle, and the last arrow closing the cycle."
+  star-176-figure-1:
+    entry: star-176
+    status: redrawn
+    jobs: 1
+    last_try:
+      date: '2026-12-29'
+      worker: porism-worker 2026.12.28.2021+g4dd01e4
+      agent: Claude Code 2.1.332
+      model: claude-opus-5-5
+      agent_runs: 2
+      cost_usd: 0.46
+    review:
+      findings: 1
+      must_fix: 0
+    match:
+      scan_ink_matched: 0.744
+      redraw_ink_matched: 0.998
+      renderer: rsvg-convert
+    note: Faithful redraw. All nine dots, nine labels, both arrows and the labels P and Q match the scan in place (within about a unit) and in style, and the annotation tree describes the two series correctly. The only possible issue is that the series-P and series-Q annotation refs have no matching group elements.

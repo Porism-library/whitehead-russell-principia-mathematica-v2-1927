@@ -191,7 +191,8 @@
         <!-- it is placed before that paragraph so as not to split it (the paragraph runs on unbroken). -->
         <figure xml:id="part4-section-c-figure-1">
             <caption/>
-            <image source="part4-section-c-figure-1" width="40%">
+            <image width="40%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/part4-section-c-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Four rows of seven dots, each row ending in a rightward arrow; the first arrow is
@@ -200,6 +201,97 @@
                         row to the last, labelled P.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="part4-section-c-figure-1-diagram">
+                    <diagram dimensions="(562,342)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,562,342)">
+                        <group at="row1-dots">
+                          <point p="(39.8,310.3)" size="2" fill="black"/>
+                          <point p="(90.2,310)" size="2" fill="black"/>
+                          <point p="(138.2,309)" size="2" fill="black"/>
+                          <point p="(185,310)" size="2" fill="black"/>
+                          <point p="(235.3,309)" size="2" fill="black"/>
+                          <point p="(281.8,309.2)" size="2" fill="black"/>
+                          <point p="(329.3,309.3)" size="2" fill="black"/>
+                        </group>
+                        <rectangle at="row1-square" lower-left="(23.8,294.2)" dimensions="(31.5,30.3)" stroke="black" thickness="2.5"/>
+                        <circle at="row1-circle" center="(138.5,308.5)" radius="8" stroke="black" thickness="2.5"/>
+                        <line at="arrow-Q" endpoints="((380,309.2),(460,309.2))" thickness="3.5" arrows="1"/>
+                        <label at="lab-Q" anchor="(476,309)" alignment="c"><m>Q</m></label>
+
+                        <group at="row2-dots">
+                          <point p="(40.8,221.5)" size="2" fill="black"/>
+                          <point p="(91.2,219)" size="2" fill="black"/>
+                          <point p="(138,220.5)" size="2" fill="black"/>
+                          <point p="(187,220.5)" size="2" fill="black"/>
+                          <point p="(234.2,220.5)" size="2" fill="black"/>
+                          <point p="(282.8,220)" size="2" fill="black"/>
+                          <point p="(328.5,220.2)" size="2" fill="black"/>
+                        </group>
+                        <circle at="row2-circle" center="(91.2,218.8)" radius="8" stroke="black" thickness="2.5"/>
+                        <rectangle at="row2-square" lower-left="(123.5,205.5)" dimensions="(28.3,30.5)" stroke="black" thickness="2.5"/>
+                        <line at="arrow-2" endpoints="((380,220.2),(457,220.2))" thickness="3.5" arrows="1"/>
+
+                        <group at="row3-dots">
+                          <point p="(40.4,129.5)" size="2" fill="black"/>
+                          <point p="(90,129.8)" size="2" fill="black"/>
+                          <point p="(137.5,130.4)" size="2" fill="black"/>
+                          <point p="(184.8,130)" size="2" fill="black"/>
+                          <point p="(235.5,131)" size="2" fill="black"/>
+                          <point p="(282,130.8)" size="2" fill="black"/>
+                          <point p="(331,131.4)" size="2" fill="black"/>
+                        </group>
+                        <circle at="row3-circle" center="(40.5,129.2)" radius="8.8" stroke="black" thickness="2.5"/>
+                        <rectangle at="row3-square" lower-left="(171,114.7)" dimensions="(30,29.1)" stroke="black" thickness="2.5"/>
+                        <line at="arrow-3" endpoints="((381,131),(460,131))" thickness="3.5" arrows="1"/>
+
+                        <group at="row4-dots">
+                          <point p="(39.5,40)" size="2" fill="black"/>
+                          <point p="(90.8,39)" size="2" fill="black"/>
+                          <point p="(137,39.8)" size="2" fill="black"/>
+                          <point p="(185,40)" size="2" fill="black"/>
+                          <point p="(234.5,41.2)" size="2" fill="black"/>
+                          <point p="(280.5,39.8)" size="2" fill="black"/>
+                          <point p="(330.5,41.5)" size="2" fill="black"/>
+                        </group>
+                        <circle at="row4-circle" center="(91,38.8)" radius="8.7" stroke="black" thickness="2.5"/>
+                        <rectangle at="row4-square" lower-left="(264.2,23.8)" dimensions="(31.3,32.4)" stroke="black" thickness="2.5"/>
+                        <line at="arrow-R" endpoints="((385,40.6),(461,40.6))" thickness="3.5" arrows="1"/>
+                        <label at="lab-R" anchor="(479,40)" alignment="c"><m>R</m></label>
+
+                        <line at="arrow-P" endpoints="((506.5,312.5),(506.8,32))" thickness="3" arrows="1"/>
+                        <label at="lab-P" anchor="(527,39)" alignment="c"><m>P</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="A series of series: four rows of seven dots, each row a series ending in a rightward arrow, the first labelled Q and the last R; a downward arrow P on the right runs from the first row to the last. Five parts.">
+                          <annotation ref="row1" text="First row, the series generated by Q. Seven dots; the first is enclosed in a square, the third in a circle.">
+                            <annotation ref="row1-dots" text="The seven dots of the first row."/>
+                            <annotation ref="row1-square" text="A small square round the first dot of the first row."/>
+                            <annotation ref="row1-circle" text="A small circle round the third dot of the first row."/>
+                            <annotation ref="arrow-Q" text="Arrow Q, pointing right at the end of the first row: the relation generating this series."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                          <annotation ref="row2" text="Second row, a series. Seven dots; the second is enclosed in a circle, the third in a square.">
+                            <annotation ref="row2-dots" text="The seven dots of the second row."/>
+                            <annotation ref="row2-circle" text="A small circle round the second dot of the second row."/>
+                            <annotation ref="row2-square" text="A small square round the third dot of the second row."/>
+                            <annotation ref="arrow-2" text="Unlabelled arrow pointing right at the end of the second row."/>
+                          </annotation>
+                          <annotation ref="row3" text="Third row, a series. Seven dots; the first is enclosed in a circle, the fourth in a square.">
+                            <annotation ref="row3-dots" text="The seven dots of the third row."/>
+                            <annotation ref="row3-circle" text="A small circle round the first dot of the third row."/>
+                            <annotation ref="row3-square" text="A small square round the fourth dot of the third row."/>
+                            <annotation ref="arrow-3" text="Unlabelled arrow pointing right at the end of the third row."/>
+                          </annotation>
+                          <annotation ref="row4" text="Fourth and last row, the series generated by R. Seven dots; the second is enclosed in a circle, the sixth in a square.">
+                            <annotation ref="row4-dots" text="The seven dots of the fourth row."/>
+                            <annotation ref="row4-circle" text="A small circle round the second dot of the fourth row."/>
+                            <annotation ref="row4-square" text="A small square round the sixth dot of the fourth row."/>
+                            <annotation ref="arrow-R" text="Arrow R, pointing right at the end of the fourth row: the relation generating this series."><annotation ref="lab-R"/></annotation>
+                          </annotation>
+                          <annotation ref="arrow-P" text="Arrow P, a vertical arrow to the right of the rows, running down from the level of the first row to the last: the relation that orders the series themselves, whose field consists of Q, and so on, R, and so on."><annotation ref="lab-P"/></annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <p>

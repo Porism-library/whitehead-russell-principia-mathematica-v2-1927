@@ -68,7 +68,8 @@
         <!-- a1 or a2 or a3 or a4 or a5"; it is set here, after the paragraph. -->
         <figure xml:id="star-176-figure-1">
             <caption/>
-            <image source="star-176-figure-1" width="30%">
+            <image width="30%">
+                <!-- Redrawn in PreFigure from the scan's crop, assets/star-176-figure-1.pdf, which stays beside it. -->
                 <description>
                     <p>
                         Two rows of dots. The upper row has five dots labelled a 1 to a 5 from left to right,
@@ -76,6 +77,64 @@
                         labelled b 1 to b 4 beneath them, with an arrow labelled Q pointing right after the last dot.
                     </p>
                 </description>
+                <prefigure xmlns="https://prefigure.org" label="star-176-figure-1-diagram">
+                    <diagram dimensions="(412,233)" margins="(0,0,0,0)">
+                      <coordinates bbox="(0,0,412,233)">
+                        <definition>A1=(20.5,152.5)</definition>
+                        <definition>A2=(93,152.5)</definition>
+                        <definition>A3=(164.2,152.5)</definition>
+                        <definition>A4=(232.2,152.5)</definition>
+                        <definition>A5=(304.3,152.5)</definition>
+                        <definition>B1=(21,74.5)</definition>
+                        <definition>B2=(92.6,74.5)</definition>
+                        <definition>B3=(161.2,74.5)</definition>
+                        <definition>B4=(233.1,74.5)</definition>
+
+                        <point at="a1" p="A1" size="4.5" fill="black"/>
+                        <point at="a2" p="A2" size="4.5" fill="black"/>
+                        <point at="a3" p="A3" size="4.5" fill="black"/>
+                        <point at="a4" p="A4" size="4.5" fill="black"/>
+                        <point at="a5" p="A5" size="4.5" fill="black"/>
+                        <label at="lab-a1" anchor="(25,188)" alignment="c"><m>a_1</m></label>
+                        <label at="lab-a2" anchor="(96,188)" alignment="c"><m>a_2</m></label>
+                        <label at="lab-a3" anchor="(166,188)" alignment="c"><m>a_3</m></label>
+                        <label at="lab-a4" anchor="(237,188)" alignment="c"><m>a_4</m></label>
+                        <label at="lab-a5" anchor="(308,188)" alignment="c"><m>a_5</m></label>
+                        <line at="arrow-P" endpoints="((324,153.5),(359.5,153.5))" thickness="3" arrows="1"/>
+                        <label at="lab-P" anchor="(378,153)" alignment="c"><m>P</m></label>
+
+                        <point at="b1" p="B1" size="4.5" fill="black"/>
+                        <point at="b2" p="B2" size="4.5" fill="black"/>
+                        <point at="b3" p="B3" size="4.5" fill="black"/>
+                        <point at="b4" p="B4" size="4.5" fill="black"/>
+                        <label at="lab-b1" anchor="(22,37)" alignment="c"><m>b_1</m></label>
+                        <label at="lab-b2" anchor="(94,37)" alignment="c"><m>b_2</m></label>
+                        <label at="lab-b3" anchor="(162,37)" alignment="c"><m>b_3</m></label>
+                        <label at="lab-b4" anchor="(235,37)" alignment="c"><m>b_4</m></label>
+                        <line at="arrow-Q" endpoints="((253,75),(288,75))" thickness="3" arrows="1"/>
+                        <label at="lab-Q" anchor="(304,74)" alignment="c"><m>Q</m></label>
+                      </coordinates>
+                      <annotations>
+                        <annotation ref="figure" text="Two rows of dots illustrating two series. The upper row, the series P, has five terms a one to a five; the lower row, the series Q, has four terms b one to b four. Two parts.">
+                          <annotation ref="series-P" text="The series P: five dots in a row, a one to a five from left to right, with an arrow labelled P after a five pointing right.">
+                            <annotation ref="a1" text="a one, first term of P."><annotation ref="lab-a1"/></annotation>
+                            <annotation ref="a2" text="a two, second term of P."><annotation ref="lab-a2"/></annotation>
+                            <annotation ref="a3" text="a three, third term of P."><annotation ref="lab-a3"/></annotation>
+                            <annotation ref="a4" text="a four, fourth term of P."><annotation ref="lab-a4"/></annotation>
+                            <annotation ref="a5" text="a five, last term of P."><annotation ref="lab-a5"/></annotation>
+                            <annotation ref="arrow-P" text="An arrow pointing right, after a five, labelled P."><annotation ref="lab-P"/></annotation>
+                          </annotation>
+                          <annotation ref="series-Q" text="The series Q: four dots in a row below, b one to b four from left to right, each under the a of the same number as drawn, with an arrow labelled Q after b four pointing right.">
+                            <annotation ref="b1" text="b one, first term of Q."><annotation ref="lab-b1"/></annotation>
+                            <annotation ref="b2" text="b two, second term of Q."><annotation ref="lab-b2"/></annotation>
+                            <annotation ref="b3" text="b three, third term of Q."><annotation ref="lab-b3"/></annotation>
+                            <annotation ref="b4" text="b four, last term of Q."><annotation ref="lab-b4"/></annotation>
+                            <annotation ref="arrow-Q" text="An arrow pointing right, after b four, labelled Q."><annotation ref="lab-Q"/></annotation>
+                          </annotation>
+                        </annotation>
+                      </annotations>
+                    </diagram>
+                </prefigure>
             </image>
         </figure>
         <!-- No label or caption on the page. -->
