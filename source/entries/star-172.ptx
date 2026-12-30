@@ -1092,7 +1092,7 @@
         <!-- XREF: *161·2 (star-161, *161·2); *166·13 (star-166, *166·13); *153·101 (star-153, *153·101) -->
     </p>
     <!-- Original: *172·321 -->
-    <p><fn xml:id="star-172-corrected-1">The original prints <m>C\descf P</m> in the left side, an apparent misprint. The summary of this number has it.</fn>
+    <p><fn xml:id="star-172-corrected-1">The original prints <m>C\descf P</m> in the left side, an apparent misprint for <m>P</m>. The summary of this number has it.</fn>
         <md>
             <mrow xml:id="star-172-321">
                 &amp; {\ast}\mathbf{172{\cdot}321}.\quad \vdash : Z \mathrel{\sim\in} C\descf P \mathrel{.} \supset \mathrel{.} \Pi\descf(Z \pluslarr P) \mathrel{\mathrm{smor}} Z \times \Pi\descf P
@@ -1108,7 +1108,7 @@
         proving <xref ref="star-172-35" text="custom"><m>{\ast}172{\cdot}35</m></xref> (as well as <m>{\ast}176{\cdot}4</m><!-- XREF: star-176, *176·4 -->).
     </p>
     <!-- Original: *172·33 -->
-    <p><fn xml:id="star-172-corrected-2">The original prints <m>M'</m> in the last equation, an apparent misprint. The left side has <m>N</m>.</fn>
+    <p><fn xml:id="star-172-corrected-2">The original prints <m>M'</m> in the last equation, an apparent misprint for <m>N</m>. The left side has <m>N</m>.</fn>
         <md>
             <mrow xml:id="star-172-33">
                 &amp; {\ast}\mathbf{172{\cdot}33}.\quad \vdash :: \dot{\exists}!\, P \mathrel{.} \dot{\exists}!\, Q \mathrel{.} C\descf P \cap C\descf Q = \Lambda \mathrel{.} \supset :.
@@ -1122,7 +1122,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-172-corrected-3">The original prints <m>M'</m> in the last line, an apparent misprint. The line before has it so.</fn>
+        <em>Dem.</em><fn xml:id="star-172-corrected-3">The original prints <m>M'</m> in the last line, an apparent misprint for <m>N</m>. The line before has it so.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}80{\cdot}66 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : M \in F_{\Delta}\descf(C\descf P \cup C\descf Q) \mathrel{.} \equiv \mathrel{.}
@@ -1610,7 +1610,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-172-corrected-4">The original prints <m>S</m> in the second equation, an apparent misprint.</fn>
+        <em>Dem.</em><fn xml:id="star-172-corrected-4">The original prints <m>S</m> in the second equation, an apparent misprint for <m>S'</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}164{\cdot}1 \mathrel{.} {\ast}150{\cdot}22 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : C\descf P = T{\dagger}\pldescf C\descf Q :

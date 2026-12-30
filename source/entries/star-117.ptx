@@ -2128,7 +2128,7 @@
     <!-- In the line before (7) the page prints "= (ρ − α′ − β′) ∩ (σ ∩ α′) ∪ ι‘x′", with ∩ where the left side -->
     <!-- has ∪; kept as printed.  The references "*21 33" (line (6)) and "[*24 48.Hp]" lack their raised point. -->
     <p>
-        <em>Dem.</em><fn xml:id="star-117-corrected-1">The original prints <m>\cap</m> in the right side, an apparent misprint. The left side has it.</fn>
+        <em>Dem.</em><fn xml:id="star-117-corrected-1">The original prints <m>\cap</m> in the right side, an apparent misprint for <m>\cup</m>. The left side has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}115{\cdot}11{\cdot}145 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp}

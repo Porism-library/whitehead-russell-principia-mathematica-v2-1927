@@ -1019,7 +1019,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-118-corrected-1">The original prints <m>\nu \times \varpi</m> in the left side, an apparent misprint. The other lines of the proof have it.</fn>
+        <em>Dem.</em><fn xml:id="star-118-corrected-1">The original prints <m>\nu \times \varpi</m> in the left side, an apparent misprint for <m>\nu +_{\mathrm{c}} \varpi</m>. The other lines of the proof have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}116{\cdot}52 \mathrel{.} \supset \vdash : \mu \neq 0 \mathrel{.} \supset \mathrel{.}

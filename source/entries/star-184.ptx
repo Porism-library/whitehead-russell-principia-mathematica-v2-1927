@@ -324,7 +324,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-184-corrected-1">The original prints <m>Q</m> in the first bracket, an apparent misprint. The proposition has it.</fn>
+        <em>Dem.</em><fn xml:id="star-184-corrected-1">The original prints <m>Q</m> in the first bracket, an apparent misprint for <m>R</m>. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}180{\cdot}3 \mathrel{.} {\ast}184{\cdot}13 \mathrel{.} \supset
@@ -416,7 +416,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-184-corrected-2">The original prints 1 without a dot in the last formula, an apparent typo. Steps (2) and (4) have the dot.</fn>
+        <em>Dem.</em><fn xml:id="star-184-corrected-2">The original prints 1 without a dot in the last formula, an apparent typo for \dot{1}. Steps (2) and (4) have the dot.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}166{\cdot}53 \mathrel{.} {\ast}180{\cdot}32 \mathrel{.} {\ast}165{\cdot}251 \mathrel{.} \supset

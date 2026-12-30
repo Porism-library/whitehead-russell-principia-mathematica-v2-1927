@@ -53,7 +53,7 @@
             <md>
                 QPR \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda.
             </md>
-            If <m>P</m> is a serial relation, as we are supposing, this is equivalent to<fn xml:id="star-163-corrected-1">The original prints <m>P</m>, an apparent misprint. The formula given before for this property has it.</fn>
+            If <m>P</m> is a serial relation, as we are supposing, this is equivalent to<fn xml:id="star-163-corrected-1">The original prints <m>P</m>, an apparent misprint for <m>R</m>. The formula given before for this property has it.</fn>
             <md>
                 Q, R \in C\descf P \mathrel{.} Q \neq R \mathrel{.} \supset_{Q, R} \mathrel{.} C\descf Q \cap C\descf R = \Lambda.
             </md>

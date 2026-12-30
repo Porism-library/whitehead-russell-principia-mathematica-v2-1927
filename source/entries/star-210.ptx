@@ -120,7 +120,7 @@
             <md>
                 {\ast}\mathbf{210{\cdot}23}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa - \lambda \mathrel{.} \supset \mathrel{.}
                 p\descf\lambda = \mathrm{prec}_Q\descf\lambda = \mathrm{tl}_Q\descf\lambda
-            </md><fn xml:id="star-210-corrected-1">The original prints the subscript <m>P</m> in the last term, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
+            </md><fn xml:id="star-210-corrected-1">The original prints the subscript <m>P</m> in the last term, an apparent misprint for <m>Q</m>. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
             <md>
                 {\ast}\mathbf{210{\cdot}232}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} p\descf\lambda = \mathrm{limin}_Q\descf\lambda
             </md>
@@ -499,7 +499,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-210-corrected-2">The original prints <m>\kappa</m> in the last clause, an apparent misprint. The next line needs it.</fn>
+        <em>Dem.</em><fn xml:id="star-210-corrected-2">The original prints <m>\kappa</m> in the last clause, an apparent misprint for <m>\lambda</m>. The next line needs it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}10{\cdot}1 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \alpha \in \kappa \mathrel{.} \lambda \subset \kappa \mathrel{.} \supset :\mathrel{.}
@@ -779,14 +779,14 @@
         <!-- "In": the n is damaged in the print (it looks like "Ir"). -->
     </p>
     <!-- Original: *210·232 -->
-    <p><fn xml:id="star-210-corrected-3">The original prints the subscript <m>P</m> in the last term, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
+    <p><fn xml:id="star-210-corrected-3">The original prints the subscript <m>P</m> in the last term, an apparent misprint for <m>Q</m>. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md xml:id="star-210-232">
             {\ast}\mathbf{210{\cdot}232}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} p\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} p\descf\lambda = \mathrm{limin}_{Q}\descf\lambda
             \qquad [{\ast}210{\cdot}21{\cdot}23]
         </md>
     </p>
     <!-- Original: *210·233 -->
-    <p><fn xml:id="star-210-corrected-4">The original prints the subscript <m>P</m> in the last term, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
+    <p><fn xml:id="star-210-corrected-4">The original prints the subscript <m>P</m> in the last term, an apparent misprint for <m>Q</m>. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md xml:id="star-210-233">
             {\ast}\mathbf{210{\cdot}233}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}2 \mathrel{.} \lambda \subset \kappa \mathrel{.} s\descf\lambda \in \kappa \mathrel{.} \supset \mathrel{.} s\descf\lambda = \mathrm{limax}_Q\descf\lambda
             \qquad [{\ast}210{\cdot}211{\cdot}231]
@@ -1097,7 +1097,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-210-corrected-5">The original prints the subscript <m>P</m> in the last formula, an apparent misprint. Lines (2) and (4) have it.</fn>
+        <em>Dem.</em><fn xml:id="star-210-corrected-5">The original prints the subscript <m>P</m> in the last formula, an apparent misprint for <m>Q</m>. Lines (2) and (4) have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}210{\cdot}251 \mathrel{.} \supset \vdash :\mathrel{.} \mathrm{Hp} \mathrel{.} \supset : \lambda \subset \kappa \mathrel{.} \supset_{\lambda} \mathrel{.}
@@ -1238,7 +1238,7 @@
         <m>Q</m> is Dedekindian both upwards and downwards.
     </p>
     <!-- Original: *210·29 -->
-    <p><fn xml:id="star-210-corrected-7">The original prints the subscript <m>P</m> both times in the two limits, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
+    <p><fn xml:id="star-210-corrected-7">The original prints the subscript <m>P</m> both times in the two limits, an apparent misprint for <m>Q</m>. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md xml:id="star-210-29">
             {\ast}\mathbf{210{\cdot}29}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}251 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_Q \cap \convdom\descf\mathrm{limin}_Q
             \qquad [{\ast}210{\cdot}28 \mathrel{.} {\ast}207{\cdot}44]
@@ -1246,7 +1246,7 @@
         <!-- XREF: star-207, *207·44 -->
     </p>
     <!-- Original: *210·291 -->
-    <p><fn xml:id="star-210-corrected-8">The original prints the subscript <m>P</m> both times in the two limits, an apparent misprint. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
+    <p><fn xml:id="star-210-corrected-8">The original prints the subscript <m>P</m> both times in the two limits, an apparent misprint for <m>Q</m>. The series of this proposition is <m>Q</m>, and so are its limits in *210·252.</fn>
         <md>
             <mrow xml:id="star-210-291">
                 {\ast}\mathbf{210{\cdot}291}.\quad \vdash : \mathrm{Hp}\,{\ast}210{\cdot}252 \mathrel{.} \supset \mathrel{.} (\lambda) \mathrel{.} \lambda \in \convdom\descf\mathrm{limax}_Q \cap \convdom\descf\mathrm{limin}_Q

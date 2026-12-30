@@ -111,7 +111,7 @@
             <md>
                 P \fieldlim \alpha = \dot{\Lambda},
             </md>
-            so that we have<fn xml:id="star-205-corrected-1">The original prints <m>\dot{\Lambda}</m> with a dot, an apparent misprint. It is a class.</fn>
+            so that we have<fn xml:id="star-205-corrected-1">The original prints <m>\dot{\Lambda}</m> with a dot, an apparent misprint for <m>\Lambda</m>. It is a class.</fn>
             <md>
                 \overrightarrow{\mathrm{min}}_P\descf\alpha = \Lambda \quad\text{when}\quad \alpha \in 1 \mathrel{.} \alpha \subset C\descf P.
             </md>
@@ -1098,7 +1098,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-205-corrected-4">The original prints the subscript <m>x</m> in the last implication, an apparent misprint. The other lines have <m>y</m>.</fn>
+        <em>Dem.</em><fn xml:id="star-205-corrected-4">The original prints the subscript <m>x</m> in the last implication, an apparent misprint for <m>y</m>. The other lines have <m>y</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}31 \mathrel{.} {\ast}71{\cdot}36 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :. x = \mathrm{min}_P\descf\alpha \mathrel{.} \equiv : x \mathbin{\mathrm{min}_P} \alpha :
@@ -1378,7 +1378,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-205-corrected-5">The original prints <m>P</m> without a breve in the last term, an apparent misprint. The minimum is defined with the converse of <m>P</m>.</fn><fn xml:id="star-205-corrected-6">The original prints <m>P</m> without a breve, twice in the last formula, an apparent misprint. The minimum is defined with the converse of <m>P</m>.</fn>
+        <em>Dem.</em><fn xml:id="star-205-corrected-5">The original prints <m>P</m> without a breve in the last term, an apparent misprint for <m>\breve{P}</m>. The minimum is defined with the converse of <m>P</m>.</fn><fn xml:id="star-205-corrected-6">The original prints <m>P</m> without a breve, twice in the last formula, an apparent misprint for <m>\breve{P}</m>. The minimum is defined with the converse of <m>P</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}37{\cdot}2 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} -\breve{P}\pldescf\beta \subset -\breve{P}\pldescf\alpha \mathrel{.}
@@ -2125,7 +2125,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-205-corrected-9">The original prints <m>\breve{P}</m> with a breve in the last bracket, an apparent misprint. The maximum is defined with <m>P</m>.</fn>
+        <em>Dem.</em><fn xml:id="star-205-corrected-9">The original prints <m>\breve{P}</m> with a breve in the last bracket, an apparent misprint for <m>P</m>. The maximum is defined with <m>P</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}205{\cdot}111 \mathrel{.} {\ast}161{\cdot}2 \mathrel{.} \supset \vdash : P = \dot{\Lambda} \mathrel{.} \supset \mathrel{.} \overrightarrow{\mathrm{max}}_P\descf\alpha = \Lambda \mathrel{.} \overrightarrow{\mathrm{max}}\,(P \plusrarr z)\descf\alpha = \Lambda \tag{1}

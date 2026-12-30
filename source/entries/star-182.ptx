@@ -643,7 +643,7 @@
         <!-- A speck below the first 1 of "1 → 1"; not a sign. -->
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-182-corrected-1">The original prints <m>\breve{T}</m>, an apparent misprint. The proposition has it.</fn>
+        <em>Dem.</em><fn xml:id="star-182-corrected-1">The original prints <m>\breve{T}</m>, an apparent misprint for <m>T{\dagger}</m>. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}74{\cdot}775 \frac{T, T{\dagger}, C\descf\Sigma\descf\hrdown\rsemi Q}{Q, R, \lambda} \mathrel{.} \supset
@@ -725,7 +725,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-182-corrected-2">The original prints <m>S</m> in the last line, an apparent misprint. The proposition has it.</fn>
+        <em>Dem.</em><fn xml:id="star-182-corrected-2">The original prints <m>S</m> in the last line, an apparent misprint for <m>Q</m>. The proposition has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}162{\cdot}22 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : S \in C\descf Q \mathrel{.}

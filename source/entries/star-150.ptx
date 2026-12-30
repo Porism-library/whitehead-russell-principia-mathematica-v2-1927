@@ -546,7 +546,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-150-corrected-1">The original prints <m>T</m>, an apparent misprint. It follows from the line before.</fn>
+        <em>Dem.</em><fn xml:id="star-150-corrected-1">The original prints <m>T</m>, an apparent misprint for <m>N</m>. It follows from the line before.</fn>
         <md>
             <mrow>
                 &amp;\vdash \mathrel{.} {\ast}150{\cdot}17{\cdot}13 \mathrel{.} \supset \vdash \mathrel{.} (R \upharpoonright \lambda){\dagger}\rsemi Q = R{\dagger}\rsemi {\fieldlim}\,\lambda\rsemi Q \tag{1}
@@ -984,7 +984,7 @@
         </md>
     </p>
     <!-- Original: *150·512 -->
-    <p><fn xml:id="star-150-corrected-2">The original prints <m>R</m> in the first equation, an apparent misprint. The two propositions before it have <m>P</m>.</fn>
+    <p><fn xml:id="star-150-corrected-2">The original prints <m>R</m> in the first equation, an apparent misprint for <m>P</m>. The two propositions before it have <m>P</m>.</fn>
         <md xml:id="star-150-512">
             {\ast}\mathbf{150{\cdot}512}.\quad \vdash : \alpha\, (C\rsemi R)\, \beta \mathrel{.} \equiv \mathrel{.} (\exists P, Q) \mathrel{.}
             \alpha = C\descf P \mathrel{.} \beta = C\descf Q \mathrel{.} PRQ
@@ -1358,7 +1358,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-150-corrected-3">The original prints <m>Y</m> in the last line, an apparent misprint. It follows from the line before.</fn>
+        <em>Dem.</em><fn xml:id="star-150-corrected-3">The original prints <m>Y</m> in the last line, an apparent misprint for <m>N</m>. It follows from the line before.</fn>
         <md>
             <mrow>
                 &amp;\vdash \mathrel{.} {\ast}150{\cdot}56 \mathrel{.} \supset \vdash : M\, (I{\dagger}\rsemi Q)\, N \mathrel{.} \equiv \mathrel{.} (\exists X, Y) \mathrel{.} XQY \mathrel{.}
@@ -1448,7 +1448,7 @@
         </md>
     </p>
     <!-- Original: *150·931 -->
-    <p><fn xml:id="star-150-corrected-4">The original prints <m>S</m> and a gap in the right side, an apparent misprint. Line (2) of the proof has it.</fn>
+    <p><fn xml:id="star-150-corrected-4">The original prints <m>S</m> and a gap in the right side, an apparent misprint for <m>S_{\epsilon}</m>. Line (2) of the proof has it.</fn>
         <md xml:id="star-150-931">
             {\ast}\mathbf{150{\cdot}931}.\quad \vdash : s\descf C\pldescf C\descf Q \subset \convdom\descf S \mathrel{.} \supset \mathrel{.}
             C\pldescf C\descf S{\dagger}\rsemi Q = S_{\epsilon}\pldescf C\pldescf C\descf Q
@@ -1563,7 +1563,7 @@
         which is the analogue of <xref ref="star-150-94" text="custom"><m>{\ast}150{\cdot}94</m></xref>.
     </p>
     <!-- Original: *150·95 -->
-    <p><fn xml:id="star-150-corrected-5">The original prints <m>S</m> without a subscript in the right side, an apparent misprint. Line (1) of the proof has it.</fn>
+    <p><fn xml:id="star-150-corrected-5">The original prints <m>S</m> without a subscript in the right side, an apparent misprint for <m>S_{\epsilon}</m>. Line (1) of the proof has it.</fn>
         <md xml:id="star-150-95">
             {\ast}\mathbf{150{\cdot}95}.\quad \vdash : C\descf R \subset \mathrm{Cl}\descf\alpha \mathrel{.} \supset \mathrel{.} (S \upharpoonright \alpha)_{\epsilon}\rsemi R = S_{\epsilon}\rsemi R
         </md>
@@ -1634,7 +1634,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-150-corrected-6">The original prints <m>=</m> in the last line, an apparent misprint.</fn>
+        <em>Dem.</em><fn xml:id="star-150-corrected-6">The original prints <m>=</m> in the last line, an apparent misprint for <m>\equiv</m>.</fn>
         <md>
             <mrow>
                 &amp;\vdash \mathrel{.} {\ast}150{\cdot}4 \mathrel{.} \supset \vdash : R\, \{\dot{s}\rsemi(U \parallel \breve{W})_{\epsilon} \upharpoonright \lambda\}\, S \mathrel{.} \equiv \mathrel{.}

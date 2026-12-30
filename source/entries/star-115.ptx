@@ -1160,7 +1160,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-115-corrected-1">The original prints <m>\dot{s}</m> with a dot, an apparent misprint. The proposition and line (1) have it without the dot.</fn>
+        <em>Dem.</em><fn xml:id="star-115-corrected-1">The original prints <m>\dot{s}</m> with a dot, an apparent misprint for <m>s</m>. The proposition and line (1) have it without the dot.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}35{\cdot}75 \mathrel{.} \supset \vdash : {\sim}\exists !\,
@@ -1319,7 +1319,7 @@
         <!-- The page shows "*115 601", the point not visible; it is supplied. -->
     </p>
     <!-- Original: *115·61 -->
-    <p><fn xml:id="star-115-corrected-2">The original prints the superscript 3 in the first condition, an apparent typo.</fn>
+    <p><fn xml:id="star-115-corrected-2">The original prints the superscript 3 in the first condition, an apparent typo for 2.</fn>
         <md>
             <mrow xml:id="star-115-61">
                 &amp; {\ast}\mathbf{115{\cdot}61}.\quad \vdash :\mathrel{.} (R\pldescf\gamma) \upharpoonleft R, S

@@ -1513,7 +1513,7 @@
         while <m>\mathrm{D}\pldescf\lambda</m> represents the rows.
     </p>
     <p>
-        We prove, in <xref ref="star-116-41" text="custom"><m>{\ast}116{\cdot}41</m></xref>, that <m>\overrightarrow{T}\pldescf\gamma</m>, the class of columns, has double<fn xml:id="star-116-corrected-1">The original prints <q>rows</q>, an apparent typo. The paragraph before says that this class represents the columns.</fn> similarity
+        We prove, in <xref ref="star-116-41" text="custom"><m>{\ast}116{\cdot}41</m></xref>, that <m>\overrightarrow{T}\pldescf\gamma</m>, the class of columns, has double<fn xml:id="star-116-corrected-1">The original prints <q>rows</q>, an apparent typo for <q>columns</q>. The paragraph before says that this class represents the columns.</fn> similarity
         with <m>\lambda \dnarr \pldescf\gamma</m>, or, what comes to the same thing, with <m>\kappa \dnarr \pldescf\gamma</m>. Hence it follows
         that <m>T\pldescf\gamma</m>, which is the whole class of dots, is similar to <m>\gamma \times \lambda</m> or <m>\gamma \times \kappa</m>, and
         that <m>\mathrm{Nc}\descf\epsilon_{\Delta}\descf\overrightarrow{T}\pldescf\gamma</m>, which is the product of the numbers of the columns, is equal
@@ -1561,7 +1561,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-116-corrected-2">The original prints <m>Q</m> in the last formula, an apparent misprint. The members of <m>\lambda</m> are called <m>R</m> and <m>S</m> here.</fn>
+        <em>Dem.</em><fn xml:id="star-116-corrected-2">The original prints <m>Q</m> in the last formula, an apparent misprint for <m>S</m>. The members of <m>\lambda</m> are called <m>R</m> and <m>S</m> here.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}21{\cdot}33 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : x W P \mathrel{.} x W Q \mathrel{.} \equiv \mathrel{.}
@@ -3270,7 +3270,7 @@
         <!-- XREF: star-115, *115·51; star-112, *112·1; *85·61 (Volume I, not in this book) -->
     </p>
     <!-- Original: *116·661 -->
-    <p><fn xml:id="star-116-corrected-4">The original prints <m>\Sigma\mathrm{N}</m> in the exponent, an apparent misprint. The summary of this number has it.</fn>
+    <p><fn xml:id="star-116-corrected-4">The original prints <m>\Sigma\mathrm{N}</m> in the exponent, an apparent misprint for <m>\Sigma\mathrm{Nc}\descf\kappa</m>. The summary of this number has it.</fn>
         <md xml:id="star-116-661">
             {\ast}\mathbf{116{\cdot}661}.\quad \vdash \mathrel{.} \Pi\mathrm{Nc}\descf(\alpha \exp)\pldescf\kappa = (\mathrm{Nc}\descf\alpha)^{\Sigma\mathrm{Nc}\descf\kappa}
             \qquad [{\ast}116{\cdot}66{\cdot}657 \mathrel{.} {\ast}115{\cdot}12 \mathrel{.} {\ast}112{\cdot}101]

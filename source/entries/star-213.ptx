@@ -834,7 +834,7 @@
     </p>
     <p>
         <!-- In (1), printed "C'P =" with a blank space after the P, where a subscript would stand (600 dpi); kept as printed. -->
-        <em>Dem.</em><fn xml:id="star-213-corrected-1">The original prints <m>P</m> and a blank space in the left side, an apparent misprint.</fn>
+        <em>Dem.</em><fn xml:id="star-213-corrected-1">The original prints <m>P</m> and a blank space in the left side, an apparent misprint for <m>P_{\varsigma}</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}213{\cdot}156 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} C\descf P_{\varsigma} = \convdom\descf P_{\varsigma} \tag{1}
@@ -1814,7 +1814,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-213-corrected-2">The original prints <m>Q</m> without a subscript in the last alternative but one, an apparent misprint. The last line has it.</fn><fn xml:id="star-213-corrected-3">The original prints <m>Q</m> in the first alternative, an apparent misprint. The relation holds between <m>R</m> and <m>S</m>.</fn><fn xml:id="star-213-corrected-4">The original prints <m>\beta</m> in the fourth alternative, an apparent misprint. The alternative begins with the existence of <m>\gamma</m>.</fn><fn xml:id="star-213-corrected-5">The original prints <m>\beta</m> in the third alternative, an apparent misprint. The alternative begins with the existence of <m>\gamma</m>.</fn>
+        <em>Dem.</em><fn xml:id="star-213-corrected-2">The original prints <m>Q</m> without a subscript in the last alternative but one, an apparent misprint for <m>Q_{\varsigma}</m>. The last line has it.</fn><fn xml:id="star-213-corrected-3">The original prints <m>Q</m> in the first alternative, an apparent misprint for <m>S</m>. The relation holds between <m>R</m> and <m>S</m>.</fn><fn xml:id="star-213-corrected-4">The original prints <m>\beta</m> in the fourth alternative, an apparent misprint for <m>\gamma</m>. The alternative begins with the existence of <m>\gamma</m>.</fn><fn xml:id="star-213-corrected-5">The original prints <m>\beta</m> in the third alternative, an apparent misprint for <m>\gamma</m>. The alternative begins with the existence of <m>\gamma</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}213{\cdot}1 \mathrel{.} {\ast}211{\cdot}841 \mathrel{.} \supset \vdash :: \mathrm{Hp} \mathrel{.} \supset :. R \, (P \relsum Q)_{\varsigma} \, S \mathrel{.} \equiv :

@@ -1362,7 +1362,7 @@
         <!-- The page shows "*120 41", the point not visible; it is supplied. -->
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-120-corrected-1">The original prints <m>=</m> in the last formula, an apparent misprint.</fn>
+        <em>Dem.</em><fn xml:id="star-120-corrected-1">The original prints <m>=</m> in the last formula, an apparent misprint for <m>\in</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}110{\cdot}4 \mathrel{.} \mathrm{Transp} \mathrel{.} {\ast}118{\cdot}25
@@ -1666,7 +1666,7 @@
         <!-- XREF: star-119, *119·34 -->
     </p>
     <!-- Original: *120·417 -->
-    <p><fn xml:id="star-120-corrected-2">The original prints <m>\mu</m> in the hypothesis, an apparent misprint. The rest of the proposition is about <m>\gamma</m>.</fn>
+    <p><fn xml:id="star-120-corrected-2">The original prints <m>\mu</m> in the hypothesis, an apparent misprint for <m>\gamma</m>. The rest of the proposition is about <m>\gamma</m>.</fn>
         <md>
             <mrow xml:id="star-120-417">
                 &amp; {\ast}\mathbf{120{\cdot}417}.\quad \vdash : \gamma \in \mathrm{N}_0\mathrm{C} - \iota\descf 0
@@ -2410,7 +2410,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-120-corrected-3">The original prints <m>\alpha' + \beta'</m> three times in the line after (1), an apparent misprint. These are cardinals, and the rest of the proof has the sum of cardinals.</fn>
+        <em>Dem.</em><fn xml:id="star-120-corrected-3">The original prints <m>\alpha' + \beta'</m> three times in the line after (1), an apparent misprint for <m>\alpha' +_{\mathrm{c}} \beta'</m>. These are cardinals, and the rest of the proof has the sum of cardinals.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}120{\cdot}414{\cdot}124 \mathrel{.} {\ast}110{\cdot}42 \mathrel{.}
