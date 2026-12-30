@@ -81,7 +81,7 @@
     <!-- A rule is printed here, between the summary and the propositions. -->
 
     <!-- Original: *215·01 -->
-    <p><fn xml:id="star-215-corrected-1">The original prints the first <m>\alpha</m> without a circumflex in the right side, an apparent misprint. The summary has it.</fn>
+    <p><fn xml:id="star-215-corrected-1">The original prints the first <m>\alpha</m> without a circumflex in the right side, an apparent misprint for <m>\hat{\alpha}</m>. The summary has it.</fn>
         <md xml:id="star-215-01">
             {\ast}\mathbf{215{\cdot}01}.\quad \mathrm{str}\descf P = \hat{\alpha}\,(\alpha \subset C\descf P \mathrel{.} P\pldescf\alpha \cap \breve{P}\pldescf\alpha \subset \alpha) \qquad \mathrm{Df}
         </md>
@@ -394,7 +394,7 @@
     </p>
     <!-- page 668 (PDF 704) -->
     <!-- Original: *215·17 -->
-    <p><fn xml:id="star-215-corrected-2">The original prints the first <m>P</m> without a breve in the conclusion, an apparent misprint. Step (1) of the proof has it.</fn>
+    <p><fn xml:id="star-215-corrected-2">The original prints the first <m>P</m> without a breve in the conclusion, an apparent misprint for <m>\breve{P}</m>. Step (1) of the proof has it.</fn>
         <!-- The statement prints "P“α ∩ P“β" with no breve over either P (600 dpi), though step (1) of -->
         <md xml:id="star-215-17">
             {\ast}\mathbf{215{\cdot}17}.\quad \vdash : P \in \mathrm{trans} \mathrel{.} \supset \mathrel{.} \breve{P}\pldescf\alpha \cap P\pldescf\beta \in \mathrm{str}\descf P
@@ -828,7 +828,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-215-corrected-3">The original prints <m>\mu</m> in the last formula, an apparent misprint.</fn>
+        <em>Dem.</em><fn xml:id="star-215-corrected-3">The original prints <m>\mu</m> in the last formula, an apparent misprint for <m>\beta</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}84{\cdot}12 \mathrel{.} \supset \vdash :. \mathrm{Hp} \mathrel{.} \supset : \alpha, \beta \in \mu \mathrel{.} \alpha \neq \beta \mathrel{.} \supset \mathrel{.} \alpha \cap \beta = \Lambda : \tag{1}

@@ -329,7 +329,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-165-corrected-1">The original prints <m>w</m> in the last formula, an apparent misprint. <m>w</m> is not among the variables of this clause.</fn>
+        <em>Dem.</em><fn xml:id="star-165-corrected-1">The original prints <m>w</m> in the last formula, an apparent misprint for <m>z</m>. <m>w</m> is not among the variables of this clause.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}165{\cdot}161{\cdot}162 \mathrel{.} {\ast}162{\cdot}11 \mathrel{.} \supset
@@ -1229,7 +1229,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-165-corrected-2">The original prints <m>\| R</m> in the right side, an apparent misprint. Proposition *165·311, which is cited, has it.</fn>
+        <em>Dem.</em><fn xml:id="star-165-corrected-2">The original prints <m>\| R</m> in the right side, an apparent misprint for <m>R \mid</m>. Proposition *165·311, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}151{\cdot}22 \mathrel{.} {\ast}165{\cdot}35 \mathrel{.} \quad \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}

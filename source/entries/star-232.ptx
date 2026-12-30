@@ -161,7 +161,7 @@
             limit of the function for the class <m>Q_{\ast}\pldescf(\alpha \cap \convdom\descf R)</m>, if <m>x</m> is a member of
             <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>, it is its maximum (<xref ref="star-232-352" text="custom"><m>{\ast}232{\cdot}352</m></xref>), while if <m>x</m> is not a member of
             <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>, it is its sequent (<xref ref="star-232-356" text="custom"><m>{\ast}232{\cdot}356</m></xref>), assuming <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \cup (\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha = C\descf P</m>,
-            which, as we saw (<m>{\ast}232{\cdot}22</m><fn xml:id="star-232-corrected-1">The original prints *233·22, an apparent typo. The proposition was given just before.</fn><!-- XREF: star-233, *233·22 (so printed; probably meant *232·22, which this entry gives above) -->), is generally the case, and assuming also <m>P \in \mathrm{Ser}</m>.
+            which, as we saw (<m>{\ast}232{\cdot}22</m><fn xml:id="star-232-corrected-1">The original prints *233·22, an apparent typo for *232·22. The proposition was given just before.</fn><!-- XREF: star-233, *233·22 (so printed; probably meant *232·22, which this entry gives above) -->), is generally the case, and assuming also <m>P \in \mathrm{Ser}</m>.
             On the other hand, if <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> has no maximum, <m>x</m> is the minimum of
             <m>(\breve{P}\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m>; and if <m>(P\overline{R}Q)_{\mathrm{sc}}\descf\alpha</m> has a maximum other than <m>x</m>, this is <m>P_1\descf x</m>
             <!-- page 710 (PDF 746) -->
@@ -864,7 +864,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-232-corrected-4">The original prints no subscript after the bracket in the last formula, an apparent typo. Proposition *232·356, which is cited, has it.</fn>
+        <em>Dem.</em><fn xml:id="star-232-corrected-4">The original prints no subscript after the bracket in the last formula, an apparent typo: <m>\mathrm{sc}</m> is missing. Proposition *232·356, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}232{\cdot}358 \mathrel{.} \mathrm{Transp} \mathrel{.} \supset

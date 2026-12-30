@@ -1656,7 +1656,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-212-corrected-1">The original prints <m>\beta</m> in the last formula, an apparent misprint. Proposition *212·62, which is cited, has it.</fn>
+        <em>Dem.</em><fn xml:id="star-212-corrected-1">The original prints <m>\beta</m> in the last formula, an apparent misprint for <m>\alpha</m>. Proposition *212·62, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}33{\cdot}24 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \mathrm{limax}_P\descf\alpha \in \beta \mathrel{.} \supset \mathrel{.} \dot{\exists}\,!\, P \mathrel{.} \mathrm{limax}_P\descf\alpha \in \beta \mathrel{.}
@@ -2126,7 +2126,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-212-corrected-2">The original prints <m>\mathrm{lt}_P</m> in the last formula, an apparent misprint. Proposition *212·631, which is cited, has it.</fn>
+        <em>Dem.</em><fn xml:id="star-212-corrected-2">The original prints <m>\mathrm{lt}_P</m> in the last formula, an apparent misprint for <m>\mathrm{lt}\,(\segser\descf P)</m>. Proposition *212·631, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}212{\cdot}631 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x = \mathrm{lt}_P\descf\alpha \mathrel{.} \supset \mathrel{.} \overrightarrow{P}\descf x = \mathrm{lt}\,(\segser\descf P)\descf\overrightarrow{P}\pldescf\alpha \tag{1}

@@ -345,7 +345,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-162-corrected-1">The original prints *160·1 in the first reference, an apparent typo. Proposition *162·1 defines the sum.</fn>
+        <em>Dem.</em><fn xml:id="star-162-corrected-1">The original prints *160·1 in the first reference, an apparent typo for *162·1. Proposition *162·1 defines the sum.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}162{\cdot}1 \mathrel{.} \supset \vdash \mathrel{.} \Sigma\descf(Q \downarrow R) =
@@ -376,7 +376,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-162-corrected-2">The original prints *162·123 in the second reference, an apparent typo. There is no *162·123.</fn>
+        <em>Dem.</em><fn xml:id="star-162-corrected-2">The original prints *162·123 in the second reference, an apparent typo for *162·1·23. There is no *162·123.</fn>
         <!-- The second step cites "*162·123", as printed; there is no *162·123 (probably *162·1·23 is meant). -->
         <md>
             <mrow>

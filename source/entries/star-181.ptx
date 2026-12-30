@@ -372,7 +372,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-181-corrected-1">The original prints 1 without a dot, an apparent typo. The statement has the dot.</fn><fn xml:id="star-181-corrected-2">The original prints 1 without a dot, an apparent typo. The statement has the dot.</fn><fn xml:id="star-181-corrected-3">The original prints 1 without a dot, an apparent typo. The statement has the dot.</fn>
+        <em>Dem.</em><fn xml:id="star-181-corrected-1">The original prints 1 without a dot, an apparent typo for \dot{1}. The statement has the dot.</fn><fn xml:id="star-181-corrected-2">The original prints 1 without a dot, an apparent typo for \dot{1}. The statement has the dot.</fn><fn xml:id="star-181-corrected-3">The original prints 1 without a dot, an apparent typo for \dot{1}. The statement has the dot.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}181{\cdot}3 \mathrel{.} \supset \vdash : \mu \in \mathrm{N}_0\mathrm{R} \mathrel{.} \supset \mathrel{.}
@@ -397,7 +397,7 @@
         <!-- XREF: star-154, *154·242 -->
     </p>
     <!-- Original: *181·43 -->
-    <p><fn xml:id="star-181-corrected-4">The original prints 1 without a dot in the right side, an apparent typo. The sum is one of ordinals.</fn><fn xml:id="star-181-corrected-5">The original prints 1 without a dot in the left side, an apparent typo. The sum is one of ordinals.</fn>
+    <p><fn xml:id="star-181-corrected-4">The original prints 1 without a dot in the right side, an apparent typo for \dot{1}. The sum is one of ordinals.</fn><fn xml:id="star-181-corrected-5">The original prints 1 without a dot in the left side, an apparent typo for \dot{1}. The sum is one of ordinals.</fn>
         <md xml:id="star-181-43">
             {\ast}\mathbf{181{\cdot}43}.\quad \vdash : \mu \dotplus \dot{1} = \mathrm{N}_0\mathrm{r}\descf Z \mathrel{.} \equiv \mathrel{.}
             Z \in \mu \dotplus \dot{1} \qquad [{\ast}155{\cdot}26 \mathrel{.} {\ast}181{\cdot}42]
@@ -727,7 +727,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-181-corrected-8">The original prints 1 without a dot in the left side, an apparent typo.</fn>
+        <em>Dem.</em><fn xml:id="star-181-corrected-8">The original prints 1 without a dot in the left side, an apparent typo for \dot{1}.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}153{\cdot}16 \mathrel{.} {\ast}152{\cdot}4 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.}

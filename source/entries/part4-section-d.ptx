@@ -132,7 +132,7 @@
         </p>
         <p xml:id="part4-section-d-p8">
             We will call <m>\arcrdown \rsemi P</m> the <em>separated</em> relation corresponding to <m>P</m>. <m>\arcrdown \rsemi P</m> is constructed,
-            as above, by replacing every member <m>x</m> of <m>C\descf Q</m>, where <m>Q \in C\descf P</m>, by<fn xml:id="part4-section-d-corrected-1">The original prints <m>R</m>, an apparent misprint. <m>Q</m> is a member of the field of <m>P</m>.</fn>
+            as above, by replacing every member <m>x</m> of <m>C\descf Q</m>, where <m>Q \in C\descf P</m>, by<fn xml:id="part4-section-d-corrected-1">The original prints <m>R</m>, an apparent misprint for <m>P</m>. <m>Q</m> is a member of the field of <m>P</m>.</fn>
             <m>x \downarrow Q</m>; so that if <m>x</m> belongs both to <m>C\descf Q</m> and to <m>C\descf R</m>, it is duplicated by
             being transformed once into <m>x \downarrow Q</m>, and once again into <m>x \downarrow R</m>.
         </p>

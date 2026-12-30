@@ -116,7 +116,7 @@
             that if <m>P</m> is a many-one, and <m>x</m> a member of its domain, and if the descendants
             of <m>x</m> have no last term and are none of them descendants of themselves, then
             <m>P</m> arranges these descendants in a progression (<xref ref="star-122-51" text="custom"><m>{\ast}122{\cdot}51</m></xref>);
-            and that the same holds if <m>P</m> is a one-one and <m>\sim(xP_{\mathrm{po}}x)</m><fn xml:id="star-122-corrected-1">The original prints <m>P</m> without a subscript, an apparent misprint. Proposition *122·52, which is cited, has it.</fn>
+            and that the same holds if <m>P</m> is a one-one and <m>\sim(xP_{\mathrm{po}}x)</m><fn xml:id="star-122-corrected-1">The original prints <m>P</m> without a subscript, an apparent misprint for <m>P_{\mathrm{po}}</m>. Proposition *122·52, which is cited, has it.</fn>
             (<xref ref="star-122-52" text="custom"><m>{\ast}122{\cdot}52</m></xref>); and that if <m>P \in 1 \to 1</m> and <m>x</m>
             belongs to one of the generations of <m>P</m>, but not to one of the generations of <m>\breve{P}</m>,
             then <m>P</m> arranges the whole family of <m>x</m> in a progression

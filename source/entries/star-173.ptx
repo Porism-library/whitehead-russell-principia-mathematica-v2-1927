@@ -81,7 +81,7 @@
         </md>
     </p>
     <!-- Original: *173·1 -->
-    <p><fn xml:id="star-173-corrected-1">The original prints *175·01 in the reference, an apparent typo. The definition is *173·01.</fn>
+    <p><fn xml:id="star-173-corrected-1">The original prints *175·01 in the reference, an apparent typo for *173·01. The definition is *173·01.</fn>
         <md xml:id="star-173-1">
             {\ast}\mathbf{173{\cdot}1}.\quad \vdash \mathrel{.} \mathrm{Prod}\descf P = \mathrm{D}\rsemi\Pi\descf P \qquad [({\ast}173{\cdot}01)]
         </md>

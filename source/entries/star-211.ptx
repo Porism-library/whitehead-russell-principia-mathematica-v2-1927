@@ -2485,7 +2485,7 @@
         <!-- XREF: *24·492, Volume I, not in this book -->
     </p>
     <!-- Original: *211·713 -->
-    <p><fn xml:id="star-211-corrected-1">The original prints <m>P</m> and a blank space in the second condition, an apparent misprint. Step (2) of the proof has it.</fn>
+    <p><fn xml:id="star-211-corrected-1">The original prints <m>P</m> and a blank space in the second condition, an apparent misprint for <m>P_\epsilon</m>. Step (2) of the proof has it.</fn>
         <md xml:id="star-211-713">
             {\ast}\mathbf{211{\cdot}713}.\quad \vdash : P \in \mathrm{connex} \mathrel{.} \alpha \in \mathrm{sect}\descf P - \mathrm{D}\descf P_\epsilon \mathrel{.} \supset \mathrel{.} \mathrm{E}\,!\, \mathrm{max}_P\descf\alpha \mathrel{.} {\sim}\mathrm{E}\,!\, \mathrm{min}_P\descf(C\descf P - \alpha)
         </md>
@@ -2837,7 +2837,7 @@
         </md>
     </p>
     <!-- Original: *211·73 -->
-    <p><fn xml:id="star-211-corrected-2">The original prints <m>P</m> without a breve after sect in the last bracket, an apparent misprint. The other lines of the proof have it.</fn>
+    <p><fn xml:id="star-211-corrected-2">The original prints <m>P</m> without a breve after sect in the last bracket, an apparent misprint for <m>\breve{P}</m>. The other lines of the proof have it.</fn>
         <!-- In the statement and in the proof's last line, "sect‘P − D‘(P̆)_ε" has no breve over the P of -->
         <!-- sect‘P (600 dpi), where the proof's other lines have sect‘P̆.  The statement has D‘{(P̆)_ε ∩̇ I}, -->
         <!-- the proof's last line {D‘(P̆)_ε ∩̇ I}.  All kept as printed. -->
@@ -2851,7 +2851,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-211-corrected-3">The original prints <m>P</m> without a breve after sect in the last bracket, an apparent misprint. The other lines of the proof have it.</fn>
+        <em>Dem.</em><fn xml:id="star-211-corrected-3">The original prints <m>P</m> without a breve after sect in the last bracket, an apparent misprint for <m>\breve{P}</m>. The other lines of the proof have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}211{\cdot}21 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset \mathrel{.} \alpha \in \mathrm{sect}\descf P - \convdom\descf\mathrm{max}_P \mathrel{.}
@@ -3385,7 +3385,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-211-corrected-4">The original prints <m>P</m> in the last term, an apparent misprint. The proposition is about it.</fn>
+        <em>Dem.</em><fn xml:id="star-211-corrected-4">The original prints <m>P</m> in the last term, an apparent misprint for <m>(x \downarrow y)</m>. The proposition is about it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}211{\cdot}1{\cdot}26 \mathrel{.} \supset \vdash \mathrel{.} \Lambda \in \mathrm{sect}\descf(x \downarrow y) \mathrel{.} \iota\descf x \cup \iota\descf y \in \mathrm{sect}\descf(x \downarrow y) \tag{1}

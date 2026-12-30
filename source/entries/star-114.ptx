@@ -680,7 +680,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-114-corrected-1">The original prints <m>\epsilon_{\Delta}\descf\kappa</m> twice in the last line, an apparent misprint. The proposition has <m>\lambda</m>.</fn><fn xml:id="star-114-corrected-2">The original prints <m>\epsilon_{\Delta}\descf\kappa</m> in the line after (2), an apparent misprint. The proposition and line (1) have <m>\lambda</m>.</fn>
+        <em>Dem.</em><fn xml:id="star-114-corrected-1">The original prints <m>\epsilon_{\Delta}\descf\kappa</m> twice in the last line, an apparent misprint for <m>\epsilon_{\Delta}\descf\lambda</m>. The proposition has <m>\lambda</m>.</fn><fn xml:id="star-114-corrected-2">The original prints <m>\epsilon_{\Delta}\descf\kappa</m> in the line after (2), an apparent misprint for <m>\epsilon_{\Delta}\descf\lambda</m>. The proposition and line (1) have <m>\lambda</m>.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}80{\cdot}14 \mathrel{.} {\ast}83{\cdot}21 \mathrel{.} \supset
@@ -1634,7 +1634,7 @@
     </p>
     <!-- page 129 (PDF 165) -->
     <!-- Original: *114·631 -->
-    <p><fn xml:id="star-114-corrected-6">The original prints <m>\epsilon_{\Delta}\descf\alpha \times \epsilon_{\Delta}\descf\alpha</m> in the right side, an apparent misprint. <m>\alpha</m> is only a variable of the left side.</fn>
+    <p><fn xml:id="star-114-corrected-6">The original prints <m>\epsilon_{\Delta}\descf\alpha \times \epsilon_{\Delta}\descf\alpha</m> in the right side, an apparent misprint for <m>\epsilon_{\Delta}\descf\gamma \times \epsilon_{\Delta}\descf\gamma</m>. <m>\alpha</m> is only a variable of the left side.</fn>
         <md xml:id="star-114-631">
             {\ast}\mathbf{114{\cdot}631}.\quad \vdash \mathrel{.} \epsilon_{\Delta}\descf\hat{\mu}\,\{(\exists \alpha) \mathrel{.}
             \alpha \in \gamma \mathrel{.} \mu = \alpha \times \alpha\} \mathrel{\mathrm{sm}}

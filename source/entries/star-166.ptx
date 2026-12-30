@@ -436,7 +436,7 @@
 
     <!-- page 387 (PDF 423) -->
     <p>
-        <em>Dem.</em><fn xml:id="star-166-corrected-1">The original prints *116·113 in the reference, an apparent typo.</fn><fn xml:id="star-166-corrected-2">The original prints *116·12 in the reference, an apparent typo.</fn><fn xml:id="star-166-corrected-3">The original prints *116·111 in the first reference, an apparent typo.</fn>
+        <em>Dem.</em><fn xml:id="star-166-corrected-1">The original prints *116·113 in the reference, an apparent typo for *166·113.</fn><fn xml:id="star-166-corrected-2">The original prints *116·12 in the reference, an apparent typo for *166·12.</fn><fn xml:id="star-166-corrected-3">The original prints *116·111 in the first reference, an apparent typo for *166·111.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}166{\cdot}111 \mathrel{.} \supset \vdash :\mathrel{.} M \, \{(P \times Q) \times R\} \, M' \mathrel{.} \equiv : (\exists N, N', z, z') :
@@ -785,13 +785,13 @@
         </md>
     </p>
     <!-- Original: *166·472 -->
-    <p><fn xml:id="star-166-corrected-4">The original prints <m>\downarrow</m> in the last term, an apparent misprint. Lines (1) and (3) of the proof have it.</fn>
+    <p><fn xml:id="star-166-corrected-4">The original prints <m>\downarrow</m> in the last term, an apparent misprint for <m>\uparrow</m>. Lines (1) and (3) of the proof have it.</fn>
         <md xml:id="star-166-472">
             {\ast}\mathbf{166{\cdot}472}.\quad \vdash \mathrel{.} R \times (P \relsum Q) = (R \times P) \mathbin{\dot{\cup}} (R \times Q) \mathbin{\dot{\cup}} R \times (C\descf P \uparrow C\descf Q)
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-166-corrected-5">The original prints <m>\downarrow</m> in the last term, an apparent misprint. Lines (1) and (3) have it.</fn>
+        <em>Dem.</em><fn xml:id="star-166-corrected-5">The original prints <m>\downarrow</m> in the last term, an apparent misprint for <m>\uparrow</m>. Lines (1) and (3) have it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}166{\cdot}471 \mathrel{.} {\ast}35{\cdot}85 \mathrel{.} \supset

@@ -531,7 +531,7 @@
         <!-- The last Λ of the second line is broken on the page; read as Λ, as at the end of *217·41. -->
     </p>
     <!-- Original: *217·42 -->
-    <p><fn xml:id="star-217-corrected-1">The original prints <m>P</m> without a breve in the last term of the first line, an apparent misprint. It is the class taken from the field of the relation before it.</fn>
+    <p><fn xml:id="star-217-corrected-1">The original prints <m>P</m> without a breve in the last term of the first line, an apparent misprint for <m>\breve{P}</m>. It is the class taken from the field of the relation before it.</fn>
         <md>
             <mrow xml:id="star-217-42">
                 &amp; {\ast}\mathbf{217{\cdot}42}.\quad \vdash : \mathrm{Hp}\,{\ast}217{\cdot}41 \mathrel{.} \supset \mathrel{.} \{\varsigma\descf(\breve{P} \relsum Q)\} \fieldlim \{-\iota\descf\Lambda - \iota\descf\mathrm{D}\descf(\breve{P} \relsum Q)\} =

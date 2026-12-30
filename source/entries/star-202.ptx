@@ -457,7 +457,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-202-corrected-1">The original prints <m>yR_{\mathrm{po}}x \mathrel{.} \vee \mathrel{.} xR_{\mathrm{po}}y</m>, an apparent misprint. The conclusion (6) has it.</fn><fn xml:id="star-202-corrected-2">The original prints <m>yR_{\mathrm{po}}x \mathrel{.} \vee \mathrel{.} xR_{\mathrm{po}}y</m>, an apparent misprint. The conclusion (6) has it.</fn>
+        <em>Dem.</em><fn xml:id="star-202-corrected-1">The original prints <m>yR_{\mathrm{po}}x \mathrel{.} \vee \mathrel{.} xR_{\mathrm{po}}y</m>, an apparent misprint for <m>yR_{\mathrm{po}}z \mathrel{.} \vee \mathrel{.} zR_{\mathrm{po}}y</m>. The conclusion (6) has it.</fn><fn xml:id="star-202-corrected-2">The original prints <m>yR_{\mathrm{po}}x \mathrel{.} \vee \mathrel{.} xR_{\mathrm{po}}y</m>, an apparent misprint for <m>yR_{\mathrm{po}}z \mathrel{.} \vee \mathrel{.} zR_{\mathrm{po}}y</m>. The conclusion (6) has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}97{\cdot}13 \mathrel{.} \supset \vdash :\mathrel{.} y, z \in \overleftrightarrow{R_{\ast}}\descf x \mathrel{.} \supset_{y,z} :
@@ -639,7 +639,7 @@
         </md>
     </p>
     <!-- Original: *202·172 -->
-    <p><fn xml:id="star-202-corrected-3">The original prints <m>y</m> in the left side, an apparent misprint. The interval from <m>x</m> to <m>z</m> is divided at <m>y</m>.</fn>
+    <p><fn xml:id="star-202-corrected-3">The original prints <m>y</m> in the left side, an apparent misprint for <m>z</m>. The interval from <m>x</m> to <m>z</m> is divided at <m>y</m>.</fn>
         <md>
             <mrow xml:id="star-202-172">
                 &amp; {\ast}\mathbf{202{\cdot}172}.\quad \vdash : P_{\mathrm{po}} \in \mathrm{connex} \mathrel{.} y \in P\,(x \intoo z) \mathrel{.} \supset \mathrel{.}

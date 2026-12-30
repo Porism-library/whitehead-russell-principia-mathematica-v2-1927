@@ -518,7 +518,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-104-corrected-1">The original prints the 1 as a subscript in the first line, an apparent typo. Proposition *104·2, which is cited, has it.</fn>
+        <em>Dem.</em><fn xml:id="star-104-corrected-1">The original prints the 1 as a subscript in the first line, an apparent typo for a superscript. Proposition *104·2, which is cited, has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}104{\cdot}2 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} \supset

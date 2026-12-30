@@ -573,7 +573,7 @@
         </md>
     </p>
     <p>
-        <em>Dem.</em><fn xml:id="star-233-corrected-2">The original prints no subscript after the bracket in the first formula, an apparent typo. The rest of the proof has it.</fn>
+        <em>Dem.</em><fn xml:id="star-233-corrected-2">The original prints no subscript after the bracket in the first formula, an apparent typo: <m>\mathrm{sc}</m> is missing. The rest of the proof has it.</fn>
         <md>
             <mrow>
                 &amp; \vdash \mathrel{.} {\ast}232{\cdot}352 \mathrel{.} \supset \vdash : \mathrm{Hp} \mathrel{.} x \in (P\overline{R}Q)_{\mathrm{sc}}\descf\alpha \mathrel{.} \supset \mathrel{.} x = (P\overline{R}Q)_{\mathrm{lmx}}\descf\alpha \tag{1}
@@ -703,7 +703,7 @@
         <!-- XREF: star-232, *232·24 -->
     </p>
     <!-- Original: *233·421 -->
-    <p><fn xml:id="star-233-corrected-3">The original prints <m>\alpha</m> in the hypothesis, an apparent misprint. The conclusion and the proof have it.</fn>
+    <p><fn xml:id="star-233-corrected-3">The original prints <m>\alpha</m> in the hypothesis, an apparent misprint for <m>\overrightarrow{Q}\descf a</m>. The conclusion and the proof have it.</fn>
         <md>
             <mrow xml:id="star-233-421">
                 &amp; {\ast}\mathbf{233{\cdot}421}.\quad \vdash : P \in \mathrm{Rl}\descf J \cap \mathrm{trans} \mathrel{.} Q \in \mathrm{trans} \cap \mathrm{connex} \mathrel{.} R\descf\mathrm{max}_Q\descf(\overrightarrow{Q}\descf a \cap \convdom\descf R) \in C\descf P \mathrel{.} \supset \mathrel{.}

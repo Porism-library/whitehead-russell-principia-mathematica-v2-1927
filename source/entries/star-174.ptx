@@ -127,7 +127,7 @@
                     &amp; = \dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P, \text{ by the definition of Prod,}
                 </mrow>
             </md>
-            we have (<xref ref="star-174-41" text="custom"><m>{\ast}174{\cdot}41</m></xref>)<fn xml:id="star-174-corrected-1">The original prints *41·33, an apparent typo. The proof of *174·4 cites *41·43 for this step.</fn>
+            we have (<xref ref="star-174-41" text="custom"><m>{\ast}174{\cdot}41</m></xref>)<fn xml:id="star-174-corrected-1">The original prints *41·33, an apparent typo for *41·43. The proof of *174·4 cites *41·43 for this step.</fn>
             <md>
                 <mrow>
                     \mathrm{Prod}\descf\Sigma\descf P &amp; = \mathrm{D}\rsemi\dot{s}\rsemi\mathrm{Prod}\descf\Pi\rsemi P
